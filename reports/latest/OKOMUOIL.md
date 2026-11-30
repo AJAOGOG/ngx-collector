@@ -1,10 +1,10 @@
 # OKOMUOIL: OKOMUOIL
 
-Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (51 trading days). Sector: AGRICULTURE.
+Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (52 trading days). Sector: AGRICULTURE.
 
 | | |
 |---|---|
-| **Investment score** | **35 / 100** |
+| **Investment score** | **36 / 100** |
 | Points that could be checked | 61 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 61 of 100 points could be checked (need 70)) |
 | Current share price | ₦1,137.10 (source: ngnmarket, 2026-11-30) |
@@ -34,10 +34,10 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
 | Risk assessment | 3.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 3 of 5 |
-| **Total** | **35.0 / 100** | **61 of 100** |
+| **Total** | **36.0 / 100** | **61 of 100** |
 
 ### Why each score
 
@@ -82,24 +82,24 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 - Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -8.5% (source: ngnmarket, stockanalysis, 2026-11-30)
+- Price above 50-day average: 0/1 [measured] -8.1% (source: ngnmarket, stockanalysis, 2026-11-30)
 - RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-11-30)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.11; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
-- Trading volume rising: 1/1 [measured] 32.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- MACD momentum positive: 1/1 [measured] +1.17; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
+- Trading volume rising: 1/1 [measured] 31.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/2 [measured] 33.0%; annualised, from 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
-- Largest fall from a high: 1/1 [measured] -19.8%; over 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Price volatility: 1/2 [measured] 32.7%; annualised, from 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Largest fall from a high: 1/1 [measured] -19.8%; over 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Interest cover: 1/1 [measured] 17.9x; as published by the source (source: stockanalysis_fin, 2026-11-30)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦77.96 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Average value traded per day: 2/3 [measured] ₦76.91 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -110,12 +110,12 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦1,243.10 |
-| 200-day average price | n/a (needs 200 trading days, have 51) |
+| 50-day average price | ₦1,237.48 |
+| 200-day average price | n/a (needs 200 trading days, have 52) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 33.0% |
+| Volatility (yearly) | 32.7% |
 | Largest fall from a high | -19.8% |
-| Average value traded per day | ₦77.96 million |
+| Average value traded per day | ₦76.91 million |
 | Support / resistance (recent low / high) | ₦1,137.10 / ₦1,418.00 |
 
 ## Dividends

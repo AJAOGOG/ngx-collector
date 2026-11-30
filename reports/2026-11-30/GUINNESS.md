@@ -1,6 +1,6 @@
 # GUINNESS: GUINNESS
 
-Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (51 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (52 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -84,22 +84,22 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 1/1 [measured] 1.8% (source: ngnmarket, stockanalysis, 2026-11-30)
+- Price above 50-day average: 1/1 [measured] 1.6% (source: ngnmarket, stockanalysis, 2026-11-30)
 - RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-11-30)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.73; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
-- Trading volume rising: 0/1 [measured] -80.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- MACD momentum positive: 0/1 [measured] -0.67; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
+- Trading volume rising: 0/1 [measured] -77.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 2/2 [measured] 21.6%; annualised, from 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
-- Largest fall from a high: 1/1 [measured] -1.7%; over 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Price volatility: 2/2 [measured] 21.4%; annualised, from 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Largest fall from a high: 1/1 [measured] -1.7%; over 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Interest cover: 1/1 [measured] 8.7x; as published by the source (source: stockanalysis_fin, 2026-11-30)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦20.03 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Average value traded per day: 1/3 [measured] ₦22.36 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -110,12 +110,12 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦408.74 |
-| 200-day average price | n/a (needs 200 trading days, have 51) |
+| 50-day average price | ₦409.36 |
+| 200-day average price | n/a (needs 200 trading days, have 52) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 21.6% |
+| Volatility (yearly) | 21.4% |
 | Largest fall from a high | -1.7% |
-| Average value traded per day | ₦20.03 million |
+| Average value traded per day | ₦22.36 million |
 | Support / resistance (recent low / high) | ₦384.80 / ₦423.00 |
 
 ## Dividends

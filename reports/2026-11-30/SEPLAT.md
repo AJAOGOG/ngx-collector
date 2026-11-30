@@ -1,6 +1,6 @@
 # SEPLAT: SEPLAT
 
-Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (51 trading days). Sector: OIL AND GAS.
+Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (52 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
@@ -84,22 +84,22 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 1.7% (source: ngnmarket, stockanalysis, 2026-11-30)
+- Price above 50-day average: 1/1 [measured] 1.5% (source: ngnmarket, stockanalysis, 2026-11-30)
 - RSI not overbought or collapsing (35-70): 1/1 [measured] 66 (source: ngnmarket, stockanalysis, 2026-11-30)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -11.73; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
-- Trading volume rising: 1/1 [measured] 306.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- MACD momentum positive: 0/1 [measured] -13.18; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
+- Trading volume rising: 1/1 [measured] 242.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 2/2 [measured] 17.6%; annualised, from 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
-- Largest fall from a high: 1/1 [measured] -1.6%; over 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Price volatility: 2/2 [measured] 17.4%; annualised, from 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Largest fall from a high: 1/1 [measured] -1.6%; over 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦1.97 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Average value traded per day: 3/3 [measured] ₦2.06 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -110,12 +110,12 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦15,975.91 |
-| 200-day average price | n/a (needs 200 trading days, have 51) |
+| 50-day average price | ₦16,002.59 |
+| 200-day average price | n/a (needs 200 trading days, have 52) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 66 |
-| Volatility (yearly) | 17.6% |
+| Volatility (yearly) | 17.4% |
 | Largest fall from a high | -1.6% |
-| Average value traded per day | ₦1.97 billion |
+| Average value traded per day | ₦2.06 billion |
 | Support / resistance (recent low / high) | ₦14,907.80 / ₦16,500.00 |
 
 ## Dividends

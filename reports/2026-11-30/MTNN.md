@@ -1,6 +1,6 @@
 # MTNN: MTN Nigeria Communications Plc
 
-Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (51 trading days). Sector: ICT.
+Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (52 trading days). Sector: ICT.
 
 | | |
 |---|---|
@@ -90,22 +90,22 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -5.0% (source: ngnmarket, stockanalysis, 2026-11-30)
+- Price above 50-day average: 0/1 [measured] -4.8% (source: ngnmarket, stockanalysis, 2026-11-30)
 - RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-11-30)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -5.04; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
-- Trading volume rising: 0/1 [measured] -8.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- MACD momentum positive: 0/1 [measured] -5.17; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
+- Trading volume rising: 0/1 [measured] -20.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 2/2 [measured] 29.8%; annualised, from 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
-- Largest fall from a high: 1/1 [measured] -10.5%; over 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Price volatility: 2/2 [measured] 29.5%; annualised, from 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Largest fall from a high: 1/1 [measured] -10.5%; over 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Interest cover: 1/1 [measured] 5.7x; as published by the source (source: stockanalysis_fin, 2026-11-30)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flags were found in the sources read.
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦1.76 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Average value traded per day: 3/3 [measured] ₦1.61 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Ownership and free float (research): 1/2 [research] MTN Group holds the large majority (float about 5.54bn of 20.96bn shares per stockanalysis.com statistics, about 26%). Liquid by NGX standards (about N1.8bn traded a day).
   - Source: [stockanalysis.com MTNN statistics](https://stockanalysis.com/quote/ngx/MTNN/statistics/) (2026-10-27)
 
@@ -117,12 +117,12 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦838.47 |
-| 200-day average price | n/a (needs 200 trading days, have 51) |
+| 50-day average price | ₦836.60 |
+| 200-day average price | n/a (needs 200 trading days, have 52) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 29.8% |
+| Volatility (yearly) | 29.5% |
 | Largest fall from a high | -10.5% |
-| Average value traded per day | ₦1.76 billion |
+| Average value traded per day | ₦1.61 billion |
 | Support / resistance (recent low / high) | ₦796.50 / ₦890.00 |
 
 ## Dividends
