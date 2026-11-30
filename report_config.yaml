@@ -6,11 +6,12 @@
 # report under "Assumptions" so you can see what the score depends on. Change them freely.
 
 valuation:
-  # The yearly return you want from a Nigerian stock. Used to value future dividends.
-  # Guess: roughly the current T-bill yield (assumed ~16-18%) plus a ~5% extra for stock risk.
-  # It will be replaced by the live T-bill rate + equity_premium once T-bill rates are collected.
-  required_return_fallback: 0.22
+  # The yearly return you want from a Nigerian stock, used to value future dividends:
+  # the latest one-year T-bill yield (collected from the CBN) + equity_premium.
+  # equity_premium is a judgement: the extra return demanded for owning shares instead of T-bills.
   equity_premium: 0.05
+  # Used only if no T-bill rate has been collected (GUESS).
+  required_return_fallback: 0.22
   # Long-run dividend growth used in the dividend model, capped by the stock's own history.
   long_run_growth: {bear: 0.05, base: 0.10, bull: 0.15}
   # Price/earnings multiples used for the earnings-based value. Guess based on where NGX

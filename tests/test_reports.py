@@ -122,5 +122,31 @@ class ReportAgent(unittest.TestCase):
         self.assertEqual(classify(80, 60, 0.2, self.cfg)[0], "Not enough data to classify")
 
 
+class TbillFeed(unittest.TestCase):
+    ITEMS = [
+        {"auctionDate": "November-25-2026", "securityType": "NTB", "tenor": "364", "auction": "Primary Market",
+         "rate": "16.6000", "trueYield": "0.0000"},
+        {"auctionDate": "November-25-2026", "securityType": "NTB", "tenor": "91DAY", "auction": "Primary Market",
+         "rate": "16.0000"},
+        {"auctionDate": "November-11-2026", "securityType": "NTB", "tenor": "182 DAY", "auction": "Primary Market",
+         "rate": "15.7900"},
+        {"auctionDate": "March-26-2001", "securityType": "CBN Certificate", "tenor": "180", "rate": "19.0"},
+        {"auctionDate": "bad", "securityType": "NTB", "tenor": "91", "rate": "1"},
+    ]
+
+    def test_parse_and_benchmark(self):
+        from ngx_collector.sources.cbn import parse_ntb
+        rows = parse_ntb(self.ITEMS)
+        self.assertEqual(len(rows), 3)
+        self.assertIn({"auction_date": "2026-11-25", "tenor_days": 364, "stop_rate": 16.6}, rows)
+        with tempfile.TemporaryDirectory() as tmp:
+            s = Store(str(Path(tmp) / "t.db"))
+            s.save("tbill_rates", rows, "cbn")
+            b = m.tbill_benchmark(s.db)
+            self.assertEqual(b.as_of, "2026-11-25")
+            self.assertAlmostEqual(b.value, 0.166 / (1 - 0.166), places=6)   # discount rate -> yield
+            s.db.close()
+
+
 if __name__ == "__main__":
     unittest.main()

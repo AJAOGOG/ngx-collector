@@ -282,3 +282,24 @@ def ratio(a, b, note=""):
         return Fact(None, note=note or "inputs missing")
     return Fact(a.value / b.value, ", ".join(sorted({a.source, b.source} - {""})),
                 max(a.as_of, b.as_of), note)
+
+
+# ---------------------------------------------------------------- risk-free benchmark
+
+def tbill_benchmark(db, tenor=364):
+    """Latest T-bill auction for the tenor, as a Fact holding the yearly yield (fraction).
+
+    The CBN quotes stop rates as discount rates; the yield you actually earn is higher:
+    yield = d / (1 - d * days / 364)."""
+    try:
+        row = db.execute("SELECT auction_date, tenor_days, stop_rate, source FROM tbill_rates "
+                         "WHERE tenor_days BETWEEN ? AND ? ORDER BY auction_date DESC LIMIT 1",
+                         (tenor - 5, tenor + 7)).fetchone()
+    except Exception:
+        row = None
+    if not row:
+        return None
+    d_, days, stop, src = row
+    d = stop / 100 if stop > 1 else stop
+    y = d / (1 - d * days / 364)
+    return Fact(y, src, d_, f"{days}-day bill, stop rate {stop:.2f}% (discount) = {y * 100:.2f}% yield")

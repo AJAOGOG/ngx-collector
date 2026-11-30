@@ -29,6 +29,8 @@ sources:
     enabled: true
   stockanalysis_fin:                   # company financial statements (same website)
     enabled: true
+  cbn:                                 # Central Bank T-bill auction results (free JSON feed)
+    enabled: true
   dmo:
     enabled: false                     # DMO stopped posting T-bill results here in Feb 2021
   # ---- paid, switched off until needed ----
@@ -46,7 +48,7 @@ datasets:
   dividends:      [stockanalysis, ngnmarket, ngx_official, eodhd]
   fx_rates:       [ngnmarket, eodhd]
   financials:     [stockanalysis_fin]  # refreshed weekly per stock (refresh_days below)
-  tbill_rates:    []                   # no free current source yet (see README)
+  tbill_rates:    [cbn, dmo]           # CBN feed; DMO page is stale since Feb 2021 (off)
 
 refresh_days:                # slow-changing data is refetched only this often
   financials: 7
