@@ -1,0 +1,39 @@
+# NGX data collector settings.
+# For each dataset, sources are tried top to bottom. The first one that works wins.
+# Paid sources are listed but switched off. To switch one on: set enabled: true
+# and put its API key in the environment variable named in api_key_env.
+
+database: data/ngx.db
+user_agent: "ngx-collector/0.1 (personal research)"
+polite_delay_seconds: 3      # pause between page requests to free websites
+
+watchlist:                   # stocks that get history and dividend pulls
+  - WAPCO       # Lafarge Africa
+  - MTNN        # MTN Nigeria
+  - ARADEL      # Aradel Holdings
+  - VITAFOAM    # Vitafoam Nigeria
+
+sources:
+  ngnmarket:
+    enabled: true
+    api_key_env: NGNMARKET_API_KEY     # free key from ngnmarket.com/developer
+    plan: free                         # free | hobby | starter | pro | business
+  stockanalysis:
+    enabled: true
+  dmo:
+    enabled: true
+  # ---- paid, switched off until needed ----
+  ngx_official:
+    enabled: false
+    api_key_env: NGX_API_KEY
+    base_url: ""                       # given by NGX after signing the data agreement
+  eodhd:
+    enabled: false
+    api_key_env: EODHD_API_KEY
+
+datasets:
+  daily_prices:   [ngnmarket, ngx_official, eodhd]
+  price_history:  [stockanalysis, ngnmarket, ngx_official, eodhd]
+  dividends:      [stockanalysis, ngnmarket, ngx_official, eodhd]
+  fx_rates:       [ngnmarket, eodhd]
+  tbill_rates:    [dmo]

@@ -1,0 +1,65 @@
+# NGX data collector
+
+Collects Nigerian Exchange data every weekday into one database file (`data/ngx.db`),
+using free sources only. Paid sources are already wired in but switched off, so if a
+free source stops working you can switch one on without changing the code.
+
+## What it collects
+
+| Data | Free source (used now) | Paid backup (off) |
+|---|---|---|
+| Today's price for every NGX stock | NGN Market API, free key (1 call a day) | NGX official API, EODHD |
+| Price history (watchlist) | stockanalysis.com pages | NGN Market Hobby plan, NGX official, EODHD |
+| Dividend history (watchlist) | stockanalysis.com pages | NGN Market Starter plan, NGX official, EODHD |
+| Naira exchange rates | NGN Market API, free key | EODHD |
+| T-bill stop rates (91/182/364 days) | DMO auction results | none yet |
+
+Each dataset tries its sources top to bottom (see `datasets:` in `config.yaml`); the first one
+that works is saved. Every attempt is written to the `fetch_log` table, and every saved row
+records its source and time, so the research agent can cite where each number came from.
+
+## Setup (about 10 minutes)
+
+1. Get a free NGN Market API key: sign up at ngnmarket.com, then Dashboard > Developer >
+   Generate API key. Copy it straight away; it is shown once.
+2. Put this folder in a private GitHub repository.
+3. In the repository, go to Settings > Secrets and variables > Actions, and add a secret
+   named `NGNMARKET_API_KEY` with your key.
+4. Go to the Actions tab and run "Collect NGX data" once by hand. After that it runs by
+   itself every weekday at 4 PM Lagos time. GitHub's free allowance covers this easily.
+
+To run it on your own computer instead: install Python 3.10+, then
+`pip install -r requirements.txt`, set `NGNMARKET_API_KEY`, and run `python -m ngx_collector run`.
+
+## Changing what it watches
+
+Edit `watchlist:` in `config.yaml`. Each watchlist stock costs two page reads a day on
+stockanalysis.com, done slowly (3 seconds apart).
+
+## Checking for problems
+
+`python -m ngx_collector status` lists every failed pull in the last 7 days.
+
+## If a free source stops working: switching to paid
+
+- **NGN Market paid plan:** upgrade on their site, then change `plan: free` to `hobby`
+  (adds price history) or `starter` (adds dividends) in `config.yaml`. Nothing else changes.
+- **EODHD:** subscribe, add the secret `EODHD_API_KEY`, set `eodhd: enabled: true`.
+- **NGX official API:** email marketdata@ngxgroup.com and sign the data agreement. NGX sends the
+  endpoint details; those go into `ngx_collector/sources/ngx_official.py` (the only file to
+  change), plus the secret `NGX_API_KEY` and `base_url` in `config.yaml`.
+
+## Known limits
+
+- The free NGN Market key allows 3,000 calls a month and 30 a minute. A daily run uses about 2.
+- NGN Market's terms allow personal use only and forbid sharing your key or reselling the data.
+- stockanalysis.com's terms of use were not checked. Its robots.txt allows these pages. Keep
+  the watchlist modest and the data for personal use.
+- The DMO T-bill reader has not been tested against the live site yet (it could not be reached
+  from where this was built). If it fails, the rest of the run is unaffected and the failure shows
+  in `status`.
+- The NGN Market price list field names follow their documentation; the first live run confirms them.
+
+## Tests
+
+`python -m unittest discover -s tests` runs offline tests against sample responses.
