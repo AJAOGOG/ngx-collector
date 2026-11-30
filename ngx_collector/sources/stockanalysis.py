@@ -10,7 +10,7 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
-from .base import Source, SourceError
+from .base import NotSupported, Source, SourceError
 
 BASE = "https://stockanalysis.com/quote/ngx"
 KNOWN = ["Ex-Dividend Date", "Cash Amount", "Record Date", "Pay Date",
@@ -71,6 +71,8 @@ class StockAnalysis(Source):
                 return html
             except SourceError as exc:
                 last = exc
+        if "HTTP 404" in str(last):
+            raise NotSupported(f"stockanalysis: no {section} page for {symbol}")
         raise last
 
     def _snapshot(self, symbol, section):
