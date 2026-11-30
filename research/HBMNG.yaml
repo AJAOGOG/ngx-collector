@@ -1,0 +1,85 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: HBM Nigeria Plc (formerly Lafarge Africa; old code WAPCO)
+reviewed: 2026-11-30
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Cement maker with strong pricing power in a three-player market. Cement was more than N661.5bn of
+      N678.41bn H1 2026 revenue. Operating margin rose to 43% from 37% and profit after tax was N208.35bn,
+      up 57%. Weaknesses: it is the third-largest producer behind Dangote and BUA, and it sells a single
+      commodity product.
+    sources:
+      - {title: "HBM Nigeria posts N208bn H1 profit (The Sun)", url: "https://thesun.ng/hbm-nigeria-posts-n208bn-h1-profit/", date: "2026-08-03"}
+      - {title: "China's Huaxin Cement challenges Dangote and BUA (Africa.com)", url: "https://africa.com/top-10-news/chinas-huaxin-cement-challenges-dangote-and-bua-with-major-african-expansion", date: "2025-09-05"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      New controlling owner. Huaxin bought Holcim's 83.81% stake (about $1bn equity value) and renamed the
+      company at the 30 April 2026 AGM. Results since then are strong and capex is rising fast (N141.47bn in
+      H1 2026 vs N28.87bn). Track record under the new owner is short, and the press flags whether
+      disclosure standards will hold.
+    sources:
+      - {title: "Holcim completes $1b sale of Nigerian operations to Huaxin Cement (Guardian)", url: "https://guardian.ng/business-services/industry/holcim-completes-1b-sale-of-nigerian-operations-to-huaxin-cement/", date: "undated"}
+      - {title: "Lafarge Africa becomes HBM Nigeria after takeover (Daba Finance)", url: "https://dabafinance.com/en/news/lafarge-africa-becomes-hbm-nigeria-after-takeover", date: "2026-05-13"}
+  industry:
+    points: 7
+    max: 10
+    why: >-
+      Nigerian cement is a high-barrier oligopoly (Dangote, BUA, HBM), with demand driven by
+      infrastructure, urbanisation and construction. Huaxin's entry may intensify price competition.
+    sources:
+      - {title: "Africa.com on Huaxin vs Dangote and BUA", url: "https://africa.com/top-10-news/chinas-huaxin-cement-challenges-dangote-and-bua-with-major-african-expansion", date: "2025-09-05"}
+      - {title: "The Sun H1 2026 results", url: "https://thesun.ng/hbm-nigeria-posts-n208bn-h1-profit/", date: "2026-08-03"}
+  growth_catalysts:
+    points: 3
+    max: 3
+    why: >-
+      A new Ashaka line (+4.5m tonnes a year) is due to be commissioned in January 2027. A third Calabar
+      line (+3m tonnes) is in engineering design. Both together would roughly add 75% to the 10m tonnes
+      acquired.
+    sources:
+      - {title: "The Sun H1 2026 results", url: "https://thesun.ng/hbm-nigeria-posts-n208bn-h1-profit/", date: "2026-08-03"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Exposed to energy costs, the naira (imported equipment and fuel), logistics and weak consumer
+      purchasing power. Supported by government infrastructure spending.
+    sources:
+      - {title: "Daba Finance", url: "https://dabafinance.com/en/news/lafarge-africa-becomes-hbm-nigeria-after-takeover", date: "2026-05-13"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: "A minority shareholder launched a legal challenge to the takeover in Nigeria. The outcome was not found."
+    sources:
+      - {title: "Africa.com", url: "https://africa.com/top-10-news/chinas-huaxin-cement-challenges-dangote-and-bua-with-major-african-expansion", date: "2025-09-05"}
+  ownership:
+    points: 0
+    max: 2
+    why: >-
+      One parent holds about 84%, leaving a free float of roughly 16% (inferred from the 83.81% stake, not
+      confirmed). A small float limits trading and leaves minorities exposed to a buyout or delisting
+      decision. No offer or delisting plan was found.
+    sources:
+      - {title: "Guardian", url: "https://guardian.ng/business-services/industry/holcim-completes-1b-sale-of-nigerian-operations-to-huaxin-cement/", date: "undated"}
+notes:
+  thesis:
+    - "Profitable cement producer: H1 2026 profit after tax N208.35bn (+57%) on revenue N678.41bn (+31%)."
+    - "Capacity growth already funded: Ashaka +4.5m t (Jan 2027) and Calabar +3m t."
+    - "Dividends have risen sharply: N16 interim in Aug 2026 after N6 in April (collected data)."
+  concerns:
+    - "Controlling shareholder owns about 84%. Minority interests depend on the new owner's governance."
+    - "Energy and FX costs, and a possible price war with Dangote and BUA."
+    - "Heavy capex could squeeze dividends in 2027."
+  catalysts:
+    - "Ashaka line commissioning (January 2027)."
+    - "FY 2026 results and final dividend (usually announced around March/April)."
+    - "Outcome of the minority shareholder legal challenge."
+  invalidation:
+    - "Operating margin falls back below 30% for two quarters."
+    - "Dividend cut, or a takeover/delisting offer below fair value."
