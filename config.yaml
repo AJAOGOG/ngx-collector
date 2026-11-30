@@ -24,7 +24,7 @@ sources:
   stockanalysis:
     enabled: true
   dmo:
-    enabled: true
+    enabled: false                     # DMO stopped posting T-bill results here in Feb 2021
   # ---- paid, switched off until needed ----
   ngx_official:
     enabled: false
@@ -39,4 +39,4 @@ datasets:
   price_history:  [stockanalysis, ngnmarket, ngx_official, eodhd]
   dividends:      [stockanalysis, ngnmarket, ngx_official, eodhd]
   fx_rates:       [ngnmarket, eodhd]
-  tbill_rates:    [dmo]
+  tbill_rates:    []                   # no free current source yet (see README)
