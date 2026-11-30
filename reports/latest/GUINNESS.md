@@ -99,7 +99,7 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦19.99 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Average value traded per day: 1/3 [measured] ₦20.03 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -115,7 +115,7 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 21.6% |
 | Largest fall from a high | -1.7% |
-| Average value traded per day | ₦19.99 million |
+| Average value traded per day | ₦20.03 million |
 | Support / resistance (recent low / high) | ₦384.80 / ₦423.00 |
 
 ## Dividends

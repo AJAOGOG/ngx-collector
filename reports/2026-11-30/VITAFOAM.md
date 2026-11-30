@@ -1,12 +1,12 @@
-# VITAFOAM: VITAFOAM
+# VITAFOAM: Vitafoam Nigeria Plc
 
 Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-18 to 2026-11-30 (51 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **42 / 100** |
-| Points that could be checked | 61 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 61 of 100 points could be checked (need 70)) |
+| **Investment score** | **62 / 100** |
+| Points that could be checked | 99 / 100 (confidence: high) |
+| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦128.50 (source: ngnmarket, 2026-11-30) |
 | Estimated value (base case) | ₦73.42 |
 | Margin of safety | -42.9% (price above value) |
@@ -27,23 +27,25 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 5.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 11.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 14.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 7.0 / 20 | 20 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 7.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 2.0 / 5 | 4 of 5 |
-| Liquidity and ownership structure | 2.0 / 5 | 3 of 5 |
-| **Total** | **42.0 / 100** | **61 of 100** |
+| Risk assessment | 3.0 / 5 | 5 of 5 |
+| Liquidity and ownership structure | 3.0 / 5 | 5 of 5 |
+| **Total** | **62.0 / 100** | **99 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (5.0/15)
+**Business quality and competitive advantage** (11.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 6/10 [research] Well-known foam, mattress and bedding brand; more than 96% of sales are local. FY2025 (to September) revenue was N111.38bn (+35%) and profit after tax N14.54bn after a 2024 loss. Q2 2026 operating margin was about 24% and gross margin 33%. Consumer goods face competition and limited pricing power when household budgets are squeezed.
+  - Source: [Vitafoam pre-tax profit jumps 1,775% to N21.5bn in FY 2025 (Nairametrics)](https://nairametrics.com/2025/12/27/vitafoam-nigerias-pre-tax-profit-jumps-1775-to-n21-5-billion-in-fy-2025) (2025-12-27)
+  - Source: [Vitafoam pre-tax profit soars 48% to N8.1bn in Q2 2026 (Nairametrics)](https://nairametrics.com/2026/04/29/vitafoams-pre-tax-profit-soars-48-to-n8-1-billion-in-q2-2026/) (2026-04-29)
 - Operating margin: 3/3 [measured] 28.2%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 2/2 [measured] 48.9%; as published by the source (source: stockanalysis_fin, 2026-11-30)
 
@@ -63,24 +65,28 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 - Free cash flow yield: 3/3 [measured] 12.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-11-30)
 - Margin of safety vs base value: 0/5 [measured] -42.9% (source: this report's valuation, 2026-11-30)
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (7.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 4/7 [research] Turned a 2024 loss into a record profit and cut loans from N9.3bn to N3.3bn. Paid a N3 dividend plus a 1-for-5 bonus issue (approved at the 64th AGM). Management and ownership details were not found in the sources read.
+  - Source: [Vitafoam shareholders approve N3.75bn dividend (Nairametrics)](https://nairametrics.com/2026/03/06/vitafoam-shareholders-approve-n3-75-billion-dividend-payout/) (2026-03-06)
+  - Source: [Nairametrics Q2 2026](https://nairametrics.com/2026/04/29/vitafoams-pre-tax-profit-soars-48-to-n8-1-billion-in-q2-2026/) (2026-04-29)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-11-30)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (5.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 5/10 [research] Bedding and foam is a mature, competitive consumer market. Demand recovered in 2025, but it depends on consumer purchasing power and housing activity.
+  - Source: [Nairametrics FY2025](https://nairametrics.com/2025/12/27/vitafoam-nigerias-pre-tax-profit-jumps-1775-to-n21-5-billion-in-fy-2025) (2025-12-27)
 
-**Growth prospects and catalysts** (7.0/10)
+**Growth prospects and catalysts** (8.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 71.7%; FY2023 to FY2026 (source: stockanalysis_fin, FY2026)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 33.3%; 2023 total ₦1.27 to 2026 total ₦3.00 per share (source: stockanalysis, 2026)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] Mostly margin recovery and price increases; no major expansion project found. FY2026 results are due around December 2026.
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Raw materials (chemicals for foam) and energy costs are cited as headwinds and are partly import- and FX-linked. Demand is sensitive to inflation.
+  - Source: [Nairametrics FY2025](https://nairametrics.com/2025/12/27/vitafoam-nigerias-pre-tax-profit-jumps-1775-to-n21-5-billion-in-fy-2025) (2025-12-27)
 
 **Market sentiment and technical analysis** (2.0/5)
 
@@ -88,19 +94,19 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 - RSI not overbought or collapsing (35-70): 0/1 [measured] 22 (source: ngnmarket, stockanalysis, 2026-11-30)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 1/1 [measured] +0.54; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
-- Trading volume rising: 1/1 [measured] 465.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- Trading volume rising: 1/1 [measured] 466.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
 
-**Risk assessment** (2.0/5)
+**Risk assessment** (3.0/5)
 
 - Price volatility: 1/2 [measured] 45.5%; annualised, from 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Largest fall from a high: 0/1 [measured] -33.8%; over 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Interest cover: 1/1 [measured] 33.9x; as published by the source (source: stockanalysis_fin, 2026-11-30)
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flags were found. Note: the source articles contain inconsistent figures (dividend total, growth rates); verify against filings.
 
-**Liquidity and ownership structure** (2.0/5)
+**Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦176.56 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
-- Ownership and free float (research): 0/2 [research] missing: no research notes yet
+- Average value traded per day: 2/3 [measured] ₦176.79 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Ownership and free float (research): 1/2 [research] Ownership not found; small company (market cap about N190bn) with modest daily trading.
 
 ## Market behaviour
 
@@ -115,7 +121,7 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | RSI (14 days; above 70 hot, below 30 oversold) | 22 |
 | Volatility (yearly) | 45.5% |
 | Largest fall from a high | -33.8% |
-| Average value traded per day | ₦176.56 million |
+| Average value traded per day | ₦176.79 million |
 | Support / resistance (recent low / high) | ₦128.50 / ₦194.00 |
 
 ## Dividends
@@ -133,19 +139,23 @@ Source: stockanalysis. 3-year dividend growth: 33.3%. Payout ratio: 18.9%.
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/VITAFOAM.yaml)._
+- Profit recovery: H1 FY2026 profit after tax N9.64bn vs N6.7bn a year earlier.
+- Low debt after loan repayments (N3.3bn).
+- Dividend restored to N3 plus a 1-for-5 bonus issue.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/VITAFOAM.yaml)._
+- The share price has more than tripled since 2025, so much of the recovery may already be priced in.
+- Gross margin slipping (34% to 33%) as costs grow faster than sales.
+- Small and less liquid than the large caps.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/VITAFOAM.yaml)._
+- FY2026 results (year to September), usually released in December, with the dividend announcement.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/VITAFOAM.yaml)._
+- A return to losses, or the gross margin falling below 30%.
 
 ## Assumptions
 
@@ -156,13 +166,8 @@ _Not researched yet. This needs research notes (research/VITAFOAM.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
-- Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-11-30 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

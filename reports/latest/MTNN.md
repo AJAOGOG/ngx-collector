@@ -1,12 +1,12 @@
-# MTNN: MTNN
+# MTNN: MTN Nigeria Communications Plc
 
 Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (51 trading days). Sector: ICT.
 
 | | |
 |---|---|
-| **Investment score** | **37 / 100** |
-| Points that could be checked | 61 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 61 of 100 points could be checked (need 70)) |
+| **Investment score** | **66 / 100** |
+| Points that could be checked | 99 / 100 (confidence: high) |
+| Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦796.50 (source: ngnmarket, 2026-11-30) |
 | Estimated value (base case) | ₦515.79 |
 | Margin of safety | -35.2% (price above value) |
@@ -27,23 +27,24 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 5.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 14.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 11.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 6.0 / 20 | 20 of 20 |
-| Management and corporate governance | 1.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 6.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 8.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 0.0 / 5 | 4 of 5 |
-| Risk assessment | 4.0 / 5 | 4 of 5 |
-| Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **37.0 / 100** | **61 of 100** |
+| Risk assessment | 5.0 / 5 | 5 of 5 |
+| Liquidity and ownership structure | 4.0 / 5 | 5 of 5 |
+| **Total** | **66.0 / 100** | **99 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (5.0/15)
+**Business quality and competitive advantage** (14.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 9/10 [research] Largest mobile network in Nigeria: 94.7m subscribers (+10.9%) and 57.2m active data users. Revenue is recurring. 9M 2026 revenue was N4.61trn (+23.6%) with a 56.9% EBITDA margin. Data is 58.5% of service revenue and grew 35.8%. Scale and network investment form a wide moat.
+  - Source: [MTN Nigeria's 9M pre-tax profit rises 59.4% to N1.80trn (Nairametrics)](https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/) (2026-10-31)
 - Operating margin: 3/3 [measured] 43.2%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 2/2 [measured] 268.7%; as published by the source (source: stockanalysis_fin, 2026-11-30)
 
@@ -63,24 +64,29 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 - Free cash flow yield: 2/3 [measured] 11.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-11-30)
 - Margin of safety vs base value: 0/5 [measured] -35.2% (source: this report's valuation, 2026-11-30)
 
-**Management and corporate governance** (1.0/10)
+**Management and corporate governance** (6.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 5/7 [research] Delivered the recovery from FX losses: equity is back to N843.9bn and borrowings fell 36.8% to N333.3bn, all in naira at fixed rates. Medium-term guidance was reaffirmed (service revenue growth in at least the low 20s %, EBITDA margin mid-to-high 50s %). Minus: the fintech airtime-credit product was suspended April to June 2026, and dividends were skipped in 2024.
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/) (2026-10-31)
+  - Source: [MTN Nigeria 9M Profit Jumps 55% (NGN Market)](https://ngnmarket.com/blog/mtn-nigeria-9m-profit-jumps-55-to-n1-17trn-as-data-revenue-surges) (2026-11-02)
 - Dividend paid in each of the last 5 years: 1/3 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-11-30)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (8.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 8/10 [research] Telecoms is a high-barrier duopoly-like market where MTN leads. Data demand is growing about 30% a year, with smartphone penetration at 66%. Prices are regulated by the NCC: there is tariff risk, but past approvals helped. No 2026 NCC tariff news was found in the sources.
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/) (2026-10-31)
 
-**Growth prospects and catalysts** (7.0/10)
+**Growth prospects and catalysts** (9.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 46.8%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 38.0%; 2023 total ₦15.60 to 2026 total ₦41.00 per share (source: stockanalysis, 2026)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 2/3 [research] Home broadband (FTTH about 13% of traffic), fintech relaunch under a multi-partner model, rising data use per user (15.3GB a month, +16.2%).
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/) (2026-10-31)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (3.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 3/5 [research] Revenue is in naira, while network equipment and tower leases have dollar-linked costs, so naira weakness hurts. FX was a net gain of N80.14bn in 9M 2026 and borrowings are now naira-only. The tax charge rose 67.6%.
+  - Source: [NGN Market](https://ngnmarket.com/blog/mtn-nigeria-9m-profit-jumps-55-to-n1-17trn-as-data-revenue-surges) (2026-11-02)
 
 **Market sentiment and technical analysis** (0.0/5)
 
@@ -88,19 +94,20 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 - RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-11-30)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] -5.04; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
-- Trading volume rising: 0/1 [measured] -8.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- Trading volume rising: 0/1 [measured] -8.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
 
-**Risk assessment** (4.0/5)
+**Risk assessment** (5.0/5)
 
 - Price volatility: 2/2 [measured] 29.8%; annualised, from 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Largest fall from a high: 1/1 [measured] -10.5%; over 51 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Interest cover: 1/1 [measured] 5.7x; as published by the source (source: stockanalysis_fin, 2026-11-30)
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flags were found in the sources read.
 
-**Liquidity and ownership structure** (3.0/5)
+**Liquidity and ownership structure** (4.0/5)
 
 - Average value traded per day: 3/3 [measured] ₦1.76 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
-- Ownership and free float (research): 0/2 [research] missing: no research notes yet
+- Ownership and free float (research): 1/2 [research] MTN Group holds the large majority (float about 5.54bn of 20.96bn shares per stockanalysis.com statistics, about 26%). Liquid by NGX standards (about N1.8bn traded a day).
+  - Source: [stockanalysis.com MTNN statistics](https://stockanalysis.com/quote/ngx/MTNN/statistics/) (2026-10-27)
 
 ## Market behaviour
 
@@ -131,19 +138,25 @@ Source: stockanalysis. 3-year dividend growth: 38.0%. Payout ratio: 63.1%.
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/MTNN.yaml)._
+- Market leader growing revenue above 20% and profit 55% (9M 2026), with an EBITDA margin near 57%.
+- Balance sheet repaired: equity N843.9bn, debt down 36.8%, all naira and fixed rate.
+- Dividends restarted and rising: N5 (Nov 2025), N15 (Apr 2026), N26 (Aug 2026), per collected data.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/MTNN.yaml)._
+- Valuation: price is well above this report's dividend-based value; the market is pricing in continued fast growth.
+- Tax charge up 67.6%; regulatory tariff decisions sit with the NCC.
+- Cash fell 39.8% to N381bn after dividends and capex.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/MTNN.yaml)._
+- FY 2026 results and final dividend (usually around March).
+- Fintech relaunch progress; home broadband growth.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/MTNN.yaml)._
+- Service revenue growth falls below inflation, or the EBITDA margin drops below 50%.
+- A sharp naira devaluation that pushes equity negative again.
 
 _Analyst price target published by stockanalysis.com: ₦1,069.50 (third-party estimate, not this report's view)._
 
@@ -156,13 +169,8 @@ _Analyst price target published by stockanalysis.com: ₦1,069.50 (third-party e
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
-- Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-11-30 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

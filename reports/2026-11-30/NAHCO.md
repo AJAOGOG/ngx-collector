@@ -88,7 +88,7 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 - RSI not overbought or collapsing (35-70): 1/1 [measured] 38 (source: ngnmarket, stockanalysis, 2026-11-30)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] -1.87; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
-- Trading volume rising: 0/1 [measured] -2.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- Trading volume rising: 0/1 [measured] -2.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
 
 **Risk assessment** (2.0/5)
 
@@ -99,7 +99,7 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦101.42 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Average value traded per day: 2/3 [measured] ₦101.50 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -115,7 +115,7 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | RSI (14 days; above 70 hot, below 30 oversold) | 38 |
 | Volatility (yearly) | 50.4% |
 | Largest fall from a high | -15.9% |
-| Average value traded per day | ₦101.42 million |
+| Average value traded per day | ₦101.50 million |
 | Support / resistance (recent low / high) | ₦127.90 / ₦152.00 |
 
 ## Dividends

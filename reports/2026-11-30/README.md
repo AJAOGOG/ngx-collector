@@ -4,43 +4,43 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 
 | # | Stock | Score | Checked | Classification | Price | Base value | Margin of safety | Dividend yield | Dividend growth (3y) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | [NEM](NEM.md)  | 51 | 61 | Not enough data to classify | ₦28.00 | ₦33.88 | 21.0% | 5.4% | 71.0% |
-| 2 | [FCMB](FCMB.md)  | 49 | 57 | Not enough data to classify | ₦12.65 | ₦22.39 | 77.0% | 2.8% | 40.1% |
-| 3 | [TRANSCORP](TRANSCORP.md)  | 49 | 58 | Not enough data to classify | ₦31.30 | ₦42.42 | 35.5% | 6.4% | 115.4% |
-| 4 | [WEMABANK](WEMABANK.md)  | 49 | 57 | Not enough data to classify | ₦32.90 | ₦37.90 | 15.2% | 3.8% | 60.9% |
-| 5 | [ACCESSCORP](ACCESSCORP.md)  | 47 | 57 | Not enough data to classify | ₦26.00 | ₦121.32 | 366.6% | 0.0% | 31.6% |
-| 6 | [UCAP](UCAP.md)  | 46 | 60 | Not enough data to classify | ₦16.40 | ₦15.02 | -8.4% | 6.1% | 26.0% |
-| 7 | [CONHALLPLC](CONHALLPLC.md)  | 45 | 60 | Not enough data to classify | ₦6.97 | ₦14.19 | 103.6% | 2.2% | 71.0% |
-| 8 | [GTCO](GTCO.md)  | 43 | 57 | Not enough data to classify | ₦114.90 | ₦154.74 | 34.7% | 11.1% | 57.0% |
-| 9 | [ZENITHBANK](ZENITHBANK.md)  | 43 | 57 | Not enough data to classify | ₦109.90 | ₦151.06 | 37.5% | 9.3% | 44.5% |
-| 10 | [AIICO](AIICO.md)  | 42 | 58 | Not enough data to classify | ₦3.97 | ₦3.16 | -20.4% | 3.0% | 58.7% |
-| 11 | [VITAFOAM](VITAFOAM.md)  | 42 | 61 | Not enough data to classify | ₦128.50 | ₦73.42 | -42.9% | 2.3% | 33.3% |
-| 12 | [BETAGLAS](BETAGLAS.md)  | 41 | 61 | Not enough data to classify | ₦511.50 | ₦265.11 | -48.2% | 1.4% | 83.3% |
-| 13 | [STANBIC](STANBIC.md)  | 41 | 57 | Not enough data to classify | ₦165.00 | ₦171.26 | 3.8% | 5.2% | 34.4% |
-| 14 | [CUSTODIAN](CUSTODIAN.md)  | 40 | 61 | Not enough data to classify | ₦64.70 | ₦66.06 | 2.1% | 4.3% | 57.8% |
-| 15 | [FIDSON](FIDSON.md)  | 39 | 61 | Not enough data to classify | ₦90.00 | ₦27.84 | -69.1% | 1.7% | 39.7% |
-| 16 | [HBMNG](HBMNG.md)  | 39 | 60 | Not enough data to classify | ₦327.00 | ₦195.06 | -40.3% | 6.7% | 122.4% |
-| 17 | [MAYBAKER](MAYBAKER.md)  | 39 | 61 | Not enough data to classify | ₦40.30 | ₦20.52 | -49.1% | 1.2% | 18.6% |
-| 18 | [NASCON](NASCON.md)  | 39 | 61 | Not enough data to classify | ₦159.00 | ₦90.59 | -43.0% | 3.8% | 45.2% |
-| 19 | [UHREIT](UHREIT.md)  | 39 | 44 | Not enough data to classify | ₦70.00 | ₦464.32 | 563.3% | 7.9% | 541.7% |
-| 20 | [BUACEMENT](BUACEMENT.md)  | 38 | 61 | Not enough data to classify | ₦298.00 | ₦116.17 | -61.0% | 3.4% | 52.9% |
-| 21 | [NAHCO](NAHCO.md)  | 38 | 61 | Not enough data to classify | ₦129.60 | ₦69.24 | -46.6% | 4.8% | 81.2% |
-| 22 | [PRESCO](PRESCO.md)  | 38 | 61 | Not enough data to classify | ₦1,656.80 | ₦597.45 | -63.9% | 1.5% | 103.1% |
-| 23 | [PZ](PZ.md)  | 38 | 61 | Not enough data to classify | ₦64.75 | ₦50.16 | -22.5% | 3.9% | 35.3% |
-| 24 | [STERLINGNG](STERLINGNG.md)  | 38 | 53 | Not enough data to classify | ₦74.90 | ₦126.54 | 68.9% | 0.0% | 21.6% |
-| 25 | [CAP](CAP.md)  | 37 | 61 | Not enough data to classify | ₦110.00 | ₦52.58 | -52.2% | 3.6% | 37.2% |
-| 26 | [DANGCEM](DANGCEM.md)  | 37 | 61 | Not enough data to classify | ₦1,323.00 | ₦541.14 | -59.1% | 3.4% | 31.0% |
-| 27 | [HONYFLOUR](HONYFLOUR.md)  | 37 | 58 | Not enough data to classify | ₦35.90 | ₦22.20 | -38.2% | 0.6% | n/a |
-| 28 | [MTNN](MTNN.md)  | 37 | 61 | Not enough data to classify | ₦796.50 | ₦515.79 | -35.2% | 5.1% | 38.0% |
-| 29 | [UBA](UBA.md)  | 37 | 57 | Not enough data to classify | ₦38.65 | ₦49.50 | 28.1% | 0.0% | 48.1% |
-| 30 | [BUAFOODS](BUAFOODS.md)  | 36 | 61 | Not enough data to classify | ₦760.60 | ₦269.23 | -64.6% | 3.7% | 83.9% |
-| 31 | [LEARNAFRCA](LEARNAFRCA.md)  | 36 | 58 | Not enough data to classify | ₦6.50 | ₦6.60 | 1.5% | 5.4% | 25.3% |
-| 32 | [ARADEL](ARADEL.md)  | 35 | 58 | Not enough data to classify | ₦1,159.40 | ₦813.80 | -29.8% | 2.6% | n/a |
+| 1 | [MTNN](MTNN.md) MTN Nigeria Communications Plc | 66 | 99 | Hold/Monitor | ₦796.50 | ₦515.79 | -35.2% | 5.1% | 38.0% |
+| 2 | [HBMNG](HBMNG.md) HBM Nigeria Plc (formerly Lafarge Africa; old code WAPCO) | 62 | 98 | Hold/Monitor (weak case) | ₦327.00 | ₦195.06 | -40.3% | 6.7% | 122.4% |
+| 3 | [VITAFOAM](VITAFOAM.md) Vitafoam Nigeria Plc | 62 | 99 | Hold/Monitor (weak case) | ₦128.50 | ₦73.42 | -42.9% | 2.3% | 33.3% |
+| 4 | [ARADEL](ARADEL.md) Aradel Holdings Plc | 57 | 96 | Hold/Monitor (weak case) | ₦1,159.40 | ₦813.80 | -29.8% | 2.6% | n/a |
+| 5 | [NEM](NEM.md)  | 51 | 61 | Not enough data to classify | ₦28.00 | ₦33.88 | 21.0% | 5.4% | 71.0% |
+| 6 | [FCMB](FCMB.md)  | 49 | 57 | Not enough data to classify | ₦12.75 | ₦22.39 | 75.6% | 2.7% | 40.1% |
+| 7 | [TRANSCORP](TRANSCORP.md)  | 49 | 58 | Not enough data to classify | ₦31.30 | ₦42.42 | 35.5% | 6.4% | 115.4% |
+| 8 | [WEMABANK](WEMABANK.md)  | 49 | 57 | Not enough data to classify | ₦32.90 | ₦37.90 | 15.2% | 3.8% | 60.9% |
+| 9 | [ACCESSCORP](ACCESSCORP.md)  | 47 | 57 | Not enough data to classify | ₦25.90 | ₦121.32 | 368.4% | 0.0% | 31.6% |
+| 10 | [UCAP](UCAP.md)  | 46 | 60 | Not enough data to classify | ₦16.40 | ₦15.02 | -8.4% | 6.1% | 26.0% |
+| 11 | [CONHALLPLC](CONHALLPLC.md)  | 45 | 60 | Not enough data to classify | ₦6.97 | ₦14.19 | 103.6% | 2.2% | 71.0% |
+| 12 | [GTCO](GTCO.md)  | 43 | 57 | Not enough data to classify | ₦114.90 | ₦154.74 | 34.7% | 11.1% | 57.0% |
+| 13 | [AIICO](AIICO.md)  | 42 | 58 | Not enough data to classify | ₦3.97 | ₦3.16 | -20.4% | 3.0% | 58.7% |
+| 14 | [ZENITHBANK](ZENITHBANK.md)  | 42 | 57 | Not enough data to classify | ₦109.00 | ₦151.06 | 38.6% | 9.4% | 44.5% |
+| 15 | [BETAGLAS](BETAGLAS.md)  | 41 | 61 | Not enough data to classify | ₦511.50 | ₦265.11 | -48.2% | 1.4% | 83.3% |
+| 16 | [STANBIC](STANBIC.md)  | 41 | 57 | Not enough data to classify | ₦165.00 | ₦171.26 | 3.8% | 5.2% | 34.4% |
+| 17 | [CUSTODIAN](CUSTODIAN.md)  | 40 | 61 | Not enough data to classify | ₦64.70 | ₦66.06 | 2.1% | 4.3% | 57.8% |
+| 18 | [FIDSON](FIDSON.md)  | 39 | 61 | Not enough data to classify | ₦90.00 | ₦27.84 | -69.1% | 1.7% | 39.7% |
+| 19 | [MAYBAKER](MAYBAKER.md)  | 39 | 61 | Not enough data to classify | ₦40.30 | ₦20.52 | -49.1% | 1.2% | 18.6% |
+| 20 | [NASCON](NASCON.md)  | 39 | 61 | Not enough data to classify | ₦159.00 | ₦90.59 | -43.0% | 3.8% | 45.2% |
+| 21 | [UHREIT](UHREIT.md)  | 39 | 44 | Not enough data to classify | ₦70.00 | ₦464.32 | 563.3% | 7.9% | 541.7% |
+| 22 | [BUACEMENT](BUACEMENT.md)  | 38 | 61 | Not enough data to classify | ₦298.00 | ₦116.17 | -61.0% | 3.4% | 52.9% |
+| 23 | [NAHCO](NAHCO.md)  | 38 | 61 | Not enough data to classify | ₦129.60 | ₦69.24 | -46.6% | 4.8% | 81.2% |
+| 24 | [PRESCO](PRESCO.md)  | 38 | 61 | Not enough data to classify | ₦1,656.80 | ₦597.45 | -63.9% | 1.5% | 103.1% |
+| 25 | [PZ](PZ.md)  | 38 | 61 | Not enough data to classify | ₦64.75 | ₦50.16 | -22.5% | 3.9% | 35.3% |
+| 26 | [STERLINGNG](STERLINGNG.md)  | 38 | 53 | Not enough data to classify | ₦74.90 | ₦126.54 | 68.9% | 0.0% | 21.6% |
+| 27 | [UBA](UBA.md)  | 38 | 57 | Not enough data to classify | ₦38.95 | ₦49.50 | 27.1% | 0.0% | 48.1% |
+| 28 | [CAP](CAP.md)  | 37 | 61 | Not enough data to classify | ₦110.00 | ₦52.58 | -52.2% | 3.6% | 37.2% |
+| 29 | [DANGCEM](DANGCEM.md)  | 37 | 61 | Not enough data to classify | ₦1,323.00 | ₦541.14 | -59.1% | 3.4% | 31.0% |
+| 30 | [HONYFLOUR](HONYFLOUR.md)  | 37 | 58 | Not enough data to classify | ₦35.60 | ₦22.20 | -37.6% | 0.6% | n/a |
+| 31 | [BUAFOODS](BUAFOODS.md)  | 36 | 61 | Not enough data to classify | ₦760.60 | ₦269.23 | -64.6% | 3.7% | 83.9% |
+| 32 | [LEARNAFRCA](LEARNAFRCA.md)  | 36 | 58 | Not enough data to classify | ₦6.50 | ₦6.60 | 1.5% | 5.4% | 25.3% |
 | 33 | [CILEASING](CILEASING.md)  | 35 | 58 | Not enough data to classify | ₦5.20 | ₦4.47 | -14.0% | 3.8% | n/a |
 | 34 | [CWG](CWG.md)  | 35 | 61 | Not enough data to classify | ₦17.95 | ₦11.08 | -38.3% | 3.9% | 159.6% |
 | 35 | [FIDELITYBK](FIDELITYBK.md)  | 35 | 54 | Not enough data to classify | ₦21.60 | ₦32.13 | 48.7% | 0.0% | 40.6% |
 | 36 | [IKEJAHOTEL](IKEJAHOTEL.md)  | 35 | 56 | Not enough data to classify | ₦43.00 | ₦31.48 | -26.8% | 0.8% | 68.7% |
-| 37 | [JAIZBANK](JAIZBANK.md)  | 35 | 57 | Not enough data to classify | ₦6.95 | ₦3.61 | -48.1% | 1.6% | 30.1% |
+| 37 | [JAIZBANK](JAIZBANK.md)  | 35 | 57 | Not enough data to classify | ₦7.00 | ₦3.61 | -48.4% | 1.6% | 30.1% |
 | 38 | [MBENEFIT](MBENEFIT.md)  | 35 | 58 | Not enough data to classify | ₦2.80 | ₦3.29 | 17.4% | 1.4% | n/a |
 | 39 | [OKOMUOIL](OKOMUOIL.md)  | 35 | 61 | Not enough data to classify | ₦1,137.10 | ₦316.31 | -72.2% | 2.3% | 57.2% |
 | 40 | [NGXGROUP](NGXGROUP.md)  | 34 | 58 | Not enough data to classify | ₦182.60 | ₦41.59 | -77.2% | 1.8% | 160.1% |
@@ -75,7 +75,7 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 69 | [ETI](ETI.md)  | 23 | 57 | Not enough data to classify | ₦68.05 | ₦10.07 | -85.2% | 3.2% | 62.5% |
 | 70 | [GUINNESS](GUINNESS.md)  | 23 | 56 | Not enough data to classify | ₦416.00 | ₦158.70 | -61.9% | 3.8% | n/a |
 | 71 | [IMG](IMG.md)  | 23 | 58 | Not enough data to classify | ₦30.80 | ₦7.83 | -74.6% | 1.6% | n/a |
-| 72 | [ABBEYBANK](ABBEYBANK.md)  | 22 | 54 | Not enough data to classify | ₦6.80 | ₦1.00 | -85.3% | 1.8% | n/a |
+| 72 | [ABBEYBANK](ABBEYBANK.md)  | 22 | 54 | Not enough data to classify | ₦7.30 | ₦1.00 | -86.3% | 1.6% | n/a |
 | 73 | [INTBREW](INTBREW.md)  | 22 | 54 | Not enough data to classify | ₦9.05 | ₦3.55 | -60.8% | 5.5% | n/a |
 | 74 | [CHAMS](CHAMS.md)  | 21 | 54 | Not enough data to classify | ₦3.00 | ₦0.45 | -84.9% | 1.0% | n/a |
 | 75 | [TOTAL](TOTAL.md)  | 21 | 54 | Not enough data to classify | ₦518.40 | ₦161.55 | -68.8% | 0.0% | 21.7% |
@@ -100,7 +100,14 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 
 ## Alerts since the last report
 
-- No major changes.
+- **MTNN** classification changed: Not enough data to classify to Hold/Monitor.
+- **MTNN** score moved 37 to 66.
+- **HBMNG** classification changed: Not enough data to classify to Hold/Monitor (weak case).
+- **HBMNG** score moved 39 to 62.
+- **VITAFOAM** classification changed: Not enough data to classify to Hold/Monitor (weak case).
+- **VITAFOAM** score moved 42 to 62.
+- **ARADEL** classification changed: Not enough data to classify to Hold/Monitor (weak case).
+- **ARADEL** score moved 35 to 57.
 
 ## Dividend calendar (upcoming)
 
@@ -117,41 +124,23 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 
 ## Data problems in the last 7 days
 
+- financials / SEPLAT via -: every source failed or was off
+- tbill_rates / all via -: every source failed or was off
+- financials / NREIT via -: every source failed or was off
+- financials / NIDF via -: every source failed or was off
+- financials / MOFIREIF via -: every source failed or was off
+- financials / LEGENDINT via -: every source failed or was off
+- financials / CNIF via -: every source failed or was off
+- financials / AIRTELAFRI via -: every source failed or was off
+- price_history / UHREIT via -: every source failed or was off
+- price_history / SFSREIT via -: every source failed or was off
+- price_history / NNFM via -: every source failed or was off
+- price_history / MOFIREIF via -: every source failed or was off
 - tbill_rates / all via -: every source failed or was off
 - financials / SEPLAT via stockanalysis_fin: SourceError: stockanalysis_fin: HTTP 404 for https://stockanalysis.com/quote/ngx/SEPLAT/financials/: <!doctype html>
 <html lang="en">
 	<head>
 		<meta charset="u
 - financials / SEPLAT via -: every source failed or was off
-- financials / NREIT via stockanalysis_fin: SourceError: stockanalysis_fin: HTTP 404 for https://stockanalysis.com/quote/ngx/NREIT/financials/: <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="ut
-- financials / NREIT via -: every source failed or was off
-- financials / NIDF via stockanalysis_fin: SourceError: stockanalysis_fin: HTTP 404 for https://stockanalysis.com/quote/ngx/NIDF/financials/: <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf
-- financials / NIDF via -: every source failed or was off
-- financials / MOFIREIF via stockanalysis_fin: SourceError: stockanalysis_fin: HTTP 404 for https://stockanalysis.com/quote/ngx/MOFIREIF/financials/: <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset=
-- financials / MOFIREIF via -: every source failed or was off
-- financials / LEGENDINT via stockanalysis_fin: SourceError: stockanalysis_fin: HTTP 404 for https://stockanalysis.com/quote/ngx/LEGENDINT/financials/: <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset
-- financials / LEGENDINT via -: every source failed or was off
-- financials / CNIF via stockanalysis_fin: SourceError: stockanalysis_fin: HTTP 404 for https://stockanalysis.com/quote/ngx/CNIF/financials/: <!doctype html>
-<html lang="en">
-	<head>
-		<meta charset="utf
-- financials / CNIF via -: every source failed or was off
-- financials / AIRTELAFRI via stockanalysis_fin: SourceError: stockanalysis_fin: HTTP 404 for https://stockanalysis.com/quote/ngx/AIRTELAFRI/financials/: <!doctype html>
-<html lang="en">
-	<head>
-		<meta charse
-- financials / AIRTELAFRI via -: every source failed or was off
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

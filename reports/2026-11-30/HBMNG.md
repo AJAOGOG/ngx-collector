@@ -1,12 +1,12 @@
-# HBMNG: HBMNG
+# HBMNG: HBM Nigeria Plc (formerly Lafarge Africa; old code WAPCO)
 
 Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-17 to 2026-11-30 (52 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **39 / 100** |
-| Points that could be checked | 60 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 60 of 100 points could be checked (need 70)) |
+| **Investment score** | **62 / 100** |
+| Points that could be checked | 98 / 100 (confidence: high) |
+| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦327.00 (source: ngnmarket, 2026-11-30) |
 | Estimated value (base case) | ₦195.06 |
 | Margin of safety | -40.3% (price above value) |
@@ -27,23 +27,25 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 5.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 12.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 12.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 4.0 / 20 | 20 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 7.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 7.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 10.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 3.0 / 5 | 4 of 5 |
-| Risk assessment | 2.0 / 5 | 3 of 5 |
-| Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **39.0 / 100** | **60 of 100** |
+| Risk assessment | 2.0 / 5 | 4 of 5 |
+| Liquidity and ownership structure | 3.0 / 5 | 5 of 5 |
+| **Total** | **62.0 / 100** | **98 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (5.0/15)
+**Business quality and competitive advantage** (12.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 7/10 [research] Cement maker with strong pricing power in a three-player market. Cement was more than N661.5bn of N678.41bn H1 2026 revenue. Operating margin rose to 43% from 37% and profit after tax was N208.35bn, up 57%. Weaknesses: it is the third-largest producer behind Dangote and BUA, and it sells a single commodity product.
+  - Source: [HBM Nigeria posts N208bn H1 profit (The Sun)](https://thesun.ng/hbm-nigeria-posts-n208bn-h1-profit/) (2026-08-03)
+  - Source: [China's Huaxin Cement challenges Dangote and BUA (Africa.com)](https://africa.com/top-10-news/chinas-huaxin-cement-challenges-dangote-and-bua-with-major-african-expansion) (2025-09-05)
 - Operating margin: 3/3 [measured] 39.2%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 2/2 [measured] 54.4%; as published by the source (source: stockanalysis_fin, 2026-11-30)
 
@@ -63,24 +65,30 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 - Free cash flow yield: 0/3 [measured] 1.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-11-30)
 - Margin of safety vs base value: 0/5 [measured] -40.3% (source: this report's valuation, 2026-11-30)
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (7.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 4/7 [research] New controlling owner. Huaxin bought Holcim's 83.81% stake (about $1bn equity value) and renamed the company at the 30 April 2026 AGM. Results since then are strong and capex is rising fast (N141.47bn in H1 2026 vs N28.87bn). Track record under the new owner is short, and the press flags whether disclosure standards will hold.
+  - Source: [Holcim completes $1b sale of Nigerian operations to Huaxin Cement (Guardian)](https://guardian.ng/business-services/industry/holcim-completes-1b-sale-of-nigerian-operations-to-huaxin-cement/) (undated)
+  - Source: [Lafarge Africa becomes HBM Nigeria after takeover (Daba Finance)](https://dabafinance.com/en/news/lafarge-africa-becomes-hbm-nigeria-after-takeover) (2026-05-13)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-11-30)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (7.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 7/10 [research] Nigerian cement is a high-barrier oligopoly (Dangote, BUA, HBM), with demand driven by infrastructure, urbanisation and construction. Huaxin's entry may intensify price competition.
+  - Source: [Africa.com on Huaxin vs Dangote and BUA](https://africa.com/top-10-news/chinas-huaxin-cement-challenges-dangote-and-bua-with-major-african-expansion) (2025-09-05)
+  - Source: [The Sun H1 2026 results](https://thesun.ng/hbm-nigeria-posts-n208bn-h1-profit/) (2026-08-03)
 
-**Growth prospects and catalysts** (7.0/10)
+**Growth prospects and catalysts** (10.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 72.1%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 122.4%; 2023 total ₦2.00 to 2026 total ₦22.00 per share (source: stockanalysis, 2026)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 3/3 [research] A new Ashaka line (+4.5m tonnes a year) is due to be commissioned in January 2027. A third Calabar line (+3m tonnes) is in engineering design. Both together would roughly add 75% to the 10m tonnes acquired.
+  - Source: [The Sun H1 2026 results](https://thesun.ng/hbm-nigeria-posts-n208bn-h1-profit/) (2026-08-03)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Exposed to energy costs, the naira (imported equipment and fuel), logistics and weak consumer purchasing power. Supported by government infrastructure spending.
+  - Source: [Daba Finance](https://dabafinance.com/en/news/lafarge-africa-becomes-hbm-nigeria-after-takeover) (2026-05-13)
 
 **Market sentiment and technical analysis** (3.0/5)
 
@@ -88,19 +96,21 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 - RSI not overbought or collapsing (35-70): 1/1 [measured] 59 (source: ngnmarket, stockanalysis, 2026-11-30)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 1/1 [measured] +0.09; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-11-30)
-- Trading volume rising: 1/1 [measured] 13.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- Trading volume rising: 1/1 [measured] 13.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
 
 **Risk assessment** (2.0/5)
 
 - Price volatility: 1/2 [measured] 35.7%; annualised, from 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Largest fall from a high: 1/1 [measured] -16.9%; over 52 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 0/1 [research] A minority shareholder launched a legal challenge to the takeover in Nigeria. The outcome was not found.
+  - Source: [Africa.com](https://africa.com/top-10-news/chinas-huaxin-cement-challenges-dangote-and-bua-with-major-african-expansion) (2025-09-05)
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦749.14 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
-- Ownership and free float (research): 0/2 [research] missing: no research notes yet
+- Average value traded per day: 3/3 [measured] ₦749.75 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Ownership and free float (research): 0/2 [research] One parent holds about 84%, leaving a free float of roughly 16% (inferred from the 83.81% stake, not confirmed). A small float limits trading and leaves minorities exposed to a buyout or delisting decision. No offer or delisting plan was found.
+  - Source: [Guardian](https://guardian.ng/business-services/industry/holcim-completes-1b-sale-of-nigerian-operations-to-huaxin-cement/) (undated)
 
 ## Market behaviour
 
@@ -115,7 +125,7 @@ Report date: **2026-11-30**. Price data up to 2026-11-30; price history 2026-09-
 | RSI (14 days; above 70 hot, below 30 oversold) | 59 |
 | Volatility (yearly) | 35.7% |
 | Largest fall from a high | -16.9% |
-| Average value traded per day | ₦749.14 million |
+| Average value traded per day | ₦749.75 million |
 | Support / resistance (recent low / high) | ₦315.00 / ₦379.00 |
 
 ## Dividends
@@ -133,19 +143,26 @@ Source: stockanalysis. 3-year dividend growth: 122.4%. Payout ratio: 101.2%.
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/HBMNG.yaml)._
+- Profitable cement producer: H1 2026 profit after tax N208.35bn (+57%) on revenue N678.41bn (+31%).
+- Capacity growth already funded: Ashaka +4.5m t (Jan 2027) and Calabar +3m t.
+- Dividends have risen sharply: N16 interim in Aug 2026 after N6 in April (collected data).
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/HBMNG.yaml)._
+- Controlling shareholder owns about 84%. Minority interests depend on the new owner's governance.
+- Energy and FX costs, and a possible price war with Dangote and BUA.
+- Heavy capex could squeeze dividends in 2027.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/HBMNG.yaml)._
+- Ashaka line commissioning (January 2027).
+- FY 2026 results and final dividend (usually announced around March/April).
+- Outcome of the minority shareholder legal challenge.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/HBMNG.yaml)._
+- Operating margin falls back below 30% for two quarters.
+- Dividend cut, or a takeover/delisting offer below fair value.
 
 _Analyst price target published by stockanalysis.com: ₦385.51 (third-party estimate, not this report's view)._
 
@@ -158,14 +175,9 @@ _Analyst price target published by stockanalysis.com: ₦385.51 (third-party est
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
-- Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-11-30 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._
