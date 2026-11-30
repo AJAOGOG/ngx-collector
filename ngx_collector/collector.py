@@ -1,8 +1,8 @@
 """Runs each dataset through its source list, first working source wins."""
+from datetime import datetime, timedelta, timezone
+
 from .sources import REGISTRY
 from .sources.base import NotSupported, SourceError
-
-from datetime import datetime, timedelta, timezone
 
 PER_SYMBOL = {"price_history", "dividends", "financials"}
 # Datasets that change slowly: refetched only when older than this many days (config can override).
@@ -48,9 +48,27 @@ class Collector:
             return False
         return datetime.fromisoformat(last) > datetime.now(timezone.utc) - timedelta(days=days)
 
+    def watchlist(self):
+        """Your named stocks plus every stock that paid a dividend recently (auto_watchlist)."""
+        named = [s.upper() for s in self.config.get("watchlist", [])]
+        auto = self.config.get("auto_watchlist") or {}
+        if not auto.get("dividend_payers"):
+            return named
+        years = int(auto.get("paid_within_years", 2))
+        rows = self.store.db.execute(
+            "SELECT DISTINCT symbol FROM dividends WHERE ex_date >= date('now', ?) ORDER BY symbol",
+            (f"-{years} years",)).fetchall()
+        return list(dict.fromkeys(named + [r[0] for r in rows]))
+
+    def discover(self):
+        """Check every listed stock for dividends, so new payers join the watchlist."""
+        symbols = [r[0] for r in self.store.db.execute(
+            "SELECT DISTINCT symbol FROM daily_prices ORDER BY symbol").fetchall()]
+        return self.run(["dividends"], symbols)
+
     def run(self, datasets=None, symbols=None):
         datasets = datasets or list(self.config["datasets"])
-        symbols = symbols or self.config.get("watchlist", [])
+        symbols = symbols or self.watchlist()
         summary = []
         for ds in datasets:
             if ds in PER_SYMBOL:

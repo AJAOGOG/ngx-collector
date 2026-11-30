@@ -11,6 +11,9 @@ from pathlib import Path
 
 import yaml
 
+from ngx_collector.collector import Collector
+from ngx_collector.store import Store
+
 from . import metrics as m
 from .report import append_history, read_previous, stock_report, summary_report, write_all
 
@@ -27,7 +30,7 @@ def main(argv=None):
     rcfg = yaml.safe_load(Path(args.report_config).read_text())
     today = date.fromisoformat(args.date) if args.date else date.today()
     db = sqlite3.connect(config.get("database", "data/ngx.db"))
-    symbols = args.symbols or config.get("watchlist", [])
+    symbols = args.symbols or Collector(config, Store(config.get("database", "data/ngx.db"))).watchlist()
     aliases = config.get("aliases") or {}
 
     tb = m.load(db, "_", ())["tbills"]

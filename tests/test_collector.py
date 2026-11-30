@@ -124,6 +124,21 @@ class CollectorTest(unittest.TestCase):
         self.assertTrue(self.store.recent_failures())
 
 
+@mock.patch.object(Source, "get", fake_get)
+@mock.patch.dict(os.environ, {"NGNMARKET_API_KEY": "ngm_live_test"}, clear=False)
+class AutoWatchlistTest(unittest.TestCase):
+    def test_discover_adds_dividend_payers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            store = Store(os.path.join(tmp, "t.db"))
+            cfg = dict(CONFIG, watchlist=["VITAFOAM"],
+                       auto_watchlist={"dividend_payers": True, "paid_within_years": 2})
+            c = Collector(cfg, store)
+            c.run(["daily_prices"])
+            c.discover()
+            self.assertEqual(c.watchlist(), ["VITAFOAM", "DANGCEM", "MTNN"])
+            store.db.close()
+
+
 class DmoParseTest(unittest.TestCase):
     def test_reads_stop_rates(self):
         text = ("NTB AUCTION RESULT 04/12/2025\nTenor Offer Subscription Allotment Stop Rate\n"

@@ -7,11 +7,15 @@ database: data/ngx.db
 user_agent: "ngx-collector/0.1 (personal research)"
 polite_delay_seconds: 3      # pause between page requests to free websites
 
-watchlist:                   # stocks that get history and dividend pulls
+watchlist:                   # stocks always tracked (history + dividends), on top of auto_watchlist
   - HBMNG       # Huaxin Cement Nigeria (formerly Lafarge Africa, old code WAPCO)
   - MTNN        # MTN Nigeria
   - ARADEL      # Aradel Holdings
   - VITAFOAM    # Vitafoam Nigeria
+
+auto_watchlist:              # also track every stock that paid a cash dividend recently
+  dividend_payers: true
+  paid_within_years: 2       # found by the monthly scan of all stocks (discover)
 
 aliases:                     # old ticker codes some websites still use
   HBMNG: [WAPCO]

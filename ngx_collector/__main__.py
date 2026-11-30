@@ -1,4 +1,4 @@
-"""Command line:  python -m ngx_collector [run|status] [--only DATASET ...] [--symbols A B]"""
+"""Command line:  python -m ngx_collector [run|discover|status] [--only DATASET ...] [--symbols A B]"""
 import argparse
 import sys
 from pathlib import Path
@@ -11,7 +11,7 @@ from .store import Store
 
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ngx_collector")
-    p.add_argument("command", choices=["run", "status"], nargs="?", default="run")
+    p.add_argument("command", choices=["run", "discover", "status"], nargs="?", default="run")
     p.add_argument("--config", default="config.yaml")
     p.add_argument("--only", nargs="*", help="datasets to run, e.g. daily_prices dividends")
     p.add_argument("--symbols", nargs="*", help="override the watchlist")
@@ -27,7 +27,12 @@ def main(argv=None):
             print(" | ".join(str(x) for x in row))
         return 0
 
-    summary = Collector(config, store).run(args.only, args.symbols)
+    collector = Collector(config, store)
+    if args.command == "discover":
+        summary = collector.discover()
+        print(f"Watchlist is now {len(collector.watchlist())} stocks: {' '.join(collector.watchlist())}")
+    else:
+        summary = collector.run(args.only, args.symbols)
     missing = 0
     for ds, target, src, n in summary:
         mark = ("up to date, not refetched" if src == "already fresh"
