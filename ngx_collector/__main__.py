@@ -30,7 +30,8 @@ def main(argv=None):
     summary = Collector(config, store).run(args.only, args.symbols)
     missing = 0
     for ds, target, src, n in summary:
-        mark = f"{n} rows from {src}" if src else "NO DATA (see status)"
+        mark = ("up to date, not refetched" if src == "already fresh"
+                else f"{n} rows from {src}" if src else "NO DATA (see status)")
         missing += src is None
         print(f"{ds:14} {target:12} {mark}")
     print(f"\n{len(summary) - missing} of {len(summary)} pulls got data.")

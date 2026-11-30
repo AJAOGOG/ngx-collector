@@ -20,6 +20,9 @@ CREATE TABLE IF NOT EXISTS fx_rates (
 CREATE TABLE IF NOT EXISTS tbill_rates (
   auction_date TEXT, tenor_days INTEGER, stop_rate REAL, source TEXT, fetched_at TEXT,
   PRIMARY KEY (auction_date, tenor_days));
+CREATE TABLE IF NOT EXISTS financials (
+  symbol TEXT, period TEXT, period_end TEXT, statement TEXT, item TEXT, value REAL, unit TEXT,
+  source TEXT, fetched_at TEXT, PRIMARY KEY (symbol, period, statement, item));
 CREATE TABLE IF NOT EXISTS fetch_log (
   at TEXT, dataset TEXT, target TEXT, source TEXT, outcome TEXT, rows INTEGER, detail TEXT);
 """
@@ -30,6 +33,7 @@ COLUMNS = {
     "dividends": ["symbol", "ex_date", "amount", "record_date", "pay_date", "type"],
     "fx_rates": ["date", "currency", "ngn_per_unit"],
     "tbill_rates": ["auction_date", "tenor_days", "stop_rate"],
+    "financials": ["symbol", "period", "period_end", "statement", "item", "value", "unit"],
 }
 
 
@@ -57,6 +61,13 @@ class Store:
         self.db.execute("INSERT INTO fetch_log VALUES (?,?,?,?,?,?,?)",
                         (now(), dataset, target, source, outcome, rows, detail[:500]))
         self.db.commit()
+
+    def last_ok(self, dataset, target):
+        """When this dataset last saved data for this target (ISO time), or None."""
+        row = self.db.execute(
+            "SELECT MAX(at) FROM fetch_log WHERE dataset=? AND target=? AND outcome='ok'",
+            (dataset, target)).fetchone()
+        return row[0] if row else None
 
     def recent_failures(self, days=7):
         return self.db.execute(

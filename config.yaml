@@ -23,6 +23,8 @@ sources:
     plan: free                         # free | hobby | starter | pro | business
   stockanalysis:
     enabled: true
+  stockanalysis_fin:                   # company financial statements (same website)
+    enabled: true
   dmo:
     enabled: false                     # DMO stopped posting T-bill results here in Feb 2021
   # ---- paid, switched off until needed ----
@@ -39,4 +41,8 @@ datasets:
   price_history:  [stockanalysis, ngnmarket, ngx_official, eodhd]
   dividends:      [stockanalysis, ngnmarket, ngx_official, eodhd]
   fx_rates:       [ngnmarket, eodhd]
+  financials:     [stockanalysis_fin]  # refreshed weekly per stock (refresh_days below)
   tbill_rates:    []                   # no free current source yet (see README)
+
+refresh_days:                # slow-changing data is refetched only this often
+  financials: 7

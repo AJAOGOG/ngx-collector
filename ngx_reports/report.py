@@ -1,0 +1,227 @@
+"""Writes the reports: one page per stock plus a ranked summary with alerts."""
+import csv
+from datetime import date
+from pathlib import Path
+
+from . import metrics as m
+from .scoring import classify, naira, pct, score
+
+DISCLAIMER = ("_Research aid, not financial advice. Figures come from free public sources and can be "
+              "wrong or late; check the company's own filings on ngxgroup.com before acting._")
+
+
+def _fact(f, fmt):
+    if not f.ok:
+        return f"n/a ({f.note})" if f.note else "n/a"
+    return fmt(f.value)
+
+
+def stock_report(sym, data, research, cfg, today, tbill_rate):
+    dims, total, coverage, val, x = score(data, research, cfg, today, tbill_rate)
+    label, why = classify(total, coverage, val["margin_of_safety"], cfg)
+    price = x["price"]
+    research = research or {}
+    notes = research.get("notes") or {}
+    first, last, n_days = m.history_span(data)
+    L = []
+    add = L.append
+    add(f"# {sym}: {research.get('name', sym)}")
+    add("")
+    add(f"Report date: **{today.isoformat()}**. Price data up to {price.as_of or 'n/a'}; "
+        f"price history {first} to {last} ({n_days} trading days). Sector: {(data['latest'] or {}).get('sector', 'n/a')}.")
+    add("")
+    add("| | |\n|---|---|")
+    add(f"| **Investment score** | **{total:.0f} / 100** |")
+    add(f"| Points that could be checked | {coverage:.0f} / 100 (confidence: {confidence(coverage)}) |")
+    add(f"| Classification | **{label}** ({why}) |")
+    add(f"| Current share price | {_fact(price, lambda v: f'₦{v:,.2f}')} (source: {price.source}, {price.as_of}) |")
+    add(f"| Estimated value (base case) | {naira(val['base'])} |")
+    add(f"| Margin of safety | {pct(val['margin_of_safety'])} "
+        f"({'price below value' if (val['margin_of_safety'] or 0) > 0 else 'price above value'}) |")
+    add(f"| Dividends, last 12 months | {_fact(val['dps'], lambda v: f'₦{v:,.2f} per share')} "
+        f"(yield {_fact(x['dy'], pct)}) |")
+    add("")
+    if val["base"]:
+        add("## Valuation scenarios")
+        add("")
+        add("| Scenario | Value per share | vs today's price | How it was worked out |\n|---|---|---|---|")
+        for c in ("bear", "base", "bull"):
+            v = val[c]
+            vs = pct(v / price.value - 1) if v and price.ok else "n/a"
+            add(f"| {c.title()} | {naira(v)} | {vs} | {val[c + '_how']} |")
+        add("")
+        add(f"**Entry price range (guide):** buy below {naira(val['base'] * 0.85)} "
+            f"(15% under base value); strong value below {naira(val['base'] * 0.70)} (30% under).  ")
+        add("**Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, "
+            "not by the data).")
+        add("")
+    add("## Score by dimension")
+    add("")
+    add("| Dimension | Points | Checked |\n|---|---|---|")
+    for d in dims:
+        add(f"| {d.title} | {d.points:.1f} / {d.weight} | {d.covered:.0f} of {d.weight} |")
+    add(f"| **Total** | **{total:.1f} / 100** | **{coverage:.0f} of 100** |")
+    add("")
+    add("### Why each score")
+    for d in dims:
+        add("")
+        add(f"**{d.title}** ({d.points:.1f}/{d.weight})")
+        add("")
+        for c in d.checks:
+            tag = "research" if c.kind == "research" else "measured"
+            add(f"- {c.name}: {c.points:g}/{c.max:g} [{tag}] {c.detail}")
+            for s in c.sources:
+                add(f"  - Source: [{s.get('title', s.get('url'))}]({s.get('url', '')}) ({s.get('date', 'date n/a')})")
+    add("")
+    add("## Market behaviour")
+    add("")
+    add("| Measure | Value |\n|---|---|")
+    for lbl, key, fmt in [("1-month return", "r1m", pct), ("3-month return", "r3m", pct),
+                          ("6-month return", "r6m", pct), ("1-year return", "r1y", pct),
+                          ("50-day average price", "ma50", lambda v: f"₦{v:,.2f}"),
+                          ("200-day average price", "ma200", lambda v: f"₦{v:,.2f}"),
+                          ("RSI (14 days; above 70 hot, below 30 oversold)", "rsi", lambda v: f"{v:.0f}"),
+                          ("Volatility (yearly)", "vol", pct), ("Largest fall from a high", "dd", pct),
+                          ("Average value traded per day", "adv", naira)]:
+        add(f"| {lbl} | {_fact(x[key], fmt)} |")
+    s, r = x["sr"]
+    add(f"| Support / resistance (recent low / high) | {_fact(s, lambda v: f'₦{v:,.2f}')} / "
+        f"{_fact(r, lambda v: f'₦{v:,.2f}')} |")
+    add("")
+    add("## Dividends")
+    add("")
+    by = m.dividends_by_year(data)
+    if by:
+        add("| Year | Total per share |\n|---|---|")
+        for y in sorted(by, reverse=True)[:8]:
+            add(f"| {y} | ₦{by[y]:,.2f} |")
+        add("")
+        add(f"Source: {', '.join(sorted({d['source'] for d in data['dividends']}))}. "
+            f"3-year dividend growth: {_fact(x['dps_g'], pct)}. Payout ratio: {_fact(x['payout'], pct)}.")
+        up = m.next_dividend(data, today)
+        for d in up:
+            add(f"\n**Upcoming:** ₦{d['amount']:,.2f} per share. Qualification (ex) date {d['ex_date']}, "
+                f"record date {d['record_date'] or 'n/a'}, payment {d['pay_date'] or 'n/a'}. "
+                f"To qualify you must own the shares before the ex date.")
+    else:
+        add("No dividend history collected.")
+    add("")
+    for title, key in [("Investment thesis", "thesis"), ("Key concerns", "concerns"),
+                       ("Catalysts to watch", "catalysts"), ("What would break the thesis", "invalidation")]:
+        items = notes.get(key) or []
+        add(f"## {title}")
+        add("")
+        if items:
+            for it in items:
+                add(f"- {it}")
+        else:
+            add("_Not researched yet. This needs research notes (research/" + sym + ".yaml)._")
+        add("")
+    if x["target"].ok:
+        add(f"_Analyst price target published by stockanalysis.com: ₦{x['target'].value:,.2f} "
+            f"(third-party estimate, not this report's view)._")
+        add("")
+    add("## Assumptions")
+    add("")
+    for a in val["assumptions"]:
+        add(f"- {a}")
+    add("")
+    add("## Missing information")
+    add("")
+    missing = [f"- {d.title}: {c.name} ({c.detail.replace('missing: ', '')})"
+               for d in dims for c in d.checks if not c.available]
+    L += missing or ["- Nothing missing."]
+    if research.get("reviewed"):
+        L.append(f"\nResearch notes last reviewed {research['reviewed']} by {research.get('by', 'n/a')}.")
+    add("")
+    add(DISCLAIMER)
+    summary = {"symbol": sym, "name": research.get("name", ""), "score": round(total, 1),
+               "coverage": round(coverage), "label": label, "price": price.value,
+               "base_value": val["base"], "mos": val["margin_of_safety"],
+               "yield": x["dy"].value, "dps_growth": x["dps_g"].value, "sector": (data["latest"] or {}).get("sector")}
+    return "\n".join(L) + "\n", summary
+
+
+def confidence(coverage):
+    return "high" if coverage >= 85 else "medium" if coverage >= 70 else "low"
+
+
+def summary_report(rows, previous, today, tbill_rate, data_by_sym, failures):
+    L = [f"# NGX watchlist report, {today.isoformat()}", "",
+         "Ranked by investment score (out of 100). \"Checked\" is how many of the 100 points had data "
+         "behind them; a stock only gets a Buy/Avoid label when at least 70 could be checked.", "",
+         "| # | Stock | Score | Checked | Classification | Price | Base value | Margin of safety | "
+         "Dividend yield | Dividend growth (3y) |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
+    ranked = sorted(rows, key=lambda r: (-r["score"], r["symbol"]))
+    for i, r in enumerate(ranked, 1):
+        L.append(f"| {i} | [{r['symbol']}]({r['symbol']}.md) {r['name']} | {r['score']:.0f} | {r['coverage']} | "
+                 f"{r['label']} | {naira(r['price'])} | {naira(r['base_value'])} | {pct(r['mos'])} | "
+                 f"{pct(r['yield'])} | {pct(r['dps_growth'])} |")
+    L += ["", "## Alerts since the last report", ""]
+    alerts = []
+    for r in ranked:
+        p = previous.get(r["symbol"])
+        if not p:
+            continue
+        if p["label"] != r["label"]:
+            alerts.append(f"- **{r['symbol']}** classification changed: {p['label']} to {r['label']}.")
+        if abs(r["score"] - float(p["score"])) >= 5:
+            alerts.append(f"- **{r['symbol']}** score moved {float(p['score']):.0f} to {r['score']:.0f}.")
+        if r["price"] and p.get("price") and abs(r["price"] / float(p["price"]) - 1) >= 0.10:
+            alerts.append(f"- **{r['symbol']}** price moved {pct(r['price'] / float(p['price']) - 1)} "
+                          f"(₦{float(p['price']):,.2f} to ₦{r['price']:,.2f}).")
+    L += alerts or ["- No major changes."]
+    L += ["", "## Dividend calendar (upcoming)", ""]
+    cal = []
+    for sym, data in data_by_sym.items():
+        for d in m.next_dividend(data, today):
+            cal.append((d["ex_date"], sym, d))
+    if cal:
+        L += ["| Stock | Amount | Qualification (ex) date | Payment date |", "|---|---|---|---|"]
+        for ex, sym, d in sorted(cal):
+            L.append(f"| {sym} | ₦{d['amount']:,.2f} | {ex} | {d['pay_date'] or 'n/a'} |")
+    else:
+        L.append("- No announced dividends with future dates in the data.")
+    L += ["", "## Benchmark", "",
+          f"- T-bill rate: {pct(tbill_rate) if tbill_rate is not None else 'not collected yet (valuations use a guessed 22% required return; see report_config.yaml)'}."]
+    L += ["", "## Data problems in the last 7 days", ""]
+    L += [f"- {f[1]} / {f[2]} via {f[3]}: {f[4][:160]}" for f in failures[:15]] or ["- None."]
+    L += ["", DISCLAIMER]
+    return "\n".join(L) + "\n"
+
+
+def read_previous(path):
+    if not path.exists():
+        return {}
+    rows = list(csv.DictReader(path.open()))
+    if not rows:
+        return {}
+    before = [r for r in rows if r["date"] < date.today().isoformat()] or rows
+    last = max(r["date"] for r in before)
+    return {r["symbol"]: r for r in before if r["date"] == last}
+
+
+def append_history(path, rows, today):
+    new = not path.exists()
+    keep = []
+    if not new:
+        keep = [r for r in csv.DictReader(path.open()) if r["date"] != today.isoformat()]
+    fields = ["date", "symbol", "score", "coverage", "label", "price", "base_value", "mos"]
+    with path.open("w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=fields)
+        w.writeheader()
+        for r in keep:
+            w.writerow({k: r.get(k) for k in fields})
+        for r in rows:
+            w.writerow({"date": today.isoformat(), **{k: r.get(k) for k in fields if k != "date"}})
+
+
+def write_all(out_dir: Path, today, pages, summary_md):
+    for folder in (out_dir / "latest", out_dir / today.isoformat()):
+        folder.mkdir(parents=True, exist_ok=True)
+        for old in folder.glob("*.md"):
+            old.unlink()
+        (folder / "README.md").write_text(summary_md)
+        for sym, md in pages.items():
+            (folder / f"{sym}.md").write_text(md)

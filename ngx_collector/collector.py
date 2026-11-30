@@ -2,7 +2,11 @@
 from .sources import REGISTRY
 from .sources.base import NotSupported, SourceError
 
-PER_SYMBOL = {"price_history", "dividends"}
+from datetime import datetime, timedelta, timezone
+
+PER_SYMBOL = {"price_history", "dividends", "financials"}
+# Datasets that change slowly: refetched only when older than this many days (config can override).
+REFRESH_DAYS = {"financials": 7}
 
 
 class Collector:
@@ -37,6 +41,13 @@ class Collector:
         self.store.log(dataset, target, "-", "failed", detail="every source failed or was off")
         return None, []
 
+    def _fresh(self, dataset, target):
+        days = (self.config.get("refresh_days") or {}).get(dataset, REFRESH_DAYS.get(dataset))
+        last = self.store.last_ok(dataset, target) if days else None
+        if not last:
+            return False
+        return datetime.fromisoformat(last) > datetime.now(timezone.utc) - timedelta(days=days)
+
     def run(self, datasets=None, symbols=None):
         datasets = datasets or list(self.config["datasets"])
         symbols = symbols or self.config.get("watchlist", [])
@@ -44,6 +55,9 @@ class Collector:
         for ds in datasets:
             if ds in PER_SYMBOL:
                 for sym in symbols:
+                    if self._fresh(ds, sym):
+                        summary.append((ds, sym, "already fresh", 0))
+                        continue
                     src, rows = self._try(ds, sym, lambda s, sym=sym, ds=ds: getattr(s, ds)(sym))
                     summary.append((ds, sym, src, len(rows)))
             else:
