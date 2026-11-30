@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 15 * * 1-5"     # 4:00 PM Lagos time, Monday to Friday
   workflow_dispatch: {}         # lets you run it by hand from the Actions tab
+  push:                         # also runs after the code or settings change
+    branches: [main]
+    paths: ["ngx_collector/**", "config.yaml"]
 permissions:
   contents: write
 jobs:
@@ -26,6 +29,6 @@ jobs:
         run: |
           git config user.name "ngx-collector"
           git config user.email "actions@users.noreply.github.com"
-          git add data/ngx.db
+          git add data
           git diff --cached --quiet || git commit -m "Data for $(date -u +%F)"
           git push

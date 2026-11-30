@@ -8,10 +8,13 @@ user_agent: "ngx-collector/0.1 (personal research)"
 polite_delay_seconds: 3      # pause between page requests to free websites
 
 watchlist:                   # stocks that get history and dividend pulls
-  - WAPCO       # Lafarge Africa
+  - HBMNG       # Huaxin Cement Nigeria (formerly Lafarge Africa, old code WAPCO)
   - MTNN        # MTN Nigeria
   - ARADEL      # Aradel Holdings
   - VITAFOAM    # Vitafoam Nigeria
+
+aliases:                     # old ticker codes some websites still use
+  HBMNG: [WAPCO]
 
 sources:
   ngnmarket:

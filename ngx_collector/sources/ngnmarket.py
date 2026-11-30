@@ -74,7 +74,7 @@ class NgnMarket(Source):
 
     def fx_rates(self):
         data = self._call("/forex/current")
-        return [{"date": r.get("last_updated") or data.get("date"),
+        return [{"date": (r.get("last_updated") or data.get("date") or "")[:10] or None,
                  "currency": r["currency"], "ngn_per_unit": float(r["rate"])}
                 for r in data.get("rates", [])]
 

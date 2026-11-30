@@ -8,6 +8,7 @@ here is logged and the rest of the run carries on.
 import io
 import re
 from datetime import datetime
+from pathlib import Path
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
@@ -47,11 +48,15 @@ class Dmo(Source):
     name = "dmo"
 
     def tbill_rates(self):
-        soup = BeautifulSoup(self.get(PAGE, polite=True).text, "html.parser")
+        html = self.get(PAGE, polite=True).text
+        soup = BeautifulSoup(html, "html.parser")
         links = [urljoin(PAGE, a["href"]) for a in soup.find_all("a", href=True)
                  if re.search(r"ntb|treasury|auction", a.get_text(" ") + a["href"], re.I)
                  and "fgn-bonds/nigerian-treasury-bills/" in urljoin(PAGE, a["href"])]
         if not links:
+            d = Path(self.config.get("debug_dir", "data/debug"))
+            d.mkdir(parents=True, exist_ok=True)
+            (d / "dmo-tbills.html").write_text(html)
             raise SourceError("dmo: no auction result links found (page layout changed?)")
         import pdfplumber  # imported here so the rest works without it
         for link in links[:3]:
