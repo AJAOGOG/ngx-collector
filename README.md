@@ -33,8 +33,11 @@ To run it on your own computer instead: install Python 3.10+, then
 
 ## Changing what it watches
 
-Edit `watchlist:` in `config.yaml`. Each watchlist stock costs two page reads a day on
-stockanalysis.com, done slowly (3 seconds apart).
+The watchlist is your named stocks (`watchlist:` in `config.yaml`) plus, automatically, every
+stock that paid a cash dividend in the last 2 years (`auto_watchlist:`). On the 1st of each
+month it scans all listed stocks for dividends, so new payers join and lapsed ones drop off.
+To scan now, run the workflow by hand with "Also scan all stocks" ticked. Each watched stock
+costs two page reads a day on stockanalysis.com, done 3 seconds apart.
 
 ## Checking for problems
 
