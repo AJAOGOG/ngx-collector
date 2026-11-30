@@ -73,3 +73,7 @@ class Source:
     def tbill_rates(self):
         """Rows: auction_date, tenor_days, stop_rate."""
         raise NotSupported
+
+    def financials(self, symbol):
+        """Rows: symbol, period, period_end, statement, item, value, unit."""
+        raise NotSupported

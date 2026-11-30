@@ -1,0 +1,78 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: MTN Nigeria Communications Plc
+reviewed: 2026-11-30
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 9
+    max: 10
+    why: >-
+      Largest mobile network in Nigeria: 94.7m subscribers (+10.9%) and 57.2m active data users. Revenue
+      is recurring. 9M 2026 revenue was N4.61trn (+23.6%) with a 56.9% EBITDA margin. Data is 58.5% of
+      service revenue and grew 35.8%. Scale and network investment form a wide moat.
+    sources:
+      - {title: "MTN Nigeria's 9M pre-tax profit rises 59.4% to N1.80trn (Nairametrics)", url: "https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/", date: "2026-10-31"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Delivered the recovery from FX losses: equity is back to N843.9bn and borrowings fell 36.8% to
+      N333.3bn, all in naira at fixed rates. Medium-term guidance was reaffirmed (service revenue growth in
+      at least the low 20s %, EBITDA margin mid-to-high 50s %). Minus: the fintech airtime-credit product
+      was suspended April to June 2026, and dividends were skipped in 2024.
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/", date: "2026-10-31"}
+      - {title: "MTN Nigeria 9M Profit Jumps 55% (NGN Market)", url: "https://ngnmarket.com/blog/mtn-nigeria-9m-profit-jumps-55-to-n1-17trn-as-data-revenue-surges", date: "2026-11-02"}
+  industry:
+    points: 8
+    max: 10
+    why: >-
+      Telecoms is a high-barrier duopoly-like market where MTN leads. Data demand is growing about 30% a
+      year, with smartphone penetration at 66%. Prices are regulated by the NCC: there is tariff risk, but
+      past approvals helped. No 2026 NCC tariff news was found in the sources.
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/", date: "2026-10-31"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: "Home broadband (FTTH about 13% of traffic), fintech relaunch under a multi-partner model, rising data use per user (15.3GB a month, +16.2%)."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/", date: "2026-10-31"}
+  macro:
+    points: 3
+    max: 5
+    why: >-
+      Revenue is in naira, while network equipment and tower leases have dollar-linked costs, so naira
+      weakness hurts. FX was a net gain of N80.14bn in 9M 2026 and borrowings are now naira-only. The tax
+      charge rose 67.6%.
+    sources:
+      - {title: "NGN Market", url: "https://ngnmarket.com/blog/mtn-nigeria-9m-profit-jumps-55-to-n1-17trn-as-data-revenue-surges", date: "2026-11-02"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance or legal red flags were found in the sources read."
+    sources: []
+  ownership:
+    points: 1
+    max: 2
+    why: >-
+      MTN Group holds the large majority (float about 5.54bn of 20.96bn shares per stockanalysis.com
+      statistics, about 26%). Liquid by NGX standards (about N1.8bn traded a day).
+    sources:
+      - {title: "stockanalysis.com MTNN statistics", url: "https://stockanalysis.com/quote/ngx/MTNN/statistics/", date: "2026-10-27"}
+notes:
+  thesis:
+    - "Market leader growing revenue above 20% and profit 55% (9M 2026), with an EBITDA margin near 57%."
+    - "Balance sheet repaired: equity N843.9bn, debt down 36.8%, all naira and fixed rate."
+    - "Dividends restarted and rising: N5 (Nov 2025), N15 (Apr 2026), N26 (Aug 2026), per collected data."
+  concerns:
+    - "Valuation: price is well above this report's dividend-based value; the market is pricing in continued fast growth."
+    - "Tax charge up 67.6%; regulatory tariff decisions sit with the NCC."
+    - "Cash fell 39.8% to N381bn after dividends and capex."
+  catalysts:
+    - "FY 2026 results and final dividend (usually around March)."
+    - "Fintech relaunch progress; home broadband growth."
+  invalidation:
+    - "Service revenue growth falls below inflation, or the EBITDA margin drops below 50%."
+    - "A sharp naira devaluation that pushes equity negative again."

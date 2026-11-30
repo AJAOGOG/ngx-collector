@@ -12,7 +12,7 @@ on:
         default: false
   push:                         # also runs after the code or settings change
     branches: [main]
-    paths: ["ngx_collector/**", "config.yaml"]
+    paths: ["ngx_collector/**", "ngx_reports/**", "config.yaml", "report_config.yaml", "research/**"]
 permissions:
   contents: write
 jobs:
@@ -37,10 +37,12 @@ jobs:
           fi
           python -m ngx_collector run || true
       - run: python -m ngx_collector status
+      - name: Write stock reports
+        run: python -m ngx_reports || true
       - name: Save database
         run: |
           git config user.name "ngx-collector"
           git config user.email "actions@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "Data for $(date -u +%F)"
+          git add data reports
+          git diff --cached --quiet || git commit -m "Data and reports for $(date -u +%F)"
           git push

@@ -1,0 +1,67 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Vitafoam Nigeria Plc
+reviewed: 2026-11-30
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Well-known foam, mattress and bedding brand; more than 96% of sales are local. FY2025 (to September)
+      revenue was N111.38bn (+35%) and profit after tax N14.54bn after a 2024 loss. Q2 2026 operating
+      margin was about 24% and gross margin 33%. Consumer goods face competition and limited pricing
+      power when household budgets are squeezed.
+    sources:
+      - {title: "Vitafoam pre-tax profit jumps 1,775% to N21.5bn in FY 2025 (Nairametrics)", url: "https://nairametrics.com/2025/12/27/vitafoam-nigerias-pre-tax-profit-jumps-1775-to-n21-5-billion-in-fy-2025", date: "2025-12-27"}
+      - {title: "Vitafoam pre-tax profit soars 48% to N8.1bn in Q2 2026 (Nairametrics)", url: "https://nairametrics.com/2026/04/29/vitafoams-pre-tax-profit-soars-48-to-n8-1-billion-in-q2-2026/", date: "2026-04-29"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Turned a 2024 loss into a record profit and cut loans from N9.3bn to N3.3bn. Paid a N3 dividend
+      plus a 1-for-5 bonus issue (approved at the 64th AGM). Management and ownership details were not
+      found in the sources read.
+    sources:
+      - {title: "Vitafoam shareholders approve N3.75bn dividend (Nairametrics)", url: "https://nairametrics.com/2026/03/06/vitafoam-shareholders-approve-n3-75-billion-dividend-payout/", date: "2026-03-06"}
+      - {title: "Nairametrics Q2 2026", url: "https://nairametrics.com/2026/04/29/vitafoams-pre-tax-profit-soars-48-to-n8-1-billion-in-q2-2026/", date: "2026-04-29"}
+  industry:
+    points: 5
+    max: 10
+    why: "Bedding and foam is a mature, competitive consumer market. Demand recovered in 2025, but it depends on consumer purchasing power and housing activity."
+    sources:
+      - {title: "Nairametrics FY2025", url: "https://nairametrics.com/2025/12/27/vitafoam-nigerias-pre-tax-profit-jumps-1775-to-n21-5-billion-in-fy-2025", date: "2025-12-27"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: "Mostly margin recovery and price increases; no major expansion project found. FY2026 results are due around December 2026."
+    sources: []
+  macro:
+    points: 2
+    max: 5
+    why: "Raw materials (chemicals for foam) and energy costs are cited as headwinds and are partly import- and FX-linked. Demand is sensitive to inflation."
+    sources:
+      - {title: "Nairametrics FY2025", url: "https://nairametrics.com/2025/12/27/vitafoam-nigerias-pre-tax-profit-jumps-1775-to-n21-5-billion-in-fy-2025", date: "2025-12-27"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance or legal red flags were found. Note: the source articles contain inconsistent figures (dividend total, growth rates); verify against filings."
+    sources: []
+  ownership:
+    points: 1
+    max: 2
+    why: "Ownership not found; small company (market cap about N190bn) with modest daily trading."
+    sources: []
+notes:
+  thesis:
+    - "Profit recovery: H1 FY2026 profit after tax N9.64bn vs N6.7bn a year earlier."
+    - "Low debt after loan repayments (N3.3bn)."
+    - "Dividend restored to N3 plus a 1-for-5 bonus issue."
+  concerns:
+    - "The share price has more than tripled since 2025, so much of the recovery may already be priced in."
+    - "Gross margin slipping (34% to 33%) as costs grow faster than sales."
+    - "Small and less liquid than the large caps."
+  catalysts:
+    - "FY2026 results (year to September), usually released in December, with the dividend announcement."
+  invalidation:
+    - "A return to losses, or the gross margin falling below 30%."

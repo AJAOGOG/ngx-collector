@@ -1,0 +1,74 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Aradel Holdings Plc
+reviewed: 2026-11-30
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Integrated Nigerian oil and gas producer (crude 69%, gas 26%, refined products 5% of revenue) with
+      low field costs ($7.90/boe, down 28%). 9M 2026 revenue was N3.95trn (+633%) after consolidating ND
+      Western and Renaissance (former Shell onshore assets). Earnings depend on commodity prices and the
+      business has no consumer moat.
+    sources:
+      - {title: "Aradel 9M revenue jumps 633% as earnout charge cuts profit (NGN Market)", url: "https://ngnmarket.com/blog/aradel-9m-revenue-jumps-633-to-n3-95trn-as-earnout-charge-cuts-profit-to-n43-3bn", date: "2026-11-02"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Executed a transformational acquisition and moved from net debt of N475.1bn to net cash. But the
+      Renaissance earnout created a N529.1bn charge, which cut 9M profit after tax to N43.3bn (-82.3%), and
+      a N1.32trn liability remains under renegotiation. The interim dividend was cut from N10 to N7.
+    sources:
+      - {title: "NGN Market 9M 2026", url: "https://ngnmarket.com/blog/aradel-9m-revenue-jumps-633-to-n3-95trn-as-earnout-charge-cuts-profit-to-n43-3bn", date: "2026-11-02"}
+      - {title: "Aradel reports N3.95trn revenue, declares interim dividend (Daba Finance)", url: "https://dabafinance.com/en/news/aradel-holdings-reports-n3-95-trillion-revenue-declares-interim-dividend-2026-11-02", date: "2026-11-03"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Indigenous producers are taking over onshore assets from the majors, and gas demand is growing.
+      Oil prices are volatile, Niger Delta security and pipeline losses are a risk, and petroleum tax
+      regimes are in transition.
+    sources:
+      - {title: "Daba Finance 9M 2026", url: "https://dabafinance.com/en/news/aradel-holdings-reports-n3-95-trillion-revenue-declares-interim-dividend-2026-11-02", date: "2026-11-03"}
+  growth_catalysts:
+    points: 3
+    max: 3
+    why: "Full-year 2026 production guidance raised to 140,000-150,000 boe/d. Gas output 503.6 mmscf/d. A possible earnout settlement before year end (CEO optimistic, no date set)."
+    sources:
+      - {title: "Daba Finance 9M 2026", url: "https://dabafinance.com/en/news/aradel-holdings-reports-n3-95-trillion-revenue-declares-interim-dividend-2026-11-02", date: "2026-11-03"}
+      - {title: "NGN Market 9M 2026", url: "https://ngnmarket.com/blog/aradel-9m-revenue-jumps-633-to-n3-95trn-as-earnout-charge-cuts-profit-to-n43-3bn", date: "2026-11-02"}
+  macro:
+    points: 3
+    max: 5
+    why: "Dollar revenue (realised crude $97.50/bbl) is a natural hedge against naira weakness, but the company is fully exposed to oil price falls. No hedging disclosure was found."
+    sources:
+      - {title: "NGN Market 9M 2026", url: "https://ngnmarket.com/blog/aradel-9m-revenue-jumps-633-to-n3-95trn-as-earnout-charge-cuts-profit-to-n43-3bn", date: "2026-11-02"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: "Earnout dispute with the seller of Renaissance (N1.32trn liability). Several large one-off items in FY2025 (royalty provision, overlift adjustment)."
+    sources:
+      - {title: "Aradel FY2025 results (Nairametrics)", url: "https://nm-stag.nairametrics.com/aradel-reports-n835-billion-pre-tax-profit-in-2025-announces-n23-final-dividend/", date: "2026-06-20"}
+  ownership:
+    points: 1
+    max: 2
+    why: "Ownership breakdown not found in the sources read; liquid by NGX standards (about N0.5bn traded a day)."
+    sources: []
+notes:
+  thesis:
+    - "Cash-generative producer: 9M 2026 operating cash flow N2.46trn, now net cash."
+    - "Production growth guided up to 140-150k boe/d."
+    - "Excluding the earnout, profit attributable rose 134% to N572.4bn (company measure)."
+  concerns:
+    - "Earnout liability (N1.32trn) and its renegotiation dominate reported earnings."
+    - "Interim dividend cut from N10 to N7; dividend history is short (since 2024 in collected data)."
+    - "Sources disagree on September cash (N532bn net cash vs N2trn cash); check the filing."
+  catalysts:
+    - "Earnout settlement with the seller of Renaissance."
+    - "FY 2026 results and final dividend (paid July in 2026)."
+  invalidation:
+    - "Oil price falls below about $60/bbl for a sustained period."
+    - "The earnout settles on terms that need new debt or cut dividends again."
