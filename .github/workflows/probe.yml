@@ -1,0 +1,13 @@
+# Temporary: finds the CBN data endpoint. Runs only on this branch; delete after use.
+name: Probe CBN
+on:
+  push:
+    branches: [claude/project-thread-18qsz0]
+    paths: ["tools/probe_cbn.py", ".github/workflows/probe.yml"]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python tools/probe_cbn.py
