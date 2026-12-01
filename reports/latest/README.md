@@ -1,4 +1,4 @@
-# NGX watchlist report, 2026-11-30
+# NGX watchlist report, 2026-12-01
 
 Ranked by investment score (out of 100). "Checked" is how many of the 100 points had data behind them; a stock only gets a Buy/Avoid label when at least 70 could be checked.
 
@@ -7,23 +7,23 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 1 | [MTNN](MTNN.md) MTN Nigeria Communications Plc | 66 | 99 | Hold/Monitor | ₦796.50 | ₦515.79 | -35.2% | 5.1% | 38.0% |
 | 2 | [VITAFOAM](VITAFOAM.md) Vitafoam Nigeria Plc | 62 | 99 | Hold/Monitor (weak case) | ₦128.50 | ₦73.42 | -42.9% | 2.3% | 33.3% |
 | 3 | [HBMNG](HBMNG.md) HBM Nigeria Plc (formerly Lafarge Africa; old code WAPCO) | 61 | 98 | Hold/Monitor (weak case) | ₦340.00 | ₦195.06 | -42.6% | 6.5% | 122.4% |
-| 4 | [ARADEL](ARADEL.md) Aradel Holdings Plc | 57 | 96 | Hold/Monitor (weak case) | ₦1,159.40 | ₦813.80 | -29.8% | 2.6% | n/a |
+| 4 | [ARADEL](ARADEL.md) Aradel Holdings Plc | 58 | 96 | Hold/Monitor (weak case) | ₦1,159.40 | ₦813.80 | -29.8% | 2.6% | n/a |
 | 5 | [NEM](NEM.md)  | 51 | 61 | Not enough data to classify | ₦28.00 | ₦33.88 | 21.0% | 5.4% | 71.0% |
 | 6 | [FCMB](FCMB.md)  | 49 | 57 | Not enough data to classify | ₦13.30 | ₦22.39 | 68.4% | 2.6% | 40.1% |
 | 7 | [TRANSCORP](TRANSCORP.md)  | 49 | 58 | Not enough data to classify | ₦31.50 | ₦42.42 | 34.7% | 6.3% | 115.4% |
 | 8 | [ACCESSCORP](ACCESSCORP.md)  | 47 | 57 | Not enough data to classify | ₦25.80 | ₦121.32 | 370.2% | 0.0% | 31.6% |
 | 9 | [WEMABANK](WEMABANK.md)  | 47 | 57 | Not enough data to classify | ₦33.00 | ₦37.90 | 14.9% | 3.8% | 60.9% |
-| 10 | [UCAP](UCAP.md)  | 46 | 60 | Not enough data to classify | ₦16.45 | ₦15.02 | -8.7% | 6.1% | 26.0% |
-| 11 | [CONHALLPLC](CONHALLPLC.md)  | 45 | 60 | Not enough data to classify | ₦6.98 | ₦14.19 | 103.3% | 2.1% | 71.0% |
+| 10 | [CONHALLPLC](CONHALLPLC.md)  | 46 | 60 | Not enough data to classify | ₦6.98 | ₦14.19 | 103.3% | 2.1% | 71.0% |
+| 11 | [UCAP](UCAP.md)  | 46 | 60 | Not enough data to classify | ₦16.45 | ₦15.02 | -8.7% | 6.1% | 26.0% |
 | 12 | [GTCO](GTCO.md)  | 43 | 57 | Not enough data to classify | ₦114.70 | ₦154.74 | 34.9% | 11.1% | 57.0% |
-| 13 | [AIICO](AIICO.md)  | 42 | 58 | Not enough data to classify | ₦3.96 | ₦3.16 | -20.2% | 3.0% | 58.7% |
+| 13 | [STANBIC](STANBIC.md)  | 42 | 57 | Not enough data to classify | ₦165.00 | ₦171.26 | 3.8% | 5.2% | 34.4% |
 | 14 | [ZENITHBANK](ZENITHBANK.md)  | 42 | 57 | Not enough data to classify | ₦108.70 | ₦151.06 | 39.0% | 9.4% | 44.5% |
-| 15 | [BETAGLAS](BETAGLAS.md)  | 41 | 61 | Not enough data to classify | ₦511.50 | ₦265.11 | -48.2% | 1.4% | 83.3% |
-| 16 | [STANBIC](STANBIC.md)  | 41 | 57 | Not enough data to classify | ₦165.00 | ₦171.26 | 3.8% | 5.2% | 34.4% |
+| 15 | [AIICO](AIICO.md)  | 41 | 58 | Not enough data to classify | ₦3.96 | ₦3.16 | -20.2% | 3.0% | 58.7% |
+| 16 | [BETAGLAS](BETAGLAS.md)  | 41 | 61 | Not enough data to classify | ₦511.50 | ₦265.11 | -48.2% | 1.4% | 83.3% |
 | 17 | [CUSTODIAN](CUSTODIAN.md)  | 40 | 61 | Not enough data to classify | ₦64.70 | ₦66.06 | 2.1% | 4.3% | 57.8% |
-| 18 | [FIDSON](FIDSON.md)  | 39 | 61 | Not enough data to classify | ₦90.00 | ₦27.84 | -69.1% | 1.7% | 39.7% |
-| 19 | [MAYBAKER](MAYBAKER.md)  | 39 | 61 | Not enough data to classify | ₦40.30 | ₦20.52 | -49.1% | 1.2% | 18.6% |
-| 20 | [NAHCO](NAHCO.md)  | 39 | 61 | Not enough data to classify | ₦129.60 | ₦69.24 | -46.6% | 4.8% | 81.2% |
+| 18 | [NAHCO](NAHCO.md)  | 40 | 61 | Not enough data to classify | ₦129.60 | ₦69.24 | -46.6% | 4.8% | 81.2% |
+| 19 | [FIDSON](FIDSON.md)  | 39 | 61 | Not enough data to classify | ₦90.00 | ₦27.84 | -69.1% | 1.7% | 39.7% |
+| 20 | [MAYBAKER](MAYBAKER.md)  | 39 | 61 | Not enough data to classify | ₦40.30 | ₦20.52 | -49.1% | 1.2% | 18.6% |
 | 21 | [NASCON](NASCON.md)  | 39 | 61 | Not enough data to classify | ₦159.00 | ₦90.59 | -43.0% | 3.8% | 45.2% |
 | 22 | [UHREIT](UHREIT.md)  | 39 | 44 | Not enough data to classify | ₦70.00 | ₦464.32 | 563.3% | 7.9% | 541.7% |
 | 23 | [BUACEMENT](BUACEMENT.md)  | 38 | 61 | Not enough data to classify | ₦298.00 | ₦116.17 | -61.0% | 3.4% | 52.9% |
@@ -38,30 +38,30 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 32 | [PZ](PZ.md)  | 36 | 61 | Not enough data to classify | ₦62.50 | ₦50.16 | -19.7% | 4.0% | 35.3% |
 | 33 | [CILEASING](CILEASING.md)  | 35 | 58 | Not enough data to classify | ₦5.20 | ₦4.47 | -14.0% | 3.8% | n/a |
 | 34 | [CWG](CWG.md)  | 35 | 61 | Not enough data to classify | ₦17.95 | ₦11.08 | -38.3% | 3.9% | 159.6% |
-| 35 | [IKEJAHOTEL](IKEJAHOTEL.md)  | 35 | 56 | Not enough data to classify | ₦43.00 | ₦31.48 | -26.8% | 0.8% | 68.7% |
+| 35 | [JAIZBANK](JAIZBANK.md)  | 35 | 57 | Not enough data to classify | ₦6.80 | ₦3.61 | -46.9% | 1.6% | 30.1% |
 | 36 | [MBENEFIT](MBENEFIT.md)  | 35 | 58 | Not enough data to classify | ₦2.85 | ₦3.29 | 15.4% | 1.4% | n/a |
 | 37 | [NPFMCRFBK](NPFMCRFBK.md)  | 35 | 57 | Not enough data to classify | ₦4.40 | ₦3.80 | -13.7% | 4.5% | 26.0% |
 | 38 | [FIDELITYBK](FIDELITYBK.md)  | 34 | 54 | Not enough data to classify | ₦22.00 | ₦32.13 | 46.0% | 0.0% | 40.6% |
-| 39 | [JAIZBANK](JAIZBANK.md)  | 34 | 57 | Not enough data to classify | ₦6.80 | ₦3.61 | -46.9% | 1.6% | 30.1% |
+| 39 | [IKEJAHOTEL](IKEJAHOTEL.md)  | 34 | 56 | Not enough data to classify | ₦43.00 | ₦31.48 | -26.8% | 0.8% | 68.7% |
 | 40 | [LEARNAFRCA](LEARNAFRCA.md)  | 34 | 58 | Not enough data to classify | ₦7.15 | ₦6.60 | -7.7% | 4.9% | 25.3% |
 | 41 | [NGXGROUP](NGXGROUP.md)  | 34 | 58 | Not enough data to classify | ₦182.60 | ₦41.59 | -77.2% | 1.8% | 160.1% |
-| 42 | [UNILEVER](UNILEVER.md)  | 34 | 60 | Not enough data to classify | ₦101.00 | ₦61.89 | -38.7% | 7.2% | 207.2% |
-| 43 | [UPDCREIT](UPDCREIT.md)  | 34 | 58 | Not enough data to classify | ₦19.00 | ₦12.30 | -35.3% | 3.8% | 27.8% |
-| 44 | [BERGER](BERGER.md)  | 33 | 61 | Not enough data to classify | ₦147.10 | ₦34.26 | -76.7% | 1.2% | 24.8% |
-| 45 | [REDSTAREX](REDSTAREX.md)  | 33 | 61 | Not enough data to classify | ₦11.35 | ₦4.94 | -56.5% | 4.0% | 31.0% |
-| 46 | [MCNICHOLS](MCNICHOLS.md)  | 32 | 58 | Not enough data to classify | ₦3.90 | ₦2.08 | -46.8% | 1.5% | 81.7% |
+| 42 | [REDSTAREX](REDSTAREX.md)  | 34 | 61 | Not enough data to classify | ₦11.35 | ₦4.94 | -56.5% | 4.0% | 31.0% |
+| 43 | [UNILEVER](UNILEVER.md)  | 34 | 60 | Not enough data to classify | ₦101.00 | ₦61.89 | -38.7% | 7.2% | 207.2% |
+| 44 | [UPDCREIT](UPDCREIT.md)  | 34 | 58 | Not enough data to classify | ₦19.00 | ₦12.30 | -35.3% | 3.8% | 27.8% |
+| 45 | [BERGER](BERGER.md)  | 33 | 61 | Not enough data to classify | ₦147.10 | ₦34.26 | -76.7% | 1.2% | 24.8% |
+| 46 | [MCNICHOLS](MCNICHOLS.md)  | 33 | 58 | Not enough data to classify | ₦3.90 | ₦2.08 | -46.8% | 1.5% | 81.7% |
 | 47 | [SKYAVN](SKYAVN.md)  | 32 | 61 | Not enough data to classify | ₦171.20 | ₦27.64 | -83.9% | 0.7% | 93.7% |
 | 48 | [VFDGROUP](VFDGROUP.md)  | 32 | 58 | Not enough data to classify | ₦11.00 | ₦9.31 | -15.4% | 4.5% | n/a |
 | 49 | [UACN](UACN.md)  | 31 | 57 | Not enough data to classify | ₦162.00 | ₦45.26 | -72.1% | 0.6% | 65.7% |
-| 50 | [UPL](UPL.md)  | 31 | 57 | Not enough data to classify | ₦4.80 | ₦2.62 | -45.3% | 3.8% | 21.6% |
-| 51 | [AFRIPRUD](AFRIPRUD.md)  | 30 | 57 | Not enough data to classify | ₦11.70 | ₦6.07 | -48.1% | 4.3% | 40.9% |
-| 52 | [CORNERST](CORNERST.md)  | 30 | 53 | Not enough data to classify | ₦6.05 | ₦4.16 | -31.2% | 4.6% | 67.1% |
-| 53 | [JAPAULGOLD](JAPAULGOLD.md)  | 29 | 58 | Not enough data to classify | ₦2.50 | ₦1.44 | -42.4% | 0.0% | n/a |
+| 50 | [AFRIPRUD](AFRIPRUD.md)  | 30 | 57 | Not enough data to classify | ₦11.70 | ₦6.07 | -48.1% | 4.3% | 40.9% |
+| 51 | [CORNERST](CORNERST.md)  | 30 | 53 | Not enough data to classify | ₦6.05 | ₦4.16 | -31.2% | 4.6% | 67.1% |
+| 52 | [JAPAULGOLD](JAPAULGOLD.md)  | 30 | 58 | Not enough data to classify | ₦2.50 | ₦1.44 | -42.4% | 0.0% | n/a |
+| 53 | [UPL](UPL.md)  | 30 | 57 | Not enough data to classify | ₦4.80 | ₦2.62 | -45.3% | 3.8% | 21.6% |
 | 54 | [MEYER](MEYER.md)  | 29 | 57 | Not enough data to classify | ₦14.45 | ₦7.15 | -50.5% | 3.1% | n/a |
-| 55 | [TIP](TIP.md)  | 29 | 51 | Not enough data to classify | ₦24.00 | ₦14.67 | -38.9% | 2.1% | n/a |
-| 56 | [JBERGER](JBERGER.md)  | 28 | 61 | Not enough data to classify | ₦279.80 | ₦80.50 | -71.2% | 1.5% | 19.3% |
-| 57 | [MANSARD](MANSARD.md)  | 28 | 58 | Not enough data to classify | ₦11.80 | ₦7.92 | -32.9% | 0.0% | 13.2% |
-| 58 | [MULTIVERSE](MULTIVERSE.md)  | 28 | 61 | Not enough data to classify | ₦17.30 | ₦2.89 | -83.3% | 0.9% | 44.2% |
+| 55 | [MULTIVERSE](MULTIVERSE.md)  | 29 | 61 | Not enough data to classify | ₦17.30 | ₦2.89 | -83.3% | 0.9% | 44.2% |
+| 56 | [TIP](TIP.md)  | 29 | 51 | Not enough data to classify | ₦24.00 | ₦14.67 | -38.9% | 2.1% | n/a |
+| 57 | [JBERGER](JBERGER.md)  | 28 | 61 | Not enough data to classify | ₦279.80 | ₦80.50 | -71.2% | 1.5% | 19.3% |
+| 58 | [MANSARD](MANSARD.md)  | 28 | 58 | Not enough data to classify | ₦11.80 | ₦7.92 | -32.9% | 0.0% | 13.2% |
 | 59 | [SFSREIT](SFSREIT.md)  | 28 | 44 | Not enough data to classify | ₦418.75 | ₦292.29 | -30.2% | 6.8% | 49.6% |
 | 60 | [TRANSCOHOT](TRANSCOHOT.md)  | 28 | 61 | Not enough data to classify | ₦290.50 | ₦15.90 | -94.5% | 0.4% | 115.4% |
 | 61 | [ETERNA](ETERNA.md)  | 26 | 61 | Not enough data to classify | ₦34.85 | ₦25.02 | -28.2% | 1.4% | 49.4% |
@@ -73,12 +73,12 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 67 | [SUNUASSUR](SUNUASSUR.md)  | 24 | 58 | Not enough data to classify | ₦3.04 | ₦0.99 | -67.4% | 0.0% | n/a |
 | 68 | [CONOIL](CONOIL.md)  | 23 | 61 | Not enough data to classify | ₦210.00 | ₦47.91 | -77.2% | 1.0% | 11.9% |
 | 69 | [CUTIX](CUTIX.md)  | 23 | 44 | Not enough data to classify | ₦2.19 | n/a | n/a | 0.0% | 26.0% |
-| 70 | [ETI](ETI.md)  | 23 | 57 | Not enough data to classify | ₦68.05 | ₦10.07 | -85.2% | 3.2% | 62.5% |
-| 71 | [GUINNESS](GUINNESS.md)  | 23 | 56 | Not enough data to classify | ₦416.00 | ₦158.70 | -61.9% | 3.8% | n/a |
-| 72 | [TOTAL](TOTAL.md)  | 23 | 54 | Not enough data to classify | ₦518.40 | ₦161.55 | -68.8% | 0.0% | 21.7% |
-| 73 | [ABBEYBANK](ABBEYBANK.md)  | 22 | 54 | Not enough data to classify | ₦7.00 | ₦1.00 | -85.7% | 1.7% | n/a |
+| 70 | [GUINNESS](GUINNESS.md)  | 23 | 56 | Not enough data to classify | ₦416.00 | ₦158.70 | -61.9% | 3.8% | n/a |
+| 71 | [TOTAL](TOTAL.md)  | 23 | 54 | Not enough data to classify | ₦518.40 | ₦161.55 | -68.8% | 0.0% | 21.7% |
+| 72 | [ABBEYBANK](ABBEYBANK.md)  | 22 | 54 | Not enough data to classify | ₦7.00 | ₦1.00 | -85.7% | 1.7% | n/a |
+| 73 | [ETI](ETI.md)  | 22 | 57 | Not enough data to classify | ₦68.05 | ₦10.07 | -85.2% | 3.2% | 62.5% |
 | 74 | [INTBREW](INTBREW.md)  | 22 | 54 | Not enough data to classify | ₦9.05 | ₦3.55 | -60.8% | 5.5% | n/a |
-| 75 | [CHAMS](CHAMS.md)  | 21 | 54 | Not enough data to classify | ₦3.00 | ₦0.45 | -84.9% | 1.0% | n/a |
+| 75 | [CHAMS](CHAMS.md)  | 20 | 54 | Not enough data to classify | ₦3.00 | ₦0.45 | -84.9% | 1.0% | n/a |
 | 76 | [SOVRENINS](SOVRENINS.md)  | 20 | 58 | Not enough data to classify | ₦2.21 | ₦0.99 | -55.2% | 0.0% | n/a |
 | 77 | [CHAMPION](CHAMPION.md)  | 19 | 58 | Not enough data to classify | ₦10.50 | ₦0.64 | -93.9% | 0.7% | n/a |
 | 78 | [GEREGU](GEREGU.md)  | 19 | 58 | Not enough data to classify | ₦825.70 | ₦40.50 | -95.1% | 1.1% | 4.0% |
@@ -100,7 +100,7 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 
 ## Alerts since the last report
 
-- **LEARNAFRCA** price moved 10.0% (₦6.50 to ₦7.15).
+- No major changes.
 
 ## Dividend calendar (upcoming)
 
@@ -129,8 +129,8 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 - price_history / SFSREIT via -: every source failed or was off
 - price_history / NNFM via -: every source failed or was off
 - price_history / MOFIREIF via -: every source failed or was off
-- financials / SEPLAT via -: every source failed or was off
-- tbill_rates / all via -: every source failed or was off
-- financials / NREIT via -: every source failed or was off
+- dividends / WAPIC via -: every source failed or was off
+- dividends / VERITASKAP via -: every source failed or was off
+- dividends / VANLEER via -: every source failed or was off
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._
