@@ -7,18 +7,18 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 | **Investment score** | **49 / 100** |
 | Points that could be checked | 57 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 57 of 100 points could be checked (need 70)) |
-| Current share price | ₦13.30 (source: ngnmarket, 2026-12-01) |
+| Current share price | ₦13.10 (source: ngnmarket, 2026-12-01) |
 | Estimated value (base case) | ₦22.39 |
-| Margin of safety | 68.4% (price below value) |
-| Dividends, last 12 months | ₦0.35 per share (yield 2.6%) |
+| Margin of safety | 70.9% (price below value) |
+| Dividends, last 12 months | ₦0.35 per share (yield 2.7%) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦14.94 | 12.3% | earnings ₦4.62 x 6 P/E averaged with dividend ₦0.35 growing 5.0% a year, discounted at 22.0% |
-| Base | ₦22.39 | 68.4% | earnings ₦4.62 x 9 P/E averaged with dividend ₦0.35 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦32.91 | 147.4% | earnings ₦4.62 x 13 P/E averaged with dividend ₦0.35 growing 15.0% a year, discounted at 22.0% |
+| Bear | ₦14.94 | 14.1% | earnings ₦4.62 x 6 P/E averaged with dividend ₦0.35 growing 5.0% a year, discounted at 22.0% |
+| Base | ₦22.39 | 70.9% | earnings ₦4.62 x 9 P/E averaged with dividend ₦0.35 growing 10.0% a year, discounted at 22.0% |
+| Bull | ₦32.91 | 151.2% | earnings ₦4.62 x 13 P/E averaged with dividend ₦0.35 growing 15.0% a year, discounted at 22.0% |
 
 **Entry price range (guide):** buy below ₦19.04 (15% under base value); strong value below ₦15.68 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -57,11 +57,11 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 
 **Valuation and margin of safety** (16.0/20)
 
-- Price / earnings: 5/5 [measured] 2.9x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-01)
+- Price / earnings: 5/5 [measured] 2.8x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-01)
 - Price / book: 3/3 [measured] 0.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-01)
-- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-01)
-- Free cash flow yield: 3/3 [measured] 116.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-01)
-- Margin of safety vs base value: 5/5 [measured] 68.4% (source: this report's valuation, 2026-12-01)
+- Dividend yield: 0/4 [measured] 2.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-01)
+- Free cash flow yield: 3/3 [measured] 118.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-01)
+- Margin of safety vs base value: 5/5 [measured] 70.9% (source: this report's valuation, 2026-12-01)
 
 **Management and corporate governance** (2.0/10)
 
@@ -84,38 +84,38 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 17.6% (source: ngnmarket, stockanalysis, 2026-12-01)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 85 (source: ngnmarket, stockanalysis, 2026-12-01)
+- Price above 50-day average: 1/1 [measured] 15.9% (source: stockanalysis, 2026-12-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 80 (source: stockanalysis, 2026-12-01)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +0.25; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-01)
-- Trading volume rising: 1/1 [measured] 478.7%; last 20 days vs the 20 before (source: stockanalysis, 2026-11-30)
+- MACD momentum positive: 1/1 [measured] +0.23; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-01)
+- Trading volume rising: 1/1 [measured] 505.5%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-01)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 1/2 [measured] 30.5%; annualised, from 52 trading days (source: ngnmarket, stockanalysis, 2026-12-01)
-- Largest fall from a high: 1/1 [measured] -5.7%; over 52 trading days (source: ngnmarket, stockanalysis, 2026-12-01)
+- Price volatility: 1/2 [measured] 30.7%; annualised, from 52 trading days (source: stockanalysis, 2026-12-01)
+- Largest fall from a high: 1/1 [measured] -5.7%; over 52 trading days (source: stockanalysis, 2026-12-01)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦829.87 million; average over 20 trading days (source: stockanalysis, 2026-11-30)
+- Average value traded per day: 3/3 [measured] ₦834.19 million; average over 20 trading days (source: stockanalysis, 2026-12-01)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | 20.9% |
+| 1-month return | 19.1% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦11.30 |
 | 200-day average price | n/a (needs 200 trading days, have 52) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 85 |
-| Volatility (yearly) | 30.5% |
+| RSI (14 days; above 70 hot, below 30 oversold) | 80 |
+| Volatility (yearly) | 30.7% |
 | Largest fall from a high | -5.7% |
-| Average value traded per day | ₦829.87 million |
+| Average value traded per day | ₦834.19 million |
 | Support / resistance (recent low / high) | ₦10.80 / ₦13.35 |
 
 ## Dividends

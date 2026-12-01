@@ -4,21 +4,21 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 
 | | |
 |---|---|
-| **Investment score** | **43 / 100** |
+| **Investment score** | **44 / 100** |
 | Points that could be checked | 57 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 57 of 100 points could be checked (need 70)) |
-| Current share price | ₦114.70 (source: ngnmarket, 2026-12-01) |
+| Current share price | ₦114.00 (source: ngnmarket, 2026-12-01) |
 | Estimated value (base case) | ₦154.74 |
-| Margin of safety | 34.9% (price below value) |
-| Dividends, last 12 months | ₦12.76 per share (yield 11.1%) |
+| Margin of safety | 35.7% (price below value) |
+| Dividends, last 12 months | ₦12.76 per share (yield 11.2%) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦103.58 | -9.7% | earnings ₦21.39 x 6 P/E averaged with dividend ₦12.76 growing 5.0% a year, discounted at 22.0% |
-| Base | ₦154.74 | 34.9% | earnings ₦21.39 x 9 P/E averaged with dividend ₦12.76 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦243.85 | 112.6% | earnings ₦21.39 x 13 P/E averaged with dividend ₦12.76 growing 15.0% a year, discounted at 22.0% |
+| Bear | ₦103.58 | -9.1% | earnings ₦21.39 x 6 P/E averaged with dividend ₦12.76 growing 5.0% a year, discounted at 22.0% |
+| Base | ₦154.74 | 35.7% | earnings ₦21.39 x 9 P/E averaged with dividend ₦12.76 growing 10.0% a year, discounted at 22.0% |
+| Bull | ₦243.85 | 113.9% | earnings ₦21.39 x 13 P/E averaged with dividend ₦12.76 growing 15.0% a year, discounted at 22.0% |
 
 **Entry price range (guide):** buy below ₦131.53 (15% under base value); strong value below ₦108.32 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -34,10 +34,10 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
 | Risk assessment | 3.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **43.0 / 100** | **57 of 100** |
+| **Total** | **44.0 / 100** | **57 of 100** |
 
 ### Why each score
 
@@ -57,11 +57,11 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 
 **Valuation and margin of safety** (15.0/20)
 
-- Price / earnings: 5/5 [measured] 5.4x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-01)
+- Price / earnings: 5/5 [measured] 5.3x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-01)
 - Price / book: 2/3 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-01)
-- Dividend yield: 3/4 [measured] 11.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-01)
+- Dividend yield: 3/4 [measured] 11.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-01)
 - Free cash flow yield: 0/3 [measured] -4.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-01)
-- Margin of safety vs base value: 5/5 [measured] 34.9% (source: this report's valuation, 2026-12-01)
+- Margin of safety vs base value: 5/5 [measured] 35.7% (source: this report's valuation, 2026-12-01)
 
 **Management and corporate governance** (2.0/10)
 
@@ -82,13 +82,13 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 
 - Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -7.0% (source: ngnmarket, stockanalysis, 2026-12-01)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 33 (source: ngnmarket, stockanalysis, 2026-12-01)
+- Price above 50-day average: 0/1 [measured] -7.6% (source: ngnmarket, stockanalysis, 2026-12-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 32 (source: ngnmarket, stockanalysis, 2026-12-01)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +0.22; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-01)
-- Trading volume rising: 0/1 [measured] -1.8%; last 20 days vs the 20 before (source: stockanalysis, 2026-11-30)
+- MACD momentum positive: 1/1 [measured] +0.18; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-01)
+- Trading volume rising: 1/1 [measured] 0.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-01)
 
 **Risk assessment** (3.0/5)
 
@@ -99,23 +99,23 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦2.51 billion; average over 20 trading days (source: stockanalysis, 2026-11-30)
+- Average value traded per day: 3/3 [measured] ₦2.53 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-01)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | -2.0% |
+| 1-month return | -2.6% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦123.36 |
+| 50-day average price | ₦123.35 |
 | 200-day average price | n/a (needs 200 trading days, have 52) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 33 |
+| RSI (14 days; above 70 hot, below 30 oversold) | 32 |
 | Volatility (yearly) | 23.9% |
 | Largest fall from a high | -20.0% |
-| Average value traded per day | ₦2.51 billion |
+| Average value traded per day | ₦2.53 billion |
 | Support / resistance (recent low / high) | ₦110.00 / ₦137.50 |
 
 ## Dividends

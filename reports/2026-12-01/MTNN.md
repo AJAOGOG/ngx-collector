@@ -7,7 +7,7 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 | **Investment score** | **66 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
-| Current share price | ₦796.50 (source: ngnmarket, 2026-12-01) |
+| Current share price | ₦796.40 (source: ngnmarket, 2026-12-01) |
 | Estimated value (base case) | ₦515.79 |
 | Margin of safety | -35.2% (price above value) |
 | Dividends, last 12 months | ₦41.00 per share (yield 5.1%) |
@@ -18,7 +18,7 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 |---|---|---|---|
 | Bear | ₦345.20 | -56.7% | earnings ₦72.86 x 6 P/E averaged with dividend ₦41.00 growing 5.0% a year, discounted at 22.0% |
 | Base | ₦515.79 | -35.2% | earnings ₦72.86 x 9 P/E averaged with dividend ₦41.00 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦810.38 | 1.7% | earnings ₦72.86 x 13 P/E averaged with dividend ₦41.00 growing 15.0% a year, discounted at 22.0% |
+| Bull | ₦810.38 | 1.8% | earnings ₦72.86 x 13 P/E averaged with dividend ₦41.00 growing 15.0% a year, discounted at 22.0% |
 
 **Entry price range (guide):** buy below ₦438.42 (15% under base value); strong value below ₦361.05 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -93,8 +93,8 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 - Price above 50-day average: 0/1 [measured] -4.6% (source: ngnmarket, stockanalysis, 2026-12-01)
 - RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-01)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -4.95; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-01)
-- Trading volume rising: 0/1 [measured] -20.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-11-30)
+- MACD momentum positive: 0/1 [measured] -4.96; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-01)
+- Trading volume rising: 0/1 [measured] -18.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-01)
 
 **Risk assessment** (5.0/5)
 
@@ -105,7 +105,7 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦1.61 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Average value traded per day: 3/3 [measured] ₦1.55 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-01)
 - Ownership and free float (research): 1/2 [research] MTN Group holds the large majority (float about 5.54bn of 20.96bn shares per stockanalysis.com statistics, about 26%). Liquid by NGX standards (about N1.8bn traded a day).
   - Source: [stockanalysis.com MTNN statistics](https://stockanalysis.com/quote/ngx/MTNN/statistics/) (2026-10-27)
 
@@ -122,8 +122,8 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
 | Volatility (yearly) | 29.2% |
 | Largest fall from a high | -10.5% |
-| Average value traded per day | ₦1.61 billion |
-| Support / resistance (recent low / high) | ₦796.50 / ₦890.00 |
+| Average value traded per day | ₦1.55 billion |
+| Support / resistance (recent low / high) | ₦796.40 / ₦890.00 |
 
 ## Dividends
 

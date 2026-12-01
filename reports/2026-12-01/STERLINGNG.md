@@ -5,8 +5,8 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 | | |
 |---|---|
 | **Investment score** | **38 / 100** |
-| Points that could be checked | 53 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 53 of 100 points could be checked (need 70)) |
+| Points that could be checked | 54 / 100 (confidence: low) |
+| Classification | **Not enough data to classify** (only 54 of 100 points could be checked (need 70)) |
 | Current share price | ₦74.90 (source: ngnmarket, 2026-12-01) |
 | Estimated value (base case) | ₦126.54 |
 | Margin of safety | 68.9% (price below value) |
@@ -34,10 +34,10 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 3 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
 | Risk assessment | 3.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 3 of 5 |
-| **Total** | **38.0 / 100** | **53 of 100** |
+| **Total** | **38.0 / 100** | **54 of 100** |
 
 ### Why each score
 
@@ -84,22 +84,22 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -1.7% (source: ngnmarket, stockanalysis, 2026-12-01)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 8 (source: ngnmarket, stockanalysis, 2026-12-01)
+- Price above 50-day average: 0/1 [measured] -1.7% (source: stockanalysis, 2026-12-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 8 (source: stockanalysis, 2026-12-01)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-01)
-- Trading volume rising: 0/1 [measured] missing: needs 40 days of volume
+- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-01)
+- Trading volume rising: 0/1 [measured] -50.5%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-01)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 2/2 [measured] 7.3%; annualised, from 52 trading days (source: ngnmarket, stockanalysis, 2026-12-01)
-- Largest fall from a high: 1/1 [measured] -2.7%; over 52 trading days (source: ngnmarket, stockanalysis, 2026-12-01)
+- Price volatility: 2/2 [measured] 7.3%; annualised, from 52 trading days (source: stockanalysis, 2026-12-01)
+- Largest fall from a high: 1/1 [measured] -2.7%; over 52 trading days (source: stockanalysis, 2026-12-01)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦126.36 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-11-30)
+- Average value traded per day: 2/3 [measured] ₦130.45 million; average over 20 trading days (source: stockanalysis, 2026-12-01)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -115,7 +115,7 @@ Report date: **2026-12-01**. Price data up to 2026-12-01; price history 2026-09-
 | RSI (14 days; above 70 hot, below 30 oversold) | 8 |
 | Volatility (yearly) | 7.3% |
 | Largest fall from a high | -2.7% |
-| Average value traded per day | ₦126.36 million |
+| Average value traded per day | ₦130.45 million |
 | Support / resistance (recent low / high) | ₦74.90 / ₦77.00 |
 
 ## Dividends
@@ -164,7 +164,6 @@ _Analyst price target published by stockanalysis.com: ₦87.25 (third-party esti
 - Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
 - Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Market sentiment and technical analysis: Trading volume rising (needs 40 days of volume)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
 - Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
