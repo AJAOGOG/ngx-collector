@@ -33,12 +33,7 @@ def main(argv=None):
     symbols = args.symbols or Collector(config, Store(config.get("database", "data/ngx.db"))).watchlist()
     aliases = config.get("aliases") or {}
 
-    tb = m.load(db, "_", ())["tbills"]
-    tbill = None
-    if tb:
-        longest = max(tb, key=lambda r: r["tenor_days"])
-        tbill = longest["stop_rate"] / 100 if longest["stop_rate"] > 1 else longest["stop_rate"]
-
+    tbill = m.tbill_benchmark(db)
     out = Path(rcfg.get("reports_dir", "reports"))
     pages, rows, data_by_sym = {}, [], {}
     for sym in symbols:

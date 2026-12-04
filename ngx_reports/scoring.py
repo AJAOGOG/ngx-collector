@@ -91,9 +91,10 @@ def research_check(name, mx, research, key, max_age_days, today):
 def valuation(data, cfg, price, today, tbill_rate=None):
     """Bear/base/bull values per share. Returns dict with values and the assumptions used."""
     v = cfg["valuation"]
-    if tbill_rate is not None:
-        r = tbill_rate + v["equity_premium"]
-        r_note = f"T-bill {pct(tbill_rate)} + {pct(v['equity_premium'])} premium"
+    if tbill_rate is not None and tbill_rate.ok:
+        r = tbill_rate.value + v["equity_premium"]
+        r_note = (f"T-bill yield {pct(tbill_rate.value, 2)} ({tbill_rate.note}; source: {tbill_rate.source}, "
+                  f"auction {tbill_rate.as_of}) + {pct(v['equity_premium'])} extra for stock risk (judgement)")
     else:
         r = v["required_return_fallback"]
         r_note = f"{pct(r)} (GUESS: no live T-bill rate collected yet)"

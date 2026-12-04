@@ -40,6 +40,9 @@ def stock_report(sym, data, research, cfg, today, tbill_rate):
         f"({'price below value' if (val['margin_of_safety'] or 0) > 0 else 'price above value'}) |")
     add(f"| Dividends, last 12 months | {_fact(val['dps'], lambda v: f'₦{v:,.2f} per share')} "
         f"(yield {_fact(x['dy'], pct)}) |")
+    if tbill_rate is not None:
+        add(f"| One-year T-bill yield (risk-free) | {pct(tbill_rate.value)} (auction {tbill_rate.as_of}, "
+            f"source: {tbill_rate.source}) |")
     add("")
     if val["base"]:
         add("## Valuation scenarios")
@@ -184,7 +187,11 @@ def summary_report(rows, previous, today, tbill_rate, data_by_sym, failures):
     else:
         L.append("- No announced dividends with future dates in the data.")
     L += ["", "## Benchmark", "",
-          f"- T-bill rate: {pct(tbill_rate) if tbill_rate is not None else 'not collected yet (valuations use a guessed 22% required return; see report_config.yaml)'}."]
+          (f"- One-year T-bill: {tbill_rate.note}, auction of {tbill_rate.as_of}, "
+           f"source {tbill_rate.source}. This is the risk-free return a stock has to beat; valuations use it "
+           f"plus a 5% extra for stock risk."
+           if tbill_rate is not None else
+           "- T-bill rate: not available (valuations use a guessed 22% required return; see report_config.yaml).")]
     L += ["", "## Data problems in the last 7 days", ""]
     L += [f"- {f[1]} / {f[2]} via {f[3]}: {f[4][:160]}" for f in failures[:15]] or ["- None."]
     L += ["", DISCLAIMER]
