@@ -1,13 +1,13 @@
 # MANSARD: MANSARD
 
-Report date: **2026-12-03**. Price data up to 2026-12-03; price history 2026-09-18 to 2026-12-03 (54 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-18 to 2026-12-04 (55 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **29 / 100** |
 | Points that could be checked | 58 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 58 of 100 points could be checked (need 70)) |
-| Current share price | ₦12.00 (source: ngnmarket, 2026-12-03) |
+| Current share price | ₦12.00 (source: ngnmarket, 2026-12-04) |
 | Estimated value (base case) | ₦7.92 |
 | Margin of safety | -34.0% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
@@ -57,16 +57,16 @@ Report date: **2026-12-03**. Price data up to 2026-12-03; price history 2026-09-
 
 **Valuation and margin of safety** (7.0/20)
 
-- Price / earnings: 2/5 [measured] 13.6x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-03)
-- Price / book: 2/3 [measured] 1.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-03)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-03)
-- Free cash flow yield: 3/3 [measured] 13.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-03)
-- Margin of safety vs base value: 0/5 [measured] -34.0% (source: this report's valuation, 2026-12-03)
+- Price / earnings: 2/5 [measured] 13.6x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-04)
+- Price / book: 2/3 [measured] 1.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-04)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-04)
+- Free cash flow yield: 3/3 [measured] 13.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-04)
+- Margin of safety vs base value: 0/5 [measured] -34.0% (source: this report's valuation, 2026-12-04)
 
 **Management and corporate governance** (3.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-03)
+- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-04)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -84,22 +84,22 @@ Report date: **2026-12-03**. Price data up to 2026-12-03; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 1/1 [measured] 0.4% (source: ngnmarket, stockanalysis, 2026-12-03)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 20 (source: ngnmarket, stockanalysis, 2026-12-03)
+- Price above 50-day average: 1/1 [measured] 0.3% (source: ngnmarket, stockanalysis, 2026-12-04)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 12 (source: ngnmarket, stockanalysis, 2026-12-04)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.28; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-03)
-- Trading volume rising: 1/1 [measured] 87.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-03)
+- MACD momentum positive: 0/1 [measured] -0.27; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-04)
+- Trading volume rising: 1/1 [measured] 59.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-04)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/2 [measured] 54.2%; annualised, from 54 trading days (source: ngnmarket, stockanalysis, 2026-12-03)
-- Largest fall from a high: 1/1 [measured] -16.0%; over 54 trading days (source: ngnmarket, stockanalysis, 2026-12-03)
+- Price volatility: 0/2 [measured] 53.7%; annualised, from 55 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
+- Largest fall from a high: 1/1 [measured] -16.0%; over 55 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
 - Interest cover: 1/1 [measured] 24.6x; as published by the source (source: stockanalysis_fin, 2026-11-30)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦20.98 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-03)
+- Average value traded per day: 1/3 [measured] ₦19.82 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -110,12 +110,12 @@ Report date: **2026-12-03**. Price data up to 2026-12-03; price history 2026-09-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦11.96 |
-| 200-day average price | n/a (needs 200 trading days, have 54) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 20 |
-| Volatility (yearly) | 54.2% |
+| 50-day average price | ₦11.97 |
+| 200-day average price | n/a (needs 200 trading days, have 55) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 12 |
+| Volatility (yearly) | 53.7% |
 | Largest fall from a high | -16.0% |
-| Average value traded per day | ₦20.98 million |
+| Average value traded per day | ₦19.82 million |
 | Support / resistance (recent low / high) | ₦10.75 / ₦14.05 |
 
 ## Dividends

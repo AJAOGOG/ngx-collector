@@ -1,13 +1,13 @@
 # ARADEL: Aradel Holdings Plc
 
-Report date: **2026-12-03**. Price data up to 2026-12-03; price history 2026-09-17 to 2026-12-03 (55 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-17 to 2026-12-04 (56 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
 | **Investment score** | **58 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦1,159.40 (source: ngnmarket, 2026-12-03) |
+| Current share price | ₦1,159.40 (source: ngnmarket, 2026-12-04) |
 | Estimated value (base case) | ₦813.80 |
 | Margin of safety | -29.8% (price above value) |
 | Dividends, last 12 months | ₦30.00 per share (yield 2.6%) |
@@ -58,18 +58,18 @@ Report date: **2026-12-03**. Price data up to 2026-12-03; price history 2026-09-
 
 **Valuation and margin of safety** (8.0/20)
 
-- Price / earnings: 4/5 [measured] 7.7x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-03)
-- Price / book: 1/3 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-03)
-- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-03)
-- Free cash flow yield: 3/3 [measured] 37.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-03)
-- Margin of safety vs base value: 0/5 [measured] -29.8% (source: this report's valuation, 2026-12-03)
+- Price / earnings: 4/5 [measured] 7.7x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-04)
+- Price / book: 1/3 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-04)
+- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-04)
+- Free cash flow yield: 3/3 [measured] 37.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-04)
+- Margin of safety vs base value: 0/5 [measured] -29.8% (source: this report's valuation, 2026-12-04)
 
 **Management and corporate governance** (4.0/10)
 
 - Management track record and governance (research): 4/7 [research] Executed a transformational acquisition and moved from net debt of N475.1bn to net cash. But the Renaissance earnout created a N529.1bn charge, which cut 9M profit after tax to N43.3bn (-82.3%), and a N1.32trn liability remains under renegotiation. The interim dividend was cut from N10 to N7.
   - Source: [NGN Market 9M 2026](https://ngnmarket.com/blog/aradel-9m-revenue-jumps-633-to-n3-95trn-as-earnout-charge-cuts-profit-to-n43-3bn) (2026-11-02)
   - Source: [Aradel reports N3.95trn revenue, declares interim dividend (Daba Finance)](https://dabafinance.com/en/news/aradel-holdings-reports-n3-95-trillion-revenue-declares-interim-dividend-2026-11-02) (2026-11-03)
-- Dividend paid in each of the last 5 years: 0/3 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-03)
+- Dividend paid in each of the last 5 years: 0/3 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-04)
 
 **Industry and competitive positioning** (5.0/10)
 
@@ -91,23 +91,23 @@ Report date: **2026-12-03**. Price data up to 2026-12-03; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -14.5% (source: ngnmarket, stockanalysis, 2026-12-03)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-03)
+- Price above 50-day average: 0/1 [measured] -14.0% (source: ngnmarket, stockanalysis, 2026-12-04)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-04)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +3.39; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-03)
-- Trading volume rising: 0/1 [measured] -52.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-03)
+- MACD momentum positive: 1/1 [measured] +4.76; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-04)
+- Trading volume rising: 0/1 [measured] -53.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-04)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 1/2 [measured] 44.4%; annualised, from 55 trading days (source: ngnmarket, stockanalysis, 2026-12-03)
-- Largest fall from a high: 0/1 [measured] -25.2%; over 55 trading days (source: ngnmarket, stockanalysis, 2026-12-03)
+- Price volatility: 1/2 [measured] 44.0%; annualised, from 56 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
+- Largest fall from a high: 0/1 [measured] -25.2%; over 56 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
 - Interest cover: 1/1 [measured] 6.1x; as published by the source (source: stockanalysis_fin, 2026-11-30)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Earnout dispute with the seller of Renaissance (N1.32trn liability). Several large one-off items in FY2025 (royalty provision, overlift adjustment).
   - Source: [Aradel FY2025 results (Nairametrics)](https://nm-stag.nairametrics.com/aradel-reports-n835-billion-pre-tax-profit-in-2025-announces-n23-final-dividend/) (2026-06-20)
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦1.00 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-03)
+- Average value traded per day: 3/3 [measured] ₦950.64 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
 - Ownership and free float (research): 1/2 [research] Ownership breakdown not found in the sources read; liquid by NGX standards (about N0.5bn traded a day).
 
 ## Market behaviour
@@ -118,12 +118,12 @@ Report date: **2026-12-03**. Price data up to 2026-12-03; price history 2026-09-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦1,356.05 |
-| 200-day average price | n/a (needs 200 trading days, have 55) |
+| 50-day average price | ₦1,348.64 |
+| 200-day average price | n/a (needs 200 trading days, have 56) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 44.4% |
+| Volatility (yearly) | 44.0% |
 | Largest fall from a high | -25.2% |
-| Average value traded per day | ₦1.00 billion |
+| Average value traded per day | ₦950.64 million |
 | Support / resistance (recent low / high) | ₦1,159.40 / ₦1,550.00 |
 
 ## Dividends
