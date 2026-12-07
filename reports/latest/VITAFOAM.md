@@ -1,24 +1,24 @@
 # VITAFOAM: Vitafoam Nigeria Plc
 
-Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-18 to 2026-12-04 (55 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-09-18 to 2026-12-07 (56 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **62 / 100** |
+| **Investment score** | **61 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦128.50 (source: ngnmarket, 2026-12-04) |
+| Current share price | ₦130.00 (source: ngnmarket, 2026-12-07) |
 | Estimated value (base case) | ₦73.42 |
-| Margin of safety | -42.9% (price above value) |
+| Margin of safety | -43.5% (price above value) |
 | Dividends, last 12 months | ₦3.00 per share (yield 2.3%) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦49.04 | -61.8% | earnings ₦13.26 x 6 P/E averaged with dividend ₦3.00 growing 5.0% a year, discounted at 22.0% |
-| Base | ₦73.42 | -42.9% | earnings ₦13.26 x 9 P/E averaged with dividend ₦3.00 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦110.83 | -13.7% | earnings ₦13.26 x 13 P/E averaged with dividend ₦3.00 growing 15.0% a year, discounted at 22.0% |
+| Bear | ₦49.04 | -62.3% | earnings ₦13.26 x 6 P/E averaged with dividend ₦3.00 growing 5.0% a year, discounted at 22.0% |
+| Base | ₦73.42 | -43.5% | earnings ₦13.26 x 9 P/E averaged with dividend ₦3.00 growing 10.0% a year, discounted at 22.0% |
+| Bull | ₦110.83 | -14.7% | earnings ₦13.26 x 13 P/E averaged with dividend ₦3.00 growing 15.0% a year, discounted at 22.0% |
 
 **Entry price range (guide):** buy below ₦62.41 (15% under base value); strong value below ₦51.39 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -29,7 +29,7 @@ Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-
 |---|---|---|
 | Business quality and competitive advantage | 11.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 14.0 / 15 | 15 of 15 |
-| Valuation and margin of safety | 7.0 / 20 | 20 of 20 |
+| Valuation and margin of safety | 6.0 / 20 | 20 of 20 |
 | Management and corporate governance | 7.0 / 10 | 10 of 10 |
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
@@ -37,7 +37,7 @@ Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
 | Risk assessment | 3.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 5 of 5 |
-| **Total** | **62.0 / 100** | **99 of 100** |
+| **Total** | **61.0 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -47,30 +47,30 @@ Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-
   - Source: [Vitafoam pre-tax profit jumps 1,775% to N21.5bn in FY 2025 (Nairametrics)](https://nairametrics.com/2025/12/27/vitafoam-nigerias-pre-tax-profit-jumps-1775-to-n21-5-billion-in-fy-2025) (2025-12-27)
   - Source: [Vitafoam pre-tax profit soars 48% to N8.1bn in Q2 2026 (Nairametrics)](https://nairametrics.com/2026/04/29/vitafoams-pre-tax-profit-soars-48-to-n8-1-billion-in-q2-2026/) (2026-04-29)
 - Operating margin: 3/3 [measured] 28.2%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on equity: 2/2 [measured] 48.9%; as published by the source (source: stockanalysis_fin, 2026-11-30)
+- Return on equity: 2/2 [measured] 48.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
 **Financial strength and earnings quality** (14.0/15)
 
 - Revenue growth (3-year, yearly): 3/3 [measured] 30.4%; FY2023 to FY2026 (source: stockanalysis_fin, FY2026)
 - Profitable and growing profit: 2/3 [measured] net income ₦19.91 billion (TTM); last full year ₦19.91 billion (source: stockanalysis_fin)
-- Debt to equity: 3/3 [measured] 0.04x; as published by the source (source: stockanalysis_fin, 2026-11-30)
+- Debt to equity: 3/3 [measured] 0.04x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Free cash flow margin: 3/3 [measured] 20.4%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (payout ratio): 3/3 [measured] 18.9%; as published by the source (source: stockanalysis_fin, 2026-11-30)
+- Dividend covered by earnings (payout ratio): 3/3 [measured] 18.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Valuation and margin of safety** (7.0/20)
+**Valuation and margin of safety** (6.0/20)
 
-- Price / earnings: 3/5 [measured] 9.7x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-04)
-- Price / book: 1/3 [measured] 4.0x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-04)
-- Dividend yield: 0/4 [measured] 2.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-04)
-- Free cash flow yield: 3/3 [measured] 12.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-04)
-- Margin of safety vs base value: 0/5 [measured] -42.9% (source: this report's valuation, 2026-12-04)
+- Price / earnings: 3/5 [measured] 9.8x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-07)
+- Price / book: 0/3 [measured] 4.0x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-07)
+- Dividend yield: 0/4 [measured] 2.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-07)
+- Free cash flow yield: 3/3 [measured] 12.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-07)
+- Margin of safety vs base value: 0/5 [measured] -43.5% (source: this report's valuation, 2026-12-07)
 
 **Management and corporate governance** (7.0/10)
 
 - Management track record and governance (research): 4/7 [research] Turned a 2024 loss into a record profit and cut loans from N9.3bn to N3.3bn. Paid a N3 dividend plus a 1-for-5 bonus issue (approved at the 64th AGM). Management and ownership details were not found in the sources read.
   - Source: [Vitafoam shareholders approve N3.75bn dividend (Nairametrics)](https://nairametrics.com/2026/03/06/vitafoam-shareholders-approve-n3-75-billion-dividend-payout/) (2026-03-06)
   - Source: [Nairametrics Q2 2026](https://nairametrics.com/2026/04/29/vitafoams-pre-tax-profit-soars-48-to-n8-1-billion-in-q2-2026/) (2026-04-29)
-- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-04)
+- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-07)
 
 **Industry and competitive positioning** (5.0/10)
 
@@ -90,38 +90,38 @@ Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -20.5% (source: ngnmarket, stockanalysis, 2026-12-04)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 26 (source: ngnmarket, stockanalysis, 2026-12-04)
+- Price above 50-day average: 0/1 [measured] -19.0% (source: stockanalysis, 2026-12-07)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 33 (source: stockanalysis, 2026-12-07)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +0.76; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-04)
-- Trading volume rising: 1/1 [measured] 111.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-04)
+- MACD momentum positive: 1/1 [measured] +0.98; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-07)
+- Trading volume rising: 1/1 [measured] 107.2%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-07)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/2 [measured] 43.9%; annualised, from 55 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
-- Largest fall from a high: 0/1 [measured] -33.8%; over 55 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
-- Interest cover: 1/1 [measured] 33.9x; as published by the source (source: stockanalysis_fin, 2026-11-30)
+- Price volatility: 1/2 [measured] 43.7%; annualised, from 56 trading days (source: stockanalysis, 2026-12-07)
+- Largest fall from a high: 0/1 [measured] -33.8%; over 56 trading days (source: stockanalysis, 2026-12-07)
+- Interest cover: 1/1 [measured] 33.9x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flags were found. Note: the source articles contain inconsistent figures (dividend total, growth rates); verify against filings.
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦144.23 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
+- Average value traded per day: 2/3 [measured] ₦144.91 million; average over 20 trading days (source: stockanalysis, 2026-12-07)
 - Ownership and free float (research): 1/2 [research] Ownership not found; small company (market cap about N190bn) with modest daily trading.
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | -9.2% |
+| 1-month return | -8.1% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦161.72 |
-| 200-day average price | n/a (needs 200 trading days, have 55) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 26 |
-| Volatility (yearly) | 43.9% |
+| 50-day average price | ₦160.44 |
+| 200-day average price | n/a (needs 200 trading days, have 56) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 33 |
+| Volatility (yearly) | 43.7% |
 | Largest fall from a high | -33.8% |
-| Average value traded per day | ₦144.23 million |
+| Average value traded per day | ₦144.91 million |
 | Support / resistance (recent low / high) | ₦128.50 / ₦194.00 |
 
 ## Dividends

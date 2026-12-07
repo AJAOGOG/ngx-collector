@@ -1,13 +1,13 @@
 # ETRANZACT: ETRANZACT
 
-Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-18 to 2026-12-04 (55 trading days). Sector: ICT.
+Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-09-18 to 2026-12-07 (56 trading days). Sector: ICT.
 
 | | |
 |---|---|
-| **Investment score** | **18 / 100** |
+| **Investment score** | **17 / 100** |
 | Points that could be checked | 58 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 58 of 100 points could be checked (need 70)) |
-| Current share price | ₦15.55 (source: ngnmarket, 2026-12-04) |
+| Current share price | ₦15.55 (source: ngnmarket, 2026-12-07) |
 | Estimated value (base case) | ₦1.29 |
 | Margin of safety | -91.7% (price above value) |
 | Dividends, last 12 months | ₦0.12 per share (yield 0.8%) |
@@ -34,10 +34,10 @@ Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 2.0 / 10 | 4 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
 | Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 3 of 5 |
-| **Total** | **18.0 / 100** | **58 of 100** |
+| **Total** | **17.0 / 100** | **58 of 100** |
 
 ### Why each score
 
@@ -45,28 +45,28 @@ Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-
 
 - Business model and moat (research): 0/10 [research] missing: no research notes yet
 - Operating margin: 1/3 [measured] 8.5%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on equity: 0/2 [measured] 8.6%; as published by the source (source: stockanalysis_fin, 2026-11-30)
+- Return on equity: 0/2 [measured] 8.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
 **Financial strength and earnings quality** (10.0/15)
 
 - Revenue growth (3-year, yearly): 1/3 [measured] 10.7%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Profitable and growing profit: 2/3 [measured] net income ₦1.44 billion (TTM); last full year ₦2.47 billion (source: stockanalysis_fin)
-- Debt to equity: 3/3 [measured] 0.01x; as published by the source (source: stockanalysis_fin, 2026-11-30)
+- Debt to equity: 3/3 [measured] 0.01x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Free cash flow margin: 2/3 [measured] 5.8%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (payout ratio): 2/3 [measured] 79.8%; as published by the source (source: stockanalysis_fin, 2026-11-30)
+- Dividend covered by earnings (payout ratio): 2/3 [measured] 79.8%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings: 0/5 [measured] 97.2x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-04)
-- Price / book: 0/3 [measured] 8.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-04)
-- Dividend yield: 0/4 [measured] 0.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-04)
-- Free cash flow yield: 0/3 [measured] 1.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-04)
-- Margin of safety vs base value: 0/5 [measured] -91.7% (source: this report's valuation, 2026-12-04)
+- Price / earnings: 0/5 [measured] 97.2x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-07)
+- Price / book: 0/3 [measured] 8.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-07)
+- Dividend yield: 0/4 [measured] 0.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-07)
+- Free cash flow yield: 0/3 [measured] 1.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-07)
+- Margin of safety vs base value: 0/5 [measured] -91.7% (source: this report's valuation, 2026-12-07)
 
 **Management and corporate governance** (0.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 0/3 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-04)
+- Dividend paid in each of the last 5 years: 0/3 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-07)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -82,40 +82,40 @@ Report date: **2026-12-04**. Price data up to 2026-12-04; price history 2026-09-
 
 - Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 1/1 [measured] 0.6% (source: ngnmarket, stockanalysis, 2026-12-04)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 42 (source: ngnmarket, stockanalysis, 2026-12-04)
+- Price above 50-day average: 1/1 [measured] 0.2% (source: ngnmarket, stockanalysis, 2026-12-07)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-07)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.14; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-04)
-- Trading volume rising: 0/1 [measured] -68.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-04)
+- MACD momentum positive: 0/1 [measured] -0.12; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-07)
+- Trading volume rising: 0/1 [measured] -75.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-07)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/2 [measured] 78.2%; annualised, from 55 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
-- Largest fall from a high: 1/1 [measured] -16.6%; over 55 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
-- Interest cover: 1/1 [measured] 513.3x; as published by the source (source: stockanalysis_fin, 2026-11-30)
+- Price volatility: 0/2 [measured] 77.5%; annualised, from 56 trading days (source: ngnmarket, stockanalysis, 2026-12-07)
+- Largest fall from a high: 1/1 [measured] -16.6%; over 56 trading days (source: ngnmarket, stockanalysis, 2026-12-07)
+- Interest cover: 1/1 [measured] 513.3x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦8.33 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-04)
+- Average value traded per day: 1/3 [measured] ₦6.62 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-07)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | -8.5% |
+| 1-month return | -15.9% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦15.45 |
-| 200-day average price | n/a (needs 200 trading days, have 55) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 42 |
-| Volatility (yearly) | 78.2% |
+| 50-day average price | ₦15.51 |
+| 200-day average price | n/a (needs 200 trading days, have 56) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 0 |
+| Volatility (yearly) | 77.5% |
 | Largest fall from a high | -16.6% |
-| Average value traded per day | ₦8.33 million |
+| Average value traded per day | ₦6.62 million |
 | Support / resistance (recent low / high) | ₦11.00 / ₦18.65 |
 
 ## Dividends
