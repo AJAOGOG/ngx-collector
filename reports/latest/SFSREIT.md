@@ -1,13 +1,13 @@
 # SFSREIT: SFSREIT
 
-Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-11-30 to 2026-12-07 (6 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-08**. Price data up to 2026-12-08; price history 2026-11-30 to 2026-12-08 (7 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 | | |
 |---|---|
 | **Investment score** | **28 / 100** |
 | Points that could be checked | 44 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 44 of 100 points could be checked (need 70)) |
-| Current share price | ₦418.75 (source: ngnmarket, 2026-12-07) |
+| Current share price | ₦418.75 (source: ngnmarket, 2026-12-08) |
 | Estimated value (base case) | ₦292.29 |
 | Margin of safety | -30.2% (price above value) |
 | Dividends, last 12 months | ₦28.30 per share (yield 6.8%) |
@@ -57,16 +57,16 @@ Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-11-
 
 **Valuation and margin of safety** (8.0/20)
 
-- Price / earnings: 3/5 [measured] 11.6x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-07)
-- Price / book: 2/3 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-07)
-- Dividend yield: 2/4 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-07)
-- Free cash flow yield: 1/3 [measured] 5.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/5 [measured] -30.2% (source: this report's valuation, 2026-12-07)
+- Price / earnings: 3/5 [measured] 11.6x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-08)
+- Price / book: 2/3 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-08)
+- Dividend yield: 2/4 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-08)
+- Free cash flow yield: 1/3 [measured] 5.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-08)
+- Margin of safety vs base value: 0/5 [measured] -30.2% (source: this report's valuation, 2026-12-08)
 
 **Management and corporate governance** (2.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-07)
+- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-08)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -84,7 +84,7 @@ Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-11-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 6
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 7
 - RSI not overbought or collapsing (35-70): 0/1 [measured] missing: needs 15 trading days
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
@@ -110,8 +110,8 @@ Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-11-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 6) |
-| 200-day average price | n/a (needs 200 trading days, have 6) |
+| 50-day average price | n/a (needs 50 trading days, have 7) |
+| 200-day average price | n/a (needs 200 trading days, have 7) |
 | RSI (14 days; above 70 hot, below 30 oversold) | n/a (needs 15 trading days) |
 | Volatility (yearly) | n/a (needs 20 trading days) |
 | Largest fall from a high | n/a (needs 20 trading days) |
@@ -162,7 +162,7 @@ _Not researched yet. This needs research notes (research/SFSREIT.yaml)._
 - Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
 - Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 6)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 7)
 - Market sentiment and technical analysis: RSI not overbought or collapsing (35-70) (needs 15 trading days)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)

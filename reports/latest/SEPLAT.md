@@ -1,26 +1,26 @@
 # SEPLAT: SEPLAT
 
-Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-09-17 to 2026-12-07 (57 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-08**. Price data up to 2026-12-08; price history 2026-09-17 to 2026-12-08 (58 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
 | **Investment score** | **14 / 100** |
 | Points that could be checked | 25 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 25 of 100 points could be checked (need 70)) |
-| Current share price | ₦16,241.90 (source: ngnmarket, 2026-12-07) |
-| Estimated value (base case) | ₦8,909.90 |
-| Margin of safety | -45.1% (price above value) |
-| Dividends, last 12 months | ₦971.99 per share (yield 6.0%) |
+| Current share price | ₦16,241.90 (source: ngnmarket, 2026-12-08) |
+| Estimated value (base case) | ₦8,900.19 |
+| Margin of safety | -45.2% (price above value) |
+| Dividends, last 12 months | ₦970.93 per share (yield 6.0%) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦6,003.46 | -63.0% | dividend ₦971.99 growing 5.0% a year, discounted at 22.0% |
-| Base | ₦8,909.90 | -45.1% | dividend ₦971.99 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦15,968.40 | -1.7% | dividend ₦971.99 growing 15.0% a year, discounted at 22.0% |
+| Bear | ₦5,996.92 | -63.1% | dividend ₦970.93 growing 5.0% a year, discounted at 22.0% |
+| Base | ₦8,900.19 | -45.2% | dividend ₦970.93 growing 10.0% a year, discounted at 22.0% |
+| Bull | ₦15,950.98 | -1.8% | dividend ₦970.93 growing 15.0% a year, discounted at 22.0% |
 
-**Entry price range (guide):** buy below ₦7,573.42 (15% under base value); strong value below ₦6,236.93 (30% under).  
+**Entry price range (guide):** buy below ₦7,565.16 (15% under base value); strong value below ₦6,230.13 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -59,14 +59,14 @@ Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-09-
 
 - Price / earnings: 0/5 [measured] missing: company made a loss or earnings missing
 - Price / book: 0/3 [measured] missing: share price / book value per share
-- Dividend yield: 1/4 [measured] 6.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-07)
+- Dividend yield: 1/4 [measured] 6.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-08)
 - Free cash flow yield: 0/3 [measured] missing: free cash flow / market value
-- Margin of safety vs base value: 0/5 [measured] -45.1% (source: this report's valuation, 2026-12-07)
+- Margin of safety vs base value: 0/5 [measured] -45.2% (source: this report's valuation, 2026-12-08)
 
 **Management and corporate governance** (2.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-07)
+- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-08)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -75,7 +75,7 @@ Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-09-
 **Growth prospects and catalysts** (3.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: needs 4 years of 'Earnings Per Share'
-- Dividend per share growth (3-year, yearly): 3/3 [measured] 116.5%; 2023 total ₦95.76 to 2026 total ₦971.99 per share (source: stockanalysis, 2026)
+- Dividend per share growth (3-year, yearly): 3/3 [measured] 116.4%; 2023 total ₦95.76 to 2026 total ₦970.93 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
 
 **Macroeconomic exposure** (0.0/5)
@@ -84,22 +84,22 @@ Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 1/1 [measured] 0.9% (source: ngnmarket, stockanalysis, 2026-12-07)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-07)
+- Price above 50-day average: 1/1 [measured] 0.9% (source: ngnmarket, stockanalysis, 2026-12-08)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-08)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -16.29; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-07)
-- Trading volume rising: 1/1 [measured] 96.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-07)
+- MACD momentum positive: 0/1 [measured] -16.29; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-08)
+- Trading volume rising: 1/1 [measured] 67.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-08)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 2/2 [measured] 16.6%; annualised, from 57 trading days (source: ngnmarket, stockanalysis, 2026-12-07)
-- Largest fall from a high: 1/1 [measured] -1.6%; over 57 trading days (source: ngnmarket, stockanalysis, 2026-12-07)
+- Price volatility: 2/2 [measured] 16.5%; annualised, from 58 trading days (source: ngnmarket, stockanalysis, 2026-12-08)
+- Largest fall from a high: 1/1 [measured] -1.6%; over 58 trading days (source: ngnmarket, stockanalysis, 2026-12-08)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦1.67 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-07)
+- Average value traded per day: 3/3 [measured] ₦1.59 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-08)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -110,27 +110,27 @@ Report date: **2026-12-07**. Price data up to 2026-12-07; price history 2026-09-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦16,092.31 |
-| 200-day average price | n/a (needs 200 trading days, have 57) |
+| 50-day average price | ₦16,097.15 |
+| 200-day average price | n/a (needs 200 trading days, have 58) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 16.6% |
+| Volatility (yearly) | 16.5% |
 | Largest fall from a high | -1.6% |
-| Average value traded per day | ₦1.67 billion |
+| Average value traded per day | ₦1.59 billion |
 | Support / resistance (recent low / high) | ₦14,907.80 / ₦16,500.00 |
 
 ## Dividends
 
 | Year | Total per share |
 |---|---|
-| 2026 | ₦971.99 |
+| 2026 | ₦970.93 |
 | 2025 | ₦362.08 |
 | 2024 | ₦227.60 |
 | 2023 | ₦95.76 |
 | 2022 | ₦42.25 |
 
-Source: stockanalysis. 3-year dividend growth: 116.5%. Payout ratio: n/a ('Payout Ratio' not collected).
+Source: stockanalysis. 3-year dividend growth: 116.4%. Payout ratio: n/a ('Payout Ratio' not collected).
 
-**Upcoming:** ₦317.44 per share. Qualification (ex) date 2026-12-09, record date 2026-12-09, payment 2026-12-22. To qualify you must own the shares before the ex date.
+**Upcoming:** ₦316.38 per share. Qualification (ex) date 2026-12-09, record date 2026-12-09, payment 2026-12-22. To qualify you must own the shares before the ex date.
 
 ## Investment thesis
 
