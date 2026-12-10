@@ -1,12 +1,12 @@
-# NNFM: NNFM
+# NNFM: Northern Nigeria Flour Mills Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-11-30 to 2026-12-10 (9 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **11 / 100** |
-| Points that could be checked | 35 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 35 of 100 points could be checked (need 70)) |
+| **Investment score** | **20 / 100** |
+| Points that could be checked | 71 / 100 (confidence: medium) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦79.40 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
@@ -17,23 +17,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-11-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 0.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 2.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 4.0 / 15 | 9 of 15 |
 | Valuation and margin of safety | 4.0 / 20 | 10 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 0.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 5.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 3.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 0.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 0.0 / 5 | 0 of 5 |
-| Risk assessment | 0.0 / 5 | 1 of 5 |
+| Risk assessment | 1.0 / 5 | 2 of 5 |
 | Liquidity and ownership structure | 0.0 / 5 | 0 of 5 |
-| **Total** | **11.0 / 100** | **35 of 100** |
+| **Total** | **20.0 / 100** | **71 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (0.0/15)
+**Business quality and competitive advantage** (2.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 2/10 [research] Flour miller. FY to March 2026 revenue N21.5bn (from N35.3bn), PBT N112.7m (-96%).
+  - Source: [Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)](https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/) (2026-05-28)
 - Operating margin: 0/3 [measured] -18.9%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 0/2 [measured] -39.3%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -53,24 +54,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-11-
 - Free cash flow yield: 2/3 [measured] 9.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] missing: no intrinsic value estimate
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (5.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 2/7 [research] Borrowings rose from zero to N15.02bn.
+  - Source: [Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)](https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/) (2026-05-28)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (3.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 3/10 [research] Flour milling: low margins, competitive.
+  - Source: [Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)](https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/) (2026-05-28)
 
 **Growth prospects and catalysts** (0.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] -54.9%; FY2023 to FY2026 (source: stockanalysis_fin, FY2026)
 - Dividend per share growth (3-year, yearly): 0/3 [measured] 0.0%; 2022 total ₦0.25 to 2025 total ₦0.25 per share (source: stockanalysis, 2025)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 0/3 [research] None found.
+  - Source: [Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)](https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/) (2026-05-28)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (1.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 1/5 [research] Wheat import costs and weak demand.
+  - Source: [Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)](https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/) (2026-05-28)
 
 **Market sentiment and technical analysis** (0.0/5)
 
@@ -80,12 +85,13 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-11-
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
 - Trading volume rising: 0/1 [measured] missing: needs 40 days of volume
 
-**Risk assessment** (0.0/5)
+**Risk assessment** (1.0/5)
 
 - Price volatility: 0/2 [measured] missing: needs 20 trading days
 - Largest fall from a high: 0/1 [measured] missing: needs 20 trading days
 - Interest cover: 0/1 [measured] -1.3x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)](https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/) (2026-05-28)
 
 **Liquidity and ownership structure** (0.0/5)
 
@@ -122,19 +128,19 @@ Source: stockanalysis. 3-year dividend growth: 0.0%. Payout ratio: n/a ('Payout 
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/NNFM.yaml)._
+- None strong.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/NNFM.yaml)._
+- Revenue down 39%; profit down 96%; new debt.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/NNFM.yaml)._
+- FY 2027 results.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/NNFM.yaml)._
+- Not applicable: weak case already.
 
 ## Assumptions
 
@@ -145,15 +151,10 @@ _Not researched yet. This needs research notes (research/NNFM.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
 - Financial strength and earnings quality: Debt to equity ('Debt / Equity' not collected)
 - Financial strength and earnings quality: Dividend covered by earnings (payout ratio) ('Payout Ratio' not collected)
 - Valuation and margin of safety: Price / earnings (company made a loss or earnings missing)
 - Valuation and margin of safety: Margin of safety vs base value (no intrinsic value estimate)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 9)
 - Market sentiment and technical analysis: RSI not overbought or collapsing (35-70) (needs 15 trading days)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
@@ -161,8 +162,9 @@ _Not researched yet. This needs research notes (research/NNFM.yaml)._
 - Market sentiment and technical analysis: Trading volume rising (needs 40 days of volume)
 - Risk assessment: Price volatility (needs 20 trading days)
 - Risk assessment: Largest fall from a high (needs 20 trading days)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Average value traded per day (needs 10 days of volume)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

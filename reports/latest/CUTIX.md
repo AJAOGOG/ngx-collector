@@ -1,12 +1,12 @@
-# CUTIX: CUTIX
+# CUTIX: Cutix Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **22 / 100** |
-| Points that could be checked | 44 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 44 of 100 points could be checked (need 70)) |
+| **Investment score** | **31 / 100** |
+| Points that could be checked | 80 / 100 (confidence: medium) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦2.20 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
@@ -17,23 +17,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 1.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 3.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 8.0 / 15 | 12 of 15 |
 | Valuation and margin of safety | 3.0 / 20 | 10 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 3.0 / 10 | 3 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 5.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 3.0 / 10 | 6 of 10 |
+| Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 1.0 / 5 | 4 of 5 |
+| Risk assessment | 1.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 3 of 5 |
-| **Total** | **22.0 / 100** | **44 of 100** |
+| **Total** | **31.0 / 100** | **80 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (1.0/15)
+**Business quality and competitive advantage** (3.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 2/10 [research] Cable and wire maker. FY to April 2026 revenue N14.77bn (-6.35%), pre-tax loss N47.90m (vs N1.62bn profit).
+  - Source: [Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)](https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/) (2026-05-31)
 - Operating margin: 1/3 [measured] 3.8%; TTM (source: stockanalysis_fin, 2026-10-31)
 - Return on equity: 0/2 [measured] -5.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -53,24 +54,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 3/3 [measured] 27.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] missing: no intrinsic value estimate
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (5.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 2/7 [research] Paid a N704.53m dividend while finance costs rose 170.68% to N1.04bn; retained earnings now negative.
+  - Source: [Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)](https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/) (2026-05-31)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (4.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 4/10 [research] Cables tied to construction and power.
+  - Source: [Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)](https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/) (2026-05-31)
 
 **Growth prospects and catalysts** (3.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: 'Earnings Per Share' was zero or negative, growth rate not meaningful
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 26.0%; 2022 total ₦0.05 to 2025 total ₦0.10 per share (source: stockanalysis, 2025)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 0/3 [research] None found.
+  - Source: [Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)](https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/) (2026-05-31)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (1.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 1/5 [research] Interest rates and copper costs.
+  - Source: [Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)](https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/) (2026-05-31)
 
 **Market sentiment and technical analysis** (2.0/5)
 
@@ -85,7 +90,8 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Price volatility: 0/2 [measured] 68.1%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -14.3%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] 0.7x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 0/1 [research] All N2.77bn of borrowings are short-term; operating profit did not cover finance costs.
+  - Source: [Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)](https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/) (2026-05-31)
 
 **Liquidity and ownership structure** (1.0/5)
 
@@ -123,19 +129,19 @@ Source: stockanalysis. 3-year dividend growth: 26.0%. Payout ratio: n/a ('Payout
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/CUTIX.yaml)._
+- None strong.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/CUTIX.yaml)._
+- Loss; negative retained earnings put the dividend in doubt.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/CUTIX.yaml)._
+- FY 2027 results.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/CUTIX.yaml)._
+- Not applicable: weak case already.
 
 ## Assumptions
 
@@ -146,17 +152,13 @@ _Not researched yet. This needs research notes (research/CUTIX.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
 - Financial strength and earnings quality: Dividend covered by earnings (payout ratio) ('Payout Ratio' not collected)
 - Valuation and margin of safety: Price / earnings (company made a loss or earnings missing)
 - Valuation and margin of safety: Margin of safety vs base value (no intrinsic value estimate)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) ('Earnings Per Share' was zero or negative, growth rate not meaningful)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._
