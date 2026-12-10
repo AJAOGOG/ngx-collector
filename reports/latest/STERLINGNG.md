@@ -1,24 +1,25 @@
 # STERLINGNG: STERLINGNG
 
-Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-18 to 2026-12-09 (58 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **37 / 100** |
+| **Investment score** | **38 / 100** |
 | Points that could be checked | 54 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 54 of 100 points could be checked (need 70)) |
-| Current share price | ₦73.50 (source: ngnmarket, 2026-12-09) |
+| Current share price | ₦73.25 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦126.54 |
-| Margin of safety | 72.2% (price below value) |
+| Margin of safety | 72.8% (price below value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
+| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦84.36 | 14.8% | earnings ₦14.06 x 6 P/E |
-| Base | ₦126.54 | 72.2% | earnings ₦14.06 x 9 P/E |
-| Bull | ₦182.78 | 148.7% | earnings ₦14.06 x 13 P/E |
+| Bear | ₦84.36 | 15.2% | earnings ₦14.06 x 6 P/E |
+| Base | ₦126.54 | 72.8% | earnings ₦14.06 x 9 P/E |
+| Bull | ₦182.78 | 149.5% | earnings ₦14.06 x 13 P/E |
 
 **Entry price range (guide):** buy below ₦107.56 (15% under base value); strong value below ₦88.58 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -34,10 +35,10 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
-| Market sentiment and technical analysis | 0.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
 | Risk assessment | 3.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 3 of 5 |
-| **Total** | **37.0 / 100** | **54 of 100** |
+| **Total** | **38.0 / 100** | **54 of 100** |
 
 ### Why each score
 
@@ -57,16 +58,16 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 **Valuation and margin of safety** (13.0/20)
 
-- Price / earnings: 5/5 [measured] 5.2x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Price / book: 3/3 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-09)
-- Free cash flow yield: 0/3 [measured] -149.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Margin of safety vs base value: 5/5 [measured] 72.2% (source: this report's valuation, 2026-12-09)
+- Price / earnings: 5/5 [measured] 5.2x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / book: 3/3 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
+- Free cash flow yield: 0/3 [measured] -149.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 5/5 [measured] 72.8% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (2.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-09)
+- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -82,40 +83,40 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 - Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
 
-**Market sentiment and technical analysis** (0.0/5)
+**Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -3.0% (source: stockanalysis, 2026-12-09)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 34 (source: stockanalysis, 2026-12-09)
+- Price above 50-day average: 0/1 [measured] -3.2% (source: ngnmarket, stockanalysis, 2026-12-10)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 32 (source: ngnmarket, stockanalysis, 2026-12-10)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.11; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-09)
-- Trading volume rising: 0/1 [measured] -7.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-09)
+- MACD momentum positive: 0/1 [measured] -0.10; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
+- Trading volume rising: 1/1 [measured] 132.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 2/2 [measured] 10.5%; annualised, from 58 trading days (source: stockanalysis, 2026-12-09)
-- Largest fall from a high: 1/1 [measured] -6.1%; over 58 trading days (source: stockanalysis, 2026-12-09)
+- Price volatility: 2/2 [measured] 10.4%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Largest fall from a high: 1/1 [measured] -6.1%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦155.69 million; average over 20 trading days (source: stockanalysis, 2026-12-09)
+- Average value traded per day: 2/3 [measured] ₦370.56 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | -3.2% |
+| 1-month return | -3.6% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦75.75 |
-| 200-day average price | n/a (needs 200 trading days, have 58) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 34 |
-| Volatility (yearly) | 10.5% |
+| 50-day average price | ₦75.67 |
+| 200-day average price | n/a (needs 200 trading days, have 59) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 32 |
+| Volatility (yearly) | 10.4% |
 | Largest fall from a high | -6.1% |
-| Average value traded per day | ₦155.69 million |
+| Average value traded per day | ₦370.56 million |
 | Support / resistance (recent low / high) | ₦72.30 / ₦77.00 |
 
 ## Dividends
@@ -149,7 +150,7 @@ _Analyst price target published by stockanalysis.com: ₦87.25 (third-party esti
 
 ## Assumptions
 
-- Required yearly return: 22.0% (GUESS: no live T-bill rate collected yet).
+- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.

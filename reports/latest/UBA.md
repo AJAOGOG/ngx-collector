@@ -1,16 +1,17 @@
 # UBA: UBA
 
-Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-18 to 2026-12-09 (58 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **38 / 100** |
 | Points that could be checked | 57 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 57 of 100 points could be checked (need 70)) |
-| Current share price | ₦36.60 (source: ngnmarket, 2026-12-09) |
+| Current share price | ₦36.60 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦49.50 |
 | Margin of safety | 35.2% (price below value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
+| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
@@ -57,16 +58,16 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 **Valuation and margin of safety** (12.0/20)
 
-- Price / earnings: 4/5 [measured] 6.7x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Price / book: 3/3 [measured] 0.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-09)
-- Free cash flow yield: 0/3 [measured] -278.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Margin of safety vs base value: 5/5 [measured] 35.2% (source: this report's valuation, 2026-12-09)
+- Price / earnings: 4/5 [measured] 6.7x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / book: 3/3 [measured] 0.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
+- Free cash flow yield: 0/3 [measured] -278.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 5/5 [measured] 35.2% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (3.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-09)
+- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -84,22 +85,22 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -10.9% (source: stockanalysis, 2026-12-09)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 39 (source: stockanalysis, 2026-12-09)
+- Price above 50-day average: 0/1 [measured] -10.5% (source: stockanalysis, 2026-12-10)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: stockanalysis, 2026-12-10)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.03; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-09)
-- Trading volume rising: 0/1 [measured] -35.2%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-09)
+- MACD momentum positive: 0/1 [measured] -0.05; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
+- Trading volume rising: 0/1 [measured] -33.8%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 2/2 [measured] 29.2%; annualised, from 58 trading days (source: stockanalysis, 2026-12-09)
-- Largest fall from a high: 0/1 [measured] -20.4%; over 58 trading days (source: stockanalysis, 2026-12-09)
+- Price volatility: 2/2 [measured] 28.9%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
+- Largest fall from a high: 0/1 [measured] -20.4%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦539.41 million; average over 20 trading days (source: stockanalysis, 2026-12-09)
+- Average value traded per day: 3/3 [measured] ₦521.84 million; average over 20 trading days (source: stockanalysis, 2026-12-10)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -110,12 +111,12 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦41.09 |
-| 200-day average price | n/a (needs 200 trading days, have 58) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 39 |
-| Volatility (yearly) | 29.2% |
+| 50-day average price | ₦40.91 |
+| 200-day average price | n/a (needs 200 trading days, have 59) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 40 |
+| Volatility (yearly) | 28.9% |
 | Largest fall from a high | -20.4% |
-| Average value traded per day | ₦539.41 million |
+| Average value traded per day | ₦521.84 million |
 | Support / resistance (recent low / high) | ₦36.60 / ₦46.00 |
 
 ## Dividends
@@ -150,7 +151,7 @@ _Analyst price target published by stockanalysis.com: ₦59.61 (third-party esti
 
 ## Assumptions
 
-- Required yearly return: 22.0% (GUESS: no live T-bill rate collected yet).
+- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.

@@ -1,26 +1,27 @@
 # MOFIREIF: MOFIREIF
 
-Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-30 to 2026-12-09 (8 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-11-30 to 2026-12-10 (9 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 | | |
 |---|---|
-| **Investment score** | **9 / 100** |
+| **Investment score** | **8 / 100** |
 | Points that could be checked | 12 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 12 of 100 points could be checked (need 70)) |
-| Current share price | ₦100.00 (source: ngnmarket, 2026-12-09) |
-| Estimated value (base case) | ₦168.05 |
-| Margin of safety | 68.1% (price below value) |
+| Current share price | ₦100.00 (source: ngnmarket, 2026-12-10) |
+| Estimated value (base case) | ₦121.62 |
+| Margin of safety | 21.6% (price below value) |
 | Dividends, last 12 months | ₦18.33 per share (yield 18.3%) |
+| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦113.23 | 13.2% | dividend ₦18.33 growing 5.0% a year, discounted at 22.0% |
-| Base | ₦168.05 | 68.1% | dividend ₦18.33 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦301.18 | 201.2% | dividend ₦18.33 growing 15.0% a year, discounted at 22.0% |
+| Bear | ₦89.20 | -10.8% | dividend ₦18.33 growing 5.0% a year, discounted at 26.6% |
+| Base | ₦121.62 | 21.6% | dividend ₦18.33 growing 10.0% a year, discounted at 26.6% |
+| Bull | ₦182.05 | 82.1% | dividend ₦18.33 growing 15.0% a year, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦142.84 (15% under base value); strong value below ₦117.64 (30% under).  
+**Entry price range (guide):** buy below ₦103.38 (15% under base value); strong value below ₦85.14 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -29,7 +30,7 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-
 |---|---|---|
 | Business quality and competitive advantage | 0.0 / 15 | 0 of 15 |
 | Financial strength and earnings quality | 0.0 / 15 | 0 of 15 |
-| Valuation and margin of safety | 9.0 / 20 | 9 of 20 |
+| Valuation and margin of safety | 8.0 / 20 | 9 of 20 |
 | Management and corporate governance | 0.0 / 10 | 3 of 10 |
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 0.0 / 10 | 0 of 10 |
@@ -37,7 +38,7 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-
 | Market sentiment and technical analysis | 0.0 / 5 | 0 of 5 |
 | Risk assessment | 0.0 / 5 | 0 of 5 |
 | Liquidity and ownership structure | 0.0 / 5 | 0 of 5 |
-| **Total** | **9.0 / 100** | **12 of 100** |
+| **Total** | **8.0 / 100** | **12 of 100** |
 
 ### Why each score
 
@@ -55,18 +56,18 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-
 - Free cash flow margin: 0/3 [measured] missing: no 'FCF Margin' in financial statements
 - Dividend covered by earnings (payout ratio): 0/3 [measured] missing: 'Payout Ratio' not collected
 
-**Valuation and margin of safety** (9.0/20)
+**Valuation and margin of safety** (8.0/20)
 
 - Price / earnings: 0/5 [measured] missing: company made a loss or earnings missing
 - Price / book: 0/3 [measured] missing: share price / book value per share
-- Dividend yield: 4/4 [measured] 18.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-09)
+- Dividend yield: 4/4 [measured] 18.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
 - Free cash flow yield: 0/3 [measured] missing: free cash flow / market value
-- Margin of safety vs base value: 5/5 [measured] 68.1% (source: this report's valuation, 2026-12-09)
+- Margin of safety vs base value: 4/5 [measured] 21.6% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (0.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-09)
+- Dividend paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -84,7 +85,7 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 8
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 9
 - RSI not overbought or collapsing (35-70): 0/1 [measured] missing: needs 15 trading days
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
@@ -110,8 +111,8 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 8) |
-| 200-day average price | n/a (needs 200 trading days, have 8) |
+| 50-day average price | n/a (needs 50 trading days, have 9) |
+| 200-day average price | n/a (needs 200 trading days, have 9) |
 | RSI (14 days; above 70 hot, below 30 oversold) | n/a (needs 15 trading days) |
 | Volatility (yearly) | n/a (needs 20 trading days) |
 | Largest fall from a high | n/a (needs 20 trading days) |
@@ -144,7 +145,7 @@ _Not researched yet. This needs research notes (research/MOFIREIF.yaml)._
 
 ## Assumptions
 
-- Required yearly return: 22.0% (GUESS: no live T-bill rate collected yet).
+- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
@@ -168,7 +169,7 @@ _Not researched yet. This needs research notes (research/MOFIREIF.yaml)._
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
 - Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
 - Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 8)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 9)
 - Market sentiment and technical analysis: RSI not overbought or collapsing (35-70) (needs 15 trading days)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)

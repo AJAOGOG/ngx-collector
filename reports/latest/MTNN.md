@@ -1,26 +1,27 @@
 # MTNN: MTN Nigeria Communications Plc
 
-Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-17 to 2026-12-09 (59 trading days). Sector: ICT.
+Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-17 to 2026-12-10 (60 trading days). Sector: ICT.
 
 | | |
 |---|---|
 | **Investment score** | **67 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
-| Current share price | ₦764.00 (source: ngnmarket, 2026-12-09) |
-| Estimated value (base case) | ₦515.79 |
-| Margin of safety | -32.5% (price above value) |
-| Dividends, last 12 months | ₦41.00 per share (yield 5.4%) |
+| Current share price | ₦768.50 (source: ngnmarket, 2026-12-10) |
+| Estimated value (base case) | ₦463.87 |
+| Margin of safety | -39.6% (price above value) |
+| Dividends, last 12 months | ₦41.00 per share (yield 5.3%) |
+| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦345.20 | -54.8% | earnings ₦72.86 x 6 P/E averaged with dividend ₦41.00 growing 5.0% a year, discounted at 22.0% |
-| Base | ₦515.79 | -32.5% | earnings ₦72.86 x 9 P/E averaged with dividend ₦41.00 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦810.38 | 6.1% | earnings ₦72.86 x 13 P/E averaged with dividend ₦41.00 growing 15.0% a year, discounted at 22.0% |
+| Bear | ₦318.32 | -58.6% | earnings ₦72.86 x 6 P/E averaged with dividend ₦41.00 growing 5.0% a year, discounted at 26.6% |
+| Base | ₦463.87 | -39.6% | earnings ₦72.86 x 9 P/E averaged with dividend ₦41.00 growing 10.0% a year, discounted at 26.6% |
+| Bull | ₦677.16 | -11.9% | earnings ₦72.86 x 13 P/E averaged with dividend ₦41.00 growing 15.0% a year, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦438.42 (15% under base value); strong value below ₦361.05 (30% under).  
+**Entry price range (guide):** buy below ₦394.29 (15% under base value); strong value below ₦324.71 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -58,18 +59,18 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 **Valuation and margin of safety** (7.0/20)
 
-- Price / earnings: 3/5 [measured] 10.5x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Price / book: 0/3 [measured] 19.0x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Dividend yield: 1/4 [measured] 5.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-09)
-- Free cash flow yield: 3/3 [measured] 12.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Margin of safety vs base value: 0/5 [measured] -32.5% (source: this report's valuation, 2026-12-09)
+- Price / earnings: 3/5 [measured] 10.5x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / book: 0/3 [measured] 19.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Dividend yield: 1/4 [measured] 5.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
+- Free cash flow yield: 3/3 [measured] 12.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 0/5 [measured] -39.6% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (6.0/10)
 
 - Management track record and governance (research): 5/7 [research] Delivered the recovery from FX losses: equity is back to N843.9bn and borrowings fell 36.8% to N333.3bn, all in naira at fixed rates. Medium-term guidance was reaffirmed (service revenue growth in at least the low 20s %, EBITDA margin mid-to-high 50s %). Minus: the fintech airtime-credit product was suspended April to June 2026, and dividends were skipped in 2024.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/) (2026-10-31)
   - Source: [MTN Nigeria 9M Profit Jumps 55% (NGN Market)](https://ngnmarket.com/blog/mtn-nigeria-9m-profit-jumps-55-to-n1-17trn-as-data-revenue-surges) (2026-11-02)
-- Dividend paid in each of the last 5 years: 1/3 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-09)
+- Dividend paid in each of the last 5 years: 1/3 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
 **Industry and competitive positioning** (8.0/10)
 
@@ -90,22 +91,22 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -7.4% (source: stockanalysis, 2026-12-09)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 33 (source: stockanalysis, 2026-12-09)
+- Price above 50-day average: 0/1 [measured] -6.7% (source: stockanalysis, 2026-12-10)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 34 (source: stockanalysis, 2026-12-10)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -5.14; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-09)
-- Trading volume rising: 1/1 [measured] 27.0%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-09)
+- MACD momentum positive: 0/1 [measured] -4.35; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
+- Trading volume rising: 1/1 [measured] 3.8%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/2 [measured] 40.2%; annualised, from 59 trading days (source: stockanalysis, 2026-12-09)
-- Largest fall from a high: 1/1 [measured] -19.1%; over 59 trading days (source: stockanalysis, 2026-12-09)
+- Price volatility: 1/2 [measured] 39.9%; annualised, from 60 trading days (source: stockanalysis, 2026-12-10)
+- Largest fall from a high: 1/1 [measured] -19.1%; over 60 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 1/1 [measured] 5.7x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flags were found in the sources read.
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦2.08 billion; average over 20 trading days (source: stockanalysis, 2026-12-09)
+- Average value traded per day: 3/3 [measured] ₦1.98 billion; average over 20 trading days (source: stockanalysis, 2026-12-10)
 - Ownership and free float (research): 1/2 [research] MTN Group holds the large majority (float about 5.54bn of 20.96bn shares per stockanalysis.com statistics, about 26%). Liquid by NGX standards (about N1.8bn traded a day).
   - Source: [stockanalysis.com MTNN statistics](https://stockanalysis.com/quote/ngx/MTNN/statistics/) (2026-10-27)
 
@@ -113,16 +114,16 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -8.7% |
+| 1-month return | -8.2% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦824.97 |
-| 200-day average price | n/a (needs 200 trading days, have 59) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 33 |
-| Volatility (yearly) | 40.2% |
+| 50-day average price | ₦823.60 |
+| 200-day average price | n/a (needs 200 trading days, have 60) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 34 |
+| Volatility (yearly) | 39.9% |
 | Largest fall from a high | -19.1% |
-| Average value traded per day | ₦2.08 billion |
+| Average value traded per day | ₦1.98 billion |
 | Support / resistance (recent low / high) | ₦720.00 / ₦890.00 |
 
 ## Dividends
@@ -162,7 +163,7 @@ _Analyst price target published by stockanalysis.com: ₦1,069.50 (third-party e
 
 ## Assumptions
 
-- Required yearly return: 22.0% (GUESS: no live T-bill rate collected yet).
+- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.

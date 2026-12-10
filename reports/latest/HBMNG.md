@@ -1,26 +1,27 @@
 # HBMNG: HBM Nigeria Plc (formerly Lafarge Africa; old code WAPCO)
 
-Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-17 to 2026-12-09 (59 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-17 to 2026-12-10 (60 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **61 / 100** |
+| **Investment score** | **62 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦335.00 (source: ngnmarket, 2026-12-09) |
-| Estimated value (base case) | ₦195.06 |
-| Margin of safety | -41.8% (price above value) |
-| Dividends, last 12 months | ₦22.00 per share (yield 6.6%) |
+| Current share price | ₦329.00 (source: ngnmarket, 2026-12-10) |
+| Estimated value (base case) | ₦167.21 |
+| Margin of safety | -49.2% (price above value) |
+| Dividends, last 12 months | ₦22.00 per share (yield 6.7%) |
+| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦130.76 | -61.0% | earnings ₦20.94 x 6 P/E averaged with dividend ₦22.00 growing 5.0% a year, discounted at 22.0% |
-| Base | ₦195.06 | -41.8% | earnings ₦20.94 x 9 P/E averaged with dividend ₦22.00 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦316.82 | -5.4% | earnings ₦20.94 x 13 P/E averaged with dividend ₦22.00 growing 15.0% a year, discounted at 22.0% |
+| Bear | ₦116.34 | -64.6% | earnings ₦20.94 x 6 P/E averaged with dividend ₦22.00 growing 5.0% a year, discounted at 26.6% |
+| Base | ₦167.21 | -49.2% | earnings ₦20.94 x 9 P/E averaged with dividend ₦22.00 growing 10.0% a year, discounted at 26.6% |
+| Bull | ₦245.34 | -25.4% | earnings ₦20.94 x 13 P/E averaged with dividend ₦22.00 growing 15.0% a year, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦165.80 (15% under base value); strong value below ₦136.54 (30% under).  
+**Entry price range (guide):** buy below ₦142.13 (15% under base value); strong value below ₦117.04 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -34,10 +35,10 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 | Industry and competitive positioning | 7.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 10.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 4 of 5 |
 | Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 5 of 5 |
-| **Total** | **61.0 / 100** | **98 of 100** |
+| **Total** | **62.0 / 100** | **98 of 100** |
 
 ### Why each score
 
@@ -59,18 +60,18 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 **Valuation and margin of safety** (4.0/20)
 
-- Price / earnings: 2/5 [measured] 16.0x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Price / book: 0/3 [measured] 8.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Dividend yield: 2/4 [measured] 6.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-09)
-- Free cash flow yield: 0/3 [measured] 1.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Margin of safety vs base value: 0/5 [measured] -41.8% (source: this report's valuation, 2026-12-09)
+- Price / earnings: 2/5 [measured] 15.7x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / book: 0/3 [measured] 8.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Dividend yield: 2/4 [measured] 6.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
+- Free cash flow yield: 0/3 [measured] 1.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 0/5 [measured] -49.2% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (7.0/10)
 
 - Management track record and governance (research): 4/7 [research] New controlling owner. Huaxin bought Holcim's 83.81% stake (about $1bn equity value) and renamed the company at the 30 April 2026 AGM. Results since then are strong and capex is rising fast (N141.47bn in H1 2026 vs N28.87bn). Track record under the new owner is short, and the press flags whether disclosure standards will hold.
   - Source: [Holcim completes $1b sale of Nigerian operations to Huaxin Cement (Guardian)](https://guardian.ng/business-services/industry/holcim-completes-1b-sale-of-nigerian-operations-to-huaxin-cement/) (undated)
   - Source: [Lafarge Africa becomes HBM Nigeria after takeover (Daba Finance)](https://dabafinance.com/en/news/lafarge-africa-becomes-hbm-nigeria-after-takeover) (2026-05-13)
-- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-09)
+- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
 **Industry and competitive positioning** (7.0/10)
 
@@ -90,25 +91,25 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Exposed to energy costs, the naira (imported equipment and fuel), logistics and weak consumer purchasing power. Supported by government infrastructure spending.
   - Source: [Daba Finance](https://dabafinance.com/en/news/lafarge-africa-becomes-hbm-nigeria-after-takeover) (2026-05-13)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -2.5% (source: stockanalysis, 2026-12-09)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 43 (source: stockanalysis, 2026-12-09)
+- Price above 50-day average: 0/1 [measured] -4.1% (source: stockanalysis, 2026-12-10)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: stockanalysis, 2026-12-10)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +0.48; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-09)
-- Trading volume rising: 0/1 [measured] -9.6%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-09)
+- MACD momentum positive: 1/1 [measured] +0.15; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
+- Trading volume rising: 1/1 [measured] 16.3%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 1/2 [measured] 37.9%; annualised, from 59 trading days (source: stockanalysis, 2026-12-09)
-- Largest fall from a high: 1/1 [measured] -16.9%; over 59 trading days (source: stockanalysis, 2026-12-09)
+- Price volatility: 1/2 [measured] 37.8%; annualised, from 60 trading days (source: stockanalysis, 2026-12-10)
+- Largest fall from a high: 1/1 [measured] -16.9%; over 60 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] A minority shareholder launched a legal challenge to the takeover in Nigeria. The outcome was not found.
   - Source: [Africa.com](https://africa.com/top-10-news/chinas-huaxin-cement-challenges-dangote-and-bua-with-major-african-expansion) (2025-09-05)
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦673.43 million; average over 20 trading days (source: stockanalysis, 2026-12-09)
+- Average value traded per day: 3/3 [measured] ₦863.33 million; average over 20 trading days (source: stockanalysis, 2026-12-10)
 - Ownership and free float (research): 0/2 [research] One parent holds about 84%, leaving a free float of roughly 16% (inferred from the 83.81% stake, not confirmed). A small float limits trading and leaves minorities exposed to a buyout or delisting decision. No offer or delisting plan was found.
   - Source: [Guardian](https://guardian.ng/business-services/industry/holcim-completes-1b-sale-of-nigerian-operations-to-huaxin-cement/) (undated)
 
@@ -116,16 +117,16 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 6.3% |
+| 1-month return | 4.1% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦343.48 |
-| 200-day average price | n/a (needs 200 trading days, have 59) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 43 |
-| Volatility (yearly) | 37.9% |
+| 50-day average price | ₦342.96 |
+| 200-day average price | n/a (needs 200 trading days, have 60) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 40 |
+| Volatility (yearly) | 37.8% |
 | Largest fall from a high | -16.9% |
-| Average value traded per day | ₦673.43 million |
+| Average value traded per day | ₦863.33 million |
 | Support / resistance (recent low / high) | ₦315.00 / ₦379.00 |
 
 ## Dividends
@@ -168,7 +169,7 @@ _Analyst price target published by stockanalysis.com: ₦381.38 (third-party est
 
 ## Assumptions
 
-- Required yearly return: 22.0% (GUESS: no live T-bill rate collected yet).
+- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.

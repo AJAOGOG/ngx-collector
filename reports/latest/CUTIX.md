@@ -1,16 +1,17 @@
 # CUTIX: CUTIX
 
-Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-18 to 2026-12-09 (58 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **22 / 100** |
 | Points that could be checked | 44 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 44 of 100 points could be checked (need 70)) |
-| Current share price | ₦2.18 (source: ngnmarket, 2026-12-09) |
+| Current share price | ₦2.20 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
+| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Score by dimension
 
@@ -47,15 +48,15 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 **Valuation and margin of safety** (3.0/20)
 
 - Price / earnings: 0/5 [measured] missing: company made a loss or earnings missing
-- Price / book: 0/3 [measured] 4.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-09)
-- Free cash flow yield: 3/3 [measured] 27.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-09)
+- Price / book: 0/3 [measured] 4.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
+- Free cash flow yield: 3/3 [measured] 27.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] missing: no intrinsic value estimate
 
 **Management and corporate governance** (3.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-09)
+- Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -73,22 +74,22 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -5.1% (source: stockanalysis, 2026-12-09)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: stockanalysis, 2026-12-09)
+- Price above 50-day average: 0/1 [measured] -4.1% (source: stockanalysis, 2026-12-10)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 45 (source: stockanalysis, 2026-12-10)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-09)
-- Trading volume rising: 1/1 [measured] 49.5%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-09)
+- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
+- Trading volume rising: 1/1 [measured] 43.4%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 68.7%; annualised, from 58 trading days (source: stockanalysis, 2026-12-09)
-- Largest fall from a high: 1/1 [measured] -14.3%; over 58 trading days (source: stockanalysis, 2026-12-09)
+- Price volatility: 0/2 [measured] 68.1%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
+- Largest fall from a high: 1/1 [measured] -14.3%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] 0.7x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦7.86 million; average over 20 trading days (source: stockanalysis, 2026-12-09)
+- Average value traded per day: 1/3 [measured] ₦7.94 million; average over 20 trading days (source: stockanalysis, 2026-12-10)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -100,11 +101,11 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-09-
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦2.30 |
-| 200-day average price | n/a (needs 200 trading days, have 58) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 40 |
-| Volatility (yearly) | 68.7% |
+| 200-day average price | n/a (needs 200 trading days, have 59) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 45 |
+| Volatility (yearly) | 68.1% |
 | Largest fall from a high | -14.3% |
-| Average value traded per day | ₦7.86 million |
+| Average value traded per day | ₦7.94 million |
 | Support / resistance (recent low / high) | ₦2.12 / ₦2.52 |
 
 ## Dividends
@@ -138,7 +139,7 @@ _Not researched yet. This needs research notes (research/CUTIX.yaml)._
 
 ## Assumptions
 
-- Required yearly return: 22.0% (GUESS: no live T-bill rate collected yet).
+- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.

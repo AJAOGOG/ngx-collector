@@ -1,26 +1,27 @@
 # UHREIT: UHREIT
 
-Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-30 to 2026-12-09 (8 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-11-30 to 2026-12-10 (9 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 | | |
 |---|---|
 | **Investment score** | **39 / 100** |
 | Points that could be checked | 44 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 44 of 100 points could be checked (need 70)) |
-| Current share price | ₦70.00 (source: ngnmarket, 2026-12-09) |
-| Estimated value (base case) | ₦464.32 |
-| Margin of safety | 563.3% (price below value) |
+| Current share price | ₦70.00 (source: ngnmarket, 2026-12-10) |
+| Estimated value (base case) | ₦457.30 |
+| Margin of safety | 553.3% (price below value) |
 | Dividends, last 12 months | ₦5.55 per share (yield 7.9%) |
+| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦309.73 | 342.5% | earnings ₦97.53 x 6 P/E averaged with dividend ₦5.55 growing 5.0% a year, discounted at 22.0% |
-| Base | ₦464.32 | 563.3% | earnings ₦97.53 x 9 P/E averaged with dividend ₦5.55 growing 10.0% a year, discounted at 22.0% |
-| Bull | ₦679.53 | 870.8% | earnings ₦97.53 x 13 P/E averaged with dividend ₦5.55 growing 15.0% a year, discounted at 22.0% |
+| Bear | ₦306.09 | 337.3% | earnings ₦97.53 x 6 P/E averaged with dividend ₦5.55 growing 5.0% a year, discounted at 26.6% |
+| Base | ₦457.30 | 553.3% | earnings ₦97.53 x 9 P/E averaged with dividend ₦5.55 growing 10.0% a year, discounted at 26.6% |
+| Bull | ₦661.50 | 845.0% | earnings ₦97.53 x 13 P/E averaged with dividend ₦5.55 growing 15.0% a year, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦394.67 (15% under base value); strong value below ₦325.03 (30% under).  
+**Entry price range (guide):** buy below ₦388.70 (15% under base value); strong value below ₦320.11 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -57,16 +58,16 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-
 
 **Valuation and margin of safety** (17.0/20)
 
-- Price / earnings: 5/5 [measured] 0.7x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Price / book: 3/3 [measured] 0.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Dividend yield: 2/4 [measured] 7.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-09)
-- Free cash flow yield: 2/3 [measured] 8.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-09)
-- Margin of safety vs base value: 5/5 [measured] 563.3% (source: this report's valuation, 2026-12-09)
+- Price / earnings: 5/5 [measured] 0.7x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / book: 3/3 [measured] 0.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Dividend yield: 2/4 [measured] 7.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
+- Free cash flow yield: 2/3 [measured] 8.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 5/5 [measured] 553.3% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (2.0/10)
 
 - Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-09)
+- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -84,7 +85,7 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 8
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 9
 - RSI not overbought or collapsing (35-70): 0/1 [measured] missing: needs 15 trading days
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
@@ -110,8 +111,8 @@ Report date: **2026-12-09**. Price data up to 2026-12-09; price history 2026-11-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 8) |
-| 200-day average price | n/a (needs 200 trading days, have 8) |
+| 50-day average price | n/a (needs 50 trading days, have 9) |
+| 200-day average price | n/a (needs 200 trading days, have 9) |
 | RSI (14 days; above 70 hot, below 30 oversold) | n/a (needs 15 trading days) |
 | Volatility (yearly) | n/a (needs 20 trading days) |
 | Largest fall from a high | n/a (needs 20 trading days) |
@@ -148,7 +149,7 @@ _Not researched yet. This needs research notes (research/UHREIT.yaml)._
 
 ## Assumptions
 
-- Required yearly return: 22.0% (GUESS: no live T-bill rate collected yet).
+- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
@@ -162,7 +163,7 @@ _Not researched yet. This needs research notes (research/UHREIT.yaml)._
 - Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
 - Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 8)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 9)
 - Market sentiment and technical analysis: RSI not overbought or collapsing (35-70) (needs 15 trading days)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)
