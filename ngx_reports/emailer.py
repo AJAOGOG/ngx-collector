@@ -125,7 +125,7 @@ def main(argv=None):
     msg["From"] = user
     msg["To"] = ", ".join(to)
     errors = []
-    for attempt in (_send_ssl, _send_starttls):
+    for attempt in (_send_ssl, _send_starttls, _send_ssl_login):
         try:
             attempt(user, pwd, msg)
             print(f"Email: sent to {len(to)} recipient(s).")
@@ -145,6 +145,16 @@ def main(argv=None):
 def _send_ssl(user, pwd, msg):
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
         s.login(user, pwd)
+        s.send_message(msg)
+
+
+def _send_ssl_login(user, pwd, msg):
+    """Same as _send_ssl, but signs in with AUTH LOGIN instead of AUTH PLAIN."""
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
+        s.ehlo()
+        print("Email: server offers", s.esmtp_features.get("auth", "?"))
+        s.user, s.password = user, pwd
+        s.auth("LOGIN", s.auth_login)
         s.send_message(msg)
 
 
