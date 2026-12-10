@@ -68,7 +68,9 @@ def stock_report(sym, data, research, cfg, today, tbill_rate, bank=None, fund=No
     add(f"| Portfolio fit (dividend + growth goal) | {x['fit']['points']} / 10: {x['fit']['why']} |")
     if x.get("peer_group") and val.get("peer"):
         pe_txt = _fact(x["pe"], lambda v: f"{v:.1f}")
-        add(f"| P/E vs peers | {pe_txt} vs {val['peer']['base']:.1f} median of the {x['peer_group']} group |")
+        from .peers import describe
+        add(f"| P/E vs peers | {pe_txt} vs {val['peer']['base']:.1f} median of the "
+            f"{describe(x['peer_group'], val['peer'])} |")
     if tbill_rate is not None:
         add(f"| One-year T-bill yield (risk-free) | {pct(tbill_rate.value)} (auction {tbill_rate.as_of}, "
             f"source: {tbill_rate.source}) |")
