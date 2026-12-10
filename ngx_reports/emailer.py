@@ -89,6 +89,11 @@ def build(report_dir, named, today, repo_url=""):
     return msg
 
 
+def repo_url():
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    return f"{os.environ.get('GITHUB_SERVER_URL', 'https://github.com')}/{repo}" if repo else ""
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="ngx_reports.emailer")
     p.add_argument("--force", action="store_true", help="send even if today is not a sending day")
@@ -103,9 +108,23 @@ def main(argv=None):
     if not args.force and today.weekday() not in SEND_DAYS.get(freq, set()):
         print(f"Email: not a sending day (frequency: {freq}).")
         return 0
+    creds = credentials()
+    if creds is None:
+        return 0
+    report_dir = Path(rcfg.get("reports_dir", "reports")) / "latest"
+    if not (report_dir / "README.md").exists():
+        print("Email: no report to send.")
+        return 1
+    msg = build(report_dir, cfg.get("watchlist", []), today, repo_url())
+    return 0 if send(msg, creds) else 1
+
+
+def credentials():
+    """(user, password, recipients) from the GitHub secrets, or None (with a printed reason)."""
     user = (os.environ.get("GMAIL_USER") or "").strip()
     pwd = re.sub(r"\s", "", os.environ.get("GMAIL_APP_PASSWORD") or "")
     to = [a.strip() for a in os.environ.get("REPORT_EMAIL_TO", "").split(",") if a.strip()]
+
     def mask(a):
         name, _, dom = a.partition("@")
         return f"{name[:3]}***@{dom}" if dom else f"(not an address: {len(a)} chars)"
@@ -114,32 +133,31 @@ def main(argv=None):
           f"recipients: {', '.join(mask(a) for a in to)}.")
     if not (user and pwd and to):
         print("Email: skipped, the GMAIL_USER, GMAIL_APP_PASSWORD or REPORT_EMAIL_TO secret is not set.")
-        return 0
-    report_dir = Path(rcfg.get("reports_dir", "reports")) / "latest"
-    if not (report_dir / "README.md").exists():
-        print("Email: no report to send.")
-        return 1
-    server = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
-    repo = os.environ.get("GITHUB_REPOSITORY", "")
-    msg = build(report_dir, cfg.get("watchlist", []), today, f"{server}/{repo}" if repo else "")
+        return None
+    return user, pwd, to
+
+
+def send(msg, creds):
+    """Send through Gmail. AUTH LOGIN first: Gmail drops AUTH PLAIN from GitHub's runners."""
+    user, pwd, to = creds
     msg["From"] = user
     msg["To"] = ", ".join(to)
     errors = []
-    for attempt in (_send_ssl, _send_starttls, _send_ssl_login):
+    for attempt in (_send_ssl_login, _send_ssl, _send_starttls):
         try:
             attempt(user, pwd, msg)
             print(f"Email: sent to {len(to)} recipient(s).")
-            return 0
+            return True
         except smtplib.SMTPAuthenticationError as exc:
             print(f"Email: Gmail refused the login ({exc.smtp_code}). Check GMAIL_USER and that "
                   f"GMAIL_APP_PASSWORD is a 16-letter app password, not the normal password.")
-            return 1
+            return False
         except smtplib.SMTPServerDisconnected as exc:
             errors.append(f"{attempt.__name__}: Gmail closed the connection during sign-in ({exc})")
         except (smtplib.SMTPException, OSError) as exc:
             errors.append(f"{attempt.__name__}: {type(exc).__name__}: {exc}")
     print("Email: could not send. " + " | ".join(errors))
-    return 1
+    return False
 
 
 def _send_ssl(user, pwd, msg):
