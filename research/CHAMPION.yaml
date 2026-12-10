@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Champion Breweries Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 3
+    max: 10
+    why: >-
+      Brewer that bought 80% of EnjoyBev B.V. for N56.85bn in Feb 2026. Revenue more than doubled to N51.41bn
+      but gross margin fell to 33.4% from 50.4% and PBT fell 70.77% to N917.52m.
+    sources:
+      - {title: "Champion Breweries 9M 2026 pre-tax profit drops to N917.52 million as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/11/04/champion-breweries-9m-2026-pre-tax-profit-drops-to-n917-52-million-as-finance-costs-surge/", date: "2026-11-04"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Debt-funded deal: finance costs rose to N7.25bn and cash fell 94% to N2.88bn; borrowings cut to
+      N38.17bn.
+    sources:
+      - {title: "Champion Breweries 9M 2026 pre-tax profit drops to N917.52 million as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/11/04/champion-breweries-9m-2026-pre-tax-profit-drops-to-n917-52-million-as-finance-costs-surge/", date: "2026-11-04"}
+  industry:
+    points: 3
+    max: 10
+    why: >-
+      Competitive beer market; cost of sales rose 222%.
+    sources:
+      - {title: "Champion Breweries 9M 2026 pre-tax profit drops to N917.52 million as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/11/04/champion-breweries-9m-2026-pre-tax-profit-drops-to-n917-52-million-as-finance-costs-surge/", date: "2026-11-04"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Integration of EnjoyBev.
+    sources:
+      - {title: "Champion Breweries 9M 2026 pre-tax profit drops to N917.52 million as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/11/04/champion-breweries-9m-2026-pre-tax-profit-drops-to-n917-52-million-as-finance-costs-surge/", date: "2026-11-04"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      High interest costs and weak consumer spending.
+    sources:
+      - {title: "Champion Breweries 9M 2026 pre-tax profit drops to N917.52 million as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/11/04/champion-breweries-9m-2026-pre-tax-profit-drops-to-n917-52-million-as-finance-costs-surge/", date: "2026-11-04"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Champion Breweries 9M 2026 pre-tax profit drops to N917.52 million as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/11/04/champion-breweries-9m-2026-pre-tax-profit-drops-to-n917-52-million-as-finance-costs-surge/", date: "2026-11-04"}
+notes:
+  thesis:
+    - "Scale-up via acquisition."
+  concerns:
+    - "Finance costs absorb about 85% of operating profit; share price down 42.9% in 2026 to Nov 3 (Nairametrics)."
+  catalysts:
+    - "FY 2026 results."
+  invalidation:
+    - "Margins stay near 33%."

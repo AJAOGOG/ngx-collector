@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Skyway Aviation Handling Company Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Airport ground handler. 9M 2026 revenue N34.26bn (+8.1%) but gross profit only +1.48%; H1 2026 PBT fell
+      41%. FY2025 profit N12.01bn.
+    sources:
+      - {title: "Skyway Aviation revenue rises to N34.26 billion in nine months (Blueprint)", url: "https://blueprint.ng/?p=863785", date: "2026-11-18"}
+      - {title: "SAHCO's H1 2026 pre-tax profit falls 41% as cost pressures weaken margins (Nairametrics)", url: "https://nairametrics.com/2026/08/02/sahcos-h1-2026-pre-tax-profit-falls-41-as-cost-pressures-weaken-margins/", date: "2026-08-02"}
+      - {title: "2025FY: SAHCO reports N12.01bn profit, targets African, UAE expansion (ThisDay)", url: "https://www.thisdaylive.com/2026/06/23/2025fy-sahco-reports-n12-01bn-profit-targets-african-uae-expansion/", date: "2026-06-23"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Operating cash flow up 43% to N13.74bn; spent N11.60bn on equipment. Finance costs more than doubled.
+    sources:
+      - {title: "Skyway Aviation revenue rises to N34.26 billion in nine months (Blueprint)", url: "https://blueprint.ng/?p=863785", date: "2026-11-18"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Air traffic growth supports handling volumes.
+    sources:
+      - {title: "Skyway Aviation revenue rises to N34.26 billion in nine months (Blueprint)", url: "https://blueprint.ng/?p=863785", date: "2026-11-18"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Plans expansion into other African markets and the UAE.
+    sources:
+      - {title: "2025FY: SAHCO reports N12.01bn profit, targets African, UAE expansion (ThisDay)", url: "https://www.thisdaylive.com/2026/06/23/2025fy-sahco-reports-n12-01bn-profit-targets-african-uae-expansion/", date: "2026-06-23"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Airline activity and costs.
+    sources:
+      - {title: "Skyway Aviation revenue rises to N34.26 billion in nine months (Blueprint)", url: "https://blueprint.ng/?p=863785", date: "2026-11-18"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Skyway Aviation revenue rises to N34.26 billion in nine months (Blueprint)", url: "https://blueprint.ng/?p=863785", date: "2026-11-18"}
+notes:
+  thesis:
+    - "Ground handler investing for growth."
+  concerns:
+    - "Profit fell in H1 2026; yield about 0.7% in collected data."
+  catalysts:
+    - "FY 2026 results; expansion news."
+  invalidation:
+    - "Margins keep falling."

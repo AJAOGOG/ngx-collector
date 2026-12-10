@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Red Star Express Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 3
+    max: 10
+    why: >-
+      Courier and logistics. Year to March 2026 revenue N23.49bn (+7.7%), PAT N585.26m (+7.1%); net margin
+      about 2.5%.
+    sources:
+      - {title: "Red Star Express grows profit by 7.1% to N585.3m, revenue rises 7.7% in FY26 (New Telegraph)", url: "https://newtelegraphng.com/red-star-express-grows-profit-by-7-1-to-n585-3m-revenue-rises-7-7-in-fy26/", date: "2026-07-02"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Impairment losses halved; finance costs small (N34.12m).
+    sources:
+      - {title: "Red Star Express grows profit by 7.1% to N585.3m, revenue rises 7.7% in FY26 (New Telegraph)", url: "https://newtelegraphng.com/red-star-express-grows-profit-by-7-1-to-n585-3m-revenue-rises-7-7-in-fy26/", date: "2026-07-02"}
+  industry:
+    points: 3
+    max: 10
+    why: >-
+      Competitive, low-margin courier market.
+    sources:
+      - {title: "Red Star Express grows profit by 7.1% to N585.3m, revenue rises 7.7% in FY26 (New Telegraph)", url: "https://newtelegraphng.com/red-star-express-grows-profit-by-7-1-to-n585-3m-revenue-rises-7-7-in-fy26/", date: "2026-07-02"}
+  growth_catalysts:
+    points: 0
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Red Star Express grows profit by 7.1% to N585.3m, revenue rises 7.7% in FY26 (New Telegraph)", url: "https://newtelegraphng.com/red-star-express-grows-profit-by-7-1-to-n585-3m-revenue-rises-7-7-in-fy26/", date: "2026-07-02"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Fuel and operating costs; effective tax about 46%.
+    sources:
+      - {title: "Red Star Express grows profit by 7.1% to N585.3m, revenue rises 7.7% in FY26 (New Telegraph)", url: "https://newtelegraphng.com/red-star-express-grows-profit-by-7-1-to-n585-3m-revenue-rises-7-7-in-fy26/", date: "2026-07-02"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Red Star Express grows profit by 7.1% to N585.3m, revenue rises 7.7% in FY26 (New Telegraph)", url: "https://newtelegraphng.com/red-star-express-grows-profit-by-7-1-to-n585-3m-revenue-rises-7-7-in-fy26/", date: "2026-07-02"}
+notes:
+  thesis:
+    - "Small, steady courier paying a dividend (yield about 4.3% in collected data)."
+  concerns:
+    - "Very thin margins."
+  catalysts:
+    - "Half-year results."
+  invalidation:
+    - "Return to loss."

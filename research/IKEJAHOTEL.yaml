@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Ikeja Hotel Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Hotel owner. 9M 2026 revenue N19.41bn (+4.8%), PAT N5.31bn (+14.2%), but operating profit fell 9.8% to
+      N6.22bn; growth came from interest on cash.
+    sources:
+      - {title: "Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)", url: "https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings", date: "2026-10-27"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Loans to related parties fell; costs rising twice as fast as revenue.
+    sources:
+      - {title: "Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)", url: "https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings", date: "2026-10-27"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Hotel demand modest; revenue growth below inflation.
+    sources:
+      - {title: "Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)", url: "https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings", date: "2026-10-27"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)", url: "https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings", date: "2026-10-27"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Finance income depends on high interest rates.
+    sources:
+      - {title: "Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)", url: "https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings", date: "2026-10-27"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)", url: "https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings", date: "2026-10-27"}
+notes:
+  thesis:
+    - "Cash-rich hotel owner."
+  concerns:
+    - "Operating profit falling; low dividend yield (about 0.8% in collected data)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Operating profit keeps falling."
