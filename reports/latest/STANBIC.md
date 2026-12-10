@@ -6,52 +6,54 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | | |
 |---|---|
-| **Investment score** | **70 / 100** |
-| Points that could be checked | 94 / 100 (confidence: high) |
+| **Investment score** | **66 / 100** |
+| Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦160.00 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦157.03 |
-| Margin of safety | -1.9% (price above value) |
+| Estimated value (base case) | ₦132.08 |
+| Margin of safety | -17.5% (price above value) |
 | Dividends, last 12 months | ₦8.50 per share (yield 5.3%) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 5.3% is 0.25x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 34.4%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦887.89 million a day) |
+| P/E vs peers | 5.4 vs 5.2 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦117.92 | -26.3% | earnings ₦29.40 x 6 P/E averaged with dividend ₦8.50 growing 5.0% a year, discounted at 26.6% averaged with book value ₦89.26 x 1.52 P/B justified by 37.9% ROE (5.0% growth) |
-| Base | ₦157.03 | -1.9% | earnings ₦29.40 x 9 P/E averaged with dividend ₦8.50 growing 10.0% a year, discounted at 26.6% averaged with book value ₦89.26 x 1.68 P/B justified by 37.9% ROE (10.0% growth) |
-| Bull | ₦214.32 | 34.0% | earnings ₦29.40 x 13 P/E averaged with dividend ₦8.50 growing 15.0% a year, discounted at 26.6% averaged with book value ₦89.26 x 1.98 P/B justified by 37.9% ROE (15.0% growth) |
+| Bear | ₦103.77 | -35.1% | earnings ₦29.40 x 4.2 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.52 P/B justified by 37.9% ROE (5.0% growth) |
+| Base | ₦132.08 | -17.5% | earnings ₦29.40 x 5.2 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.68 P/B justified by 37.9% ROE (10.0% growth) |
+| Bull | ₦156.33 | -2.3% | earnings ₦29.40 x 5.9 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.98 P/B justified by 37.9% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦133.47 (15% under base value); strong value below ₦109.92 (30% under).  
+**Entry price range (guide):** buy below ₦112.27 (15% under base value); strong value below ₦92.45 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 13.0 / 15 | 15 of 15 |
+| Business quality and competitive advantage | 13.2 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 12.0 / 15 | 12 of 15 |
-| Valuation and margin of safety | 10.0 / 20 | 20 of 20 |
-| Management and corporate governance | 8.0 / 10 | 10 of 10 |
+| Valuation and margin of safety | 5.0 / 20 | 20 of 20 |
+| Management, governance and capital allocation | 7.4 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
-| Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **70.0 / 100** | **94 of 100** |
+| Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
+| **Total** | **65.6 / 100** | **95 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (13.0/15)
+**Business quality and competitive advantage** (13.2/15)
 
-- Business model and moat (research): 8/10 [research] Diversified group: banking plus large pension and asset management arms (pension business 9M PBT N52.58bn). 9M 2026 PBT +35.05% to N531.88bn, PAT +33% to N370.36bn, fees +26.48%. Net interest income fell 14.93% and trading revenue (N210.13bn vs N23.86bn) drove much of the rise.
+- Business model and moat (research): 7.2/9 [research] Diversified group: banking plus large pension and asset management arms (pension business 9M PBT N52.58bn). 9M 2026 PBT +35.05% to N531.88bn, PAT +33% to N370.36bn, fees +26.48%. Net interest income fell 14.93% and trading revenue (N210.13bn vs N23.86bn) drove much of the rise.
   - Source: [Stanbic IBTC's pre-tax profit rises 35% in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
   - Source: [Stanbic IBTC pension business posts N52.58 billion pre-tax profit in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/24/stanbic-ibtc-pension-business-posts-n52-58-billion-pre-tax-profit-in-9m-2026/) (2026-10-24)
 - Cost-to-income ratio: 3/3 [reported figure] 35.9%; H1 2026, group (source: reported by the bank, via press coverage, 2026-06-30)
   - Source: [Stanbic IBTC H1 2026 (MarketForces Africa)](https://dmarketforces.com/stanbic-ibtc-profit-surge-masks-major-shift-in-earnings-mix/) (2026-10-05)
-- Return on equity: 2/2 [measured] 37.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Return on equity: 3/3 [measured] 37.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
 **Financial strength and earnings quality** (12.0/15)
 
@@ -60,23 +62,26 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
 - Cost of risk (loan-loss provisions / loans): 2/2 [measured] 0.1%; TTM provisions ₦1.51 billion / average gross loans ₦2.58 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦467.50 billion (TTM); last full year ₦376.53 billion (source: stockanalysis_fin)
-- Dividend covered by earnings (payout ratio): 3/3 [measured] 21.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Dividend covered by earnings (EPS / dividend): 3/3 [measured] 3.46x; EPS ₦29.40 / dividend ₦8.50 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
 
-**Valuation and margin of safety** (10.0/20)
+**Valuation and margin of safety** (5.0/20)
 
-- Price / earnings: 5/5 [measured] 5.4x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Price / book: 2/3 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / earnings vs sector peers: 2/4 [measured] 1.05x the peer median; P/E 5.4 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Dividend yield: 1/4 [measured] 5.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Price/book vs what its return on equity justifies: 1/3 [measured] 1.07x; price/book 1.79 vs 1.68 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 1/5 [measured] -1.9% (source: this report's valuation, 2026-12-10)
+- Price/book vs what its return on equity justifies: 1/4 [measured] 1.07x; price/book 1.79 vs 1.68 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 0/6 [measured] -17.5% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (8.0/10)
+**Management, governance and capital allocation** (7.4/10)
 
-- Management track record and governance (research): 6/7 [research] Clean asset quality: 2025 impairment fell 86% to N14.22bn and 9M 2026 impairment was N507m. Paid an N4.50 interim with a cash or scrip option. Met the new CBN capital requirement.
+- Management track record and governance (research): 3.4/4 [research] Clean asset quality: 2025 impairment fell 86% to N14.22bn and 9M 2026 impairment was N507m. Paid an N4.50 interim with a cash or scrip option. Met the new CBN capital requirement.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
   - Source: [Forbearance burden (ThisDay)](https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/) (2026-05-02)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
-- Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Return on equity above the required return: 2/2 [measured] +11.3 points; ROE 37.9% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-07)
+- Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 21.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- No big share dilution (share count change, 1 year): 0/1 [measured] 4.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
 **Industry and competitive positioning** (6.0/10)
 
@@ -112,10 +117,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
 
-**Liquidity and ownership structure** (3.0/5)
+**Liquidity and ownership structure** (4.0/5)
 
 - Average value traded per day: 3/3 [measured] ₦887.89 million; average over 20 trading days (source: stockanalysis, 2026-12-10)
-- Ownership and free float (research): 0/2 [research] missing: no research notes yet
+- Free float at least 20% of shares: 1/1 [measured] 30.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-07)
+- Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
 
@@ -166,9 +172,10 @@ _Analyst price target published by stockanalysis.com: ₦158.60 (third-party est
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
-- Dividend growth per case is capped at the company's own 3-year dividend growth.
-- Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- P/E multiples bear/base/bull 4.2/5.2/5.9: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
+- Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
+- A dividend bigger than earnings is valued only up to earnings per share.
+- Values average the methods that have data. A full discounted-cash-flow model is not built.
 - Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.
 
 ## Missing information

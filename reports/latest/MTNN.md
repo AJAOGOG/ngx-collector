@@ -4,73 +4,81 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | | |
 |---|---|
-| **Investment score** | **67 / 100** |
+| **Investment score** | **70 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦768.50 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦463.87 |
-| Margin of safety | -39.6% (price above value) |
+| Estimated value (base case) | ₦632.38 |
+| Margin of safety | -17.7% (price above value) |
 | Dividends, last 12 months | ₦41.00 per share (yield 5.3%) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 5.3% is 0.25x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 38.0%); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦1.98 billion a day) |
+| P/E vs peers | 10.5 vs 11.1 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦318.32 | -58.6% | earnings ₦72.86 x 6 P/E averaged with dividend ₦41.00 growing 5.0% a year, discounted at 26.6% |
-| Base | ₦463.87 | -39.6% | earnings ₦72.86 x 9 P/E averaged with dividend ₦41.00 growing 10.0% a year, discounted at 26.6% |
-| Bull | ₦677.16 | -11.9% | earnings ₦72.86 x 13 P/E averaged with dividend ₦41.00 growing 15.0% a year, discounted at 26.6% |
+| Bear | ₦372.68 | -51.5% | earnings ₦72.86 x 6.7 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦41.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Base | ₦632.38 | -17.7% | earnings ₦72.86 x 11.1 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦41.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bull | ₦1,024.28 | 33.3% | earnings ₦72.86 x 20.2 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦41.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦394.29 (15% under base value); strong value below ₦324.71 (30% under).  
+**Entry price range (guide):** buy below ₦537.52 (15% under base value); strong value below ₦442.67 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 14.0 / 15 | 15 of 15 |
-| Financial strength and earnings quality | 11.0 / 15 | 15 of 15 |
-| Valuation and margin of safety | 7.0 / 20 | 20 of 20 |
-| Management and corporate governance | 6.0 / 10 | 10 of 10 |
+| Business quality and competitive advantage | 14.1 / 15 | 15 of 15 |
+| Financial strength and earnings quality | 12.0 / 15 | 15 of 15 |
+| Valuation and margin of safety | 6.0 / 20 | 20 of 20 |
+| Management, governance and capital allocation | 6.9 / 10 | 10 of 10 |
 | Industry and competitive positioning | 8.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
-| Risk assessment | 4.0 / 5 | 5 of 5 |
-| Liquidity and ownership structure | 4.0 / 5 | 5 of 5 |
-| **Total** | **67.0 / 100** | **99 of 100** |
+| Risk assessment | 5.0 / 5 | 5 of 5 |
+| Liquidity and ownership structure | 4.5 / 5 | 5 of 5 |
+| **Total** | **69.5 / 100** | **99 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (14.0/15)
+**Business quality and competitive advantage** (14.1/15)
 
-- Business model and moat (research): 9/10 [research] Largest mobile network in Nigeria: 94.7m subscribers (+10.9%) and 57.2m active data users. Revenue is recurring. 9M 2026 revenue was N4.61trn (+23.6%) with a 56.9% EBITDA margin. Data is 58.5% of service revenue and grew 35.8%. Scale and network investment form a wide moat.
+- Business model and moat (research): 8.1/9 [research] Largest mobile network in Nigeria: 94.7m subscribers (+10.9%) and 57.2m active data users. Revenue is recurring. 9M 2026 revenue was N4.61trn (+23.6%) with a 56.9% EBITDA margin. Data is 58.5% of service revenue and grew 35.8%. Scale and network investment form a wide moat.
   - Source: [MTN Nigeria's 9M pre-tax profit rises 59.4% to N1.80trn (Nairametrics)](https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/) (2026-10-31)
 - Operating margin: 3/3 [measured] 43.2%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on equity: 2/2 [measured] 268.7%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Return on invested capital (ROIC): 3/3 [measured] 59.8%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Financial strength and earnings quality** (11.0/15)
+**Financial strength and earnings quality** (12.0/15)
 
-- Revenue growth (3-year, yearly): 3/3 [measured] 37.3%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
-- Profitable and growing profit: 3/3 [measured] net income ₦1.53 trillion (TTM); last full year ₦1.11 trillion (source: stockanalysis_fin)
-- Debt to equity: 0/3 [measured] 3.31x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Free cash flow margin: 3/3 [measured] 32.0%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (payout ratio): 2/3 [measured] 63.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Revenue growth (3-year, yearly): 2/2 [measured] 37.3%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
+- Profitable and growing profit: 2/2 [measured] net income ₦1.53 trillion (TTM); last full year ₦1.11 trillion (source: stockanalysis_fin)
+- Debt to equity: 0/2 [measured] 3.31x; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Free cash flow margin: 2/2 [measured] 32.0%; TTM (source: stockanalysis_fin, 2026-09-30)
+- Dividend covered by earnings (EPS / dividend): 2/3 [measured] 1.78x; EPS ₦72.86 / dividend ₦41.00 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
+- Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 2.01x; operating cash flow ₦3.07 trillion / net income ₦1.53 trillion (TTM) (source: stockanalysis_fin, 2026-09-30)
+- Piotroski F-score (9 accounting health tests): 2/2 [measured] 7 of 9; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Valuation and margin of safety** (7.0/20)
+**Valuation and margin of safety** (6.0/20)
 
-- Price / earnings: 3/5 [measured] 10.5x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Price / book: 0/3 [measured] 19.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / earnings vs sector peers: 2/4 [measured] 0.95x the peer median; P/E 10.5 vs 11.1 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / book: 0/2 [measured] 19.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Dividend yield: 1/4 [measured] 5.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 3/3 [measured] 12.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 0/5 [measured] -39.6% (source: this report's valuation, 2026-12-10)
+- Free cash flow yield: 2/2 [measured] 12.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Enterprise value / EBITDA: 1/2 [measured] 5.6x; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Margin of safety vs base value: 0/6 [measured] -17.7% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (6.0/10)
+**Management, governance and capital allocation** (6.9/10)
 
-- Management track record and governance (research): 5/7 [research] Delivered the recovery from FX losses: equity is back to N843.9bn and borrowings fell 36.8% to N333.3bn, all in naira at fixed rates. Medium-term guidance was reaffirmed (service revenue growth in at least the low 20s %, EBITDA margin mid-to-high 50s %). Minus: the fintech airtime-credit product was suspended April to June 2026, and dividends were skipped in 2024.
+- Management track record and governance (research): 2.9/4 [research] Delivered the recovery from FX losses: equity is back to N843.9bn and borrowings fell 36.8% to N333.3bn, all in naira at fixed rates. Medium-term guidance was reaffirmed (service revenue growth in at least the low 20s %, EBITDA margin mid-to-high 50s %). Minus: the fintech airtime-credit product was suspended April to June 2026, and dividends were skipped in 2024.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/31/mtn-nigerias-9m-pre-tax-profit-rises-59-4-to-n1-80-trillion-as-revenue-hits-n4-61-trillion/) (2026-10-31)
   - Source: [MTN Nigeria 9M Profit Jumps 55% (NGN Market)](https://ngnmarket.com/blog/mtn-nigeria-9m-profit-jumps-55-to-n1-17trn-as-data-revenue-surges) (2026-11-02)
-- Dividend paid in each of the last 5 years: 1/3 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +52.3 points; ROIC 59.8% minus cost of capital (WACC) 7.5% (source: stockanalysis_fin, 2026-12-07)
+- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 49.4%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- No big share dilution (share count change, 1 year): 1/1 [measured] 0.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
 **Industry and competitive positioning** (8.0/10)
 
@@ -97,17 +105,19 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 0/1 [measured] -4.35; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
 - Trading volume rising: 1/1 [measured] 3.8%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
-**Risk assessment** (4.0/5)
+**Risk assessment** (5.0/5)
 
-- Price volatility: 1/2 [measured] 39.9%; annualised, from 60 trading days (source: stockanalysis, 2026-12-10)
+- Price volatility: 1/1 [measured] 39.9%; annualised, from 60 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -19.1%; over 60 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 1/1 [measured] 5.7x; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.05; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flags were found in the sources read.
 
-**Liquidity and ownership structure** (4.0/5)
+**Liquidity and ownership structure** (4.5/5)
 
 - Average value traded per day: 3/3 [measured] ₦1.98 billion; average over 20 trading days (source: stockanalysis, 2026-12-10)
-- Ownership and free float (research): 1/2 [research] MTN Group holds the large majority (float about 5.54bn of 20.96bn shares per stockanalysis.com statistics, about 26%). Liquid by NGX standards (about N1.8bn traded a day).
+- Free float at least 20% of shares: 1/1 [measured] 26.4%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-07)
+- Ownership and free float (research): 0.5/1 [research] MTN Group holds the large majority (float about 5.54bn of 20.96bn shares per stockanalysis.com statistics, about 26%). Liquid by NGX standards (about N1.8bn traded a day).
   - Source: [stockanalysis.com MTNN statistics](https://stockanalysis.com/quote/ngx/MTNN/statistics/) (2026-10-27)
 
 ## Market behaviour
@@ -164,9 +174,10 @@ _Analyst price target published by stockanalysis.com: ₦1,069.50 (third-party e
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
-- Dividend growth per case is capped at the company's own 3-year dividend growth.
-- Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
+- A dividend bigger than earnings is valued only up to earnings per share.
+- Values average the methods that have data. A full discounted-cash-flow model is not built.
 
 ## Missing information
 

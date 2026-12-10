@@ -1,87 +1,94 @@
-# NREIT: NREIT
+# NREIT: Nigeria Real Estate Investment Trust (Chapel Hill Denham)
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
+Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
+
 | | |
 |---|---|
-| **Investment score** | **3 / 100** |
-| Points that could be checked | 22 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 22 of 100 points could be checked (need 70)) |
+| **Investment score** | **32 / 100** |
+| Points that could be checked | 75 / 100 (confidence: medium) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦113.00 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦21.50 |
-| Margin of safety | -81.0% (price above value) |
+| Estimated value (base case) | ₦67.45 |
+| Margin of safety | -40.3% (price above value) |
 | Dividends, last 12 months | ₦3.24 per share (yield 2.9%) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average ₦2.70 million a day) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦15.76 | -86.0% | dividend ₦3.24 growing 5.0% a year, discounted at 26.6% |
-| Base | ₦21.50 | -81.0% | dividend ₦3.24 growing 10.0% a year, discounted at 26.6% |
-| Bull | ₦32.17 | -71.5% | dividend ₦3.24 growing 15.0% a year, discounted at 26.6% |
+| Bear | ₦64.58 | -42.8% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 5.0% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Base | ₦67.45 | -40.3% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 10.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bull | ₦72.79 | -35.6% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦18.27 (15% under base value); strong value below ₦15.05 (30% under).  
+**Entry price range (guide):** buy below ₦57.33 (15% under base value); strong value below ₦47.21 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 0.0 / 15 | 0 of 15 |
-| Financial strength and earnings quality | 0.0 / 15 | 0 of 15 |
-| Valuation and margin of safety | 0.0 / 20 | 9 of 20 |
-| Management and corporate governance | 0.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 0.0 / 10 | 0 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Business quality and competitive advantage | 5.4 / 15 | 9 of 15 |
+| Financial strength and earnings quality | 4.0 / 15 | 4 of 15 |
+| Valuation and margin of safety | 4.0 / 20 | 20 of 20 |
+| Management, governance and capital allocation | 4.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 2.0 / 10 | 3 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 0.0 / 5 | 4 of 5 |
-| Risk assessment | 3.0 / 5 | 3 of 5 |
-| Liquidity and ownership structure | 0.0 / 5 | 3 of 5 |
-| **Total** | **3.0 / 100** | **22 of 100** |
+| Risk assessment | 5.0 / 5 | 5 of 5 |
+| Liquidity and ownership structure | 1.0 / 5 | 5 of 5 |
+| **Total** | **32.4 / 100** | **75 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (0.0/15)
+**Business quality and competitive advantage** (5.4/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
-- Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
-- Return on equity: 0/2 [measured] missing: 'Return on Equity (ROE)' not collected
+- Quality of the assets and the manager's strategy (research): 5.4/9 [research] Largest listed Nigerian REIT by net assets (N187.88bn, 30 Sep 2026): 4 industrial facilities let to blue-chip tenants and 119 corporate residential units. Total income nearly doubled to N10.60bn in 9M 2026, but the statements do not split rent from other income, and operating costs rose 182%.
+  - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
+- Occupancy (share of space let): 0/3 [reported figure] missing: no reported occupancy rate in research/fund notes
+- Rental or investment income growth (3-year, yearly): 0/3 [measured] missing: needs 4 years of 'Revenue'
 
-**Financial strength and earnings quality** (0.0/15)
+**Financial strength and earnings quality** (4.0/15)
 
-- Revenue growth (3-year, yearly): 0/3 [measured] missing: needs 4 years of 'Revenue'
+- Low borrowing (debt / total assets): 4/4 [reported figure] 0.0%; 9M 2026 (no borrowings reported; liabilities are payables and distributions due) (source: reported by the fund manager, 2026-09-30)
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
+- Distribution covered by earnings: 0/4 [measured] missing: needs earnings per unit (statements) and distributions
+- NAV per unit growth (3-year, yearly): 0/4 [measured] missing: needs 4 years of 'Book Value Per Share'
 - Profitable and growing profit: 0/3 [measured] missing: no net income figure
-- Debt to equity: 0/3 [measured] missing: 'Debt / Equity' not collected
-- Free cash flow margin: 0/3 [measured] missing: no 'FCF Margin' in financial statements
-- Dividend covered by earnings (payout ratio): 0/3 [measured] missing: 'Payout Ratio' not collected
 
-**Valuation and margin of safety** (0.0/20)
+**Valuation and margin of safety** (4.0/20)
 
-- Price / earnings: 0/5 [measured] missing: company made a loss or earnings missing
-- Price / book: 0/3 [measured] missing: share price / book value per share
-- Dividend yield: 0/4 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 0/3 [measured] missing: free cash flow / market value
-- Margin of safety vs base value: 0/5 [measured] -81.0% (source: this report's valuation, 2026-12-10)
+- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 1.00x; price ₦113.00 / NAV ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-10)
+  - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion as income nearly doubles (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
+- Distribution yield: 0/6 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -18.7 points; distribution yield 2.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-10)
 
-**Management and corporate governance** (0.0/10)
+**Management, governance and capital allocation** (4.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Manager track record, fees and governance (research): 4/7 [research] 23 straight quarterly distributions, the latest (N1.52) fully funded from the quarter's cash. NAV per unit slipped 1.5% to N113.40 while units in issue grew to 1.66bn through repeated capital raises. 9M figures are unaudited.
+  - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
+- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (5.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 5/10 [research] Nigerian REITs are small (five REITs, about $230m market cap) and yields under 8% compare badly with government securities, which limits buyers. Industrial and corporate housing demand in Lagos is steady.
+  - Source: [Nigeria's five REITs worth $230 million market cap (Nairametrics)](https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/) (2026-09-17)
 
-**Growth prospects and catalysts** (0.0/10)
+**Growth prospects and catalysts** (2.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: needs 4 years of 'Earnings Per Share'
 - Dividend per share growth (3-year, yearly): 0/3 [measured] missing: no dividend in 2023 or 2026
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 2/3 [research] New capital raises fund acquisitions; income nearly doubled in 9M 2026.
+  - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Property values track the naira and inflation, but high T-bill rates raise the bar for its yield. FX losses rose to N399m.
+  - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
 
 **Market sentiment and technical analysis** (0.0/5)
 
@@ -91,17 +98,18 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
 - Trading volume rising: 0/1 [measured] -2.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
 
-**Risk assessment** (3.0/5)
+**Risk assessment** (5.0/5)
 
 - Price volatility: 2/2 [measured] 0.0%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Largest fall from a high: 1/1 [measured] 0.0%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Largest fall from a high: 2/2 [measured] 0.0%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
 
-**Liquidity and ownership structure** (0.0/5)
+**Liquidity and ownership structure** (1.0/5)
 
 - Average value traded per day: 0/3 [measured] ₦2.70 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Ownership and free float (research): 0/2 [research] missing: no research notes yet
+- Ownership and free float (research): 1/2 [research] Widely held by pension funds (pension holdings in Nigerian REITs rose 168% to March 2025); trades a few days a week.
+  - Source: [Nigeria's five REITs worth $230 million market cap (Nairametrics)](https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/) (2026-09-17)
 
 ## Market behaviour
 
@@ -148,32 +156,23 @@ _Not researched yet. This needs research notes (research/NREIT.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
-- Dividend growth per case is capped at the company's own 3-year dividend growth.
-- Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- P/E multiples bear/base/bull: 6/9/13 (GUESS: no peer group could be measured).
+- Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
+- A dividend bigger than earnings is valued only up to earnings per share.
+- Values average the methods that have data. A full discounted-cash-flow model is not built.
+- Fund model: net asset value per unit replaces the earnings method.
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
-- Business quality and competitive advantage: Return on equity ('Return on Equity (ROE)' not collected)
-- Financial strength and earnings quality: Revenue growth (3-year, yearly) (needs 4 years of 'Revenue')
+- Business quality and competitive advantage: Occupancy (share of space let) (no reported occupancy rate in research/fund notes)
+- Business quality and competitive advantage: Rental or investment income growth (3-year, yearly) (needs 4 years of 'Revenue')
+- Financial strength and earnings quality: Distribution covered by earnings (needs earnings per unit (statements) and distributions)
+- Financial strength and earnings quality: NAV per unit growth (3-year, yearly) (needs 4 years of 'Book Value Per Share')
 - Financial strength and earnings quality: Profitable and growing profit (no net income figure)
-- Financial strength and earnings quality: Debt to equity ('Debt / Equity' not collected)
-- Financial strength and earnings quality: Free cash flow margin (no 'FCF Margin' in financial statements)
-- Financial strength and earnings quality: Dividend covered by earnings (payout ratio) ('Payout Ratio' not collected)
-- Valuation and margin of safety: Price / earnings (company made a loss or earnings missing)
-- Valuation and margin of safety: Price / book (share price / book value per share)
-- Valuation and margin of safety: Free cash flow yield (free cash flow / market value)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
-- Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._
