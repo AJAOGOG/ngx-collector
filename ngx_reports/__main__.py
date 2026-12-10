@@ -18,7 +18,7 @@ from . import banks as bk
 from . import funds as fd
 from . import metrics as m
 from . import peers as pr
-from .report import append_history, read_previous, stock_report, summary_report, write_all
+from .report import append_history, read_history, read_previous, stock_report, summary_report, write_all
 
 
 def main(argv=None):
@@ -66,7 +66,8 @@ def main(argv=None):
         pass
     hist = out / "history.csv"
     out.mkdir(parents=True, exist_ok=True)
-    summary = summary_report(rows, read_previous(hist), today, tbill, data_by_sym, fails, peers, rcfg)
+    summary = summary_report(rows, read_previous(hist), today, tbill, data_by_sym, fails, peers, rcfg,
+                             read_history(hist))
     write_all(out, today, pages, summary)
     append_history(hist, rows, today)
     print(f"\nWrote {len(pages)} stock reports to {out}/latest/")
