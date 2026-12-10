@@ -60,4 +60,4 @@ banks:
 email:
   # When the report is emailed after the 4 PM run: weekdays | weekly (Mondays) | off.
   # Who receives it is the REPORT_EMAIL_TO secret on GitHub, not this file.
-  frequency: weekdays
+  frequency: weekly
