@@ -1,0 +1,55 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: SFS Real Estate Investment Trust
+reviewed: '2026-12-10'
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: Small REIT with eight assets after buying Northern Foreshore Estate (Lekki). FY2025 rental income only
+      N220.8m; the N4.1bn profit was mostly N3.4bn of revaluation gains.
+    sources:
+    - &id001
+      title: SFS REIT profit jumps 762% to N4.1 billion as property gains drive growth (Nairametrics)
+      url: https://nairametrics.com/2026/03/27/sfs-reit-profit-jumps-762-to-n4-1-billion-as-property-gains-drive-growth/
+      date: '2026-03-27'
+  management:
+    points: 4
+    max: 7
+    why: Raised the final distribution to N28.30 from N21.50 per unit; manager's fee N45.2m. Liabilities small (N619.9m).
+    sources:
+    - *id001
+  industry:
+    points: 5
+    max: 10
+    why: Small REIT market; yields below 8% compete with government securities.
+    sources:
+    - &id002
+      title: Nigeria's five REITs worth $230 million market cap (Nairametrics)
+      url: https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/
+      date: '2026-09-17'
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: Acquisition of Northern Foreshore Estate.
+    sources:
+    - *id001
+  macro:
+    points: 2
+    max: 5
+    why: Naira property values; high rates weigh on REIT prices.
+    sources:
+    - *id001
+  risk_flags:
+    points: 1
+    max: 1
+    why: No governance, legal or regulatory red flag found in these sources.
+    sources:
+    - *id001
+  ownership:
+    points: 0
+    max: 2
+    why: Very small (about N8.4bn market value); trades rarely.
+    sources:
+    - *id002

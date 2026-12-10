@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: UH Real Estate Investment Trust
+reviewed: '2026-12-10'
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: 'Lagos property REIT: rental income N393.5m in H1 2026 (+5.2%), investment property N25.28bn. 2025 profit
+      of N18.2bn came mainly from revaluation gains. The Macdonald (Ikoyi) property was marked down to N2.70bn.'
+    sources:
+    - &id001
+      title: UH Real Estate Investment Trust reports N518.5 million profit in H1 2026 (Nairametrics)
+      url: https://nairametrics.com/2026/07/22/uh-real-estate-investment-trust-reports-n518-5-million-profit-in-h1-2026/
+      date: '2026-07-22'
+    - title: UH REIT jumps to N18.2 billion profit as property gains lift 2025 earnings (Nairametrics)
+      url: https://nairametrics.com/2026/03/30/uh-reit-jumps-to-n18-2-billion-profit-as-property-gains-lift-2025-earnings/
+      date: '2026-03-30'
+  management:
+    points: 4
+    max: 7
+    why: Distributions rose about 9% in H1 2026 (N1.04bn paid). Managers' fees N139.6m are the largest cost, about
+      a third of rental income.
+    sources:
+    - *id001
+  industry:
+    points: 5
+    max: 10
+    why: Small REIT market; yields below 8% compete with government securities.
+    sources:
+    - title: Nigeria's five REITs worth $230 million market cap (Nairametrics)
+      url: https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/
+      date: '2026-09-17'
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: No acquisitions announced; growth depends on rent reviews.
+    sources:
+    - *id001
+  macro:
+    points: 2
+    max: 5
+    why: Naira property values; high rates weigh on REIT prices.
+    sources:
+    - *id001
+  risk_flags:
+    points: 1
+    max: 1
+    why: No governance, legal or regulatory red flag found in these sources.
+    sources:
+    - *id001
+  ownership:
+    points: 1
+    max: 2
+    why: About 188m units (derived from the reported earnings per unit); thin trading.
+    sources:
+    - *id001

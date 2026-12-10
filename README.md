@@ -62,6 +62,27 @@ costs two page reads a day on stockanalysis.com, done 3 seconds apart.
   (cbn.gov.ng/api/GetAllSecuritiesNTB). It is undocumented, so it could change without notice.
 - The NGN Market price list field names follow their documentation; the first live run confirms them.
 
+## How stocks are scored
+
+`python -m ngx_reports` scores every watched stock out of 100 (the plan in "AGENT FOR STOCKS.txt").
+Settings and every judgement threshold are in `report_config.yaml`. Three models:
+
+- **Companies:** quality (operating margin, return on invested capital), financial health (dividend
+  cover, cash-backed earnings, Piotroski F-score, debt), valuation (P/E against the stock's sector
+  peers, P/B, dividend yield, free-cash-flow yield, EV/EBITDA, margin of safety), capital allocation
+  (return on capital vs its cost, dividends paid from free cash flow, share dilution), Altman Z
+  distress test, free float, plus research notes (`research/SYMBOL.yaml`).
+- **Banks:** capital adequacy, bad loans, cost of risk, cost-to-income, ROE vs required return
+  (`research/bank/SYMBOL.yaml` holds the reported figures).
+- **Funds and REITs:** price vs net asset value, distribution yield and its spread over T-bills,
+  distribution cover, borrowing, NAV growth, occupancy (`research/fund/SYMBOL.yaml`).
+
+Values average a sector-P/E earnings value with a two-stage dividend discount model (and book value
+for banks, NAV for funds). A stock with no cash dividend in the last 12 months is capped at
+"Hold/Monitor (weak case)". Each stock also gets a "portfolio fit" out of 10 for a dividend-plus-growth
+goal, kept separate from the score. Companies reporting in dollars are converted to naira at the
+latest collected rate.
+
 ## Tests
 
 `python -m unittest discover -s tests` runs offline tests against sample responses.
