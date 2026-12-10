@@ -1,12 +1,12 @@
-# UCAP: UCAP
+# UCAP: United Capital Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **45 / 100** |
-| Points that could be checked | 60 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 60 of 100 points could be checked (need 70)) |
+| **Investment score** | **67 / 100** |
+| Points that could be checked | 96 / 100 (confidence: high) |
+| Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦15.80 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦13.76 |
 | Margin of safety | -12.9% (price above value) |
@@ -28,23 +28,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 4.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 10.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 13.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 12.0 / 20 | 20 of 20 |
-| Management and corporate governance | 2.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 7.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 3.0 / 5 | 3 of 5 |
+| Risk assessment | 4.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 3 of 5 |
-| **Total** | **45.0 / 100** | **60 of 100** |
+| **Total** | **67.0 / 100** | **96 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (4.0/15)
+**Business quality and competitive advantage** (10.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 6/10 [research] Investment bank, asset manager and trustee (N1.04trn managed funds). 9M 2026 PBT N41.58bn (+66.24%), PAT N34.83bn (+64.51%), fees +26.63%. Investment income is now the largest earnings line.
+  - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
 - Operating margin: 3/3 [measured] 65.4%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 1/2 [measured] 17.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +65,31 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 3/3 [measured] 42.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 1/5 [measured] -12.9% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (2.0/10)
+**Management and corporate governance** (7.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 5/7 [research] No defaults on borrowings, borrowed funds down 14%; 30 kobo interim dividend in 2026; bought a 5% stake in NGX Group.
+  - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
+  - Source: [United Capital reports N24.77 billion H1 pre-tax profit, declares 30 kobo dividend (Nairametrics)](https://nairametrics.com/2026/07/28/united-capital-reports-n24-77-billion-h1-pre-tax-profit-declares-30-kobo-dividend) (2026-07-28)
+  - Source: [United Capital acquires 5% equity stake in NGX (Nairametrics)](https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/) (2026-06-15)
 - Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (6.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 6/10 [research] Nigerian capital markets are busy in 2026, which helps advisory, trading and fund fees.
+  - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
 
-**Growth prospects and catalysts** (7.0/10)
+**Growth prospects and catalysts** (9.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 42.4%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 26.0%; 2023 total ₦0.50 to 2026 total ₦1.00 per share (source: stockanalysis, 2026)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 2/3 [research] Fund growth and the NGX stake.
+  - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
+  - Source: [United Capital acquires 5% equity stake in NGX (Nairametrics)](https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/) (2026-06-15)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Profit depends on interest rates and market conditions (said by the article).
+  - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
 
 **Market sentiment and technical analysis** (2.0/5)
 
@@ -91,12 +99,13 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
 - Trading volume rising: 1/1 [measured] 35.4%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
-**Risk assessment** (3.0/5)
+**Risk assessment** (4.0/5)
 
 - Price volatility: 2/2 [measured] 23.9%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -12.2%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
 
 **Liquidity and ownership structure** (2.0/5)
 
@@ -133,19 +142,19 @@ Source: stockanalysis. 3-year dividend growth: 26.0%. Payout ratio: 34.5%.
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/UCAP.yaml)._
+- Growing financial-services firm with a good dividend (yield about 6.3% in collected data).
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/UCAP.yaml)._
+- Earnings lean on investment income that swings with rates.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/UCAP.yaml)._
+- FY 2026 results and final dividend.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/UCAP.yaml)._
+- Investment income falls sharply when rates drop.
 
 ## Assumptions
 
@@ -156,14 +165,10 @@ _Not researched yet. This needs research notes (research/UCAP.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

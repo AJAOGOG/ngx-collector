@@ -2,14 +2,19 @@
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
+Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
+
+> **Regulatory flag:** Access Bank's investment in subsidiaries is above the 10% limit in Section 19(8)(c) of BOFIA. Capital is being recalled from six subsidiaries (one done, approvals in for four more) to fix it within the CBN's timeline.
+> Source: [Access Holdings 9M 2026 results (Nairametrics)](https://nairametrics.com/2026/11/02/access-holdings-9m-2026-results-building-a-stronger-foundation-for-sustainable-shareholder-returns/) (2026-11-02)
+
 | | |
 |---|---|
-| **Investment score** | **64 / 100** |
-| Points that could be checked | 93 / 100 (confidence: high) |
+| **Investment score** | **59 / 100** |
+| Points that could be checked | 97 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦24.65 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦121.32 |
-| Margin of safety | 392.2% (price below value) |
+| Estimated value (base case) | ₦78.55 |
+| Margin of safety | 218.7% (price below value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -17,28 +22,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦80.88 | 228.1% | earnings ₦13.48 x 6 P/E |
-| Base | ₦121.32 | 392.2% | earnings ₦13.48 x 9 P/E |
-| Bull | ₦175.24 | 610.9% | earnings ₦13.48 x 13 P/E |
+| Bear | ₦62.59 | 153.9% | earnings ₦13.48 x 6 P/E averaged with book value ₦72.53 x 0.61 P/B justified by 18.2% ROE (5.0% growth) |
+| Base | ₦78.55 | 218.7% | earnings ₦13.48 x 9 P/E averaged with book value ₦72.53 x 0.49 P/B justified by 18.2% ROE (10.0% growth) |
+| Bull | ₦97.58 | 295.9% | earnings ₦13.48 x 13 P/E averaged with book value ₦72.53 x 0.27 P/B justified by 18.2% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦103.12 (15% under base value); strong value below ₦84.92 (30% under).  
+**Entry price range (guide):** buy below ₦66.77 (15% under base value); strong value below ₦54.99 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 7.0 / 15 | 12 of 15 |
-| Financial strength and earnings quality | 14.0 / 15 | 15 of 15 |
+| Business quality and competitive advantage | 7.0 / 15 | 15 of 15 |
+| Financial strength and earnings quality | 10.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 16.0 / 20 | 20 of 20 |
 | Management and corporate governance | 5.0 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 1.0 / 5 | 4 of 5 |
+| Risk assessment | 0.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **64.0 / 100** | **93 of 100** |
+| **Total** | **59.0 / 100** | **97 of 100** |
 
 ### Why each score
 
@@ -46,24 +51,27 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 - Business model and moat (research): 6/10 [research] Nigeria's largest bank group by assets (N52.60trn). 9M 2026 PBT rose 8.29% to N667.36bn and PAT 5.95% to N474.17bn, helped by impairments falling 73.45%. Interest expense grew faster than interest income and personnel costs rose 20.51%.
   - Source: [Access Holdings posts N667.4 billion nine-month pre-tax profit (Nairametrics)](https://nairametrics.com/2026/11/02/access-holdings-posts-n667-4-billion-nine-month-pre-tax-profit-as-q3-earnings-rebound-78-4/) (2026-11-02)
-- Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
+- Cost-to-income ratio: 0/3 [reported figure] 63.0%; 9M 2026, group, calculated from the reported figures in the source (source: reported by the bank, via press coverage, 2026-09-30)
+  - Source: [Access Holdings 9M 2026 results: building a stronger foundation (Nairametrics)](https://nairametrics.com/2026/11/02/access-holdings-9m-2026-results-building-a-stronger-foundation-for-sustainable-shareholder-returns/) (2026-11-02)
 - Return on equity: 1/2 [measured] 18.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Financial strength and earnings quality** (14.0/15)
+**Financial strength and earnings quality** (10.0/15)
 
-- Revenue growth (3-year, yearly): 3/3 [measured] 58.1%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
+- Capital adequacy ratio: 2/4 [reported figure] 18.0%; 9M 2026, group (source: reported by the bank, via press coverage, 2026-09-30)
+  - Source: [Nigeria Tier 1 Banks: Nine-Month 2026 Results Analysis (Cowryvest)](https://www.cowryvest.com/2026/11/nigeria-tier-1-banks-nine-month-2026-results-analysis.html) (2026-11-09)
+- Non-performing loan ratio: 3/3 [reported figure] 2.8%; FY 2025, group (source: reported by the bank, via press coverage, 2025-12-31)
+  - Source: [First Holdco, others' NPLs soar to N3.27tn on withdrawal of regulatory forbearance (ThisDay via AllAfrica)](https://allafrica.com/stories/202605130686.html) (2026-05-11)
+- Cost of risk (loan-loss provisions / loans): 2/2 [measured] 0.6%; TTM provisions ₦106.33 billion / average gross loans ₦16.99 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦721.97 billion (TTM); last full year ₦718.75 billion (source: stockanalysis_fin)
-- Debt to equity: 2/3 [measured] 0.52x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Free cash flow margin: 3/3 [measured] 354.2%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (payout ratio): 3/3 [measured] 7.3%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Dividend covered by earnings (payout ratio): 0/3 [measured] no cash dividend paid in the last 12 months, so nothing to cover
 
 **Valuation and margin of safety** (16.0/20)
 
 - Price / earnings: 5/5 [measured] 1.8x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Price / book: 3/3 [measured] 0.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 3/3 [measured] 781.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 5/5 [measured] 392.2% (source: this report's valuation, 2026-12-10)
+- Price/book vs what its return on equity justifies: 3/3 [measured] 0.69x; price/book 0.34 vs 0.49 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 5/5 [measured] 218.7% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (5.0/10)
 
@@ -96,11 +104,13 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 0/1 [measured] -0.06; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
 - Trading volume rising: 1/1 [measured] 34.2%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
-**Risk assessment** (1.0/5)
+**Risk assessment** (0.0/5)
 
-- Price volatility: 1/2 [measured] 37.5%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
+- Price volatility: 0/1 [measured] 37.5%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 0/1 [measured] -22.7%; over 59 trading days (source: stockanalysis, 2026-12-10)
-- Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
+- Free to pay dividends (no CBN or legal hold): 0/2 [reported figure] NO: Paid no FY2025 dividend after the CBN required full provisioning for legacy oil and gas loans first. The group says Access Bank's investment-in-subsidiaries ratio above the 10% BOFIA limit has constrained its capacity to pay dividends until capital recalls from subsidiaries are finished. (source: research/bank notes, 2026-12-10)
+  - Source: [Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
+  - Source: [Access Holdings 9M 2026 results (Nairametrics)](https://nairametrics.com/2026/11/02/access-holdings-9m-2026-results-building-a-stronger-foundation-for-sustainable-shareholder-returns/) (2026-11-02)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Open regulatory breach (foreign investment limit) blocking dividends.
   - Source: [Nairametrics on dividends](https://nairametrics.com/2026/05/06/access-holdings-explains-why-it-may-not-pay-dividends-in-2026/) (2026-05-06)
 
@@ -162,12 +172,11 @@ _Analyst price target published by stockanalysis.com: ₦38.56 (third-party esti
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.
 
 ## Missing information
 
-- Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Interest cover ('Interest Coverage' not collected)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
 
 Research notes last reviewed 2026-12-10 by Claude (web research, first pass).

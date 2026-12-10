@@ -85,22 +85,22 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -6.3% (source: ngnmarket, stockanalysis, 2026-12-10)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price above 50-day average: 0/1 [measured] -6.3% (source: stockanalysis, 2026-12-10)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: stockanalysis, 2026-12-10)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
-- Trading volume rising: 0/1 [measured] -27.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
+- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
+- Trading volume rising: 0/1 [measured] -27.1%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 1/2 [measured] 35.6%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Largest fall from a high: 0/1 [measured] -20.3%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price volatility: 1/2 [measured] 35.6%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
+- Largest fall from a high: 0/1 [measured] -20.3%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 1/1 [measured] 288.1x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦19.02 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Average value traded per day: 1/3 [measured] ₦19.02 million; average over 20 trading days (source: stockanalysis, 2026-12-10)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour

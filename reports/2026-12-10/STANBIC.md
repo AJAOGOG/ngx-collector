@@ -2,14 +2,16 @@
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-17 to 2026-12-10 (60 trading days). Sector: FINANCIAL SERVICES.
 
+Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
+
 | | |
 |---|---|
-| **Investment score** | **65 / 100** |
-| Points that could be checked | 93 / 100 (confidence: high) |
+| **Investment score** | **70 / 100** |
+| Points that could be checked | 94 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦160.00 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦160.50 |
-| Margin of safety | 0.3% (price below value) |
+| Estimated value (base case) | ₦157.03 |
+| Margin of safety | -1.9% (price above value) |
 | Dividends, last 12 months | ₦8.50 per share (yield 5.3%) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -17,45 +19,47 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦108.88 | -32.0% | earnings ₦29.40 x 6 P/E averaged with dividend ₦8.50 growing 5.0% a year, discounted at 26.6% |
-| Base | ₦160.50 | 0.3% | earnings ₦29.40 x 9 P/E averaged with dividend ₦8.50 growing 10.0% a year, discounted at 26.6% |
-| Bull | ₦233.30 | 45.8% | earnings ₦29.40 x 13 P/E averaged with dividend ₦8.50 growing 15.0% a year, discounted at 26.6% |
+| Bear | ₦117.92 | -26.3% | earnings ₦29.40 x 6 P/E averaged with dividend ₦8.50 growing 5.0% a year, discounted at 26.6% averaged with book value ₦89.26 x 1.52 P/B justified by 37.9% ROE (5.0% growth) |
+| Base | ₦157.03 | -1.9% | earnings ₦29.40 x 9 P/E averaged with dividend ₦8.50 growing 10.0% a year, discounted at 26.6% averaged with book value ₦89.26 x 1.68 P/B justified by 37.9% ROE (10.0% growth) |
+| Bull | ₦214.32 | 34.0% | earnings ₦29.40 x 13 P/E averaged with dividend ₦8.50 growing 15.0% a year, discounted at 26.6% averaged with book value ₦89.26 x 1.98 P/B justified by 37.9% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦136.42 (15% under base value); strong value below ₦112.35 (30% under).  
+**Entry price range (guide):** buy below ₦133.47 (15% under base value); strong value below ₦109.92 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 10.0 / 15 | 12 of 15 |
-| Financial strength and earnings quality | 11.0 / 15 | 15 of 15 |
+| Business quality and competitive advantage | 13.0 / 15 | 15 of 15 |
+| Financial strength and earnings quality | 12.0 / 15 | 12 of 15 |
 | Valuation and margin of safety | 10.0 / 20 | 20 of 20 |
 | Management and corporate governance | 8.0 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
-| Risk assessment | 4.0 / 5 | 4 of 5 |
+| Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **65.0 / 100** | **93 of 100** |
+| **Total** | **70.0 / 100** | **94 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (10.0/15)
+**Business quality and competitive advantage** (13.0/15)
 
 - Business model and moat (research): 8/10 [research] Diversified group: banking plus large pension and asset management arms (pension business 9M PBT N52.58bn). 9M 2026 PBT +35.05% to N531.88bn, PAT +33% to N370.36bn, fees +26.48%. Net interest income fell 14.93% and trading revenue (N210.13bn vs N23.86bn) drove much of the rise.
   - Source: [Stanbic IBTC's pre-tax profit rises 35% in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
   - Source: [Stanbic IBTC pension business posts N52.58 billion pre-tax profit in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/24/stanbic-ibtc-pension-business-posts-n52-58-billion-pre-tax-profit-in-9m-2026/) (2026-10-24)
-- Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
+- Cost-to-income ratio: 3/3 [reported figure] 35.9%; H1 2026, group (source: reported by the bank, via press coverage, 2026-06-30)
+  - Source: [Stanbic IBTC H1 2026 (MarketForces Africa)](https://dmarketforces.com/stanbic-ibtc-profit-surge-masks-major-shift-in-earnings-mix/) (2026-10-05)
 - Return on equity: 2/2 [measured] 37.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Financial strength and earnings quality** (11.0/15)
+**Financial strength and earnings quality** (12.0/15)
 
-- Revenue growth (3-year, yearly): 3/3 [measured] 56.7%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
+- Capital adequacy ratio: 4/4 [reported figure] 25.1%; H1 2026, group (source: reported by the bank, via press coverage, 2026-06-30)
+  - Source: [Stanbic IBTC profit surge masks major shift in earnings mix (MarketForces Africa)](https://dmarketforces.com/stanbic-ibtc-profit-surge-masks-major-shift-in-earnings-mix/) (2026-10-05)
+- Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
+- Cost of risk (loan-loss provisions / loans): 2/2 [measured] 0.1%; TTM provisions ₦1.51 billion / average gross loans ₦2.58 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦467.50 billion (TTM); last full year ₦376.53 billion (source: stockanalysis_fin)
-- Debt to equity: 2/3 [measured] 0.52x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Free cash flow margin: 0/3 [measured] -63.3%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Dividend covered by earnings (payout ratio): 3/3 [measured] 21.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
 **Valuation and margin of safety** (10.0/20)
@@ -63,8 +67,8 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Price / earnings: 5/5 [measured] 5.4x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Price / book: 2/3 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Dividend yield: 1/4 [measured] 5.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 0/3 [measured] -26.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 2/5 [measured] 0.3% (source: this report's valuation, 2026-12-10)
+- Price/book vs what its return on equity justifies: 1/3 [measured] 1.07x; price/book 1.79 vs 1.68 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 1/5 [measured] -1.9% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (8.0/10)
 
@@ -99,11 +103,12 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 0/1 [measured] -0.53; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
 - Trading volume rising: 1/1 [measured] 11.8%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
-**Risk assessment** (4.0/5)
+**Risk assessment** (5.0/5)
 
-- Price volatility: 2/2 [measured] 24.0%; annualised, from 60 trading days (source: stockanalysis, 2026-12-10)
+- Price volatility: 1/1 [measured] 24.0%; annualised, from 60 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -5.0%; over 60 trading days (source: stockanalysis, 2026-12-10)
-- Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
+- Free to pay dividends (no CBN or legal hold): 2/2 [reported figure] yes: Paid a N4.50 interim dividend for 2026 (cash or scrip) in November 2026. (source: research/bank notes, 2026-12-10)
+  - Source: [Stanbic IBTC's pre-tax profit rises 35% in 9M 2026, sets N159.86 scrip dividend price (Nairametrics)](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
 
@@ -164,12 +169,12 @@ _Analyst price target published by stockanalysis.com: ₦158.60 (third-party est
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.
 
 ## Missing information
 
-- Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
+- Financial strength and earnings quality: Non-performing loan ratio (no reported non-performing loan ratio in research/bank notes)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Interest cover ('Interest Coverage' not collected)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
 
 Research notes last reviewed 2026-12-10 by Claude (web research, first pass).

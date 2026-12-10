@@ -1,15 +1,17 @@
-# FIDELITYBK: FIDELITYBK
+# FIDELITYBK: Fidelity Bank Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
+Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
+
 | | |
 |---|---|
-| **Investment score** | **36 / 100** |
-| Points that could be checked | 54 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 54 of 100 points could be checked (need 70)) |
+| **Investment score** | **51 / 100** |
+| Points that could be checked | 89 / 100 (confidence: high) |
+| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦20.00 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦32.13 |
-| Margin of safety | 60.6% (price below value) |
+| Estimated value (base case) | ₦22.33 |
+| Margin of safety | 11.7% (price below value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -17,71 +19,79 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦21.42 | 7.1% | earnings ₦3.57 x 6 P/E |
-| Base | ₦32.13 | 60.6% | earnings ₦3.57 x 9 P/E |
-| Bull | ₦46.41 | 132.1% | earnings ₦3.57 x 13 P/E |
+| Bear | ₦18.07 | -9.7% | earnings ₦3.57 x 6 P/E averaged with book value ₦21.94 x 0.67 P/B justified by 19.5% ROE (5.0% growth) |
+| Base | ₦22.33 | 11.7% | earnings ₦3.57 x 9 P/E averaged with book value ₦21.94 x 0.57 P/B justified by 19.5% ROE (10.0% growth) |
+| Bull | ₦27.44 | 37.2% | earnings ₦3.57 x 13 P/E averaged with book value ₦21.94 x 0.39 P/B justified by 19.5% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦27.31 (15% under base value); strong value below ₦22.49 (30% under).  
+**Entry price range (guide):** buy below ₦18.98 (15% under base value); strong value below ₦15.63 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 1.0 / 15 | 2 of 15 |
-| Financial strength and earnings quality | 7.0 / 15 | 12 of 15 |
-| Valuation and margin of safety | 13.0 / 20 | 20 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Business quality and competitive advantage | 6.0 / 15 | 12 of 15 |
+| Financial strength and earnings quality | 8.0 / 15 | 12 of 15 |
+| Valuation and margin of safety | 10.0 / 20 | 20 of 20 |
+| Management and corporate governance | 6.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
 | Risk assessment | 1.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **36.0 / 100** | **54 of 100** |
+| **Total** | **51.0 / 100** | **89 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (1.0/15)
+**Business quality and competitive advantage** (6.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
-- Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
+- Business model and moat (research): 5/10 [research] Mid-sized commercial bank with N7.3trn customer deposits and N4.6trn loans (Q1 2026). Q1 2026 PBT fell 12.57% to N92.4bn and net interest income fell to N180.7bn from N190.8bn although gross earnings rose 37.89%. 9M 2026 results were not found in a free source.
+  - Source: [Fidelity Bank records N92.4 billion Q1 2026 profit (Nairametrics)](https://nairametrics.com/2026/05/26/fidelity-bank-records-n92-4-billion-q1-2026-profit/) (2026-05-26)
+- Cost-to-income ratio: 0/3 [reported figure] missing: no reported cost-to-income ratio in research/bank notes
 - Return on equity: 1/2 [measured] 19.5%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Financial strength and earnings quality** (7.0/15)
+**Financial strength and earnings quality** (8.0/15)
 
-- Revenue growth (3-year, yearly): 3/3 [measured] 65.5%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
+- Capital adequacy ratio: 4/4 [reported figure] 30.9%; FY 2025, bank (source: reported by the bank, via press coverage, 2025-12-31)
+  - Source: [Fidelity Bank grows gross earnings by 45.6% for FY 2025 (AllAfrica)](https://allafrica.com/stories/202605130597.html) (2026-05-12)
+- Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
+- Cost of risk (loan-loss provisions / loans): 2/2 [measured] 0.5%; TTM provisions ₦23.42 billion / average gross loans ₦4.69 trillion (source: stockanalysis_fin, 2026-03-31)
 - Profitable and growing profit: 2/3 [measured] net income ₦225.81 billion (TTM); last full year ₦242.44 billion (source: stockanalysis_fin)
-- Debt to equity: 2/3 [measured] 0.77x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Free cash flow margin: 0/3 [measured] -142.3%; TTM (source: stockanalysis_fin, 2026-03-31)
-- Dividend covered by earnings (payout ratio): 0/3 [measured] missing: 'Payout Ratio' not collected
+- Dividend covered by earnings (payout ratio): 0/3 [measured] no cash dividend paid in the last 12 months, so nothing to cover
 
-**Valuation and margin of safety** (13.0/20)
+**Valuation and margin of safety** (10.0/20)
 
 - Price / earnings: 5/5 [measured] 5.6x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Price / book: 3/3 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 0/3 [measured] -90.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 5/5 [measured] 60.6% (source: this report's valuation, 2026-12-10)
+- Price/book vs what its return on equity justifies: 0/3 [measured] 1.60x; price/book 0.91 vs 0.57 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 2/5 [measured] 11.7% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (6.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 3/7 [research] Raised N273bn through a public offer and rights issue and planned a N200bn private placement to reach N500bn capital; CBN lists it as compliant. It said in June 2025 it would exit forbearance and pay a 2025 dividend, but the collected data shows no dividend in the last 12 months, and H1 2026 results were delayed to September.
+  - Source: [Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)](https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout) (2025-06-19)
+  - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
+  - Source: [Fidelity bank delays H1 results to September (Guardian)](https://guardian.ng/?p=2904657) (2026)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (6.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 6/10 [research] Met the new CBN capital requirement. Sector asset quality is under pressure after forbearance was withdrawn.
+  - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
 
-**Growth prospects and catalysts** (7.0/10)
+**Growth prospects and catalysts** (8.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 44.2%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 40.6%; 2022 total ₦0.45 to 2025 total ₦1.25 per share (source: stockanalysis, 2025)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] A return to dividends would be the main catalyst; no date found.
+  - Source: [Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)](https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout) (2025-06-19)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Net interest income is shrinking as funding costs rise; earnings are sensitive to rates.
+  - Source: [Fidelity Bank records N92.4 billion Q1 2026 profit (Nairametrics)](https://nairametrics.com/2026/05/26/fidelity-bank-records-n92-4-billion-q1-2026-profit/) (2026-05-26)
 
 **Market sentiment and technical analysis** (1.0/5)
 
@@ -93,10 +103,12 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 63.4%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
+- Price volatility: 0/1 [measured] 63.4%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -19.8%; over 59 trading days (source: stockanalysis, 2026-12-10)
-- Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Free to pay dividends (no CBN or legal hold): 0/2 [measured] missing: no cash dividend in the last 12 months and no research note on why
+- Red flags: governance, legal, regulatory (research): 0/1 [research] Delayed half-year results and no dividend in the last 12 months despite a 2025 promise to pay.
+  - Source: [Fidelity bank delays H1 results to September (Guardian)](https://guardian.ng/?p=2904657) (2026)
+  - Source: [Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)](https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout) (2025-06-19)
 
 **Liquidity and ownership structure** (3.0/5)
 
@@ -134,19 +146,20 @@ Source: stockanalysis. 3-year dividend growth: 40.6%. Payout ratio: n/a ('Payout
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/FIDELITYBK.yaml)._
+- Large deposit base and fresh capital; cheap if dividends resume.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/FIDELITYBK.yaml)._
+- No dividend paid in the last 12 months (collected data).
+- Profit fell in Q1 2026; H1 results were delayed.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/FIDELITYBK.yaml)._
+- FY 2026 results and dividend decision.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/FIDELITYBK.yaml)._
+- Another year without a dividend.
 
 _Analyst price target published by stockanalysis.com: ₦26.99 (third-party estimate, not this report's view)._
 
@@ -156,19 +169,16 @@ _Analyst price target published by stockanalysis.com: ₦26.99 (third-party esti
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
-- Financial strength and earnings quality: Dividend covered by earnings (payout ratio) ('Payout Ratio' not collected)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
+- Business quality and competitive advantage: Cost-to-income ratio (no reported cost-to-income ratio in research/bank notes)
+- Financial strength and earnings quality: Non-performing loan ratio (no reported non-performing loan ratio in research/bank notes)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
+- Risk assessment: Free to pay dividends (no CBN or legal hold) (no cash dividend in the last 12 months and no research note on why)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._
