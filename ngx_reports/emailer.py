@@ -106,8 +106,12 @@ def main(argv=None):
     user = (os.environ.get("GMAIL_USER") or "").strip()
     pwd = re.sub(r"\s", "", os.environ.get("GMAIL_APP_PASSWORD") or "")
     to = [a.strip() for a in os.environ.get("REPORT_EMAIL_TO", "").split(",") if a.strip()]
-    print(f"Email: sender set: {'@' in user}; app password length: {len(pwd)} (should be 16); "
-          f"recipients: {len(to)}.")
+    def mask(a):
+        name, _, dom = a.partition("@")
+        return f"{name[:3]}***@{dom}" if dom else f"(not an address: {len(a)} chars)"
+    print(f"Email: sender {mask(user)}{' (contains a comma or space!)' if re.search(r'[,\s;]', user) else ''}; "
+          f"app password length {len(pwd)} (should be 16), letters only: {pwd.isalpha()}; "
+          f"recipients: {', '.join(mask(a) for a in to)}.")
     if not (user and pwd and to):
         print("Email: skipped, the GMAIL_USER, GMAIL_APP_PASSWORD or REPORT_EMAIL_TO secret is not set.")
         return 0
@@ -130,6 +134,8 @@ def main(argv=None):
             print(f"Email: Gmail refused the login ({exc.smtp_code}). Check GMAIL_USER and that "
                   f"GMAIL_APP_PASSWORD is a 16-letter app password, not the normal password.")
             return 1
+        except smtplib.SMTPServerDisconnected as exc:
+            errors.append(f"{attempt.__name__}: Gmail closed the connection during sign-in ({exc})")
         except (smtplib.SMTPException, OSError) as exc:
             errors.append(f"{attempt.__name__}: {type(exc).__name__}: {exc}")
     print("Email: could not send. " + " | ".join(errors))

@@ -12,6 +12,10 @@ on:
         description: "Also scan all stocks for dividend payers"
         type: boolean
         default: false
+      email_only:
+        description: "Only email the latest saved report now (no data collection)"
+        type: boolean
+        default: false
       email_now:
         description: "Email the report now, whatever the day"
         type: boolean
@@ -26,7 +30,7 @@ concurrency:                    # one run at a time, so two runs never try to sa
   cancel-in-progress: false
 jobs:
   email:
-    if: github.event.schedule == '0 7 * * 1-5'
+    if: github.event.schedule == '0 7 * * 1-5' || inputs.email_only
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -39,9 +43,9 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
-        run: python -m ngx_reports.emailer
+        run: python -m ngx_reports.emailer ${{ inputs.email_only && '--force' || '' }}
   collect:
-    if: github.event.schedule != '0 7 * * 1-5'
+    if: github.event.schedule != '0 7 * * 1-5' && !inputs.email_only
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
