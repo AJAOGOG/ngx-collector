@@ -1,0 +1,62 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Unilever Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Foods, personal care and beauty. 9M 2026 revenue N184.01bn (+18.4%), PAT N26.40bn (+20.1%), gross margin
+      about 46%. Foods grew 29.8% while personal care fell 3.5%.
+    sources:
+      - {title: "Foods power Unilever Nigeria's profit growth as personal care sales slide (Nairametrics)", url: "https://nairametrics.com/2026/11/02/foods-power-unilever-nigerias-profit-growth-as-personal-care-sales-slide/", date: "2026-11-02"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Net cash: N91.34bn cash against N2.38bn of borrowings and leases. Declared a N2 interim dividend.
+      Operating cash after tax fell to N10.26bn from N32.83bn.
+    sources:
+      - {title: "Foods power Unilever Nigeria's profit growth as personal care sales slide (Nairametrics)", url: "https://nairametrics.com/2026/11/02/foods-power-unilever-nigerias-profit-growth-as-personal-care-sales-slide/", date: "2026-11-02"}
+      - {title: "Unilever Nigeria 9M net profit rises 20% to N26.4bn, declares N2 interim dividend (NGN Market)", url: "https://ngnmarket.com/blog/unilever-nigeria-9m-net-profit-rises-20-to-n26-4bn-declares-n2-interim-dividend", date: "2026-10"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Fast-moving consumer goods with steady demand but weak household budgets; personal care is losing
+      ground.
+    sources:
+      - {title: "Foods power Unilever Nigeria's profit growth as personal care sales slide (Nairametrics)", url: "https://nairametrics.com/2026/11/02/foods-power-unilever-nigerias-profit-growth-as-personal-care-sales-slide/", date: "2026-11-02"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Capex rose to N8.95bn from N1.09bn; no specific new catalyst found.
+    sources:
+      - {title: "Foods power Unilever Nigeria's profit growth as personal care sales slide (Nairametrics)", url: "https://nairametrics.com/2026/11/02/foods-power-unilever-nigerias-profit-growth-as-personal-care-sales-slide/", date: "2026-11-02"}
+  macro:
+    points: 3
+    max: 5
+    why: >-
+      Consumer spending and input costs; net cash removes rate risk.
+    sources:
+      - {title: "Foods power Unilever Nigeria's profit growth as personal care sales slide (Nairametrics)", url: "https://nairametrics.com/2026/11/02/foods-power-unilever-nigerias-profit-growth-as-personal-care-sales-slide/", date: "2026-11-02"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Foods power Unilever Nigeria's profit growth as personal care sales slide (Nairametrics)", url: "https://nairametrics.com/2026/11/02/foods-power-unilever-nigerias-profit-growth-as-personal-care-sales-slide/", date: "2026-11-02"}
+notes:
+  thesis:
+    - "Debt-free consumer company growing profit about 20% and paying interims."
+  concerns:
+    - "P/E 17.1x and price-to-book 6x at N109 (Nairametrics, Oct 2026)."
+    - "Weak cash conversion in 2026."
+  catalysts:
+    - "FY 2026 results and final dividend."
+  invalidation:
+    - "Foods growth slows below 10%."

@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Custodian Investment Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Insurance (life and general), trustees, property and finance. 9M 2026 PBT N66.20bn (+25.52%), PAT
+      N57.59bn (+26.17%), gross revenue +46.92%. Insurance revenue fell 4.81% while interest income tripled.
+    sources:
+      - {title: "Custodian Investment's nine-month pre-tax profit rises 25.52% to N66.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/custodian-investments-nine-month-pre-tax-profit-rises-25-52-to-n66-20-billion/", date: "2026-10-30"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Equity up 26.36% to N276.16bn. Management expenses more than doubled and operating cash flow turned
+      negative (-N27.03bn).
+    sources:
+      - {title: "Custodian Investment's nine-month pre-tax profit rises 25.52% to N66.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/custodian-investments-nine-month-pre-tax-profit-rises-25-52-to-n66-20-billion/", date: "2026-10-30"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Insurance law (NIIRA 2025) raised minimum capital (N15bn non-life, N10bn life) with a July 2026
+      deadline, which should consolidate the sector.
+    sources:
+      - {title: "NAICOM issues recapitalisation guidelines, gives insurers July 2026 compliance deadline (TheCable)", url: "https://www.thecable.ng/naicom-issues-recapitalisation-guidelines-gives-insurers-july-2026-compliance-deadline", date: "2025-09-09"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      No specific catalyst found.
+    sources:
+      - {title: "Custodian Investment's nine-month pre-tax profit rises 25.52% to N66.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/custodian-investments-nine-month-pre-tax-profit-rises-25-52-to-n66-20-billion/", date: "2026-10-30"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Profit leans on interest income, so falling rates would hurt.
+    sources:
+      - {title: "Custodian Investment's nine-month pre-tax profit rises 25.52% to N66.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/custodian-investments-nine-month-pre-tax-profit-rises-25-52-to-n66-20-billion/", date: "2026-10-30"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Custodian Investment's nine-month pre-tax profit rises 25.52% to N66.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/custodian-investments-nine-month-pre-tax-profit-rises-25-52-to-n66-20-billion/", date: "2026-10-30"}
+notes:
+  thesis:
+    - "Diversified financial group growing profit about 25% and paying dividends (yield about 4% in collected data)."
+  concerns:
+    - "Core insurance revenue shrinking; profit relies on interest income."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Insurance service result turns down while rates fall."

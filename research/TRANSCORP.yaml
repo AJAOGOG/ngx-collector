@@ -1,0 +1,61 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Transnational Corporation Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Holding company for power plants (about 20% of Nigeria's installed capacity) and hotels. 9M 2026 revenue
+      N357.4bn (down from N412.4bn), PBT N111.4bn (from N124.5bn), PAT N75.1bn (from N91.4bn); PBT margin
+      31.2%.
+    sources:
+      - {title: "Transcorp Group delivers N111.4 billion profit before tax in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/28/transcorp-group-delivers-₦111-4-billion-profit-before-tax-in-9m-2026-expands-margins-and-strengthens-balance-sheet/", date: "2026-10-28"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Cost control lifted margins; cash doubled to N45.9bn; interim dividend declared for H1 2026. Hotels PAT
+      +5%.
+    sources:
+      - {title: "Transcorp Group delivers N111.4 billion profit before tax in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/28/transcorp-group-delivers-₦111-4-billion-profit-before-tax-in-9m-2026-expands-margins-and-strengthens-balance-sheet/", date: "2026-10-28"}
+      - {title: "Transcorp Group posts N241.5bn revenue, N75.9bn PBT, declares interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/07/24/hy-results-transcorp-group-posts-n241-5bn-revenue-n75-9bn-pbt-declares-interim-dividend/", date: "2026-07-24"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Power sector suffers transmission vandalism, gas shortages and slow payments; hotels are steadier.
+    sources:
+      - {title: "Transcorp Group delivers N111.4 billion profit before tax in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/28/transcorp-group-delivers-₦111-4-billion-profit-before-tax-in-9m-2026-expands-margins-and-strengthens-balance-sheet/", date: "2026-10-28"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Recovery depends on grid and gas fixes outside the company's control.
+    sources:
+      - {title: "Transcorp Group delivers N111.4 billion profit before tax in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/28/transcorp-group-delivers-₦111-4-billion-profit-before-tax-in-9m-2026-expands-margins-and-strengthens-balance-sheet/", date: "2026-10-28"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Regulated tariffs, gas supply and government payment risk.
+    sources:
+      - {title: "Transcorp Group delivers N111.4 billion profit before tax in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/28/transcorp-group-delivers-₦111-4-billion-profit-before-tax-in-9m-2026-expands-margins-and-strengthens-balance-sheet/", date: "2026-10-28"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Transcorp Group delivers N111.4 billion profit before tax in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/28/transcorp-group-delivers-₦111-4-billion-profit-before-tax-in-9m-2026-expands-margins-and-strengthens-balance-sheet/", date: "2026-10-28"}
+notes:
+  thesis:
+    - "Diversified power and hospitality group with a good dividend (yield about 6.7% in collected data)."
+  concerns:
+    - "Revenue and profit fell in 9M 2026 on grid constraints."
+  catalysts:
+    - "FY 2026 results and final dividend."
+  invalidation:
+    - "Power revenue keeps falling for another two quarters."

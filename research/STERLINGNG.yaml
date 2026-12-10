@@ -1,0 +1,62 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: bank-specific figures live in research/bank/STERLINGNG.yaml (bank model).
+name: Sterling Financial Holdings Company Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Smaller bank holding company (assets N5.10trn). 9M 2026 PBT N97.28bn (+37.09%), PAT N75.37bn (+20.99%),
+      loans +28.77%, deposits +28.74%. Restated EPS fell 11.47% after a share reconstruction and public offer.
+    sources:
+      - {title: "Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/", date: "2026-10-29"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      NPL ratio 4.6%, slightly down. Credit impairment rose to N40.28bn from N8.09bn. Met the new CBN capital
+      requirement via a public offering.
+    sources:
+      - {title: "Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/", date: "2026-10-29"}
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Mid-tier player in a recapitalised sector with asset-quality pressure.
+    sources:
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Balance sheet growth of about 30%; no other catalyst found.
+    sources:
+      - {title: "Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/", date: "2026-10-29"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Rate-sensitive earnings; tax charge rose to N21.91bn from N8.66bn.
+    sources:
+      - {title: "Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Growing smaller bank with NPLs under 5%."
+  concerns:
+    - "No dividend in the last 12 months (collected data)."
+    - "Impairments rising fast."
+  catalysts:
+    - "FY 2026 results and dividend decision."
+  invalidation:
+    - "NPL ratio rises above 5%."

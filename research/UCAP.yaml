@@ -1,0 +1,62 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: United Capital Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Investment bank, asset manager and trustee (N1.04trn managed funds). 9M 2026 PBT N41.58bn (+66.24%), PAT
+      N34.83bn (+64.51%), fees +26.63%. Investment income is now the largest earnings line.
+    sources:
+      - {title: "United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)", url: "https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/", date: "2026-10-27"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      No defaults on borrowings, borrowed funds down 14%; 30 kobo interim dividend in 2026; bought a 5% stake
+      in NGX Group.
+    sources:
+      - {title: "United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)", url: "https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/", date: "2026-10-27"}
+      - {title: "United Capital reports N24.77 billion H1 pre-tax profit, declares 30 kobo dividend (Nairametrics)", url: "https://nairametrics.com/2026/07/28/united-capital-reports-n24-77-billion-h1-pre-tax-profit-declares-30-kobo-dividend", date: "2026-07-28"}
+      - {title: "United Capital acquires 5% equity stake in NGX (Nairametrics)", url: "https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/", date: "2026-06-15"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Nigerian capital markets are busy in 2026, which helps advisory, trading and fund fees.
+    sources:
+      - {title: "United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)", url: "https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/", date: "2026-10-27"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Fund growth and the NGX stake.
+    sources:
+      - {title: "United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)", url: "https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/", date: "2026-10-27"}
+      - {title: "United Capital acquires 5% equity stake in NGX (Nairametrics)", url: "https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/", date: "2026-06-15"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Profit depends on interest rates and market conditions (said by the article).
+    sources:
+      - {title: "United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)", url: "https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/", date: "2026-10-27"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)", url: "https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/", date: "2026-10-27"}
+notes:
+  thesis:
+    - "Growing financial-services firm with a good dividend (yield about 6.3% in collected data)."
+  concerns:
+    - "Earnings lean on investment income that swings with rates."
+  catalysts:
+    - "FY 2026 results and final dividend."
+  invalidation:
+    - "Investment income falls sharply when rates drop."

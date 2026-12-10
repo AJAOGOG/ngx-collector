@@ -1,0 +1,67 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Geregu Power Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 2
+    max: 10
+    why: >-
+      Gas-fired power plant. 9M 2026 revenue collapsed 80.71% to N25.35bn and PBT fell 79.85% to N7.55bn;
+      profit was propped up by a N16.12bn impairment reversal.
+    sources:
+      - {title: "Geregu Power's 9M pre-tax profit falls 79.85% despite beating Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/10/31/geregu-powers-9m-pre-tax-profit-falls-79-85-despite-beating-q3-forecast/", date: "2026-10-31"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Receivables cut to N126.39bn from N201.11bn, but admin costs rose 127% and equity fell 28% after
+      distributions.
+    sources:
+      - {title: "Geregu Power's 9M pre-tax profit falls 79.85% despite beating Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/10/31/geregu-powers-9m-pre-tax-profit-falls-79-85-despite-beating-q3-forecast/", date: "2026-10-31"}
+  industry:
+    points: 3
+    max: 10
+    why: >-
+      Power sector payment and grid problems; Geregu's sales dropped sharply.
+    sources:
+      - {title: "Geregu Power's 9M pre-tax profit falls 79.85% despite beating Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/10/31/geregu-powers-9m-pre-tax-profit-falls-79-85-despite-beating-q3-forecast/", date: "2026-10-31"}
+  growth_catalysts:
+    points: 0
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Geregu Power's 9M pre-tax profit falls 79.85% despite beating Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/10/31/geregu-powers-9m-pre-tax-profit-falls-79-85-despite-beating-q3-forecast/", date: "2026-10-31"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Depends on gas supply, tariffs and government payments.
+    sources:
+      - {title: "Geregu Power's 9M pre-tax profit falls 79.85% despite beating Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/10/31/geregu-powers-9m-pre-tax-profit-falls-79-85-despite-beating-q3-forecast/", date: "2026-10-31"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Geregu Power's 9M pre-tax profit falls 79.85% despite beating Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/10/31/geregu-powers-9m-pre-tax-profit-falls-79-85-despite-beating-q3-forecast/", date: "2026-10-31"}
+  ownership:
+    points: 0
+    max: 2
+    why: >-
+      Listed among nine NGX 30 stocks with a free float below 20%.
+    sources:
+      - {title: "Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)", url: "https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/", date: "2026-11-20"}
+notes:
+  thesis:
+    - "Only a recovery play; current earnings are much lower."
+  concerns:
+    - "Revenue down 81%; profit relies on a one-off reversal."
+    - "Small free float."
+  catalysts:
+    - "Q4 2026 results."
+  invalidation:
+    - "Another quarter of sub-N10bn revenue."

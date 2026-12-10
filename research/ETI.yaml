@@ -1,0 +1,64 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: bank-specific figures live in research/bank/ETI.yaml (bank model).
+name: Ecobank Transnational Incorporated
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Pan-African bank that reports in dollars and earns in many currencies. 9M 2026 PBT $736.94m (+12% in
+      dollars), flat in naira at N1.01trn; cost-to-income 47.8%.
+    sources:
+      - {title: "Ecobank reports N1.01 trillion 9M pre-tax profit (Nairametrics)", url: "https://nairametrics.com/2026/10/29/ecobank-reports-n1-01-trillion-9m-pre-tax-profit-as-q3-earnings-rise-8-13/", date: "2026-10-29"}
+      - {title: "Ecobank surpasses $2 billion in revenue despite Nigerian burden and UEMOA decline (Financial Afrik)", url: "https://www.financialafrik.com/en/2026/10/28/ecobank-surpasses-2-billion-in-revenue-despite-nigerian-burden-and-uemoa-decline/", date: "2026-10-28"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Stage 3 loans fell to 7.5% from 9.4% but remain high. 2025 net loan impairments N707.53bn. Nigerian unit
+      is described as a burden on group results.
+    sources:
+      - {title: "Ecobank reports N1.01 trillion 9M pre-tax profit (Nairametrics)", url: "https://nairametrics.com/2026/10/29/ecobank-reports-n1-01-trillion-9m-pre-tax-profit-as-q3-earnings-rise-8-13/", date: "2026-10-29"}
+      - {title: "Forbearance burden: nine banks' N3.24trn exposure (ThisDay)", url: "https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/", date: "2026-05-02"}
+      - {title: "Ecobank surpasses $2 billion in revenue despite Nigerian burden and UEMOA decline (Financial Afrik)", url: "https://www.financialafrik.com/en/2026/10/28/ecobank-surpasses-2-billion-in-revenue-despite-nigerian-burden-and-uemoa-decline/", date: "2026-10-28"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Diversified across African banking markets, which spreads country risk.
+    sources:
+      - {title: "Ecobank surpasses $2 billion in revenue despite Nigerian burden and UEMOA decline (Financial Afrik)", url: "https://www.financialafrik.com/en/2026/10/28/ecobank-surpasses-2-billion-in-revenue-despite-nigerian-burden-and-uemoa-decline/", date: "2026-10-28"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Improving asset quality; no specific catalyst found.
+    sources:
+      - {title: "Ecobank reports N1.01 trillion 9M pre-tax profit (Nairametrics)", url: "https://nairametrics.com/2026/10/29/ecobank-reports-n1-01-trillion-9m-pre-tax-profit-as-q3-earnings-rise-8-13/", date: "2026-10-29"}
+  macro:
+    points: 3
+    max: 5
+    why: >-
+      Dollar-reporting group; naira weakness raises naira-reported profit but many currencies add volatility.
+    sources:
+      - {title: "Ecobank reports N1.01 trillion 9M pre-tax profit (Nairametrics)", url: "https://nairametrics.com/2026/10/29/ecobank-reports-n1-01-trillion-9m-pre-tax-profit-as-q3-earnings-rise-8-13/", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Ecobank reports N1.01 trillion 9M pre-tax profit (Nairametrics)", url: "https://nairametrics.com/2026/10/29/ecobank-reports-n1-01-trillion-9m-pre-tax-profit-as-q3-earnings-rise-8-13/", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Dollar earner across Africa, paying a dividend (yield about 3.2% in collected data)."
+  concerns:
+    - "Stage 3 loans 7.5%; Nigerian unit weak."
+    - "Loans and equity shrank in naira terms in 9M 2026."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Stage 3 loans rise again."

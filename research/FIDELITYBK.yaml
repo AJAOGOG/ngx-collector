@@ -1,0 +1,68 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: bank-specific figures live in research/bank/FIDELITYBK.yaml (bank model).
+name: Fidelity Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Mid-sized commercial bank with N7.3trn customer deposits and N4.6trn loans (Q1 2026). Q1 2026 PBT fell
+      12.57% to N92.4bn and net interest income fell to N180.7bn from N190.8bn although gross earnings rose
+      37.89%. 9M 2026 results were not found in a free source.
+    sources:
+      - {title: "Fidelity Bank records N92.4 billion Q1 2026 profit (Nairametrics)", url: "https://nairametrics.com/2026/05/26/fidelity-bank-records-n92-4-billion-q1-2026-profit/", date: "2026-05-26"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Raised N273bn through a public offer and rights issue and planned a N200bn private placement to reach
+      N500bn capital; CBN lists it as compliant. It said in June 2025 it would exit forbearance and pay a 2025
+      dividend, but the collected data shows no dividend in the last 12 months, and H1 2026 results were
+      delayed to September.
+    sources:
+      - {title: "Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)", url: "https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout", date: "2025-06-19"}
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+      - {title: "Fidelity bank delays H1 results to September (Guardian)", url: "https://guardian.ng/?p=2904657", date: "2026"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Met the new CBN capital requirement. Sector asset quality is under pressure after forbearance was
+      withdrawn.
+    sources:
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      A return to dividends would be the main catalyst; no date found.
+    sources:
+      - {title: "Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)", url: "https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout", date: "2025-06-19"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Net interest income is shrinking as funding costs rise; earnings are sensitive to rates.
+    sources:
+      - {title: "Fidelity Bank records N92.4 billion Q1 2026 profit (Nairametrics)", url: "https://nairametrics.com/2026/05/26/fidelity-bank-records-n92-4-billion-q1-2026-profit/", date: "2026-05-26"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      Delayed half-year results and no dividend in the last 12 months despite a 2025 promise to pay.
+    sources:
+      - {title: "Fidelity bank delays H1 results to September (Guardian)", url: "https://guardian.ng/?p=2904657", date: "2026"}
+      - {title: "Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)", url: "https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout", date: "2025-06-19"}
+notes:
+  thesis:
+    - "Large deposit base and fresh capital; cheap if dividends resume."
+  concerns:
+    - "No dividend paid in the last 12 months (collected data)."
+    - "Profit fell in Q1 2026; H1 results were delayed."
+  catalysts:
+    - "FY 2026 results and dividend decision."
+  invalidation:
+    - "Another year without a dividend."
