@@ -1,12 +1,12 @@
-# FIRSTHOLDCO: FIRSTHOLDCO
+# FIRSTHOLDCO: FirstHoldco Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **25 / 100** |
-| Points that could be checked | 54 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 54 of 100 points could be checked (need 70)) |
+| **Investment score** | **46 / 100** |
+| Points that could be checked | 92 / 100 (confidence: high) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦101.00 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦86.67 |
 | Margin of safety | -14.2% (price above value) |
@@ -28,23 +28,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 1.0 / 15 | 2 of 15 |
+| Business quality and competitive advantage | 7.0 / 15 | 12 of 15 |
 | Financial strength and earnings quality | 9.0 / 15 | 12 of 15 |
 | Valuation and margin of safety | 6.0 / 20 | 20 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 2.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 7.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 4.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
-| Risk assessment | 0.0 / 5 | 3 of 5 |
-| Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **25.0 / 100** | **54 of 100** |
+| Risk assessment | 0.0 / 5 | 4 of 5 |
+| Liquidity and ownership structure | 4.0 / 5 | 5 of 5 |
+| **Total** | **46.0 / 100** | **92 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (1.0/15)
+**Business quality and competitive advantage** (7.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 6/10 [research] 9M 2026 PBT rose 60.84% to N911.24bn and PAT 65.11% to N744.45bn, but net interest income fell 16.02%. Growth came from fees (+48.08%), fair value gains and lower impairments. Deposits rose 21.32% to N22.91trn.
+  - Source: [First HoldCo's pre-tax profit rises 60.84% to N911.24 billion in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/23/first-holdcos-pre-tax-profit-rises-60-84-to-n911-24-billion-in-9m-2026266/) (2026-10-23)
 - Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
 - Return on equity: 1/2 [measured] 12.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +65,29 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 0/3 [measured] -84.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 1/5 [measured] -14.2% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (7.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 4/7 [research] Reset under chairman-shareholder Femi Otedola: a N748bn one-off impairment on legacy loans in FY2025 to "clean house". The bank had over N2trn of bad loans and insider abuses before CBN intervened in 2021. Board targets about a 60% payout ratio once capital allows.
+  - Source: [Otedola attributes First HoldCo's 2025 profit decline to N748bn impairment (Nairametrics)](https://nairametrics.com/2026/02/01/otedola-attributes-first-holdcos-2025-profit-decline-to-n748bn-impairment/) (2026-02-01)
+  - Source: [Otedola eyes over 50% stake in First HoldCo (ThisDay)](https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/) (2026-08-04)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (6.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 6/10 [research] Met the new CBN capital requirement. Sector asset quality under pressure after forbearance ended.
+  - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
 
-**Growth prospects and catalysts** (2.0/10)
+**Growth prospects and catalysts** (4.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] -5.4%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 2/3 [measured] 19.7%; 2022 total ₦0.35 to 2025 total ₦0.60 per share (source: stockanalysis, 2025)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 2/3 [research] Profit recovery after the clean-up and a stated plan to pay about 60% of sustainable earnings.
+  - Source: [ThisDay on Otedola](https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/) (2026-08-04)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Profit relies on FX gains (N86.24bn) and fair value gains; asset growth is in investment securities (+47.92%) more than loans.
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/23/first-holdcos-pre-tax-profit-rises-60-84-to-n911-24-billion-in-9m-2026266/) (2026-10-23)
 
 **Market sentiment and technical analysis** (1.0/5)
 
@@ -96,12 +102,15 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Price volatility: 0/2 [measured] 50.9%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 0/1 [measured] -38.8%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 0/1 [research] History of insider-related bad loans and a CBN-dissolved board (2021); FY2025 dividend expected to be skipped.
+  - Source: [ThisDay on Otedola](https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/) (2026-08-04)
+  - Source: [Nestoil's bad debt triggers dividend freeze (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
 
-**Liquidity and ownership structure** (3.0/5)
+**Liquidity and ownership structure** (4.0/5)
 
 - Average value traded per day: 3/3 [measured] ₦848.44 million; average over 20 trading days (source: stockanalysis, 2026-12-10)
-- Ownership and free float (research): 0/2 [research] missing: no research notes yet
+- Ownership and free float (research): 1/2 [research] Otedola holds 28.5% and wants over 51%. A committed anchor holder, but control could pass to one person.
+  - Source: [ThisDay on Otedola](https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/) (2026-08-04)
 
 ## Market behaviour
 
@@ -133,19 +142,20 @@ Source: stockanalysis. 3-year dividend growth: 19.7%. Payout ratio: n/a ('Payout
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/FIRSTHOLDCO.yaml)._
+- Turnaround: legacy loans written off, profit up 65% in 9M 2026, 60% payout target.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/FIRSTHOLDCO.yaml)._
+- Dividend not yet restored; recovery leans on non-interest income.
+- Share price up 173% in 2026 to Oct 22 (Nairametrics).
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/FIRSTHOLDCO.yaml)._
+- First dividend after the clean-up (FY 2026 results).
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/FIRSTHOLDCO.yaml)._
+- New large impairments, or no FY 2026 dividend.
 
 _Analyst price target published by stockanalysis.com: ₦65.22 (third-party estimate, not this report's view)._
 
@@ -158,16 +168,11 @@ _Analyst price target published by stockanalysis.com: ₦65.22 (third-party esti
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
 - Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
 - Financial strength and earnings quality: Dividend covered by earnings (payout ratio) ('Payout Ratio' not collected)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
-- Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

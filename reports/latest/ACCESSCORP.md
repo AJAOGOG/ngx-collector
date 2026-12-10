@@ -1,12 +1,12 @@
-# ACCESSCORP: ACCESSCORP
+# ACCESSCORP: Access Holdings Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **47 / 100** |
-| Points that could be checked | 57 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 57 of 100 points could be checked (need 70)) |
+| **Investment score** | **64 / 100** |
+| Points that could be checked | 93 / 100 (confidence: high) |
+| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦24.65 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦121.32 |
 | Margin of safety | 392.2% (price below value) |
@@ -28,23 +28,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 1.0 / 15 | 2 of 15 |
+| Business quality and competitive advantage | 7.0 / 15 | 12 of 15 |
 | Financial strength and earnings quality | 14.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 16.0 / 20 | 20 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 5.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 1.0 / 5 | 3 of 5 |
+| Risk assessment | 1.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **47.0 / 100** | **57 of 100** |
+| **Total** | **64.0 / 100** | **93 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (1.0/15)
+**Business quality and competitive advantage** (7.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 6/10 [research] Nigeria's largest bank group by assets (N52.60trn). 9M 2026 PBT rose 8.29% to N667.36bn and PAT 5.95% to N474.17bn, helped by impairments falling 73.45%. Interest expense grew faster than interest income and personnel costs rose 20.51%.
+  - Source: [Access Holdings posts N667.4 billion nine-month pre-tax profit (Nairametrics)](https://nairametrics.com/2026/11/02/access-holdings-posts-n667-4-billion-nine-month-pre-tax-profit-as-q3-earnings-rebound-78-4/) (2026-11-02)
 - Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
 - Return on equity: 1/2 [measured] 18.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +65,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 3/3 [measured] 781.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 5/5 [measured] 392.2% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (5.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 2/7 [research] Foreign banking subsidiaries are about 19.3% of shareholders' funds against a 10% legal limit (BOFIA s.19(8)(c)); regulators gave 12 months to fix it. FY2025 dividends were not approved and no 2026 interim was paid. CEO Innocent Ike.
+  - Source: [Access Holdings explains why it may not pay dividends in 2026 (Nairametrics)](https://nairametrics.com/2026/05/06/access-holdings-explains-why-it-may-not-pay-dividends-in-2026/) (2026-05-06)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (6.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 6/10 [research] Met the new CBN capital requirement. Sector asset quality under pressure after forbearance ended.
+  - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
 
-**Growth prospects and catalysts** (7.0/10)
+**Growth prospects and catalysts** (8.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 46.2%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 31.6%; 2022 total ₦0.90 to 2025 total ₦2.05 per share (source: stockanalysis, 2025)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] Possible divestment or restructuring of foreign units to meet the limit and restart dividends; no date set.
+  - Source: [Nairametrics on dividends](https://nairametrics.com/2026/05/06/access-holdings-explains-why-it-may-not-pay-dividends-in-2026/) (2026-05-06)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Large foreign footprint and rising funding costs (interest paid on deposits N1.25trn vs N805.62bn).
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/11/02/access-holdings-posts-n667-4-billion-nine-month-pre-tax-profit-as-q3-earnings-rebound-78-4/) (2026-11-02)
 
 **Market sentiment and technical analysis** (2.0/5)
 
@@ -96,7 +101,8 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Price volatility: 1/2 [measured] 37.5%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 0/1 [measured] -22.7%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 0/1 [research] Open regulatory breach (foreign investment limit) blocking dividends.
+  - Source: [Nairametrics on dividends](https://nairametrics.com/2026/05/06/access-holdings-explains-why-it-may-not-pay-dividends-in-2026/) (2026-05-06)
 
 **Liquidity and ownership structure** (3.0/5)
 
@@ -134,19 +140,19 @@ Source: stockanalysis. 3-year dividend growth: 31.6%. Payout ratio: 7.3%.
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/ACCESSCORP.yaml)._
+- Biggest balance sheet in Nigerian banking; profit growing modestly.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/ACCESSCORP.yaml)._
+- No dividend for FY2025 or interim 2026 because of a regulatory breach: fails the dividend focus for now.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/ACCESSCORP.yaml)._
+- Fixing the foreign investment limit (12-month window from about May 2026).
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/ACCESSCORP.yaml)._
+- Breach not fixed by mid-2027, or a dilutive capital raise.
 
 _Analyst price target published by stockanalysis.com: ₦38.56 (third-party estimate, not this report's view)._
 
@@ -159,15 +165,11 @@ _Analyst price target published by stockanalysis.com: ₦38.56 (third-party esti
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
 - Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

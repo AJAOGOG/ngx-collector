@@ -1,12 +1,12 @@
-# TOTAL: TOTAL
+# TOTAL: TotalEnergies Marketing Nigeria Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-17 to 2026-12-10 (60 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
-| **Investment score** | **23 / 100** |
-| Points that could be checked | 54 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 54 of 100 points could be checked (need 70)) |
+| **Investment score** | **35 / 100** |
+| Points that could be checked | 90 / 100 (confidence: high) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦518.40 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦161.55 |
 | Margin of safety | -68.8% (price above value) |
@@ -28,23 +28,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 2.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 5.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 8.0 / 15 | 12 of 15 |
 | Valuation and margin of safety | 1.0 / 20 | 20 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 3.0 / 10 | 3 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 6.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 3.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 4.0 / 10 | 6 of 10 |
+| Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 3.0 / 5 | 4 of 5 |
+| Risk assessment | 4.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 3 of 5 |
-| **Total** | **23.0 / 100** | **54 of 100** |
+| **Total** | **35.0 / 100** | **90 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (2.0/15)
+**Business quality and competitive advantage** (5.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 3/10 [research] Fuel and lubricant retailer with thin margins: net margin below 1%, gross margin 11.86%. Back to a 9M 2026 PBT of N8.02bn after a N11.92bn loss a year earlier, and an FY2025 after-tax loss of about N17.18bn.
+  - Source: [TotalEnergies Nigeria returns to N8.02 billion pre-tax profit, misses Q3 forecast (Nairametrics)](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
 - Operating margin: 1/3 [measured] 1.9%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 1/2 [measured] 12.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +65,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 0/3 [measured] 2.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] -68.8% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (6.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 3/7 [research] Q3 PBT of N1.31bn was about half its own N2.62bn forecast. Finance costs (N12.30bn) exceeded pre-tax profit. A new N22.50bn dollar intercompany loan was taken.
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (3.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 3/10 [research] Downstream fuel retail is low-margin and price-competitive; the company had losses in 2025.
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
 
-**Growth prospects and catalysts** (3.0/10)
+**Growth prospects and catalysts** (4.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: 'Earnings Per Share' was zero or negative, growth rate not meaningful
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 21.7%; 2022 total ₦22.20 to 2025 total ₦40.00 per share (source: stockanalysis, 2025)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] Recovery in profit; no other catalyst found.
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (1.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 1/5 [research] Exposed to fuel price deregulation, naira moves (dollar loan) and high overdraft rates (overdraft interest N11.58bn).
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
 
 **Market sentiment and technical analysis** (2.0/5)
 
@@ -91,12 +96,13 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 1/1 [measured] +0.41; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
 - Trading volume rising: 1/1 [measured] 730.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
 
-**Risk assessment** (3.0/5)
+**Risk assessment** (4.0/5)
 
 - Price volatility: 2/2 [measured] 21.7%; annualised, from 60 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -10.0%; over 60 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] 0.9x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flag found; receivables and 'other creditors' (N63.47bn) need watching.
+  - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
 
 **Liquidity and ownership structure** (1.0/5)
 
@@ -134,19 +140,20 @@ Source: stockanalysis. 3-year dividend growth: 21.7%. Payout ratio: n/a ('Payout
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/TOTAL.yaml)._
+- Recognised brand returning to profit.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/TOTAL.yaml)._
+- Net margin below 1% and finance costs larger than profit; dividend capacity is weak.
+- Missed its own Q3 forecast.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/TOTAL.yaml)._
+- FY 2026 results; any dividend restart.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/TOTAL.yaml)._
+- Return to losses in Q4 2026.
 
 ## Assumptions
 
@@ -157,15 +164,11 @@ _Not researched yet. This needs research notes (research/TOTAL.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
 - Financial strength and earnings quality: Dividend covered by earnings (payout ratio) ('Payout Ratio' not collected)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) ('Earnings Per Share' was zero or negative, growth rate not meaningful)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._
