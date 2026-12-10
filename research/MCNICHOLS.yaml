@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: McNichols Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Beverage and food maker; beverages about 95% of revenue. 2025 revenue N6.2bn, PBT N391.7m.
+    sources:
+      - {title: "McNichols 2025 profit attains N391.7 million as beverage sales hit N5.9 billion (Nairametrics)", url: "https://nairametrics.com/2026/04/07/mcnichols-2025-profit-attains-n391-7-million-as-beverage-sales-hit-n5-9-billion/", date: "2026-04-07"}
+      - {title: "McNichols plans N3.03 billion capital raise through rights issue, public offer (Nairametrics)", url: "https://nairametrics.com/2026/11/26/mcnichols-plans-n3-03-billion-capital-raise-through-rights-issue-public-offer/", date: "2026-11-26"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Plans a N3.03bn rights issue and public offer, which will dilute holders who do not take part.
+    sources:
+      - {title: "McNichols plans N3.03 billion capital raise through rights issue, public offer (Nairametrics)", url: "https://nairametrics.com/2026/11/26/mcnichols-plans-n3-03-billion-capital-raise-through-rights-issue-public-offer/", date: "2026-11-26"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Packaged beverages; competitive.
+    sources:
+      - {title: "McNichols 2025 profit attains N391.7 million as beverage sales hit N5.9 billion (Nairametrics)", url: "https://nairametrics.com/2026/04/07/mcnichols-2025-profit-attains-n391-7-million-as-beverage-sales-hit-n5-9-billion/", date: "2026-04-07"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      New capital for expansion.
+    sources:
+      - {title: "McNichols plans N3.03 billion capital raise through rights issue, public offer (Nairametrics)", url: "https://nairametrics.com/2026/11/26/mcnichols-plans-n3-03-billion-capital-raise-through-rights-issue-public-offer/", date: "2026-11-26"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Consumer spending pressure.
+    sources:
+      - {title: "McNichols 2025 profit attains N391.7 million as beverage sales hit N5.9 billion (Nairametrics)", url: "https://nairametrics.com/2026/04/07/mcnichols-2025-profit-attains-n391-7-million-as-beverage-sales-hit-n5-9-billion/", date: "2026-04-07"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "McNichols 2025 profit attains N391.7 million as beverage sales hit N5.9 billion (Nairametrics)", url: "https://nairametrics.com/2026/04/07/mcnichols-2025-profit-attains-n391-7-million-as-beverage-sales-hit-n5-9-billion/", date: "2026-04-07"}
+notes:
+  thesis:
+    - "Small growing beverage firm raising capital."
+  concerns:
+    - "Dilution; thin margin."
+  catalysts:
+    - "Capital raise completion."
+  invalidation:
+    - "Capital raise fails."

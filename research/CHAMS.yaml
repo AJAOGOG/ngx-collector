@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Chams Holding Company Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Identity, cards and biometrics provider; N7.7bn of H1 revenue from cards and biometrics. H1 2026 revenue
+      N10.34bn (+2.49%), PBT N606.8m, PAT N473.3m (+13%).
+    sources:
+      - {title: "Chams Holding Company Plc reports resilient H1 2026 performance as profit after tax grows 13% (Chams)", url: "https://www.chamsholdco.com/post/chams-holding-company-plc-reports-resilient-h1-2026-performance-as-profit-after-tax-grows-13", date: "2026-08"}
+      - {title: "Chams makes N7.7 billion from cards, biometrics services as H1 profit rises (Nairametrics)", url: "https://nairametrics.com/2026/08/19/chams-makes-n7-7-billion-from-cards-biometrics-services-as-h1-profit-rises/", date: "2026-08-19"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Operating profit fell 44.2%; profit relied on finance income.
+    sources:
+      - {title: "Chams Holding Company Plc reports resilient H1 2026 performance as profit after tax grows 13% (Chams)", url: "https://www.chamsholdco.com/post/chams-holding-company-plc-reports-resilient-h1-2026-performance-as-profit-after-tax-grows-13", date: "2026-08"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Demand for ID cards and biometrics, but growth slowed to 2.5%.
+    sources:
+      - {title: "Chams makes N7.7 billion from cards, biometrics services as H1 profit rises (Nairametrics)", url: "https://nairametrics.com/2026/08/19/chams-makes-n7-7-billion-from-cards-biometrics-services-as-h1-profit-rises/", date: "2026-08-19"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      None specific found.
+    sources:
+      - {title: "Chams makes N7.7 billion from cards, biometrics services as H1 profit rises (Nairametrics)", url: "https://nairametrics.com/2026/08/19/chams-makes-n7-7-billion-from-cards-biometrics-services-as-h1-profit-rises/", date: "2026-08-19"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Imported card inputs expose it to the naira.
+    sources:
+      - {title: "Chams makes N7.7 billion from cards, biometrics services as H1 profit rises (Nairametrics)", url: "https://nairametrics.com/2026/08/19/chams-makes-n7-7-billion-from-cards-biometrics-services-as-h1-profit-rises/", date: "2026-08-19"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Chams Holding Company Plc reports resilient H1 2026 performance as profit after tax grows 13% (Chams)", url: "https://www.chamsholdco.com/post/chams-holding-company-plc-reports-resilient-h1-2026-performance-as-profit-after-tax-grows-13", date: "2026-08"}
+notes:
+  thesis:
+    - "Small tech firm in identity and payments cards."
+  concerns:
+    - "Operating profit down 44%; profit depends on interest income."
+  catalysts:
+    - "9M/FY 2026 results."
+  invalidation:
+    - "Operating profit keeps falling."

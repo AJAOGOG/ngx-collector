@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Cutix Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 2
+    max: 10
+    why: >-
+      Cable and wire maker. FY to April 2026 revenue N14.77bn (-6.35%), pre-tax loss N47.90m (vs N1.62bn
+      profit).
+    sources:
+      - {title: "Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/", date: "2026-05-31"}
+  management:
+    points: 2
+    max: 7
+    why: >-
+      Paid a N704.53m dividend while finance costs rose 170.68% to N1.04bn; retained earnings now negative.
+    sources:
+      - {title: "Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/", date: "2026-05-31"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Cables tied to construction and power.
+    sources:
+      - {title: "Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/", date: "2026-05-31"}
+  growth_catalysts:
+    points: 0
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/", date: "2026-05-31"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      Interest rates and copper costs.
+    sources:
+      - {title: "Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/", date: "2026-05-31"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      All N2.77bn of borrowings are short-term; operating profit did not cover finance costs.
+    sources:
+      - {title: "Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)", url: "https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/", date: "2026-05-31"}
+notes:
+  thesis:
+    - "None strong."
+  concerns:
+    - "Loss; negative retained earnings put the dividend in doubt."
+  catalysts:
+    - "FY 2027 results."
+  invalidation:
+    - "Not applicable: weak case already."

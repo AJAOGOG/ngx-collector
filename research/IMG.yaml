@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Industrial and Medical Gases Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Industrial and medical gas supplier (gas sales 96.5% of turnover). 2025 revenue N8.37bn (flat), PBT
+      N1.42bn (-41.47%).
+    sources:
+      - {title: "Industrial & Medical Gases records N1.42bn profit in 2025 despite rising expenses (Nairametrics)", url: "https://nairametrics.com/2026/02/09/industrial-medical-gases-records-n1-42bn-profit-in-2025-despite-rising-expenses/", date: "2026-02-09"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Admin costs +29.3%, selling costs tripled; no finance costs.
+    sources:
+      - {title: "Industrial & Medical Gases records N1.42bn profit in 2025 despite rising expenses (Nairametrics)", url: "https://nairametrics.com/2026/02/09/industrial-medical-gases-records-n1-42bn-profit-in-2025-despite-rising-expenses/", date: "2026-02-09"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Steady industrial and medical demand.
+    sources:
+      - {title: "Industrial & Medical Gases records N1.42bn profit in 2025 despite rising expenses (Nairametrics)", url: "https://nairametrics.com/2026/02/09/industrial-medical-gases-records-n1-42bn-profit-in-2025-despite-rising-expenses/", date: "2026-02-09"}
+  growth_catalysts:
+    points: 0
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Industrial & Medical Gases records N1.42bn profit in 2025 despite rising expenses (Nairametrics)", url: "https://nairametrics.com/2026/02/09/industrial-medical-gases-records-n1-42bn-profit-in-2025-despite-rising-expenses/", date: "2026-02-09"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      FX loss N113.9m.
+    sources:
+      - {title: "Industrial & Medical Gases records N1.42bn profit in 2025 despite rising expenses (Nairametrics)", url: "https://nairametrics.com/2026/02/09/industrial-medical-gases-records-n1-42bn-profit-in-2025-despite-rising-expenses/", date: "2026-02-09"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Industrial & Medical Gases records N1.42bn profit in 2025 despite rising expenses (Nairametrics)", url: "https://nairametrics.com/2026/02/09/industrial-medical-gases-records-n1-42bn-profit-in-2025-despite-rising-expenses/", date: "2026-02-09"}
+notes:
+  thesis:
+    - "Debt-free gas supplier."
+  concerns:
+    - "Flat revenue; profit down 41%."
+  catalysts:
+    - "FY 2026 results."
+  invalidation:
+    - "Profit falls again."

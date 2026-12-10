@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Consolidated Hallmark Holdings Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Insurance group. H1 2026 PBT N27.10bn, but N24.01bn of it was a fair-value gain; insurance revenue
+      N25.04bn (+9.21%) and insurance service result fell 19.89%.
+    sources:
+      - {title: "Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)", url: "https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/", date: "2026-08-28"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Core underwriting weakened; headline profit depends on market gains.
+    sources:
+      - {title: "Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)", url: "https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/", date: "2026-08-28"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Insurers face new NAICOM recapitalisation rules.
+    sources:
+      - {title: "NAICOM issues recapitalisation guidelines, gives insurers July 2026 compliance deadline (TheCable)", url: "https://www.thecable.ng/naicom-issues-recapitalisation-guidelines-gives-insurers-july-2026-compliance-deadline", date: "2025-09-09"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      None specific found.
+    sources:
+      - {title: "Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)", url: "https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/", date: "2026-08-28"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Profit swings with stock and bond prices.
+    sources:
+      - {title: "Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)", url: "https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/", date: "2026-08-28"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)", url: "https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/", date: "2026-08-28"}
+notes:
+  thesis:
+    - "Growing premiums; large investment gains in 2026."
+  concerns:
+    - "Most profit is one-off fair-value gains; underwriting result down 20%."
+  catalysts:
+    - "Recapitalisation outcome; FY 2026 results."
+  invalidation:
+    - "Fair-value gains reverse."
