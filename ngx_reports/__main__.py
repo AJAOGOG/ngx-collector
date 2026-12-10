@@ -4,6 +4,7 @@ Reads data/ngx.db (filled by ngx_collector) and research/SYMBOL.yaml (written re
 then writes reports/latest/README.md (ranked summary) and one page per stock.
 """
 import argparse
+import json
 import sqlite3
 import sys
 from datetime import date
@@ -17,6 +18,7 @@ from ngx_collector.store import Store
 from . import banks as bk
 from . import funds as fd
 from . import metrics as m
+from .opportunities import find as find_opportunities
 from . import peers as pr
 from .report import append_history, read_history, read_previous, stock_report, summary_report, write_all
 
@@ -69,6 +71,10 @@ def main(argv=None):
     summary = summary_report(rows, read_previous(hist), today, tbill, data_by_sym, fails, peers, rcfg,
                              read_history(hist))
     write_all(out, today, pages, summary)
+    items, _ = find_opportunities(rows, read_history(hist), today, tbill)
+    (out / "latest" / "opportunities.json").write_text(json.dumps(
+        {"date": today.isoformat(), "items": [{"priority": i[0], "symbol": i[1], "category": i[2], "key": i[3],
+                                               "text": i[4]} for i in items]}, indent=1, ensure_ascii=False))
     append_history(hist, rows, today)
     print(f"\nWrote {len(pages)} stock reports to {out}/latest/")
     return 0 if pages else 1

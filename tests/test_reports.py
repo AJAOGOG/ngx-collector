@@ -354,11 +354,27 @@ class Opportunities(unittest.TestCase):
         self.assertIn(("CHEAP", "Upgraded"), cats)
         divs = [o for o in items if o[1] == "DIV" and o[2] == "Dividend to catch"]
         self.assertEqual(len(divs), 1)                       # the ex-date today has passed its buy-by day
-        self.assertIn("Buy by Fri 18 Dec", divs[0][3])
-        self.assertIn("above the T-bill yield", divs[0][3])
+        self.assertIn("Buy by Fri 18 Dec", divs[0][4])
+        self.assertIn("above the T-bill yield", divs[0][4])
         self.assertEqual(odd, ["BAD"])
         md = "\n".join(opportunities_section(rows, history, today, tb, {}))
         self.assertTrue(md.index("Buy zone") < md.index("Dividend to catch"))
+
+
+class Alerts(unittest.TestCase):
+    def test_new_items_and_email(self):
+        from ngx_reports.alerts import build, new_items
+        items = [{"priority": 1, "symbol": "A", "category": "Buy zone", "key": "A|buy", "text": "**A**: cheap"},
+                 {"priority": 2, "symbol": "B", "category": "Dividend to catch", "key": "B|div|2026-12-21",
+                  "text": "**B**: dividend"},
+                 {"priority": 7, "symbol": "C", "category": "High dividend yield", "key": "C|yield", "text": "c"}]
+        fresh = new_items(items, {"A|buy": "2026-12-01"}, {"Buy zone", "Dividend to catch"})
+        self.assertEqual([i["key"] for i in fresh], ["B|div|2026-12-21"])
+        msg = build(fresh, "2026-12-10", date(2026, 12, 10), "https://github.com/o/r")
+        self.assertIn("1 new opportunity", msg["Subject"])
+        body = msg.get_body(("plain",)).get_content()
+        self.assertIn("dividend", body)
+        self.assertIn("reports/latest/README.md", body)
 
 
 if __name__ == "__main__":
