@@ -1,0 +1,33 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 24.6% -> 0.246.
+name: FCMB Group Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.246
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion (Nairametrics)", url: "https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/", date: "2026-11-20"}
+  npl_ratio:
+    value: 0.064
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: FCMB Bank (Nigerian banking subsidiary)
+    sources:
+      - {title: "FCMB 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/", date: "2026-11-20"}
+  cost_to_income:
+    value: 0.435
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "FCMB outperforms Nigeria's top banks on returns (ThisDay)", url: "https://www.thisdaylive.com/2026/12/02/fcmb-outperforms-nigerias-top-banks-on-returns/", date: "2026-12-02"}
+dividend_restriction:
+  restricted: false
+  why: >-
+    Earlier reports grouped FCMB with banks skipping FY2025 dividends, but shareholders approved a N23.08bn
+    FY2025 dividend in July 2026 and it was paid. Watch the NPL ratio (6.4%, above the CBN's 5% line).
+  sources:
+    - {title: "FCMB Group shareholders approve N23.08bn 2025FY dividend payout (ThisDay)", url: "https://www.thisdaylive.com/2026/07/06/fcmb-group-shareholders-approve-n23-08bn-2025fy-dividend-payout/", date: "2026-07-06"}

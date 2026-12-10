@@ -1,0 +1,21 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 7.5% -> 0.075.
+# ETI reports in US dollars. Capital adequacy ratio: not found in free sources; left out (earns no points).
+# Figures below are from africanfinancials.com's summary of the Q3 2026 interim report (check the filing).
+name: Ecobank Transnational Incorporated
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  npl_ratio:
+    value: 0.075
+    period: 9M 2026 (stage 3 loans / gross loans)
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "Ecobank Transnational Q3 2026 interim report (africanfinancials.com summary)", url: "https://africanfinancials.com/document/ng-eti-2026-ir-q3/", date: "2026-10-29"}
+  cost_to_income:
+    value: 0.478
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "Ecobank Transnational Q3 2026 interim report (africanfinancials.com summary)", url: "https://africanfinancials.com/document/ng-eti-2026-ir-q3/", date: "2026-10-29"}

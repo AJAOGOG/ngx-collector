@@ -1,0 +1,13 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 30.94% -> 0.3094.
+# NPL ratio, cost-to-income and FY2025 dividend status: not found in free sources; left out (earn no points).
+name: Fidelity Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.3094
+    period: FY 2025
+    period_end: 2025-12-31
+    scope: bank
+    sources:
+      - {title: "Fidelity Bank grows gross earnings by 45.6% for FY 2025 (AllAfrica)", url: "https://allafrica.com/stories/202605130597.html", date: "2026-05-12"}

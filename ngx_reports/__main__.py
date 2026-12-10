@@ -14,6 +14,7 @@ import yaml
 from ngx_collector.collector import Collector
 from ngx_collector.store import Store
 
+from . import banks as bk
 from . import metrics as m
 from .report import append_history, read_previous, stock_report, summary_report, write_all
 
@@ -43,7 +44,8 @@ def main(argv=None):
             continue
         rpath = Path("research") / f"{sym}.yaml"
         research = yaml.safe_load(rpath.read_text()) if rpath.exists() else None
-        md, row = stock_report(sym, data, research, rcfg, today, tbill)
+        bank = bk.load_notes(sym) if bk.is_bank(sym, rcfg) else None
+        md, row = stock_report(sym, data, research, rcfg, today, tbill, bank)
         pages[sym], data_by_sym[sym] = md, data
         rows.append(row)
         print(f"{sym:10} score {row['score']:5.1f}  checked {row['coverage']:3}  {row['label']}")

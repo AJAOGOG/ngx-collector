@@ -1,0 +1,38 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 23.2% -> 0.232.
+name: United Bank for Africa Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.232
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "Nigeria Tier 1 Banks: Nine-Month 2026 Results Analysis (Cowryvest)", url: "https://www.cowryvest.com/2026/11/nigeria-tier-1-banks-nine-month-2026-results-analysis.html", date: "2026-11-09"}
+  npl_ratio:
+    value: 0.0767
+    period: FY 2025
+    period_end: 2025-12-31
+    scope: group
+    sources:
+      - {title: "First Holdco, others' NPLs soar to N3.27tn on withdrawal of regulatory forbearance (ThisDay via AllAfrica)", url: "https://allafrica.com/stories/202605130686.html", date: "2026-05-11"}
+  cost_to_income:
+    value: 0.5357
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "UBA's pre-tax profit declines 13.1% to N502.98 billion (Nairametrics)", url: "https://nairametrics.com/2026/11/21/ubas-pre-tax-profit-declines-13-1-to-n502-98-billion-as-credit-loss-provisions-rise/", date: "2026-11-21"}
+dividend_restriction:
+  restricted: true
+  why: >-
+    No FY2025 dividend: the CBN barred affected banks from paying until legacy (Nestoil) loans are fully
+    provisioned, with dividends suspended until NPLs fall below 5%. No 2026 interim was declared.
+  sources:
+    - {title: "Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+    - {title: "UBA 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/21/ubas-pre-tax-profit-declines-13-1-to-n502-98-billion-as-credit-loss-provisions-rise/", date: "2026-11-21"}
+flags:
+  - issue: "Half-year and nine-month 2026 results were published late (20 November) pending CBN approval."
+    sources:
+      - {title: "UBA 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/21/ubas-pre-tax-profit-declines-13-1-to-n502-98-billion-as-credit-loss-provisions-rise/", date: "2026-11-21"}

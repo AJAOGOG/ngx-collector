@@ -16,9 +16,10 @@ def _fact(f, fmt):
     return fmt(f.value)
 
 
-def stock_report(sym, data, research, cfg, today, tbill_rate):
-    dims, total, coverage, val, x = score(data, research, cfg, today, tbill_rate)
-    label, why = classify(total, coverage, val["margin_of_safety"], cfg)
+def stock_report(sym, data, research, cfg, today, tbill_rate, bank=None):
+    """bank: research/bank notes (a dict, may be empty) to score with the bank model, else None."""
+    dims, total, coverage, val, x = score(data, research, cfg, today, tbill_rate, bank)
+    label, why = classify(total, coverage, val["margin_of_safety"], cfg, x["caps"])
     price = x["price"]
     research = research or {}
     notes = research.get("notes") or {}
@@ -30,6 +31,16 @@ def stock_report(sym, data, research, cfg, today, tbill_rate):
     add(f"Report date: **{today.isoformat()}**. Price data up to {price.as_of or 'n/a'}; "
         f"price history {first} to {last} ({n_days} trading days). Sector: {(data['latest'] or {}).get('sector', 'n/a')}.")
     add("")
+    if x["model"] == "bank":
+        add("Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, "
+            "cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow "
+            "and margin checks used for other companies.")
+        add("")
+        for f in x["bank_flags"]:
+            add(f"> **Regulatory flag:** {f.get('issue', '')}")
+            for s_ in f.get("sources") or []:
+                add(f"> Source: [{s_.get('title', s_.get('url'))}]({s_.get('url', '')}) ({s_.get('date', 'date n/a')})")
+            add("")
     add("| | |\n|---|---|")
     add(f"| **Investment score** | **{total:.0f} / 100** |")
     add(f"| Points that could be checked | {coverage:.0f} / 100 (confidence: {confidence(coverage)}) |")
@@ -71,7 +82,7 @@ def stock_report(sym, data, research, cfg, today, tbill_rate):
         add(f"**{d.title}** ({d.points:.1f}/{d.weight})")
         add("")
         for c in d.checks:
-            tag = "research" if c.kind == "research" else "measured"
+            tag = {"research": "research", "reported": "reported figure"}.get(c.kind, "measured")
             add(f"- {c.name}: {c.points:g}/{c.max:g} [{tag}] {c.detail}")
             for s in c.sources:
                 add(f"  - Source: [{s.get('title', s.get('url'))}]({s.get('url', '')}) ({s.get('date', 'date n/a')})")
@@ -141,7 +152,8 @@ def stock_report(sym, data, research, cfg, today, tbill_rate):
     summary = {"symbol": sym, "name": research.get("name", ""), "score": round(total, 1),
                "coverage": round(coverage), "label": label, "price": price.value,
                "base_value": val["base"], "mos": val["margin_of_safety"],
-               "yield": x["dy"].value, "dps_growth": x["dps_g"].value, "sector": (data["latest"] or {}).get("sector")}
+               "yield": x["dy"].value, "dps_growth": x["dps_g"].value, "sector": (data["latest"] or {}).get("sector"),
+               "model": x["model"]}
     return "\n".join(L) + "\n", summary
 
 

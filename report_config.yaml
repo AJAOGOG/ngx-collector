@@ -34,3 +34,25 @@ research_max_age_days: 120
 min_coverage_for_label: 70
 
 reports_dir: reports
+
+# ---------------------------------------------------------------- bank model
+# Banks are scored with bank checks in place of debt/equity, free cash flow and operating margin
+# (see ngx_reports/banks.py). Reported bank figures (capital adequacy, NPL ratio, cost-to-income,
+# dividend restriction) are kept with sources in research/bank/SYMBOL.yaml.
+# Mortgage and microfinance banks (ABBEYBANK, INFINITY, LIVINGTRUST, NPFMCRFBK) work under
+# different CBN rules and stay on the generic model.
+banks:
+  symbols: [ACCESSCORP, ETI, FCMB, FIDELITYBK, FIRSTHOLDCO, GTCO, JAIZBANK, STANBIC, STERLINGNG,
+            UBA, WEMABANK, ZENITHBANK]
+  # A reported figure stops counting this many days after the period it describes ends.
+  figure_max_age_days: 400
+  # Below this capital adequacy ratio a bank cannot be rated above "Hold/Monitor (weak case)".
+  # CBN minimum: 15% for banks with international licences (10% national); D-SIBs need 1% more.
+  min_car: 0.15
+  thresholds:                      # JUDGEMENT CALLS, printed with each score
+    car_points: [[0.25, 4], [0.20, 3], [0.15, 2], [0.10, 1]]           # CAR at or above (of 4)
+    npl_points: [[0.03, 3], [0.05, 2], [0.08, 1]]                       # NPL ratio at or below (of 3); CBN limit 5%
+    cost_of_risk_points: [[0.01, 2], [0.025, 1]]                        # at or below (of 2)
+    cost_to_income_points: [[0.40, 3], [0.50, 2], [0.60, 1]]            # at or below (of 3)
+    roe_points: [[0.25, 2], [0.15, 1]]                                  # ROE at or above (of 2); T-bills pay ~20%
+    pb_vs_justified_points: [[0.70, 3], [1.00, 2], [1.30, 1]]           # price/book / justified price/book, at or below (of 3)
