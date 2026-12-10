@@ -2,14 +2,16 @@
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
+Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
+
 | | |
 |---|---|
-| **Investment score** | **46 / 100** |
-| Points that could be checked | 92 / 100 (confidence: high) |
+| **Investment score** | **42 / 100** |
+| Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦101.00 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦86.67 |
-| Margin of safety | -14.2% (price above value) |
+| Estimated value (base case) | ₦48.85 |
+| Margin of safety | -51.6% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -17,53 +19,56 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦57.78 | -42.8% | earnings ₦9.63 x 6 P/E |
-| Base | ₦86.67 | -14.2% | earnings ₦9.63 x 9 P/E |
+| Bear | ₦42.79 | -57.6% | earnings ₦9.63 x 6 P/E averaged with book value ₦83.44 x 0.33 P/B justified by 12.2% ROE (5.0% growth) |
+| Base | ₦48.85 | -51.6% | earnings ₦9.63 x 9 P/E averaged with book value ₦83.44 x 0.13 P/B justified by 12.2% ROE (10.0% growth) |
 | Bull | ₦125.19 | 24.0% | earnings ₦9.63 x 13 P/E |
 
-**Entry price range (guide):** buy below ₦73.67 (15% under base value); strong value below ₦60.67 (30% under).  
+**Entry price range (guide):** buy below ₦41.52 (15% under base value); strong value below ₦34.19 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 7.0 / 15 | 12 of 15 |
-| Financial strength and earnings quality | 9.0 / 15 | 12 of 15 |
-| Valuation and margin of safety | 6.0 / 20 | 20 of 20 |
+| Business quality and competitive advantage | 8.0 / 15 | 15 of 15 |
+| Financial strength and earnings quality | 5.0 / 15 | 15 of 15 |
+| Valuation and margin of safety | 5.0 / 20 | 20 of 20 |
 | Management and corporate governance | 7.0 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 4.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
-| Risk assessment | 0.0 / 5 | 4 of 5 |
+| Risk assessment | 0.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 5 of 5 |
-| **Total** | **46.0 / 100** | **92 of 100** |
+| **Total** | **42.0 / 100** | **99 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (7.0/15)
+**Business quality and competitive advantage** (8.0/15)
 
 - Business model and moat (research): 6/10 [research] 9M 2026 PBT rose 60.84% to N911.24bn and PAT 65.11% to N744.45bn, but net interest income fell 16.02%. Growth came from fees (+48.08%), fair value gains and lower impairments. Deposits rose 21.32% to N22.91trn.
   - Source: [First HoldCo's pre-tax profit rises 60.84% to N911.24 billion in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/23/first-holdcos-pre-tax-profit-rises-60-84-to-n911-24-billion-in-9m-2026266/) (2026-10-23)
-- Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
-- Return on equity: 1/2 [measured] 12.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Cost-to-income ratio: 2/3 [reported figure] 44.2%; H1 2026, group (source: reported by the bank, via press coverage, 2026-06-30)
+  - Source: [FirstHoldCo H1 2026 (ThisDay)](https://www.thisdaylive.com/2026/07/21/firstholdco-delivers-n1-93-trillion-gross-earnings-and-n653-5-billion-pbt-in-h1-2026/) (2026-07-21)
+- Return on equity: 0/2 [measured] 12.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Financial strength and earnings quality** (9.0/15)
+**Financial strength and earnings quality** (5.0/15)
 
-- Revenue growth (3-year, yearly): 3/3 [measured] 40.3%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
+- Capital adequacy ratio: 2/4 [reported figure] 16.7%; H1 2026, FirstBank (main bank subsidiary) (source: reported by the bank, via press coverage, 2026-06-30)
+  - Source: [FirstHoldCo delivers N1.93 trillion gross earnings and N653.5 billion PBT in H1 2026 (ThisDay)](https://www.thisdaylive.com/2026/07/21/firstholdco-delivers-n1-93-trillion-gross-earnings-and-n653-5-billion-pbt-in-h1-2026/) (2026-07-21)
+- Non-performing loan ratio: 0/3 [reported figure] 13.9%; 9M 2026, group (source: reported by the bank, via press coverage, 2026-09-30)
+  - Source: [Who is really winning under CBN's new risk-based supervision regime (Business A.M.)](https://businessamlive.com/who-is-really-winning-under-cbns-new-risk-based-supervision-regime/) (2026-11-30)
+- Cost of risk (loan-loss provisions / loans): 0/2 [measured] 7.9%; TTM provisions ₦737.73 billion / average gross loans ₦9.38 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦424.73 billion (TTM); last full year ₦132.68 billion (source: stockanalysis_fin)
-- Debt to equity: 3/3 [measured] 0.33x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Free cash flow margin: 0/3 [measured] -222.8%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (payout ratio): 0/3 [measured] missing: 'Payout Ratio' not collected
+- Dividend covered by earnings (payout ratio): 0/3 [measured] no cash dividend paid in the last 12 months, so nothing to cover
 
-**Valuation and margin of safety** (6.0/20)
+**Valuation and margin of safety** (5.0/20)
 
 - Price / earnings: 3/5 [measured] 10.5x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Price / book: 2/3 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 0/3 [measured] -84.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 1/5 [measured] -14.2% (source: this report's valuation, 2026-12-10)
+- Price/book vs what its return on equity justifies: 0/3 [measured] 9.16x; price/book 1.21 vs 0.13 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 0/5 [measured] -51.6% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (7.0/10)
 
@@ -99,9 +104,11 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/2 [measured] 50.9%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
+- Price volatility: 0/1 [measured] 50.9%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 0/1 [measured] -38.8%; over 59 trading days (source: stockanalysis, 2026-12-10)
-- Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
+- Free to pay dividends (no CBN or legal hold): 0/2 [reported figure] NO: Did not declare a FY2025 dividend after a N748bn impairment charge; the CBN requires full provisioning of legacy oil and gas loans before dividends resume. NPL ratio (13.9%) is far above the 5% limit. (source: research/bank notes, 2026-12-10)
+  - Source: [Nigerian banks show stronger outlook amid loan clean-up, dividend pause (Peoples Gazette)](https://gazettengr.com/taofik-salako-nigerian-banks-show-stronger-outlook-amid-crucial-loan-clean-up-dividend-pause/) (2026-05-07)
+  - Source: [Nestoil's bad debt triggers dividend freeze (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] History of insider-related bad loans and a CBN-dissolved board (2021); FY2025 dividend expected to be skipped.
   - Source: [ThisDay on Otedola](https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/) (2026-08-04)
   - Source: [Nestoil's bad debt triggers dividend freeze (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
@@ -165,13 +172,11 @@ _Analyst price target published by stockanalysis.com: ₦65.22 (third-party esti
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.
 
 ## Missing information
 
-- Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
-- Financial strength and earnings quality: Dividend covered by earnings (payout ratio) ('Payout Ratio' not collected)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Interest cover ('Interest Coverage' not collected)
 
 Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 

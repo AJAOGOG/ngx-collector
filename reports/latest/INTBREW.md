@@ -1,12 +1,12 @@
-# INTBREW: INTBREW
+# INTBREW: International Breweries Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **21 / 100** |
-| Points that could be checked | 54 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 54 of 100 points could be checked (need 70)) |
+| **Investment score** | **38 / 100** |
+| Points that could be checked | 92 / 100 (confidence: high) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦8.50 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦2.92 |
 | Margin of safety | -65.7% (price above value) |
@@ -28,23 +28,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 2.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 7.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 11.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 4.0 / 20 | 20 of 20 |
-| Management and corporate governance | 0.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 0.0 / 10 | 0 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 4.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 1.0 / 10 | 3 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
-| Risk assessment | 2.0 / 5 | 4 of 5 |
-| Liquidity and ownership structure | 1.0 / 5 | 3 of 5 |
-| **Total** | **21.0 / 100** | **54 of 100** |
+| Risk assessment | 3.0 / 5 | 5 of 5 |
+| Liquidity and ownership structure | 1.0 / 5 | 5 of 5 |
+| **Total** | **38.0 / 100** | **92 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (2.0/15)
+**Business quality and competitive advantage** (7.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 5/10 [research] AB InBev's Nigerian brewer. 9M 2026 revenue N482.61bn (+2.12%), PBT N90.44bn (+21.86%), PAT N54.51bn (-5.74%) after tax rose 119%. Gross margin 40.61%.
+  - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
 - Operating margin: 2/3 [measured] 15.2%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 0/2 [measured] 9.7%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +65,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 2/3 [measured] 7.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] -65.7% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (0.0/10)
+**Management and corporate governance** (4.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 4/7 [research] No bank debt and strong operating cash (N121.10bn). Returned N84bn of capital to shareholders; ordinary dividends are blocked by N191.03bn of accumulated losses until a capital reduction.
+  - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
 - Dividend paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (4.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 4/10 [research] Beer market with weak consumer spending and heavy promotion (marketing costs +36.68%).
+  - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
 
-**Growth prospects and catalysts** (0.0/10)
+**Growth prospects and catalysts** (1.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: 'Earnings Per Share' was zero or negative, growth rate not meaningful
 - Dividend per share growth (3-year, yearly): 0/3 [measured] missing: no dividend in 2023 or 2026
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] Capital reduction to restore distributable reserves could allow ordinary dividends.
+  - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] FX losses N8.63bn and consumer purchasing power.
+  - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
 
 **Market sentiment and technical analysis** (1.0/5)
 
@@ -91,17 +96,20 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 0/1 [measured] -0.07; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
 - Trading volume rising: 1/1 [measured] 35.6%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
-**Risk assessment** (2.0/5)
+**Risk assessment** (3.0/5)
 
 - Price volatility: 0/2 [measured] 54.7%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -16.8%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 1/1 [measured] 6.0x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
 
 **Liquidity and ownership structure** (1.0/5)
 
 - Average value traded per day: 1/3 [measured] ₦14.01 million; average over 20 trading days (source: stockanalysis, 2026-12-10)
-- Ownership and free float (research): 0/2 [research] missing: no research notes yet
+- Ownership and free float (research): 0/2 [research] AB InBev entities hold 97.42% combined; one of the lowest free floats on the NGX 30.
+  - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
+  - Source: [Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)](https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/) (2026-11-20)
 
 ## Market behaviour
 
@@ -129,19 +137,20 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/INTBREW.yaml)._
+- Debt-free brewer back in profit, returning capital.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/INTBREW.yaml)._
+- Payout so far is a capital return, not a dividend.
+- Free float under 3%.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/INTBREW.yaml)._
+- Capital reduction approval.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/INTBREW.yaml)._
+- Return to losses.
 
 _Analyst price target published by stockanalysis.com: ₦7.96 (third-party estimate, not this report's view)._
 
@@ -154,15 +163,10 @@ _Analyst price target published by stockanalysis.com: ₦7.96 (third-party estim
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) ('Earnings Per Share' was zero or negative, growth rate not meaningful)
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
-- Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

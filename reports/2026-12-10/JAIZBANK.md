@@ -2,14 +2,16 @@
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
+Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
+
 | | |
 |---|---|
-| **Investment score** | **33 / 100** |
-| Points that could be checked | 57 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 57 of 100 points could be checked (need 70)) |
+| **Investment score** | **30 / 100** |
+| Points that could be checked | 51 / 100 (confidence: low) |
+| Classification | **Not enough data to classify** (only 51 of 100 points could be checked (need 70)) |
 | Current share price | ₦6.50 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦3.47 |
-| Margin of safety | -46.6% (price above value) |
+| Estimated value (base case) | ₦3.48 |
+| Margin of safety | -46.4% (price above value) |
 | Dividends, last 12 months | ₦0.11 per share (yield 1.7%) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -17,11 +19,11 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦2.34 | -64.0% | earnings ₦0.69 x 6 P/E averaged with dividend ₦0.11 growing 5.0% a year, discounted at 26.6% |
-| Base | ₦3.47 | -46.6% | earnings ₦0.69 x 9 P/E averaged with dividend ₦0.11 growing 10.0% a year, discounted at 26.6% |
-| Bull | ₦5.03 | -22.6% | earnings ₦0.69 x 13 P/E averaged with dividend ₦0.11 growing 15.0% a year, discounted at 26.6% |
+| Bear | ₦2.62 | -59.7% | earnings ₦0.69 x 6 P/E averaged with dividend ₦0.11 growing 5.0% a year, discounted at 26.6% averaged with book value ₦2.10 x 1.52 P/B justified by 37.8% ROE (5.0% growth) |
+| Base | ₦3.48 | -46.4% | earnings ₦0.69 x 9 P/E averaged with dividend ₦0.11 growing 10.0% a year, discounted at 26.6% averaged with book value ₦2.10 x 1.67 P/B justified by 37.8% ROE (10.0% growth) |
+| Bull | ₦4.73 | -27.2% | earnings ₦0.69 x 13 P/E averaged with dividend ₦0.11 growing 15.0% a year, discounted at 26.6% averaged with book value ₦2.10 x 1.96 P/B justified by 37.8% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦2.95 (15% under base value); strong value below ₦2.43 (30% under).  
+**Entry price range (guide):** buy below ₦2.96 (15% under base value); strong value below ₦2.44 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -29,31 +31,31 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 | Dimension | Points | Checked |
 |---|---|---|
 | Business quality and competitive advantage | 2.0 / 15 | 2 of 15 |
-| Financial strength and earnings quality | 12.0 / 15 | 15 of 15 |
+| Financial strength and earnings quality | 8.0 / 15 | 8 of 15 |
 | Valuation and margin of safety | 4.0 / 20 | 20 of 20 |
 | Management and corporate governance | 3.0 / 10 | 3 of 10 |
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 1.0 / 5 | 3 of 5 |
+| Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 3 of 5 |
-| **Total** | **33.0 / 100** | **57 of 100** |
+| **Total** | **30.0 / 100** | **51 of 100** |
 
 ### Why each score
 
 **Business quality and competitive advantage** (2.0/15)
 
 - Business model and moat (research): 0/10 [research] missing: no research notes yet
-- Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
+- Cost-to-income ratio: 0/3 [reported figure] missing: no reported cost-to-income ratio in research/bank notes
 - Return on equity: 2/2 [measured] 37.8%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Financial strength and earnings quality** (12.0/15)
+**Financial strength and earnings quality** (8.0/15)
 
-- Revenue growth (3-year, yearly): 3/3 [measured] 49.1%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
+- Capital adequacy ratio: 0/4 [reported figure] missing: no reported capital adequacy ratio in research/bank notes
+- Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
+- Cost of risk (loan-loss provisions / loans): 2/2 [measured] -0.3%; TTM provisions ₦-904.72 million / average gross loans ₦351.01 billion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦30.56 billion (TTM); last full year ₦30.16 billion (source: stockanalysis_fin)
-- Debt to equity: 3/3 [measured] 0.10x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Free cash flow margin: 0/3 [measured] -96.0%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Dividend covered by earnings (payout ratio): 3/3 [measured] 16.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
 **Valuation and margin of safety** (4.0/20)
@@ -61,8 +63,8 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Price / earnings: 3/5 [measured] 9.4x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Price / book: 1/3 [measured] 3.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Dividend yield: 0/4 [measured] 1.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 0/3 [measured] -27.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 0/5 [measured] -46.6% (source: this report's valuation, 2026-12-10)
+- Price/book vs what its return on equity justifies: 0/3 [measured] 1.85x; price/book 3.10 vs 1.67 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 0/5 [measured] -46.4% (source: this report's valuation, 2026-12-10)
 
 **Management and corporate governance** (3.0/10)
 
@@ -91,11 +93,11 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
 - Trading volume rising: 1/1 [measured] 3.8%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
-**Risk assessment** (1.0/5)
+**Risk assessment** (2.0/5)
 
-- Price volatility: 1/2 [measured] 30.7%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
+- Price volatility: 0/1 [measured] 30.7%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 0/1 [measured] -22.0%; over 59 trading days (source: stockanalysis, 2026-12-10)
-- Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
+- Free to pay dividends (no CBN or legal hold): 2/2 [measured] yes: paid ₦0.11 per share (ex-date 2026-06-03); no restriction recorded in research notes (source: stockanalysis, 2026-06-03)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (2.0/5)
@@ -154,17 +156,19 @@ _Not researched yet. This needs research notes (research/JAIZBANK.yaml)._
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.
 
 ## Missing information
 
 - Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
+- Business quality and competitive advantage: Cost-to-income ratio (no reported cost-to-income ratio in research/bank notes)
+- Financial strength and earnings quality: Capital adequacy ratio (no reported capital adequacy ratio in research/bank notes)
+- Financial strength and earnings quality: Non-performing loan ratio (no reported non-performing loan ratio in research/bank notes)
 - Management and corporate governance: Management track record and governance (research) (no research notes yet)
 - Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
 - Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Interest cover ('Interest Coverage' not collected)
 - Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
 

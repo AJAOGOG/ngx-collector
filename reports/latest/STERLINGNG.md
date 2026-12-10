@@ -1,15 +1,17 @@
-# STERLINGNG: STERLINGNG
+# STERLINGNG: Sterling Financial Holdings Company Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
 
+Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
+
 | | |
 |---|---|
-| **Investment score** | **38 / 100** |
-| Points that could be checked | 54 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 54 of 100 points could be checked (need 70)) |
+| **Investment score** | **46 / 100** |
+| Points that could be checked | 85 / 100 (confidence: high) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦73.25 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦126.54 |
-| Margin of safety | 72.8% (price below value) |
+| Estimated value (base case) | ₦83.89 |
+| Margin of safety | 14.5% (price below value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -17,90 +19,97 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦84.36 | 15.2% | earnings ₦14.06 x 6 P/E |
-| Base | ₦126.54 | 72.8% | earnings ₦14.06 x 9 P/E |
-| Bull | ₦182.78 | 149.5% | earnings ₦14.06 x 13 P/E |
+| Bear | ₦68.09 | -7.0% | earnings ₦14.06 x 6 P/E averaged with book value ₦86.88 x 0.60 P/B justified by 17.9% ROE (5.0% growth) |
+| Base | ₦83.89 | 14.5% | earnings ₦14.06 x 9 P/E averaged with book value ₦86.88 x 0.47 P/B justified by 17.9% ROE (10.0% growth) |
+| Bull | ₦102.16 | 39.5% | earnings ₦14.06 x 13 P/E averaged with book value ₦86.88 x 0.25 P/B justified by 17.9% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦107.56 (15% under base value); strong value below ₦88.58 (30% under).  
+**Entry price range (guide):** buy below ₦71.31 (15% under base value); strong value below ₦58.72 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 1.0 / 15 | 2 of 15 |
-| Financial strength and earnings quality | 9.0 / 15 | 12 of 15 |
-| Valuation and margin of safety | 13.0 / 20 | 20 of 20 |
-| Management and corporate governance | 2.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Business quality and competitive advantage | 6.0 / 15 | 12 of 15 |
+| Financial strength and earnings quality | 3.0 / 15 | 8 of 15 |
+| Valuation and margin of safety | 10.0 / 20 | 20 of 20 |
+| Management and corporate governance | 6.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
 | Risk assessment | 3.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 3 of 5 |
-| **Total** | **38.0 / 100** | **54 of 100** |
+| **Total** | **46.0 / 100** | **85 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (1.0/15)
+**Business quality and competitive advantage** (6.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
-- Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
+- Business model and moat (research): 5/10 [research] Smaller bank holding company (assets N5.10trn). 9M 2026 PBT N97.28bn (+37.09%), PAT N75.37bn (+20.99%), loans +28.77%, deposits +28.74%. Restated EPS fell 11.47% after a share reconstruction and public offer.
+  - Source: [Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)](https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/) (2026-10-29)
+- Cost-to-income ratio: 0/3 [reported figure] missing: no reported cost-to-income ratio in research/bank notes
 - Return on equity: 1/2 [measured] 17.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
-**Financial strength and earnings quality** (9.0/15)
+**Financial strength and earnings quality** (3.0/15)
 
-- Revenue growth (3-year, yearly): 3/3 [measured] 37.2%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
+- Capital adequacy ratio: 0/4 [reported figure] missing: no reported capital adequacy ratio in research/bank notes
+- Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
+- Cost of risk (loan-loss provisions / loans): 0/2 [measured] 3.9%; TTM provisions ₦66.15 billion / average gross loans ₦1.69 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦89.41 billion (TTM); last full year ₦76.33 billion (source: stockanalysis_fin)
-- Debt to equity: 3/3 [measured] 0.39x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Free cash flow margin: 0/3 [measured] -227.0%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (payout ratio): 0/3 [measured] missing: 'Payout Ratio' not collected
+- Dividend covered by earnings (payout ratio): 0/3 [measured] no cash dividend paid in the last 12 months, so nothing to cover
 
-**Valuation and margin of safety** (13.0/20)
+**Valuation and margin of safety** (10.0/20)
 
 - Price / earnings: 5/5 [measured] 5.2x; share price / earnings per share (last 12 months) (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Price / book: 3/3 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 0/3 [measured] -149.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 5/5 [measured] 72.8% (source: this report's valuation, 2026-12-10)
+- Price/book vs what its return on equity justifies: 0/3 [measured] 1.78x; price/book 0.84 vs 0.47 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Margin of safety vs base value: 2/5 [measured] 14.5% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (2.0/10)
+**Management and corporate governance** (6.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 4/7 [research] NPL ratio 4.6%, slightly down. Credit impairment rose to N40.28bn from N8.09bn. Met the new CBN capital requirement via a public offering.
+  - Source: [Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)](https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/) (2026-10-29)
+  - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
 - Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (5.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 5/10 [research] Mid-tier player in a recapitalised sector with asset-quality pressure.
+  - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
 
-**Growth prospects and catalysts** (7.0/10)
+**Growth prospects and catalysts** (8.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 31.4%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 21.6%; 2022 total ₦1.00 to 2025 total ₦1.80 per share (source: stockanalysis, 2025)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] Balance sheet growth of about 30%; no other catalyst found.
+  - Source: [Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)](https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/) (2026-10-29)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Rate-sensitive earnings; tax charge rose to N21.91bn from N8.66bn.
+  - Source: [Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)](https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/) (2026-10-29)
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -3.2% (source: ngnmarket, stockanalysis, 2026-12-10)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 32 (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price above 50-day average: 0/1 [measured] -3.2% (source: stockanalysis, 2026-12-10)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 32 (source: stockanalysis, 2026-12-10)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.10; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
-- Trading volume rising: 1/1 [measured] 132.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
+- MACD momentum positive: 0/1 [measured] -0.10; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
+- Trading volume rising: 1/1 [measured] 132.3%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 2/2 [measured] 10.4%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Largest fall from a high: 1/1 [measured] -6.1%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Price volatility: 1/1 [measured] 10.4%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
+- Largest fall from a high: 1/1 [measured] -6.1%; over 59 trading days (source: stockanalysis, 2026-12-10)
+- Free to pay dividends (no CBN or legal hold): 0/2 [measured] missing: no cash dividend in the last 12 months and no research note on why
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)](https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/) (2026-10-29)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦370.56 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Average value traded per day: 2/3 [measured] ₦370.56 million; average over 20 trading days (source: stockanalysis, 2026-12-10)
 - Ownership and free float (research): 0/2 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -132,19 +141,20 @@ Source: stockanalysis. 3-year dividend growth: 21.6%. Payout ratio: n/a ('Payout
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/STERLINGNG.yaml)._
+- Growing smaller bank with NPLs under 5%.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/STERLINGNG.yaml)._
+- No dividend in the last 12 months (collected data).
+- Impairments rising fast.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/STERLINGNG.yaml)._
+- FY 2026 results and dividend decision.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/STERLINGNG.yaml)._
+- NPL ratio rises above 5%.
 
 _Analyst price target published by stockanalysis.com: ₦87.25 (third-party estimate, not this report's view)._
 
@@ -154,19 +164,17 @@ _Analyst price target published by stockanalysis.com: ₦87.25 (third-party esti
 - P/E multiples bear/base/bull: 6/9/13 (GUESS, not a measured sector average).
 - Dividend growth per case is capped at the company's own 3-year dividend growth.
 - Values average an earnings method and a dividend method where both exist. A full discounted-cash-flow model is not built yet.
+- Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
-- Financial strength and earnings quality: Dividend covered by earnings (payout ratio) ('Payout Ratio' not collected)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
+- Business quality and competitive advantage: Cost-to-income ratio (no reported cost-to-income ratio in research/bank notes)
+- Financial strength and earnings quality: Capital adequacy ratio (no reported capital adequacy ratio in research/bank notes)
+- Financial strength and earnings quality: Non-performing loan ratio (no reported non-performing loan ratio in research/bank notes)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
+- Risk assessment: Free to pay dividends (no CBN or legal hold) (no cash dividend in the last 12 months and no research note on why)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

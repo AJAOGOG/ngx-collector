@@ -1,12 +1,12 @@
-# NASCON: NASCON
+# NASCON: NASCON Allied Industries Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **39 / 100** |
-| Points that could be checked | 61 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 61 of 100 points could be checked (need 70)) |
+| **Investment score** | **62 / 100** |
+| Points that could be checked | 97 / 100 (confidence: high) |
+| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦159.00 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦82.99 |
 | Margin of safety | -47.8% (price above value) |
@@ -28,23 +28,25 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 5.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 12.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 15.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 5.0 / 20 | 20 of 20 |
-| Management and corporate governance | 2.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 7.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
-| Risk assessment | 3.0 / 5 | 4 of 5 |
+| Risk assessment | 4.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 3 of 5 |
-| **Total** | **39.0 / 100** | **61 of 100** |
+| **Total** | **62.0 / 100** | **97 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (5.0/15)
+**Business quality and competitive advantage** (12.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 7/10 [research] Salt and seasoning maker. 9M 2026 revenue flat at N116.9bn but PBT +19% to N43.5bn, PBT margin 37%, EBITDA margin 34%. Strong brands in household staples.
+  - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
+  - Source: [NASCON reports N36.6 billion 9M profit as salt and seasoning sales boom (Nairametrics)](https://nairametrics.com/2025/11/06/nascon-reports-n36-6-billion-9m-profit-as-salt-and-seasoning-sales-boom/) (2025-11-06)
 - Operating margin: 3/3 [measured] 29.5%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 2/2 [measured] 52.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +66,30 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 1/3 [measured] 6.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] -47.8% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (2.0/10)
+**Management and corporate governance** (7.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 5/7 [research] Cost cuts lifted margins; cash up 47% to N62.3bn; liabilities fell in 2025. No debt concern found.
+  - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
+  - Source: [NASCON reports N36.6 billion 9M profit as salt and seasoning sales boom (Nairametrics)](https://nairametrics.com/2025/11/06/nascon-reports-n36-6-billion-9m-profit-as-salt-and-seasoning-sales-boom/) (2025-11-06)
 - Dividend paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (6.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 6/10 [research] Staple products with steady demand, strongest in the northern region; volume growth stalled in 2026.
+  - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
+  - Source: [NASCON reports N36.6 billion 9M profit as salt and seasoning sales boom (Nairametrics)](https://nairametrics.com/2025/11/06/nascon-reports-n36-6-billion-9m-profit-as-salt-and-seasoning-sales-boom/) (2025-11-06)
 
-**Growth prospects and catalysts** (7.0/10)
+**Growth prospects and catalysts** (8.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 83.1%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 45.2%; 2023 total ₦1.96 to 2026 total ₦6.00 per share (source: stockanalysis, 2026)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] No new capacity or product catalyst found.
+  - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (3.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 3/5 [research] Consumer purchasing power and input costs matter; net cash protects against high rates.
+  - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
 
 **Market sentiment and technical analysis** (1.0/5)
 
@@ -91,12 +99,13 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 1/1 [measured] +0.29; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
 - Trading volume rising: 0/1 [measured] -60.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
 
-**Risk assessment** (3.0/5)
+**Risk assessment** (4.0/5)
 
 - Price volatility: 1/2 [measured] 40.7%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -15.8%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Interest cover: 1/1 [measured] 120.1x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
 
 **Liquidity and ownership structure** (1.0/5)
 
@@ -133,19 +142,19 @@ Source: stockanalysis. 3-year dividend growth: 45.2%. Payout ratio: 42.8%.
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/NASCON.yaml)._
+- Cash-rich staples company with rising margins.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/NASCON.yaml)._
+- Revenue flat in 9M 2026; growth comes from costs.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/NASCON.yaml)._
+- FY 2026 results and dividend (yield about 3.8% in collected data).
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/NASCON.yaml)._
+- PBT margin falls below 30%.
 
 _Analyst price target published by stockanalysis.com: ₦225.78 (third-party estimate, not this report's view)._
 
@@ -158,13 +167,9 @@ _Analyst price target published by stockanalysis.com: ₦225.78 (third-party est
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._
