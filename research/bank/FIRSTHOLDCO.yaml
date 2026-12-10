@@ -1,0 +1,34 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 16.7% -> 0.167.
+name: FirstHoldCo Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.167
+    period: H1 2026
+    period_end: 2026-06-30
+    scope: FirstBank (main bank subsidiary)
+    sources:
+      - {title: "FirstHoldCo delivers N1.93 trillion gross earnings and N653.5 billion PBT in H1 2026 (ThisDay)", url: "https://www.thisdaylive.com/2026/07/21/firstholdco-delivers-n1-93-trillion-gross-earnings-and-n653-5-billion-pbt-in-h1-2026/", date: "2026-07-21"}
+  npl_ratio:
+    value: 0.139
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "Who is really winning under CBN's new risk-based supervision regime (Business A.M.)", url: "https://businessamlive.com/who-is-really-winning-under-cbns-new-risk-based-supervision-regime/", date: "2026-11-30"}
+  cost_to_income:
+    value: 0.442
+    period: H1 2026
+    period_end: 2026-06-30
+    scope: group
+    sources:
+      - {title: "FirstHoldCo H1 2026 (ThisDay)", url: "https://www.thisdaylive.com/2026/07/21/firstholdco-delivers-n1-93-trillion-gross-earnings-and-n653-5-billion-pbt-in-h1-2026/", date: "2026-07-21"}
+dividend_restriction:
+  restricted: true
+  why: >-
+    Did not declare a FY2025 dividend after a N748bn impairment charge; the CBN requires full provisioning of
+    legacy oil and gas loans before dividends resume. NPL ratio (13.9%) is far above the 5% limit.
+  sources:
+    - {title: "Nigerian banks show stronger outlook amid loan clean-up, dividend pause (Peoples Gazette)", url: "https://gazettengr.com/taofik-salako-nigerian-banks-show-stronger-outlook-amid-crucial-loan-clean-up-dividend-pause/", date: "2026-05-07"}
+    - {title: "Nestoil's bad debt triggers dividend freeze (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}

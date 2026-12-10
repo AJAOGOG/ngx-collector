@@ -1,0 +1,33 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 34.2% -> 0.342.
+name: Guaranty Trust Holding Company Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.342
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "GTCO reports N879.9bn profit before tax in nine months (ThisDay)", url: "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/", date: "2026-10-29"}
+      - {title: "Nigeria Tier 1 Banks: Nine-Month 2026 Results Analysis (Cowryvest, gives 34.86%)", url: "https://www.cowryvest.com/2026/11/nigeria-tier-1-banks-nine-month-2026-results-analysis.html", date: "2026-11-09"}
+  npl_ratio:
+    value: 0.04
+    period: 9M 2026 (stage 3 loans)
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "GTCO 9M 2026 (ThisDay)", url: "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/", date: "2026-10-29"}
+  cost_to_income:
+    value: 0.312
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "GTCO 9M 2026 (ThisDay)", url: "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/", date: "2026-10-29"}
+      - {title: "FCMB outperforms Nigeria's top banks on returns (ThisDay, quotes GTCO 31.2%)", url: "https://www.thisdaylive.com/2026/12/02/fcmb-outperforms-nigerias-top-banks-on-returns/", date: "2026-12-02"}
+dividend_restriction:
+  restricted: false
+  why: "Paid a N11.76 final dividend for FY2025 and a N1 interim in 2026; not among the banks whose dividends were held back."
+  sources:
+    - {title: "GTCO declares final dividend of N11.76 for 2025 (Nairametrics)", url: "https://nairametrics.com/2026/04/01/gtco-declares-final-dividend-of-n11-76-for-2025-financial-year", date: "2026-04-01"}

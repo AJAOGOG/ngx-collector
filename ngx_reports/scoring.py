@@ -8,6 +8,7 @@ given points by default. Coverage = how many of the 100 points could actually be
 from dataclasses import dataclass, field
 from datetime import date
 
+from . import banks as bk
 from . import metrics as m
 
 
@@ -18,7 +19,7 @@ class Check:
     points: float = 0.0
     available: bool = False
     detail: str = ""
-    kind: str = "measured"          # measured | research
+    kind: str = "measured"          # measured | research | reported
     sources: list = field(default_factory=list)
 
 
@@ -88,8 +89,11 @@ def research_check(name, mx, research, key, max_age_days, today):
 
 # ---------------------------------------------------------------- valuation
 
-def valuation(data, cfg, price, today, tbill_rate=None):
-    """Bear/base/bull values per share. Returns dict with values and the assumptions used."""
+def valuation(data, cfg, price, today, tbill_rate=None, bank=False):
+    """Bear/base/bull values per share. Returns dict with values and the assumptions used.
+
+    For banks a third method is averaged in: book value per share x the price/book the bank's
+    return on equity justifies, (ROE - growth) / (required return - growth)."""
     v = cfg["valuation"]
     if tbill_rate is not None and tbill_rate.ok:
         r = tbill_rate.value + v["equity_premium"]
@@ -101,7 +105,9 @@ def valuation(data, cfg, price, today, tbill_rate=None):
     eps = m.fin_latest(data, "Earnings Per Share")
     dps = m.dividends_ttm(data, today)
     hist_g = m.dividend_growth(data, today)
-    out = {"required_return": r, "assumptions": [f"Required yearly return: {r_note}."]}
+    roe = stat(data, "Return on Equity (ROE)") if bank else m.MISSING
+    bvps = m.fin_latest(data, "Book Value Per Share") if bank else m.MISSING
+    out = {"required_return": r, "assumptions": [f"Required yearly return: {r_note}."], "justified_pb": {}}
     for case in ("bear", "base", "bull"):
         vals, how = [], []
         if eps.ok and eps.value > 0:
@@ -115,6 +121,14 @@ def valuation(data, cfg, price, today, tbill_rate=None):
             g = min(g, r - 0.03)                    # keep the model stable
             vals.append(dps.value * (1 + g) / (r - g))
             how.append(f"dividend ₦{dps.value:,.2f} growing {pct(g)} a year, discounted at {pct(r)}")
+        if bank and roe.ok and bvps.ok and bvps.value > 0:
+            g = min(v["long_run_growth"][case], r - 0.03)
+            jpb = bk.justified_pb(roe.value, r, g)
+            out["justified_pb"][case] = jpb
+            if jpb:
+                vals.append(bvps.value * jpb)
+                how.append(f"book value ₦{bvps.value:,.2f} x {jpb:.2f} P/B justified by {pct(roe.value)} ROE "
+                           f"({pct(g)} growth)")
         out[case] = sum(vals) / len(vals) if vals else None
         out[f"{case}_how"] = " averaged with ".join(how) if how else "not enough data"
     out["assumptions"] += [
@@ -124,6 +138,11 @@ def valuation(data, cfg, price, today, tbill_rate=None):
         "Values average an earnings method and a dividend method where both exist. "
         "A full discounted-cash-flow model is not built yet.",
     ]
+    if bank:
+        out["assumptions"].append(
+            "Bank model: a third method, book value x the price/book justified by return on equity "
+            "((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is "
+            "not above the growth rate.")
     out["eps"], out["dps"] = eps, dps
     if out["base"] and price.ok:
         out["margin_of_safety"] = out["base"] / price.value - 1
@@ -134,11 +153,12 @@ def valuation(data, cfg, price, today, tbill_rate=None):
 
 # ---------------------------------------------------------------- the score
 
-def score(data, research, cfg, today, tbill_rate=None):
+def score(data, research, cfg, today, tbill_rate=None, bank=None):
+    """bank: None for the generic model; a dict (research/bank notes, may be empty) for the bank model."""
     t = cfg["thresholds"]
     age = cfg.get("research_max_age_days", 120)
     price = m.price(data)
-    val = valuation(data, cfg, price, today, tbill_rate)
+    val = valuation(data, cfg, price, today, tbill_rate, bank=bank is not None)
     R = lambda name, mx, key: research_check(name, mx, research, key, age, today)  # noqa: E731
 
     eps, dps = val["eps"], val["dps"]
@@ -248,6 +268,9 @@ def score(data, research, cfg, today, tbill_rate=None):
             R("Ownership and free float (research)", 2, "ownership"),
         ]),
     ]
+    caps = []
+    if bank is not None:
+        dims, caps = bank_dimensions(dims, data, bank, cfg, today, val, pb, ni_check, payout, vol, dd, R)
     total = sum(d.points for d in dims)
     coverage = sum(d.covered for d in dims)
     extras = {"pe": pe, "pb": pb, "dy": dy, "fcf_yield": fcf_y, "rsi": rsi, "ma50": ma50,
@@ -255,8 +278,84 @@ def score(data, research, cfg, today, tbill_rate=None):
               "r6m": m.period_return(data, 182), "r1y": m.period_return(data, 365), "vol": vol, "dd": dd,
               "adv": adv, "price": price, "mcap": mcap, "dps_g": dps_g, "years_paid": years_paid,
               "payout": payout, "target": stat(data, "Price Target"),
-              "sr": m.support_resistance(data)}
+              "sr": m.support_resistance(data), "caps": caps,
+              "model": "bank" if bank is not None else "generic",
+              "bank_flags": (bank or {}).get("flags") or []}
     return dims, total, coverage, val, extras
+
+
+# ---------------------------------------------------------------- the bank model
+
+def reported(name, mx, fact_sources, scorer, fmt):
+    fact, sources = fact_sources
+    c = measured(name, mx, fact, scorer, fmt)
+    c.kind, c.sources = "reported", sources
+    return c
+
+
+def bank_dimensions(dims, data, notes, cfg, today, val, pb, ni_check, payout, vol, dd, R):
+    """Swap the generic checks that do not fit a bank for bank checks. Dimension weights stay the same.
+    Returns (dims, caps): caps are (highest label allowed, reason) pairs for classify()."""
+    b = cfg.get("banks") or {}
+    bt = b.get("thresholds") or {}
+    max_age = b.get("figure_max_age_days", 400)
+    car = bk.figure(notes, "capital_adequacy_ratio", today, max_age)
+    npl = bk.figure(notes, "npl_ratio", today, max_age)
+    cti = bk.figure(notes, "cost_to_income", today, max_age)
+    cor = bk.cost_of_risk(data)
+    roe = stat(data, "Return on Equity (ROE)")
+    free, free_src, free_kind = bk.dividend_freedom(notes, data, today, max_age)
+    jpb = val.get("justified_pb", {}).get("base")
+    pb_vs = m.Fact(pb.value / jpb, pb.source, pb.as_of, f"price/book {pb.value:.2f} vs {jpb:.2f} justified by ROE") \
+        if pb.ok and jpb else Fact_none("needs price/book, return on equity above growth, and a required return")
+
+    def divcheck():
+        c = Check("Free to pay dividends (no CBN or legal hold)", 2, 0, False, f"missing: {free.note}")
+        if free.ok:
+            c = Check(c.name, 2, 2 if free.value else 0, True,
+                      ("yes: " if free.value else "NO: ") + free.note
+                      + (f" (source: {free.source}, {free.as_of})" if free.source else ""))
+        c.kind, c.sources = free_kind, free_src
+        return c
+
+    by = {d.key: d for d in dims}
+    payout_check = next(c for c in by["financial"].checks if c.name.startswith("Dividend covered"))
+    dps = val.get("dps")
+    if dps is not None and dps.ok and dps.value == 0:
+        # A low payout ratio from no dividend at all is not "well covered" for a dividend investor.
+        payout_check = Check(payout_check.name, payout_check.max, 0, True,
+                             "no cash dividend paid in the last 12 months, so nothing to cover")
+    by["business"].checks = [
+        by["business"].checks[0],
+        reported("Cost-to-income ratio", 3, cti, lambda x: band(x, bt["cost_to_income_points"], False), pct),
+        measured("Return on equity", 2, roe, lambda x: band(x, bt["roe_points"]), pct),
+    ]
+    by["financial"].checks = [
+        reported("Capital adequacy ratio", 4, car, lambda x: band(x, bt["car_points"]), pct),
+        reported("Non-performing loan ratio", 3, npl, lambda x: band(x, bt["npl_points"], False), pct),
+        measured("Cost of risk (loan-loss provisions / loans)", 2, cor,
+                 lambda x: band(x, bt["cost_of_risk_points"], False), pct),
+        ni_check(),
+        payout_check,
+    ]
+    v = by["valuation"].checks
+    by["valuation"].checks = [c if not c.name.startswith("Free cash flow yield") else
+                              measured("Price/book vs what its return on equity justifies", 3, pb_vs,
+                                       lambda x: band(x, bt["pb_vs_justified_points"], False) if x > 0 else 0,
+                                       lambda x: f"{x:.2f}x") for c in v]
+    by["risk"].checks = [
+        measured("Price volatility", 1, vol, lambda x: 1 if x <= 0.30 else 0, pct),
+        measured("Largest fall from a high", 1, dd, lambda x: 1 if x > -0.20 else 0, pct),
+        divcheck(),
+        R("Red flags: governance, legal, regulatory (research)", 1, "risk_flags"),
+    ]
+    caps = []
+    if free.ok and not free.value:
+        caps.append(("Hold/Monitor", "capped at Hold: the bank may not pay dividends for now"))
+    if car[0].ok and car[0].value < b.get("min_car", 0.15):
+        caps.append(("Hold/Monitor (weak case)",
+                     f"capped: capital adequacy {pct(car[0].value)} is below the {pct(b.get('min_car', 0.15))} minimum"))
+    return dims, caps
 
 
 def Fact_none(note):
@@ -277,7 +376,7 @@ ASSESS = [(85, "Exceptional investment candidate"), (75, "Strong investment cand
           (65, "Worth monitoring"), (50, "Weak investment case"), (0, "Avoid pending material improvement")]
 
 
-def classify(total, coverage, mos, cfg):
+def classify(total, coverage, mos, cfg, caps=()):
     need = cfg.get("min_coverage_for_label", 70)
     if coverage < need:
         return "Not enough data to classify", f"only {coverage:.0f} of 100 points could be checked (need {need})"
@@ -285,4 +384,8 @@ def classify(total, coverage, mos, cfg):
     why = next(a for cut, a in ASSESS if total >= cut)
     if mos is not None and mos < -0.15 and label in ("Strong Buy Candidate", "Buy Candidate"):
         label, why = "Hold/Monitor", why + "; downgraded because the price is well above estimated value"
+    rank = [lbl for _, lbl in LABELS]
+    for cap, reason in caps:
+        if rank.index(label) < rank.index(cap):
+            label, why = cap, why + "; " + reason
     return label, why

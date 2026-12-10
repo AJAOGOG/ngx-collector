@@ -1,0 +1,31 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 28.05% -> 0.2805.
+name: Wema Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.2805
+    period: FY 2025
+    period_end: 2025-12-31
+    scope: bank
+    sources:
+      - {title: "Wema Bank H1 2026 results: a record PBT meets a market pricing dilution (Proshare)", url: "https://proshare.co/articles/wema-bank-h1-2026-results-a-record-pbt-meets-a-market-pricing-dilution", date: "2026-08-11"}
+  npl_ratio:
+    value: 0.0387
+    period: H1 2026
+    period_end: 2026-06-30
+    scope: bank
+    sources:
+      - {title: "Wema Bank H1 2026 (Proshare)", url: "https://proshare.co/articles/wema-bank-h1-2026-results-a-record-pbt-meets-a-market-pricing-dilution", date: "2026-08-11"}
+  cost_to_income:
+    value: 0.4213
+    period: H1 2026
+    period_end: 2026-06-30
+    scope: bank
+    sources:
+      - {title: "Wema Bank H1 2026 (Proshare)", url: "https://proshare.co/articles/wema-bank-h1-2026-results-a-record-pbt-meets-a-market-pricing-dilution", date: "2026-08-11"}
+dividend_restriction:
+  restricted: false
+  why: "Paid N1.25 per share (N50.15bn) for FY2025 in 2026."
+  sources:
+    - {title: "Wema Bank H1 2026 (Proshare)", url: "https://proshare.co/articles/wema-bank-h1-2026-results-a-record-pbt-meets-a-market-pricing-dilution", date: "2026-08-11"}

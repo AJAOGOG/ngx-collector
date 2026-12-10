@@ -1,0 +1,32 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 25.1% -> 0.251.
+name: Zenith Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.251
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "Nigeria Tier 1 Banks: Nine-Month 2026 Results Analysis (Cowryvest)", url: "https://www.cowryvest.com/2026/11/nigeria-tier-1-banks-nine-month-2026-results-analysis.html", date: "2026-11-09"}
+      - {title: "Zenith Bank's pre-tax profit hits N637.6 billion, interim dividend rises 20% to N1.50 (Nairametrics, H1 2026 CAR 25.1%)", url: "https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/", date: "2026-10-10"}
+  npl_ratio:
+    value: 0.0379
+    period: Q1 2026
+    period_end: 2026-03-31
+    scope: group
+    sources:
+      - {title: "Zenith Bank grows Q1 2026 earnings by 6% as NPL ratio eases to 3.79% (Business Post)", url: "https://businesspost.ng/banking/zenith-bank-grows-q1-2026-earnings-by-6-as-npl-ratio-eases-to-3-79/", date: "2026-05-05"}
+  cost_to_income:
+    value: 0.449
+    period: H1 2026
+    period_end: 2026-06-30
+    scope: group
+    sources:
+      - {title: "Zenith Bank H1 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/", date: "2026-10-10"}
+dividend_restriction:
+  restricted: false
+  why: "Declared a N1.50 interim dividend for 2026 (up 20%) after paying for FY2025."
+  sources:
+    - {title: "Zenith Bank H1 2026 interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/", date: "2026-10-10"}

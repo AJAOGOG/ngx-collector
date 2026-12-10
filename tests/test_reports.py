@@ -122,6 +122,68 @@ class ReportAgent(unittest.TestCase):
         self.assertEqual(classify(80, 60, 0.2, self.cfg)[0], "Not enough data to classify")
 
 
+class BankModel(ReportAgent):
+    SRC = [{"title": "t", "url": "u", "date": "2026-11-01"}]
+
+    def notes(self, restricted=False, car=0.26, period_end="2026-09-30"):
+        fig = lambda v: {"value": v, "period": "9M 2026", "period_end": period_end, "sources": self.SRC}  # noqa: E731
+        return {"reviewed": "2026-11-20",
+                "figures": {"capital_adequacy_ratio": fig(car), "npl_ratio": fig(0.04),
+                            "cost_to_income": fig(0.35)},
+                "dividend_restriction": {"restricted": restricted, "why": "test", "sources": self.SRC}}
+
+    def test_bank_checks_replace_generic_ones(self):
+        data = m.load(self.db, "MTNN")
+        md, row = stock_report("MTNN", data, None, self.cfg, self.today, None, self.notes())
+        self.assertEqual(row["model"], "bank")
+        for name in ("Capital adequacy ratio: 4/4", "Non-performing loan ratio: 2/3", "Cost-to-income ratio: 3/3",
+                     "Free to pay dividends (no CBN or legal hold): 2/2", "[reported figure]"):
+            self.assertIn(name, md)
+        for gone in ("Debt to equity", "Free cash flow margin", "Operating margin", "Interest cover"):
+            self.assertNotIn(gone, md)
+        _, generic = stock_report("MTNN", data, None, self.cfg, self.today, None)
+        self.assertEqual(generic["model"], "generic")
+
+    def test_bank_weights_still_add_to_100(self):
+        from ngx_reports.scoring import score
+        dims, *_ = score(m.load(self.db, "MTNN"), None, self.cfg, self.today, None, self.notes())
+        for d in dims:
+            self.assertEqual(sum(c.max for c in d.checks), d.weight, d.key)
+
+    def test_old_figures_stop_counting(self):
+        data = m.load(self.db, "MTNN")
+        _, fresh = stock_report("MTNN", data, None, self.cfg, self.today, None, self.notes())
+        _, old = stock_report("MTNN", data, None, self.cfg, self.today, None, self.notes(period_end="2024-12-31"))
+        self.assertLess(old["coverage"], fresh["coverage"])
+        _, none = stock_report("MTNN", data, None, self.cfg, self.today, None, {})
+        self.assertLess(none["score"], fresh["score"])
+
+    def test_dividend_hold_and_weak_capital_cap_the_label(self):
+        self.assertEqual(classify(80, 90, 0.2, self.cfg, [("Hold/Monitor", "held")])[0], "Hold/Monitor")
+        self.assertEqual(classify(55, 90, 0.2, self.cfg, [("Hold/Monitor", "held")])[0], "Hold/Monitor (weak case)")
+        from ngx_reports.scoring import score
+        data = m.load(self.db, "MTNN")
+        *_, x = score(data, None, self.cfg, self.today, None, self.notes(restricted=True, car=0.12))
+        self.assertEqual([c[0] for c in x["caps"]], ["Hold/Monitor", "Hold/Monitor (weak case)"])
+
+    def test_no_dividend_earns_no_payout_points(self):
+        data = m.load(self.db, "MTNN")
+        data["dividends"] = [d for d in data["dividends"] if d["ex_date"] < "2025-01-01"]
+        md, _ = stock_report("MTNN", data, None, self.cfg, self.today, None, self.notes())
+        self.assertIn("Dividend covered by earnings (payout ratio): 0/3", md)
+
+    def test_cost_of_risk(self):
+        from ngx_reports import banks
+        rows = [{"item": "Provision for Credit Losses", "period": "TTM", "value": 20.0, "source": "s",
+                 "period_end": "2026-09-30"},
+                {"item": "Gross Loans", "period": "TTM", "value": 1100.0, "source": "s", "period_end": "2026-09-30"},
+                {"item": "Gross Loans", "period": "FY2025", "value": 900.0, "source": "s", "period_end": "2025-12-31"}]
+        f = banks.cost_of_risk({"financials": rows})
+        self.assertAlmostEqual(f.value, 0.02)
+        self.assertIsNone(banks.justified_pb(0.10, 0.25, 0.10))
+        self.assertAlmostEqual(banks.justified_pb(0.30, 0.25, 0.10), 4 / 3)
+
+
 class TbillFeed(unittest.TestCase):
     ITEMS = [
         {"auctionDate": "November-25-2026", "securityType": "NTB", "tenor": "364", "auction": "Primary Market",

@@ -1,0 +1,25 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 25.1% -> 0.251.
+# NPL ratio: not found in free sources for 2026; left out (earns no points).
+name: Stanbic IBTC Holdings Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.251
+    period: H1 2026
+    period_end: 2026-06-30
+    scope: group
+    sources:
+      - {title: "Stanbic IBTC profit surge masks major shift in earnings mix (MarketForces Africa)", url: "https://dmarketforces.com/stanbic-ibtc-profit-surge-masks-major-shift-in-earnings-mix/", date: "2026-10-05"}
+  cost_to_income:
+    value: 0.359
+    period: H1 2026
+    period_end: 2026-06-30
+    scope: group
+    sources:
+      - {title: "Stanbic IBTC H1 2026 (MarketForces Africa)", url: "https://dmarketforces.com/stanbic-ibtc-profit-surge-masks-major-shift-in-earnings-mix/", date: "2026-10-05"}
+dividend_restriction:
+  restricted: false
+  why: "Paid a N4.50 interim dividend for 2026 (cash or scrip) in November 2026."
+  sources:
+    - {title: "Stanbic IBTC's pre-tax profit rises 35% in 9M 2026, sets N159.86 scrip dividend price (Nairametrics)", url: "https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/", date: "2026-10-24"}

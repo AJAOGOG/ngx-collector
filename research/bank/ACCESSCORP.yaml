@@ -1,0 +1,42 @@
+# Reported bank figures for the bank scoring model (see ngx_reports/banks.py). Fractions: 17.98% -> 0.1798.
+name: Access Holdings Plc
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  capital_adequacy_ratio:
+    value: 0.1798
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    sources:
+      - {title: "Nigeria Tier 1 Banks: Nine-Month 2026 Results Analysis (Cowryvest)", url: "https://www.cowryvest.com/2026/11/nigeria-tier-1-banks-nine-month-2026-results-analysis.html", date: "2026-11-09"}
+  npl_ratio:
+    value: 0.0282
+    period: FY 2025
+    period_end: 2025-12-31
+    scope: group
+    sources:
+      - {title: "First Holdco, others' NPLs soar to N3.27tn on withdrawal of regulatory forbearance (ThisDay via AllAfrica)", url: "https://allafrica.com/stories/202605130686.html", date: "2026-05-11"}
+  cost_to_income:
+    value: 0.63
+    period: 9M 2026
+    period_end: 2026-09-30
+    scope: group
+    calculated: true   # operating expenses N1.3trn / operating income N2.06trn, both from the source
+    sources:
+      - {title: "Access Holdings 9M 2026 results: building a stronger foundation (Nairametrics)", url: "https://nairametrics.com/2026/11/02/access-holdings-9m-2026-results-building-a-stronger-foundation-for-sustainable-shareholder-returns/", date: "2026-11-02"}
+dividend_restriction:
+  restricted: true
+  why: >-
+    Paid no FY2025 dividend after the CBN required full provisioning for legacy oil and gas loans first. The
+    group says Access Bank's investment-in-subsidiaries ratio above the 10% BOFIA limit has constrained its
+    capacity to pay dividends until capital recalls from subsidiaries are finished.
+  sources:
+    - {title: "Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+    - {title: "Access Holdings 9M 2026 results (Nairametrics)", url: "https://nairametrics.com/2026/11/02/access-holdings-9m-2026-results-building-a-stronger-foundation-for-sustainable-shareholder-returns/", date: "2026-11-02"}
+flags:
+  - issue: >-
+      Access Bank's investment in subsidiaries is above the 10% limit in Section 19(8)(c) of BOFIA. Capital
+      is being recalled from six subsidiaries (one done, approvals in for four more) to fix it within the CBN's timeline.
+    sources:
+      - {title: "Access Holdings 9M 2026 results (Nairametrics)", url: "https://nairametrics.com/2026/11/02/access-holdings-9m-2026-results-building-a-stronger-foundation-for-sustainable-shareholder-returns/", date: "2026-11-02"}
