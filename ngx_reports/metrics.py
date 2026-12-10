@@ -27,7 +27,53 @@ def _src(rows, key="source"):
 
 # ---------------------------------------------------------------- loading
 
-def load(db, symbol, aliases=()):
+def fx_rate(db, currency):
+    """Latest naira per unit of `currency` as a Fact (collected FX rates)."""
+    try:
+        row = db.execute("SELECT date, ngn_per_unit, source FROM fx_rates WHERE currency=? "
+                         "ORDER BY date DESC LIMIT 1", (currency,)).fetchone()
+    except Exception:
+        row = None
+    if not row:
+        return Fact(None, note=f"no {currency}/NGN rate collected")
+    return Fact(row[1], row[2], row[0], f"₦{row[1]:,.2f} per {currency}")
+
+
+def to_naira(db, rows, symbol, override=None):
+    """Convert statement rows reported in another currency into naira, in place.
+
+    Rows saved before the collector read the page's currency are all labelled NGN; `override`
+    (report_config.yaml `statement_currency:`) says which stocks really report in another currency.
+    One rate (the latest collected) is used for every period, so growth rates stay those of the
+    reporting currency and only the level is translated. Returns a note for the report, or None."""
+    rates, note = {}, None
+    for r in rows:
+        if r["statement"] == "statistics" or not r.get("unit"):
+            continue
+        unit = r["unit"]
+        cur = unit.split(" ")[0]
+        if len(cur) != 3 or not cur.isupper():
+            continue
+        if cur == "NGN" and override:
+            cur = override
+        if cur == "NGN":
+            continue
+        if cur not in rates:
+            rates[cur] = fx_rate(db, cur)
+        fx = rates[cur]
+        if not fx.ok:
+            r["value"] = None            # unusable: never mix dollars into naira figures
+            note = f"statements are in {cur} and {fx.note}, so they were not used"
+            continue
+        r["value"] = r["value"] * fx.value
+        r["unit"] = unit.replace(unit.split(" ")[0], "NGN", 1)
+        r["source"] = f"{r['source']} (converted from {cur} at {fx.note}, {fx.source} {fx.as_of})"
+        note = (f"financial statements are reported in {cur}; converted to naira at the latest collected rate, "
+                f"{fx.note} ({fx.source}, {fx.as_of}). Growth rates are those of the {cur} figures.")
+    return note
+
+
+def load(db, symbol, aliases=(), statement_currency=None):
     """Everything the report needs for one stock, straight from the database."""
     names = [symbol, *aliases]
     q = ",".join("?" * len(names))
@@ -57,12 +103,13 @@ def load(db, symbol, aliases=()):
     fin = []
     if db.execute("SELECT name FROM sqlite_master WHERE name='financials'").fetchone():
         fin = rows("SELECT * FROM financials WHERE symbol=? ORDER BY period", (symbol,))
+    fx_note = to_naira(db, fin, symbol, (statement_currency or {}).get(symbol))
     tb = []
     if db.execute("SELECT 1 FROM tbill_rates LIMIT 1").fetchone():
         tb = rows("SELECT * FROM tbill_rates ORDER BY auction_date DESC, tenor_days DESC LIMIT 3", ())
     return {"latest": latest[0] if latest else None,
             "history": [by_date[k] for k in sorted(by_date)],
-            "dividends": uniq, "financials": fin, "tbills": tb}
+            "dividends": uniq, "financials": fin, "tbills": tb, "fx_note": fx_note}
 
 
 # ---------------------------------------------------------------- price and shares

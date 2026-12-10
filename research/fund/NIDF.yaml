@@ -1,0 +1,17 @@
+name: Nigeria Infrastructure Debt Fund (Chapel Hill Denham)
+kind: infrastructure_fund
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  nav_per_unit:
+    value: 109.08
+    period: H1 2026 (unaudited)
+    period_end: 2026-06-30
+    sources:
+      - {title: "NIDF Half-Year 2026 Investor Report (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/CHD_NIDF_Q2_2026_Unitholder_Report_Final.pdf", date: "2026-07-06"}
+  gearing:
+    value: 0.0
+    period: H1 2026 (no borrowings in the report; liabilities N6.8bn are mostly distributions payable)
+    period_end: 2026-06-30
+    sources:
+      - {title: "NIDF HY 2026 earnings release (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/CHD_NIDF_HY_2026_Results_Earnings_Release.pdf", date: "2026-07-06"}

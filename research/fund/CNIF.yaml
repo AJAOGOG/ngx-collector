@@ -1,0 +1,21 @@
+name: Coronation Infrastructure Fund
+kind: infrastructure_fund
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  nav_per_unit:
+    value: 107.29
+    period: Q3 2026 quarterly report (unaudited)
+    period_end: 2026-09-30
+    sources:
+      - {title: "Coronation Infrastructure Fund quarterly report, September 2026 (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf", date: "2026-10"}
+  gearing:
+    value: 0.0
+    period: Q3 2026 (no borrowings disclosed; other financial liabilities about N65m against N9.4bn net assets)
+    period_end: 2026-09-30
+    sources:
+      - {title: "Coronation Infrastructure Fund quarterly report, September 2026", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf", date: "2026-10"}
+flags:
+  - issue: "The manager's own report says the units trade at a 43.82% premium to NAV (30 Sep 2026), and secondary-market liquidity is limited."
+    sources:
+      - {title: "Coronation Infrastructure Fund quarterly report, September 2026", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf", date: "2026-10"}

@@ -1,0 +1,66 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Coronation Infrastructure Fund
+reviewed: '2026-12-10'
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: 'Small (N9.44bn NAV, 87.9m units) naira infrastructure lender: 100% senior project finance loans across
+      5 projects, weighted yield 21.03%. H1 2026 operating profit N791.5m; 99% of income is interest.'
+    sources:
+    - &id001
+      title: Coronation Infrastructure Fund quarterly report, September 2026 (NGX filing)
+      url: https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf
+      date: 2026-10
+    - &id002
+      title: Coronation Fund reports N791.5 million H1 2026 profit, proposes N8.985 per unit distribution (Nairametrics)
+      url: https://nairametrics.com/2026/07/21/coronation-fund-reports-n791-5-million-h1-2026-profit-proposes-n8-985-per-unit-income-distribution/
+      date: '2026-07-21'
+  management:
+    points: 4
+    max: 7
+    why: Coronation Asset Management. Expenses are low (11% of income). Paid N9.11 (H2 2025) and N8.985 (H1 2026)
+      per unit. Projects are still in construction; commercial operations expected Q1 2027.
+    sources:
+    - *id001
+    - *id002
+  industry:
+    points: 7
+    max: 10
+    why: Same infrastructure lending opportunity as NIDF; demand for naira project finance is strong.
+    sources:
+    - *id002
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: Deployment into Projects Abode and Titan; little room to grow NAV per unit beyond retained income.
+    sources:
+    - *id002
+  macro:
+    points: 3
+    max: 5
+    why: 'Naira loans at high yields; borrower stress if rates stay high (the manager''s own words: ''still-elevated
+      domestic rate environment'').'
+    sources:
+    - *id001
+  risk_flags:
+    points: 0
+    max: 1
+    why: 'The units trade at a 43.82% premium to NAV according to the manager''s own report: buyers pay N1.44 for
+      each N1 of assets.'
+    sources:
+    - *id001
+  ownership:
+    points: 0
+    max: 2
+    why: Only 87.9m units; the manager warns secondary-market liquidity may be limited.
+    sources:
+    - *id001
+  portfolio:
+    points: 1
+    max: 3
+    why: Five projects; Project Light alone is 40.5%. Still in construction.
+    sources:
+    - *id001

@@ -1,0 +1,11 @@
+name: UPDC Real Estate Investment Trust
+kind: reit
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  occupancy:
+    value: 0.95
+    period: 30 Sep 2026; CALCULATED as the simple average of the five properties' reported occupancy (98%, 100%, 77%, 100%, 100%), not weighted by size
+    period_end: 2026-09-30
+    sources:
+      - {title: "Paus Pearl Hostel records 28.36% yield, highest among UPDC REIT's five properties (Nairametrics)", url: "https://nairametrics.com/2026/11/03/paus-pearl-hostel-records-28-36-yield-highest-among-updc-reits-five-properties/", date: "2026-11-03"}
