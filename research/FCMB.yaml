@@ -1,6 +1,6 @@
 # Research notes used for the judgement-based parts of the score.
 # Points are Claude's judgement from the sources listed, not measured data.
-# Note: bank-specific figures live in research/bank/FCMB.yaml (bank model).
+# Banks are scored with the bank model; reported bank figures are in research/bank/SYMBOL.yaml.
 name: FCMB Group Plc
 reviewed: 2026-12-10
 by: Claude (web research, first pass)
