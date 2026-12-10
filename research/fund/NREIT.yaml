@@ -1,0 +1,18 @@
+# Reported fund figures for the fund and REIT model (see ngx_reports/funds.py).
+name: Nigeria Real Estate Investment Trust (Chapel Hill Denham NREIT)
+kind: reit
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  nav_per_unit:
+    value: 113.40
+    period: 9M 2026 (unaudited)
+    period_end: 2026-09-30
+    sources:
+      - {title: "NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion as income nearly doubles (Nairametrics)", url: "https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/", date: "2026-11-30"}
+  gearing:
+    value: 0.0
+    period: 9M 2026 (no borrowings reported; liabilities are payables and distributions due)
+    period_end: 2026-09-30
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/", date: "2026-11-30"}

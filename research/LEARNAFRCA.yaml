@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Learn Africa Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Educational publisher. Year to March 2026 revenue N6.15bn (+19%), PAT N753.11m (+59%).
+    sources:
+      - {title: "Learn Africa grows profit by 59%, raises dividend (Brand Icon Image)", url: "https://www.brandiconimage.com/2026/07/learn-africa-grows-profit-by-59-raises.html", date: "2026-07"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Debt-free at year end after repaying bank facilities; proposed 35 kobo dividend.
+    sources:
+      - {title: "Learn Africa grows profit by 59%, raises dividend (Brand Icon Image)", url: "https://www.brandiconimage.com/2026/07/learn-africa-grows-profit-by-59-raises.html", date: "2026-07"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Small textbook market; revenue grew 19% in the year to March 2026.
+    sources:
+      - {title: "Learn Africa grows profit by 59%, raises dividend (Brand Icon Image)", url: "https://www.brandiconimage.com/2026/07/learn-africa-grows-profit-by-59-raises.html", date: "2026-07"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      No specific catalyst found.
+    sources:
+      - {title: "Learn Africa grows profit by 59%, raises dividend (Brand Icon Image)", url: "https://www.brandiconimage.com/2026/07/learn-africa-grows-profit-by-59-raises.html", date: "2026-07"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Paper and printing costs and parents' purchasing power.
+    sources:
+      - {title: "Learn Africa grows profit by 59%, raises dividend (Brand Icon Image)", url: "https://www.brandiconimage.com/2026/07/learn-africa-grows-profit-by-59-raises.html", date: "2026-07"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Learn Africa grows profit by 59%, raises dividend (Brand Icon Image)", url: "https://www.brandiconimage.com/2026/07/learn-africa-grows-profit-by-59-raises.html", date: "2026-07"}
+notes:
+  thesis:
+    - "Small, debt-free publisher with a good dividend (yield about 4.8% in collected data)."
+  concerns:
+    - "Very small company; thin trading."
+  catalysts:
+    - "Half-year results and dividend."
+  invalidation:
+    - "Return to borrowing or profit decline."

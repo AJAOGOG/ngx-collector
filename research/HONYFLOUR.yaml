@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Honeywell Flour Mills Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Flour miller. Six months to Sep 2026: revenue N233.79bn (+41.29%), PBT N31.40bn (from N2.58bn),
+      operating margin 12% (from 2.2%).
+    sources:
+      - {title: "Honeywell Flour Mills H1 2027 pre-tax profit jumps 1115% to N31.40 billion as revenue rises 41% (Nairametrics)", url: "https://nairametrics.com/2026/10/31/honeywell-flour-mills-h1-2027-pre-tax-profit-jumps-1115-to-n31-40-billion-as-revenue-rises-41/", date: "2026-10-31"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Pays a 20 kobo dividend. Borrowings up 61% to N52.27bn, mostly short-term, capex up to N21.47bn, and
+      N89.74bn of intercompany loan receivables.
+    sources:
+      - {title: "Honeywell Flour Mills H1 2027 pre-tax profit jumps 1115% to N31.40 billion as revenue rises 41% (Nairametrics)", url: "https://nairametrics.com/2026/10/31/honeywell-flour-mills-h1-2027-pre-tax-profit-jumps-1115-to-n31-40-billion-as-revenue-rises-41/", date: "2026-10-31"}
+      - {title: "Honeywell Flour's FY 2026 profit hits N21.9 billion, declares 20 kobo dividend (Nairametrics)", url: "https://nairametrics.com/2026/05/31/honeywell-flours-fy-2026-profit-hits-n21-9-billion-declares-20-kobo-dividend/", date: "2026-05-31"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Staple flour demand; margins historically thin (gross margin 7% a year earlier).
+    sources:
+      - {title: "Honeywell Flour Mills H1 2027 pre-tax profit jumps 1115% to N31.40 billion as revenue rises 41% (Nairametrics)", url: "https://nairametrics.com/2026/10/31/honeywell-flour-mills-h1-2027-pre-tax-profit-jumps-1115-to-n31-40-billion-as-revenue-rises-41/", date: "2026-10-31"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Margin recovery; capex programme.
+    sources:
+      - {title: "Honeywell Flour Mills H1 2027 pre-tax profit jumps 1115% to N31.40 billion as revenue rises 41% (Nairametrics)", url: "https://nairametrics.com/2026/10/31/honeywell-flour-mills-h1-2027-pre-tax-profit-jumps-1115-to-n31-40-billion-as-revenue-rises-41/", date: "2026-10-31"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Imported wheat and naira; short-term debt.
+    sources:
+      - {title: "Honeywell Flour Mills H1 2027 pre-tax profit jumps 1115% to N31.40 billion as revenue rises 41% (Nairametrics)", url: "https://nairametrics.com/2026/10/31/honeywell-flour-mills-h1-2027-pre-tax-profit-jumps-1115-to-n31-40-billion-as-revenue-rises-41/", date: "2026-10-31"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      Large intercompany loans to group companies (N89.74bn).
+    sources:
+      - {title: "Honeywell Flour Mills H1 2027 pre-tax profit jumps 1115% to N31.40 billion as revenue rises 41% (Nairametrics)", url: "https://nairametrics.com/2026/10/31/honeywell-flour-mills-h1-2027-pre-tax-profit-jumps-1115-to-n31-40-billion-as-revenue-rises-41/", date: "2026-10-31"}
+notes:
+  thesis:
+    - "Sharp margin recovery in 2026."
+  concerns:
+    - "Intercompany loans and short-term debt; low yield (about 0.6%)."
+  catalysts:
+    - "FY 2027 results (to March 2027)."
+  invalidation:
+    - "Margins fall back toward 2025 levels."

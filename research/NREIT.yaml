@@ -1,0 +1,61 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Nigeria Real Estate Investment Trust (Chapel Hill Denham)
+reviewed: '2026-12-10'
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: 'Largest listed Nigerian REIT by net assets (N187.88bn, 30 Sep 2026): 4 industrial facilities let to blue-chip
+      tenants and 119 corporate residential units. Total income nearly doubled to N10.60bn in 9M 2026, but the statements
+      do not split rent from other income, and operating costs rose 182%.'
+    sources:
+    - &id001
+      title: NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)
+      url: https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/
+      date: '2026-11-30'
+  management:
+    points: 4
+    max: 7
+    why: 23 straight quarterly distributions, the latest (N1.52) fully funded from the quarter's cash. NAV per unit
+      slipped 1.5% to N113.40 while units in issue grew to 1.66bn through repeated capital raises. 9M figures are
+      unaudited.
+    sources:
+    - *id001
+  industry:
+    points: 5
+    max: 10
+    why: Nigerian REITs are small (five REITs, about $230m market cap) and yields under 8% compare badly with government
+      securities, which limits buyers. Industrial and corporate housing demand in Lagos is steady.
+    sources:
+    - &id002
+      title: Nigeria's five REITs worth $230 million market cap (Nairametrics)
+      url: https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/
+      date: '2026-09-17'
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: New capital raises fund acquisitions; income nearly doubled in 9M 2026.
+    sources:
+    - *id001
+  macro:
+    points: 2
+    max: 5
+    why: Property values track the naira and inflation, but high T-bill rates raise the bar for its yield. FX losses
+      rose to N399m.
+    sources:
+    - *id001
+  risk_flags:
+    points: 1
+    max: 1
+    why: No governance, legal or regulatory red flag found in these sources.
+    sources:
+    - *id001
+  ownership:
+    points: 1
+    max: 2
+    why: Widely held by pension funds (pension holdings in Nigerian REITs rose 168% to March 2025); trades a few
+      days a week.
+    sources:
+    - *id002

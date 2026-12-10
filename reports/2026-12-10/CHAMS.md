@@ -1,12 +1,12 @@
-# CHAMS: CHAMS
+# CHAMS: Chams Holding Company Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: ICT.
 
 | | |
 |---|---|
-| **Investment score** | **20 / 100** |
-| Points that could be checked | 54 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 54 of 100 points could be checked (need 70)) |
+| **Investment score** | **35 / 100** |
+| Points that could be checked | 90 / 100 (confidence: high) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦3.00 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦0.41 |
 | Margin of safety | -86.2% (price above value) |
@@ -28,23 +28,25 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 1.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 5.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 12.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 2.0 / 20 | 20 of 20 |
-| Management and corporate governance | 0.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 0.0 / 10 | 0 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 3.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 1.0 / 10 | 3 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 2.0 / 5 | 4 of 5 |
+| Risk assessment | 3.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 3 of 5 |
-| **Total** | **20.0 / 100** | **54 of 100** |
+| **Total** | **35.0 / 100** | **90 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (1.0/15)
+**Business quality and competitive advantage** (5.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 4/10 [research] Identity, cards and biometrics provider; N7.7bn of H1 revenue from cards and biometrics. H1 2026 revenue N10.34bn (+2.49%), PBT N606.8m, PAT N473.3m (+13%).
+  - Source: [Chams Holding Company Plc reports resilient H1 2026 performance as profit after tax grows 13% (Chams)](https://www.chamsholdco.com/post/chams-holding-company-plc-reports-resilient-h1-2026-performance-as-profit-after-tax-grows-13) (2026-08)
+  - Source: [Chams makes N7.7 billion from cards, biometrics services as H1 profit rises (Nairametrics)](https://nairametrics.com/2026/08/19/chams-makes-n7-7-billion-from-cards-biometrics-services-as-h1-profit-rises/) (2026-08-19)
 - Operating margin: 1/3 [measured] 4.9%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 0/2 [measured] 4.5%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +66,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 0/3 [measured] -11.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] -86.2% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (0.0/10)
+**Management and corporate governance** (3.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 3/7 [research] Operating profit fell 44.2%; profit relied on finance income.
+  - Source: [Chams Holding Company Plc reports resilient H1 2026 performance as profit after tax grows 13% (Chams)](https://www.chamsholdco.com/post/chams-holding-company-plc-reports-resilient-h1-2026-performance-as-profit-after-tax-grows-13) (2026-08)
 - Dividend paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (4.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 4/10 [research] Demand for ID cards and biometrics, but growth slowed to 2.5%.
+  - Source: [Chams makes N7.7 billion from cards, biometrics services as H1 profit rises (Nairametrics)](https://nairametrics.com/2026/08/19/chams-makes-n7-7-billion-from-cards-biometrics-services-as-h1-profit-rises/) (2026-08-19)
 
-**Growth prospects and catalysts** (0.0/10)
+**Growth prospects and catalysts** (1.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: 'Earnings Per Share' was zero or negative, growth rate not meaningful
 - Dividend per share growth (3-year, yearly): 0/3 [measured] missing: no dividend in 2023 or 2026
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] None specific found.
+  - Source: [Chams makes N7.7 billion from cards, biometrics services as H1 profit rises (Nairametrics)](https://nairametrics.com/2026/08/19/chams-makes-n7-7-billion-from-cards-biometrics-services-as-h1-profit-rises/) (2026-08-19)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Imported card inputs expose it to the naira.
+  - Source: [Chams makes N7.7 billion from cards, biometrics services as H1 profit rises (Nairametrics)](https://nairametrics.com/2026/08/19/chams-makes-n7-7-billion-from-cards-biometrics-services-as-h1-profit-rises/) (2026-08-19)
 
 **Market sentiment and technical analysis** (2.0/5)
 
@@ -91,12 +97,13 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
 - Trading volume rising: 0/1 [measured] -42.7%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
 
-**Risk assessment** (2.0/5)
+**Risk assessment** (3.0/5)
 
 - Price volatility: 1/2 [measured] 37.8%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -18.1%; over 59 trading days (source: stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] 1.1x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [Chams Holding Company Plc reports resilient H1 2026 performance as profit after tax grows 13% (Chams)](https://www.chamsholdco.com/post/chams-holding-company-plc-reports-resilient-h1-2026-performance-as-profit-after-tax-grows-13) (2026-08)
 
 **Liquidity and ownership structure** (1.0/5)
 
@@ -129,19 +136,19 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/CHAMS.yaml)._
+- Small tech firm in identity and payments cards.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/CHAMS.yaml)._
+- Operating profit down 44%; profit depends on interest income.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/CHAMS.yaml)._
+- 9M/FY 2026 results.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/CHAMS.yaml)._
+- Operating profit keeps falling.
 
 ## Assumptions
 
@@ -152,15 +159,11 @@ _Not researched yet. This needs research notes (research/CHAMS.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) ('Earnings Per Share' was zero or negative, growth rate not meaningful)
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

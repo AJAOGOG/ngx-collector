@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: NPF Microfinance Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Microfinance bank. H1 2026 PBT N3.20bn (+7.7%), PAT N2.04bn; loans +33%.
+    sources:
+      - {title: "NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/", date: "2026-07-25"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Loan book growing; interest expense up 121%.
+    sources:
+      - {title: "NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/", date: "2026-07-25"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Microfinance lending; demand strong, credit risk higher.
+    sources:
+      - {title: "NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/", date: "2026-07-25"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Loan growth.
+    sources:
+      - {title: "NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/", date: "2026-07-25"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Funding costs rising sharply.
+    sources:
+      - {title: "NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/", date: "2026-07-25"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)", url: "https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/", date: "2026-07-25"}
+notes:
+  thesis:
+    - "Profitable microfinance lender."
+  concerns:
+    - "Interest expense up 121%; profit growth slowed to 7.7%. Bank-specific ratios not collected (generic model)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Profit falls as funding costs rise."

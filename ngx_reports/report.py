@@ -16,9 +16,10 @@ def _fact(f, fmt):
     return fmt(f.value)
 
 
-def stock_report(sym, data, research, cfg, today, tbill_rate, bank=None):
-    """bank: research/bank notes (a dict, may be empty) to score with the bank model, else None."""
-    dims, total, coverage, val, x = score(data, research, cfg, today, tbill_rate, bank)
+def stock_report(sym, data, research, cfg, today, tbill_rate, bank=None, fund=None):
+    """bank / fund: research/bank or research/fund notes (a dict, may be empty) to score with the
+    bank or the fund model, else None."""
+    dims, total, coverage, val, x = score(data, research, cfg, today, tbill_rate, bank, sym, fund)
     label, why = classify(total, coverage, val["margin_of_safety"], cfg, x["caps"])
     price = x["price"]
     research = research or {}
@@ -41,6 +42,19 @@ def stock_report(sym, data, research, cfg, today, tbill_rate, bank=None):
             for s_ in f.get("sources") or []:
                 add(f"> Source: [{s_.get('title', s_.get('url'))}]({s_.get('url', '')}) ({s_.get('date', 'date n/a')})")
             add("")
+    if x["model"] == "fund":
+        add("Scored with the **fund and REIT model**: price against net asset value (NAV), distribution "
+            "yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the "
+            "earnings multiples and cash-flow checks used for companies.")
+        add("")
+        for f in x["fund_flags"]:
+            add(f"> **Flag:** {f.get('issue', '')}")
+            for s_ in f.get("sources") or []:
+                add(f"> Source: [{s_.get('title', s_.get('url'))}]({s_.get('url', '')}) ({s_.get('date', 'date n/a')})")
+            add("")
+    if data.get("fx_note"):
+        add(f"_Currency: {data['fx_note']}_")
+        add("")
     add("| | |\n|---|---|")
     add(f"| **Investment score** | **{total:.0f} / 100** |")
     add(f"| Points that could be checked | {coverage:.0f} / 100 (confidence: {confidence(coverage)}) |")
@@ -51,6 +65,10 @@ def stock_report(sym, data, research, cfg, today, tbill_rate, bank=None):
         f"({'price below value' if (val['margin_of_safety'] or 0) > 0 else 'price above value'}) |")
     add(f"| Dividends, last 12 months | {_fact(val['dps'], lambda v: f'₦{v:,.2f} per share')} "
         f"(yield {_fact(x['dy'], pct)}) |")
+    add(f"| Portfolio fit (dividend + growth goal) | {x['fit']['points']} / 10: {x['fit']['why']} |")
+    if x.get("peer_group") and val.get("peer"):
+        pe_txt = _fact(x["pe"], lambda v: f"{v:.1f}")
+        add(f"| P/E vs peers | {pe_txt} vs {val['peer']['base']:.1f} median of the {x['peer_group']} group |")
     if tbill_rate is not None:
         add(f"| One-year T-bill yield (risk-free) | {pct(tbill_rate.value)} (auction {tbill_rate.as_of}, "
             f"source: {tbill_rate.source}) |")
@@ -153,7 +171,7 @@ def stock_report(sym, data, research, cfg, today, tbill_rate, bank=None):
                "coverage": round(coverage), "label": label, "price": price.value,
                "base_value": val["base"], "mos": val["margin_of_safety"],
                "yield": x["dy"].value, "dps_growth": x["dps_g"].value, "sector": (data["latest"] or {}).get("sector"),
-               "model": x["model"]}
+               "model": x["model"], "fit": x["fit"]["points"]}
     return "\n".join(L) + "\n", summary
 
 
@@ -161,18 +179,22 @@ def confidence(coverage):
     return "high" if coverage >= 85 else "medium" if coverage >= 70 else "low"
 
 
-def summary_report(rows, previous, today, tbill_rate, data_by_sym, failures):
+def summary_report(rows, previous, today, tbill_rate, data_by_sym, failures, peers=None, cfg=None):
     L = [f"# NGX watchlist report, {today.isoformat()}", "",
          "Ranked by investment score (out of 100). \"Checked\" is how many of the 100 points had data "
-         "behind them; a stock only gets a Buy/Avoid label when at least 70 could be checked.", "",
-         "| # | Stock | Score | Checked | Classification | Price | Base value | Margin of safety | "
+         "behind them; a stock only gets a Buy/Avoid label when at least 70 could be checked. \"Fit\" "
+         "(out of 10) is how well the stock serves a dividend-plus-growth portfolio: yield against "
+         "T-bills, dividend growth, payment record and ease of trading. It is not part of the score.", "",
+         "| # | Stock | Score | Checked | Fit | Classification | Price | Base value | Margin of safety | "
          "Dividend yield | Dividend growth (3y) |",
-         "|---|---|---|---|---|---|---|---|---|---|"]
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
     ranked = sorted(rows, key=lambda r: (-r["score"], r["symbol"]))
     for i, r in enumerate(ranked, 1):
         L.append(f"| {i} | [{r['symbol']}]({r['symbol']}.md) {r['name']} | {r['score']:.0f} | {r['coverage']} | "
-                 f"{r['label']} | {naira(r['price'])} | {naira(r['base_value'])} | {pct(r['mos'])} | "
-                 f"{pct(r['yield'])} | {pct(r['dps_growth'])} |")
+                 f"{r.get('fit', '')} | {r['label']} | {naira(r['price'])} | {naira(r['base_value'])} | "
+                 f"{pct(r['mos'])} | {pct(r['yield'])} | {pct(r['dps_growth'])} |")
+    L += portfolio_section(rows, cfg or {})
+    L += peer_section(peers)
     L += ["", "## Alerts since the last report", ""]
     alerts = []
     for r in ranked:
@@ -210,6 +232,46 @@ def summary_report(rows, previous, today, tbill_rate, data_by_sym, failures):
     return "\n".join(L) + "\n"
 
 
+def portfolio_section(rows, cfg):
+    p = cfg.get("portfolio") or {}
+    held = [s.upper() for s in p.get("holdings") or []]
+    if not held:
+        return []
+    by = {r["symbol"]: r for r in rows}
+    sectors = {}
+    for s in held:
+        sectors.setdefault((by.get(s) or {}).get("sector") or "unknown", []).append(s)
+    lim = p.get("max_sector_share", 0.35)
+    L = ["", "## Your holdings by sector", "", "| Sector | Holdings | Share |", "|---|---|---|"]
+    for sec, syms in sorted(sectors.items(), key=lambda kv: -len(kv[1])):
+        share = len(syms) / len(held)
+        flag = " (concentrated)" if share > lim else ""
+        L.append(f"| {sec.title()} | {', '.join(syms)} | {pct(share, 0)}{flag} |")
+    L.append("")
+    L.append(f"_Counts holdings equally (the report does not know how much you own of each). "
+             f"A sector above {pct(lim, 0)} is flagged; set holdings in report_config.yaml._")
+    return L
+
+
+def peer_section(peers):
+    if not peers:
+        return []
+    L = ["", "## Sector P/E used for valuations", "",
+         "Each stock's earnings value uses its peer group's P/E: lower quartile (bear), median (base) and upper "
+         "quartile (bull), measured from the collected prices and earnings of the stocks in this report.", "",
+         "| Peer group | Stocks with a usable P/E | Bear | Base | Bull |", "|---|---|---|---|---|"]
+    for g, st in sorted(peers["groups"].items()):
+        if st.get("borrowed"):
+            L.append(f"| {g} | {st['own']} (too few: whole market used) | {st['bear']:.1f} | {st['base']:.1f} | "
+                     f"{st['bull']:.1f} |")
+        else:
+            L.append(f"| {g} | {st['n']} | {st['bear']:.1f} | {st['base']:.1f} | {st['bull']:.1f} |")
+    mk = peers["market"]
+    if mk["n"]:
+        L.append(f"| Whole market | {mk['n']} | {mk['bear']:.1f} | {mk['base']:.1f} | {mk['bull']:.1f} |")
+    return L
+
+
 def read_previous(path):
     if not path.exists():
         return {}
@@ -226,7 +288,7 @@ def append_history(path, rows, today):
     keep = []
     if not new:
         keep = [r for r in csv.DictReader(path.open()) if r["date"] != today.isoformat()]
-    fields = ["date", "symbol", "score", "coverage", "label", "price", "base_value", "mos"]
+    fields = ["date", "symbol", "score", "coverage", "label", "price", "base_value", "mos", "fit"]
     with path.open("w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=fields)
         w.writeheader()

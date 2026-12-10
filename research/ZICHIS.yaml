@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Zichis Agro-Allied Industries Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Agro firm: eggs, feed, palm oil, chicken, fish. H1 2026 revenue N910.5m (+285.4%), PBT N478.7m (+448.6%)
+      (unaudited).
+    sources:
+      - {title: "Zichis Agro Allied posts N478.7 million H1 2026 profit, up 448.6% YoY (Nairametrics)", url: "https://nairametrics.com/2026/07/29/zichis-agro-allied-posts-n478-7-million-h1-2026-profit-up-448-6-yoy/", date: "2026-07-29"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Took N2.00bn of long-term debt; admin costs grew faster than revenue.
+    sources:
+      - {title: "Zichis Agro Allied posts N478.7 million H1 2026 profit, up 448.6% YoY (Nairametrics)", url: "https://nairametrics.com/2026/07/29/zichis-agro-allied-posts-n478-7-million-h1-2026-profit-up-448-6-yoy/", date: "2026-07-29"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Food production; demand steady.
+    sources:
+      - {title: "Zichis Agro Allied posts N478.7 million H1 2026 profit, up 448.6% YoY (Nairametrics)", url: "https://nairametrics.com/2026/07/29/zichis-agro-allied-posts-n478-7-million-h1-2026-profit-up-448-6-yoy/", date: "2026-07-29"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Palm oil and feed mill lines growing fastest.
+    sources:
+      - {title: "Zichis Agro Allied posts N478.7 million H1 2026 profit, up 448.6% YoY (Nairametrics)", url: "https://nairametrics.com/2026/07/29/zichis-agro-allied-posts-n478-7-million-h1-2026-profit-up-448-6-yoy/", date: "2026-07-29"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Feed and input costs.
+    sources:
+      - {title: "Zichis Agro Allied posts N478.7 million H1 2026 profit, up 448.6% YoY (Nairametrics)", url: "https://nairametrics.com/2026/07/29/zichis-agro-allied-posts-n478-7-million-h1-2026-profit-up-448-6-yoy/", date: "2026-07-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Zichis Agro Allied posts N478.7 million H1 2026 profit, up 448.6% YoY (Nairametrics)", url: "https://nairametrics.com/2026/07/29/zichis-agro-allied-posts-n478-7-million-h1-2026-profit-up-448-6-yoy/", date: "2026-07-29"}
+notes:
+  thesis:
+    - "Very fast-growing small agro firm."
+  concerns:
+    - "Tiny scale; new debt; share price up about 1,281% since listing."
+  catalysts:
+    - "FY 2026 results."
+  invalidation:
+    - "Growth stalls while debt stays."

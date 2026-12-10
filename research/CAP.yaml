@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Chemical and Allied Products Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Paint maker; its revenue matches the paints segment of parent UAC (N33.69bn). 9M 2026 revenue N33.69bn
+      (+11.3%), PAT N4.13bn (+12.4%), PBT +20.8%. FY2025 profit N9.1bn on strong paint sales.
+    sources:
+      - {title: "CAP Plc 9M profit rises 12% to N4.13bn as operating profit jumps 21% (NGN Market)", url: "https://ngnmarket.com/blog/cap-plc-9m-profit-rises-12-to-n4-13bn-as-operating-profit-jumps-21", date: "2026-10-29"}
+      - {title: "CAP Plc reports N9.1 billion profit in 2025 on booming paint sales (Nairametrics)", url: "https://nairametrics.com/2026/01/27/cap-plc-reports-n9-1-billion-profit-in-2025-on-booming-paint-sales", date: "2026-01-27"}
+      - {title: "UAC's 9M pre-tax profit jumps 262.5% as revenue triples (Nairametrics)", url: "https://nairametrics.com/2026/10/31/uacs-9m-pre-tax-profit-jumps-262-5-to-n37-69bn-as-revenue-triples/", date: "2026-10-31"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Operating profit grew faster than revenue (+21.2%); tax charge rose 38%.
+    sources:
+      - {title: "CAP Plc 9M profit rises 12% to N4.13bn as operating profit jumps 21% (NGN Market)", url: "https://ngnmarket.com/blog/cap-plc-9m-profit-rises-12-to-n4-13bn-as-operating-profit-jumps-21", date: "2026-10-29"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Paint demand was strong in 2025 and grew about 11% in 9M 2026.
+    sources:
+      - {title: "CAP Plc reports N9.1 billion profit in 2025 on booming paint sales (Nairametrics)", url: "https://nairametrics.com/2026/01/27/cap-plc-reports-n9-1-billion-profit-in-2025-on-booming-paint-sales", date: "2026-01-27"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Seasonal Q4 demand; no new catalyst found.
+    sources:
+      - {title: "CAP Plc 9M profit rises 12% to N4.13bn as operating profit jumps 21% (NGN Market)", url: "https://ngnmarket.com/blog/cap-plc-9m-profit-rises-12-to-n4-13bn-as-operating-profit-jumps-21", date: "2026-10-29"}
+  macro:
+    points: 3
+    max: 5
+    why: >-
+      Imported raw materials and consumer spending; no debt concern reported.
+    sources:
+      - {title: "CAP Plc 9M profit rises 12% to N4.13bn as operating profit jumps 21% (NGN Market)", url: "https://ngnmarket.com/blog/cap-plc-9m-profit-rises-12-to-n4-13bn-as-operating-profit-jumps-21", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "CAP Plc 9M profit rises 12% to N4.13bn as operating profit jumps 21% (NGN Market)", url: "https://ngnmarket.com/blog/cap-plc-9m-profit-rises-12-to-n4-13bn-as-operating-profit-jumps-21", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Steady paint brand growing profit and paying dividends (yield about 3.6% in collected data)."
+  concerns:
+    - "Growth is moderate (about 11-12%)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Revenue growth falls below inflation."

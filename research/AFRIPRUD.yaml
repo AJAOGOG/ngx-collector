@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Africa Prudential Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Share registrar. 9M 2026 PBT N4.07bn (+34.79%), PAT N2.69bn (+30.83%), but interest income is 84.58% of
+      net operating income; registrar fees only N1.07bn (+11.32%).
+    sources:
+      - {title: "Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)", url: "https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/", date: "2026-10-24"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Met the new N2.5bn minimum capital ahead of the June 2027 deadline. Staff and other costs rose about
+      40%.
+    sources:
+      - {title: "Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)", url: "https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/", date: "2026-10-24"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Registrar fees grow slowly; earnings track interest rates.
+    sources:
+      - {title: "Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)", url: "https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/", date: "2026-10-24"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)", url: "https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/", date: "2026-10-24"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      Highly exposed to falling interest rates.
+    sources:
+      - {title: "Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)", url: "https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/", date: "2026-10-24"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)", url: "https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/", date: "2026-10-24"}
+notes:
+  thesis:
+    - "Steady registrar with a good dividend (yield about 4.4% in collected data)."
+  concerns:
+    - "Profit is mostly interest on deposits; share price down 31% in 2026 to Oct 23 (Nairametrics)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Interest income falls as rates drop."

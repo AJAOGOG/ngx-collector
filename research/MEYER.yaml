@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Meyer Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Paint maker. FY2025 revenue N4.23bn (+35.5%), PBT N737m, PAT N550m.
+    sources:
+      - {title: "Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)", url: "https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/", date: "2026-01-29"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Cut debt 68% to N1.82bn.
+    sources:
+      - {title: "Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)", url: "https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/", date: "2026-01-29"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Paints depend on construction and real estate.
+    sources:
+      - {title: "Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)", url: "https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/", date: "2026-01-29"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      None specific found.
+    sources:
+      - {title: "Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)", url: "https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/", date: "2026-01-29"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Construction activity; input costs.
+    sources:
+      - {title: "Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)", url: "https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/", date: "2026-01-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)", url: "https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/", date: "2026-01-29"}
+notes:
+  thesis:
+    - "Small paint maker with rising profit and falling debt."
+  concerns:
+    - "Small scale; data is FY2025."
+  catalysts:
+    - "FY 2026 results."
+  invalidation:
+    - "Revenue growth stalls."

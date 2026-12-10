@@ -1,12 +1,12 @@
-# UPL: UPL
+# UPL: University Press Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **29 / 100** |
-| Points that could be checked | 57 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 57 of 100 points could be checked (need 70)) |
+| **Investment score** | **42 / 100** |
+| Points that could be checked | 93 / 100 (confidence: high) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦4.40 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦2.40 |
 | Margin of safety | -45.5% (price above value) |
@@ -28,23 +28,25 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 1.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 4.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 9.0 / 15 | 12 of 15 |
 | Valuation and margin of safety | 10.0 / 20 | 20 of 20 |
-| Management and corporate governance | 3.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 5.0 / 10 | 7 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 7.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 3.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 5.0 / 10 | 10 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 0.0 / 5 | 4 of 5 |
-| Risk assessment | 1.0 / 5 | 3 of 5 |
+| Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 0.0 / 5 | 3 of 5 |
-| **Total** | **29.0 / 100** | **57 of 100** |
+| **Total** | **42.0 / 100** | **93 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (1.0/15)
+**Business quality and competitive advantage** (4.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 3/10 [research] Small educational publisher. Year to March 2026 revenue N3.89bn (+14.47%) but PAT N213.67m (-52%); half- year PBT to Sep 2026 fell 7.22%.
+  - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
+  - Source: [University Press half-year pre-tax profit declines 7.22% to N747.07 million (Nairametrics)](https://nairametrics.com/2026/10/30/university-press-half-year-pre-tax-profit-declines-7-22-to-n747-07-million/) (2026-10-30)
 - Operating margin: 1/3 [measured] 4.5%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 0/2 [measured] 4.4%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +66,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 3/3 [measured] 15.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] -45.5% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (3.0/10)
+**Management and corporate governance** (7.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 4/7 [research] No finance costs; dividend raised to 18 kobo. Inventory is 39% of assets and cash fell 6%.
+  - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
 - Dividend paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (3.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 3/10 [research] Small textbook market; costs rising faster than sales.
+  - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
 
 **Growth prospects and catalysts** (5.0/10)
 
 - Earnings per share growth (3-year, yearly): 2/4 [measured] 14.9%; FY2023 to FY2026 (source: stockanalysis_fin, FY2026)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 21.6%; 2023 total ₦0.10 to 2026 total ₦0.18 per share (source: stockanalysis, 2026)
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 0/3 [research] None found.
+  - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Paper and printing costs.
+  - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
 
 **Market sentiment and technical analysis** (0.0/5)
 
@@ -91,12 +97,13 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 0/1 [measured] -0.05; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
 - Trading volume rising: 0/1 [measured] -52.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
 
-**Risk assessment** (1.0/5)
+**Risk assessment** (2.0/5)
 
 - Price volatility: 0/2 [measured] 66.3%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -18.4%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
 
 **Liquidity and ownership structure** (0.0/5)
 
@@ -134,19 +141,19 @@ Source: stockanalysis. 3-year dividend growth: 21.6%. Payout ratio: 44.7%.
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/UPL.yaml)._
+- Debt-free publisher with a rising dividend.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/UPL.yaml)._
+- Profit falling; inventory build-up.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/UPL.yaml)._
+- FY 2027 results.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/UPL.yaml)._
+- Dividend cut.
 
 ## Assumptions
 
@@ -157,15 +164,11 @@ _Not researched yet. This needs research notes (research/UPL.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
 - Financial strength and earnings quality: Debt to equity ('Debt / Equity' not collected)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

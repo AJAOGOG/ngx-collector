@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Abbey Mortgage Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Mortgage lender becoming a regional commercial bank (CBN approval June 5, 2026; operations from Q4
+      2026). 9M 2026 PBT N3.23bn (+112.63%), PAT N2.26bn; deposits N263.81bn (+231%).
+    sources:
+      - {title: "Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)", url: "https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/", date: "2026-11-04"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Raised N61.93bn of new capital (equity N73.76bn) and beat its own Q3 forecast by 77.58%.
+    sources:
+      - {title: "Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)", url: "https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/", date: "2026-11-04"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Moving into commercial banking, a larger but more competitive market than mortgage lending.
+    sources:
+      - {title: "Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)", url: "https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/", date: "2026-11-04"}
+  growth_catalysts:
+    points: 3
+    max: 3
+    why: >-
+      New commercial banking licence plus fresh capital.
+    sources:
+      - {title: "Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)", url: "https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/", date: "2026-11-04"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Interest expense up 123%; high rates raise funding costs.
+    sources:
+      - {title: "Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)", url: "https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/", date: "2026-11-04"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)", url: "https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/", date: "2026-11-04"}
+notes:
+  thesis:
+    - "Licence upgrade and new capital give a clear growth path."
+  concerns:
+    - "Interest expense up 123%; execution risk in a new business model. Bank-specific ratios not collected (generic model)."
+  catalysts:
+    - "First results as a regional commercial bank."
+  invalidation:
+    - "Deposit growth fails to turn into profitable lending in 2027."

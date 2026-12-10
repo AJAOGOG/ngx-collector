@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Mutual Benefits Assurance Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Composite insurer. 9M 2026 insurance revenue N65.16bn (+7.1%) but PBT N13.89bn (-9.1%) and PAT N12.27bn
+      (-14.1%). Q3 PBT rose to N7.54bn.
+    sources:
+      - {title: "Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/", date: "2026-10-31"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Recapitalising: N8.65bn placed with the CBN and N8bn injected into the life unit by other shareholders.
+      Paid N802.47m of dividends.
+    sources:
+      - {title: "Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/", date: "2026-10-31"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Insurance reform raised minimum capital (N15bn non-life, N10bn life) with a July 2026 deadline.
+    sources:
+      - {title: "NAICOM issues recapitalisation guidelines, gives insurers July 2026 compliance deadline (TheCable)", url: "https://www.thecable.ng/naicom-issues-recapitalisation-guidelines-gives-insurers-july-2026-compliance-deadline", date: "2025-09-09"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Stronger Q3; nothing else found.
+    sources:
+      - {title: "Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/", date: "2026-10-31"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      FX losses of N793.33m; investment income fell 14%.
+    sources:
+      - {title: "Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/", date: "2026-10-31"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/", date: "2026-10-31"}
+notes:
+  thesis:
+    - "Recapitalised insurer at a low share price."
+  concerns:
+    - "Profit falling; operating cash outflow N4.3bn."
+  catalysts:
+    - "FY 2026 results."
+  invalidation:
+    - "Another decline in yearly profit."

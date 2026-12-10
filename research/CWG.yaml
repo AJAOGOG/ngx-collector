@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: CWG Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      IT services firm. 2025 revenue N65.6bn (+41.4%), PBT N7.8bn (+78.4%), PAT N5.0bn (+63.4%); segments:
+      infrastructure N23.5bn, software N21.3bn, managed support N18.7bn.
+    sources:
+      - {title: "CWG records N7.8 billion profit for 2025, declares dividend for investors (Nairametrics)", url: "https://nairametrics.com/2026/03/25/cwg-records-n7-8-billion-profit-for-2025-declares-dividend-for-investors/", date: "2026-03-25"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Final dividend 70 kobo (+79%); finance costs fell to N61.1m. Admin costs up 47.6%.
+    sources:
+      - {title: "CWG records N7.8 billion profit for 2025, declares dividend for investors (Nairametrics)", url: "https://nairametrics.com/2026/03/25/cwg-records-n7-8-billion-profit-for-2025-declares-dividend-for-investors/", date: "2026-03-25"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Enterprise IT and software demand growing.
+    sources:
+      - {title: "CWG records N7.8 billion profit for 2025, declares dividend for investors (Nairametrics)", url: "https://nairametrics.com/2026/03/25/cwg-records-n7-8-billion-profit-for-2025-declares-dividend-for-investors/", date: "2026-03-25"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Strong revenue growth across segments.
+    sources:
+      - {title: "CWG records N7.8 billion profit for 2025, declares dividend for investors (Nairametrics)", url: "https://nairametrics.com/2026/03/25/cwg-records-n7-8-billion-profit-for-2025-declares-dividend-for-investors/", date: "2026-03-25"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      FX loss N605.2m; imported hardware and software.
+    sources:
+      - {title: "CWG records N7.8 billion profit for 2025, declares dividend for investors (Nairametrics)", url: "https://nairametrics.com/2026/03/25/cwg-records-n7-8-billion-profit-for-2025-declares-dividend-for-investors/", date: "2026-03-25"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "CWG records N7.8 billion profit for 2025, declares dividend for investors (Nairametrics)", url: "https://nairametrics.com/2026/03/25/cwg-records-n7-8-billion-profit-for-2025-declares-dividend-for-investors/", date: "2026-03-25"}
+notes:
+  thesis:
+    - "Fast-growing IT firm with a rising dividend; fits the dividend-plus-growth focus."
+  concerns:
+    - "Receivables drove asset growth; liabilities up to N31bn; FX losses. 2026 results not yet researched."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Revenue growth stalls or dividend cut."

@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: UAC of Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Consumer group (packaged food and beverages via C.H.I., bought Oct 2025; paints; edibles and feed). 9M
+      2026 revenue N523.00bn (+227.7%), PAT N21.91bn (+307%).
+    sources:
+      - {title: "UAC's 9M pre-tax profit jumps 262.5% to N37.69bn as revenue triples (Nairametrics)", url: "https://nairametrics.com/2026/10/31/uacs-9m-pre-tax-profit-jumps-262-5-to-n37-69bn-as-revenue-triples/", date: "2026-10-31"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Bold CHI acquisition funded with debt: net finance costs N23.94bn, net debt about N231bn, net
+      debt/EBITDA down to 2.2x from 5.9x. Selling DP World Logistics and Livestock Feeds stakes.
+    sources:
+      - {title: "UAC's 9M pre-tax profit jumps 262.5% to N37.69bn as revenue triples (Nairametrics)", url: "https://nairametrics.com/2026/10/31/uacs-9m-pre-tax-profit-jumps-262-5-to-n37-69bn-as-revenue-triples/", date: "2026-10-31"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Packaged foods and beverages are now 83.4% of revenue; edibles and feed fell 27.4%.
+    sources:
+      - {title: "UAC's 9M pre-tax profit jumps 262.5% to N37.69bn as revenue triples (Nairametrics)", url: "https://nairametrics.com/2026/10/31/uacs-9m-pre-tax-profit-jumps-262-5-to-n37-69bn-as-revenue-triples/", date: "2026-10-31"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      CHI integration and disposals to cut debt.
+    sources:
+      - {title: "UAC's 9M pre-tax profit jumps 262.5% to N37.69bn as revenue triples (Nairametrics)", url: "https://nairametrics.com/2026/10/31/uacs-9m-pre-tax-profit-jumps-262-5-to-n37-69bn-as-revenue-triples/", date: "2026-10-31"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      High interest costs and consumer purchasing power.
+    sources:
+      - {title: "UAC's 9M pre-tax profit jumps 262.5% to N37.69bn as revenue triples (Nairametrics)", url: "https://nairametrics.com/2026/10/31/uacs-9m-pre-tax-profit-jumps-262-5-to-n37-69bn-as-revenue-triples/", date: "2026-10-31"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "UAC's 9M pre-tax profit jumps 262.5% to N37.69bn as revenue triples (Nairametrics)", url: "https://nairametrics.com/2026/10/31/uacs-9m-pre-tax-profit-jumps-262-5-to-n37-69bn-as-revenue-triples/", date: "2026-10-31"}
+notes:
+  thesis:
+    - "Transformational CHI deal tripled revenue."
+  concerns:
+    - "Heavy debt; yield about 0.6%; share price up 98.9% in 2026 to Oct 30 (Nairametrics)."
+  catalysts:
+    - "Disposals approval; FY 2026 results."
+  invalidation:
+    - "Net debt/EBITDA rises again."

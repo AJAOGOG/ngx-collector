@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: UPDC Real Estate Investment Trust
+reviewed: '2026-12-10'
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: 'Five Lagos properties: Pearl Hostel (student housing, 98% let), Victoria Mall Plaza 1 and 2, Abebe Court
+      (all full) and Kingsway Building (77%). NAV N36.20bn (30 Sep 2026). Small, older portfolio.'
+    sources:
+    - &id001
+      title: Paus Pearl Hostel records 28.36% yield, highest among UPDC REIT's five properties (Nairametrics)
+      url: https://nairametrics.com/2026/11/03/paus-pearl-hostel-records-28-36-yield-highest-among-updc-reits-five-properties/
+      date: '2026-11-03'
+  management:
+    points: 4
+    max: 7
+    why: Distributions have grown (N0.35 FY2021 to N0.55 FY2025 per stockanalysis.com). Sponsor UPDC is itself loss-making
+      in recent years; no related-party issue found in the sources read.
+    sources:
+    - *id001
+  industry:
+    points: 5
+    max: 10
+    why: Small REIT market; yields below 8% compete with government securities.
+    sources:
+    - *id001
+    - &id002
+      title: Nigeria's five REITs worth $230 million market cap (Nairametrics)
+      url: https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/
+      date: '2026-09-17'
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: Re-letting Kingsway Building; no acquisitions announced.
+    sources:
+    - *id001
+  macro:
+    points: 2
+    max: 5
+    why: Naira property income; high rates weigh on REIT prices.
+    sources:
+    - *id001
+  risk_flags:
+    points: 1
+    max: 1
+    why: No governance, legal or regulatory red flag found in these sources.
+    sources:
+    - *id001
+  ownership:
+    points: 1
+    max: 2
+    why: Free float wide enough to trade daily, in small amounts.
+    sources:
+    - *id002

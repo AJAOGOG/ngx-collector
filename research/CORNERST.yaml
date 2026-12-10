@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Cornerstone Insurance Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Mid-sized insurer. 9M 2026 insurance revenue N43.31bn (+16.70%) but PBT N7.74bn (-6.93%) and PAT N7.41bn
+      (-8.56%).
+    sources:
+      - {title: "Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/", date: "2026-10-30"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Plans a holding company structure. Reinsurance costs rose 75.52% and FX losses widened to N4.76bn; cash
+      fell 38%.
+    sources:
+      - {title: "Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/", date: "2026-10-30"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      New insurance law raised minimum capital (N15bn non-life, N10bn life); smaller insurers face pressure.
+    sources:
+      - {title: "NAICOM issues recapitalisation guidelines, gives insurers July 2026 compliance deadline (TheCable)", url: "https://www.thecable.ng/naicom-issues-recapitalisation-guidelines-gives-insurers-july-2026-compliance-deadline", date: "2025-09-09"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Holdco restructuring; details not given.
+    sources:
+      - {title: "Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/", date: "2026-10-30"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      Rising FX losses.
+    sources:
+      - {title: "Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/", date: "2026-10-30"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/", date: "2026-10-30"}
+notes:
+  thesis:
+    - "Growing premium income."
+  concerns:
+    - "Profit falling; FX losses; share price down 23.7% in 2026 to Oct 30 (Nairametrics)."
+  catalysts:
+    - "Holdco restructuring."
+  invalidation:
+    - "Another year of falling profit."

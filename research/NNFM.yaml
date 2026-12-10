@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Northern Nigeria Flour Mills Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 2
+    max: 10
+    why: >-
+      Flour miller. FY to March 2026 revenue N21.5bn (from N35.3bn), PBT N112.7m (-96%).
+    sources:
+      - {title: "Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)", url: "https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/", date: "2026-05-28"}
+  management:
+    points: 2
+    max: 7
+    why: >-
+      Borrowings rose from zero to N15.02bn.
+    sources:
+      - {title: "Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)", url: "https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/", date: "2026-05-28"}
+  industry:
+    points: 3
+    max: 10
+    why: >-
+      Flour milling: low margins, competitive.
+    sources:
+      - {title: "Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)", url: "https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/", date: "2026-05-28"}
+  growth_catalysts:
+    points: 0
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)", url: "https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/", date: "2026-05-28"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      Wheat import costs and weak demand.
+    sources:
+      - {title: "Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)", url: "https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/", date: "2026-05-28"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)", url: "https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/", date: "2026-05-28"}
+notes:
+  thesis:
+    - "None strong."
+  concerns:
+    - "Revenue down 39%; profit down 96%; new debt."
+  catalysts:
+    - "FY 2027 results."
+  invalidation:
+    - "Not applicable: weak case already."

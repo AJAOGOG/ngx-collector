@@ -1,0 +1,21 @@
+name: MOFI Real Estate Investment Fund (MREIF)
+kind: mortgage_fund
+reviewed: 2026-12-10
+by: Claude (web research)
+figures:
+  nav_per_unit:
+    value: 106.71
+    period: H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics)
+    period_end: 2026-06-30
+    sources:
+      - {title: "MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)", url: "https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026", date: "2026-07-22"}
+  gearing:
+    value: 0.0
+    period: H1 2026 (total liabilities N3.11bn against N269.88bn assets; no borrowings mentioned)
+    period_end: 2026-06-30
+    sources:
+      - {title: "Nairametrics H1 2026", url: "https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026", date: "2026-07-22"}
+flags:
+  - issue: "Series I and Series II units receive different distributions (H1 2026: N2.80 vs N8.61 per unit). The collected dividend history matches Series II; check which series you would be buying."
+    sources:
+      - {title: "Nairametrics H1 2026", url: "https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026", date: "2026-07-22"}

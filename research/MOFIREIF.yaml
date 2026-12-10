@@ -1,0 +1,64 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: MOFI Real Estate Investment Fund (MREIF)
+reviewed: '2026-12-10'
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: 'Housing-finance fund sponsored by the Ministry of Finance Incorporated: N266.78bn net assets (30 Jun 2026),
+      mainly mortgage loans (N126.86bn), cash (N80.62bn) and securities (N62.31bn). H1 2026 pre-tax profit N14.49bn.'
+    sources:
+    - &id001
+      title: MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)
+      url: https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026
+      date: '2026-07-22'
+  management:
+    points: 4
+    max: 7
+    why: Government-sponsored (MOFI); listed its N1trn Series 2 programme on NGX in Nov 2025. Two unit series with
+      different distributions make the product harder to read.
+    sources:
+    - *id001
+    - &id002
+      title: MOFI lists N1 trillion Series 2 MREIF on NGX (Nairametrics)
+      url: https://nairametrics.com/2025/11/12/mofi-lists-n1-trillion-series-2-mreif-on-ngx-promises-affordable-housing-finance/
+      date: '2025-11-12'
+  industry:
+    points: 6
+    max: 10
+    why: Large unmet demand for mortgages in Nigeria; the fund is a policy vehicle for affordable housing finance.
+    sources:
+    - *id002
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: Further series under the N1trn programme; deployment of the large cash balance into mortgages.
+    sources:
+    - *id001
+    - *id002
+  macro:
+    points: 3
+    max: 5
+    why: Naira assets; income benefits from high rates, mortgage credit risk rises with inflation.
+    sources:
+    - *id001
+  risk_flags:
+    points: 1
+    max: 1
+    why: No governance, legal or regulatory red flag found in these sources.
+    sources:
+    - *id001
+  ownership:
+    points: 0
+    max: 2
+    why: Units barely trade (price stuck at N100); hard to buy or sell in size.
+    sources:
+    - *id001
+  portfolio:
+    points: 2
+    max: 3
+    why: Mix of mortgages, cash and government securities; mortgage-pool details not in the sources read.
+    sources:
+    - *id001

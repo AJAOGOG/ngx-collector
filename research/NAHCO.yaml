@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Nigerian Aviation Handling Company Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Airport ground and cargo handler. 9M 2026 revenue N55.64bn (+16.51%), PAT N16.04bn (+19.21%), PBT margin
+      about 38%. Aircraft handling is 61.5% of revenue; cargo and agro exports growing fast.
+    sources:
+      - {title: "NAHCO's nine-month pre-tax profit rises 18.39% to N21.24 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/nahcos-nine-month-pre-tax-profit-rises-18-39-to-n21-24-billion/", date: "2026-10-31"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Finance costs fell 19.65%; admin costs fell 18%. Operating costs (+26%) grew faster than revenue and
+      cash fell 15%.
+    sources:
+      - {title: "NAHCO's nine-month pre-tax profit rises 18.39% to N21.24 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/nahcos-nine-month-pre-tax-profit-rises-18-39-to-n21-24-billion/", date: "2026-10-31"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Demand follows air traffic and cargo; import cargo +43% and agro exports +177% in 9M 2026.
+    sources:
+      - {title: "NAHCO's nine-month pre-tax profit rises 18.39% to N21.24 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/nahcos-nine-month-pre-tax-profit-rises-18-39-to-n21-24-billion/", date: "2026-10-31"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Agro-export and free-zone services growth.
+    sources:
+      - {title: "NAHCO's nine-month pre-tax profit rises 18.39% to N21.24 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/nahcos-nine-month-pre-tax-profit-rises-18-39-to-n21-24-billion/", date: "2026-10-31"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Airline activity, FX and receivable collection (credit losses N600m).
+    sources:
+      - {title: "NAHCO's nine-month pre-tax profit rises 18.39% to N21.24 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/nahcos-nine-month-pre-tax-profit-rises-18-39-to-n21-24-billion/", date: "2026-10-31"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "NAHCO's nine-month pre-tax profit rises 18.39% to N21.24 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/nahcos-nine-month-pre-tax-profit-rises-18-39-to-n21-24-billion/", date: "2026-10-31"}
+notes:
+  thesis:
+    - "High-margin aviation services business with a good dividend (yield about 4.9% in collected data)."
+  concerns:
+    - "Costs growing faster than revenue; receivables up 32.6%."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "PBT margin falls below 30%."

@@ -1,12 +1,12 @@
-# MEYER: MEYER
+# MEYER: Meyer Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **29 / 100** |
-| Points that could be checked | 57 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 57 of 100 points could be checked (need 70)) |
+| **Investment score** | **46 / 100** |
+| Points that could be checked | 93 / 100 (confidence: high) |
+| Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦15.80 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | ₦6.58 |
 | Margin of safety | -58.4% (price above value) |
@@ -28,23 +28,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 3.0 / 15 | 5 of 15 |
+| Business quality and competitive advantage | 8.0 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 15.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 5.0 / 20 | 20 of 20 |
-| Management and corporate governance | 1.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 1.0 / 10 | 4 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 5.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 2.0 / 10 | 7 of 10 |
+| Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
-| Risk assessment | 2.0 / 5 | 3 of 5 |
+| Risk assessment | 3.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 0.0 / 5 | 3 of 5 |
-| **Total** | **29.0 / 100** | **57 of 100** |
+| **Total** | **46.0 / 100** | **93 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (3.0/15)
+**Business quality and competitive advantage** (8.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 5/10 [research] Paint maker. FY2025 revenue N4.23bn (+35.5%), PBT N737m, PAT N550m.
+  - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
 - Operating margin: 1/3 [measured] 10.2%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Return on equity: 2/2 [measured] 25.4%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -64,24 +65,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 2/3 [measured] 7.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
 - Margin of safety vs base value: 0/5 [measured] -58.4% (source: this report's valuation, 2026-12-10)
 
-**Management and corporate governance** (1.0/10)
+**Management and corporate governance** (5.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 4/7 [research] Cut debt 68% to N1.82bn.
+  - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
 - Dividend paid in each of the last 5 years: 1/3 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (4.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 4/10 [research] Paints depend on construction and real estate.
+  - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
 
-**Growth prospects and catalysts** (1.0/10)
+**Growth prospects and catalysts** (2.0/10)
 
 - Earnings per share growth (3-year, yearly): 1/4 [measured] 5.6%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Dividend per share growth (3-year, yearly): 0/3 [measured] missing: no dividend in 2023 or 2026
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 1/3 [research] None specific found.
+  - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (2.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 2/5 [research] Construction activity; input costs.
+  - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
 
 **Market sentiment and technical analysis** (2.0/5)
 
@@ -91,12 +96,13 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - MACD momentum positive: 1/1 [measured] +0.17; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
 - Trading volume rising: 1/1 [measured] 72.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
 
-**Risk assessment** (2.0/5)
+**Risk assessment** (3.0/5)
 
 - Price volatility: 1/2 [measured] 39.1%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Largest fall from a high: 1/1 [measured] -17.4%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
+  - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
 
 **Liquidity and ownership structure** (0.0/5)
 
@@ -132,19 +138,19 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/MEYER.yaml)._
+- Small paint maker with rising profit and falling debt.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/MEYER.yaml)._
+- Small scale; data is FY2025.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/MEYER.yaml)._
+- FY 2026 results.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/MEYER.yaml)._
+- Revenue growth stalls.
 
 ## Assumptions
 
@@ -155,15 +161,11 @@ _Not researched yet. This needs research notes (research/MEYER.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

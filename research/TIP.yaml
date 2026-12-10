@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: The Initiates Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Waste management company. H1 2026 revenue N6.95bn (+105.1%), PAT about N1.75bn.
+    sources:
+      - {title: "The Initiates Plc returns 20 kobo interim dividend, taking 2026 cash returns to 50 kobo ahead of final dividend (Nairametrics)", url: "https://nairametrics.com/2026/09/04/the-initiates-plc-returns-20-kobo-interim-dividend-taking-2026-cash-returns-to-50-kobo-ahead-of-final-dividend/", date: "2026-09-04"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Paid 50 kobo of dividends in 2026 (30k final, 20k interim); raised its Uganda stake to 55% from internal
+      cash.
+    sources:
+      - {title: "The Initiates Plc returns 20 kobo interim dividend, taking 2026 cash returns to 50 kobo ahead of final dividend (Nairametrics)", url: "https://nairametrics.com/2026/09/04/the-initiates-plc-returns-20-kobo-interim-dividend-taking-2026-cash-returns-to-50-kobo-ahead-of-final-dividend/", date: "2026-09-04"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Municipal waste PPPs and waste-to-energy; few listed peers.
+    sources:
+      - {title: "The Initiates Plc returns 20 kobo interim dividend, taking 2026 cash returns to 50 kobo ahead of final dividend (Nairametrics)", url: "https://nairametrics.com/2026/09/04/the-initiates-plc-returns-20-kobo-interim-dividend-taking-2026-cash-returns-to-50-kobo-ahead-of-final-dividend/", date: "2026-09-04"}
+  growth_catalysts:
+    points: 3
+    max: 3
+    why: >-
+      Uganda subsidiary consolidated from Q4 2026; PPP pipeline.
+    sources:
+      - {title: "The Initiates Plc returns 20 kobo interim dividend, taking 2026 cash returns to 50 kobo ahead of final dividend (Nairametrics)", url: "https://nairametrics.com/2026/09/04/the-initiates-plc-returns-20-kobo-interim-dividend-taking-2026-cash-returns-to-50-kobo-ahead-of-final-dividend/", date: "2026-09-04"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Depends on public-sector partners paying.
+    sources:
+      - {title: "The Initiates Plc returns 20 kobo interim dividend, taking 2026 cash returns to 50 kobo ahead of final dividend (Nairametrics)", url: "https://nairametrics.com/2026/09/04/the-initiates-plc-returns-20-kobo-interim-dividend-taking-2026-cash-returns-to-50-kobo-ahead-of-final-dividend/", date: "2026-09-04"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "The Initiates Plc returns 20 kobo interim dividend, taking 2026 cash returns to 50 kobo ahead of final dividend (Nairametrics)", url: "https://nairametrics.com/2026/09/04/the-initiates-plc-returns-20-kobo-interim-dividend-taking-2026-cash-returns-to-50-kobo-ahead-of-final-dividend/", date: "2026-09-04"}
+notes:
+  thesis:
+    - "Fast-growing dividend payer in waste management; fits the dividend-plus-growth focus."
+  concerns:
+    - "Reliance on government contracts; PBT and debt not reported in the source."
+  catalysts:
+    - "Uganda consolidation; FY 2026 final dividend."
+  invalidation:
+    - "Revenue growth falls below inflation or dividend is cut."

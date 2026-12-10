@@ -25,6 +25,7 @@ INCOME_HTML = """<table><thead><tr><th>Fiscal Year</th><th>TTM</th><th>FY 2025</
 <tr><td>FCF Margin</td><td>31.98%</td><td>31.95%</td><td>-</td><td>-</td><td>-</td></tr>
 <tr><td>PE Ratio</td><td>12.13</td><td>9.63</td><td>-</td><td>-</td><td>-</td></tr>
 <tr><td>Free Cash Flow</td><td>1,860,752</td><td>1,662,866</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Operating Cash Flow</td><td>2,500,000</td><td>2,200,000</td><td>-</td><td>-</td><td>-</td></tr>
 </tbody></table>"""
 
 BALANCE_HTML = """<table><thead><tr><th>Fiscal Year</th><th>TTM</th><th>FY 2025</th></tr></thead><tbody>
@@ -37,7 +38,10 @@ STATS_HTML = "<table>" + "".join(
         ("Market Cap", "17.29T"), ("PE Ratio", "12.31"), ("Debt / Equity", "2.98"),
         ("Return on Equity (ROE)", "316.51%"), ("Payout Ratio", "29.85%"), ("Interest Coverage", "5.13"),
         ("Price Target", "1,079.48"), ("Float", "5.54B"), ("Analyst Count", "5"),
-        ("Owned by Insiders (%)", "0.03%"), ("Lynch Fair Value", "Upgrade")]) + "</table>"
+        ("Owned by Insiders (%)", "0.03%"), ("Lynch Fair Value", "Upgrade"),
+        ("Return on Invested Capital (ROIC)", "45.2%"), ("Weighted Average Cost of Capital (WACC)", "18.1%"),
+        ("Piotroski F-Score", "7"), ("Altman Z-Score", "2.1"), ("EV / EBITDA", "5.6"),
+        ("FCF Payout Ratio", "35.5%"), ("Shares Change (YoY)", "-0.06%"), ("Shares Outstanding", "20.96B")]) + "</table>"
 
 
 class FinancialsParser(unittest.TestCase):
@@ -170,7 +174,7 @@ class BankModel(ReportAgent):
         data = m.load(self.db, "MTNN")
         data["dividends"] = [d for d in data["dividends"] if d["ex_date"] < "2025-01-01"]
         md, _ = stock_report("MTNN", data, None, self.cfg, self.today, None, self.notes())
-        self.assertIn("Dividend covered by earnings (payout ratio): 0/3", md)
+        self.assertIn("Dividend covered by earnings (EPS / dividend): 0/3", md)
 
     def test_cost_of_risk(self):
         from ngx_reports import banks
@@ -182,6 +186,96 @@ class BankModel(ReportAgent):
         self.assertAlmostEqual(f.value, 0.02)
         self.assertIsNone(banks.justified_pb(0.10, 0.25, 0.10))
         self.assertAlmostEqual(banks.justified_pb(0.30, 0.25, 0.10), 4 / 3)
+
+
+class UpgradeChecks(ReportAgent):
+    """Sector P/E, dividend model, currency conversion, fund model and portfolio fit."""
+
+    def test_page_currency_is_read(self):
+        html = "<p>Financials in millions USD. Fiscal year is January - December.</p>" + INCOME_HTML
+        rows = parse_statement(html, "SEPLAT", "income")
+        rev = next(r for r in rows if r["item"] == "Revenue" and r["period"] == "FY2025")
+        eps = next(r for r in rows if r["item"] == "Earnings Per Share" and r["period"] == "TTM")
+        self.assertEqual((rev["unit"], rev["value"]), ("USD", 5_204_436e6))
+        self.assertEqual(eps["unit"], "USD per share")
+        self.assertEqual(parse_statement(INCOME_HTML, "MTNN", "income")[0]["unit"], "NGN")
+
+    def test_other_listing_is_used_for_statements(self):
+        from ngx_collector.sources.stockanalysis_fin import StockAnalysisFinancials
+        src = StockAnalysisFinancials({"statement_listing": {"SEPLAT": "lon/SEPL"}}, {})
+        urls = []
+
+        class R:
+            text = "<p>Financials in millions USD.</p>" + INCOME_HTML
+
+        src.get = lambda url, polite=False: (urls.append(url), R())[1]
+        src._statement_page("SEPLAT", "financials")
+        self.assertEqual(urls, ["https://stockanalysis.com/quote/lon/SEPL/financials/"])
+
+    def test_dollar_statements_become_naira(self):
+        self.db.execute("INSERT INTO fx_rates VALUES ('2026-11-30', 'USD', 1500.0, 'ngnmarket', 'x')")
+        rows = [{"statement": "income", "item": "Earnings Per Share", "value": 0.02, "unit": "USD per share",
+                 "source": "s"},
+                {"statement": "income", "item": "Revenue", "value": 2e9, "unit": "NGN", "source": "s"},
+                {"statement": "statistics", "item": "Market Cap", "value": 1e12, "unit": "NGN", "source": "s"}]
+        note = m.to_naira(self.db, rows, "ETI", override="USD")
+        self.assertAlmostEqual(rows[0]["value"], 30.0)            # USD row converted
+        self.assertEqual(rows[1]["value"], 3e12)                  # old row wrongly labelled NGN, override applies
+        self.assertEqual(rows[2]["value"], 1e12)                  # statistics page is already in naira
+        self.assertIn("USD", note)
+        rows = [{"statement": "income", "item": "Revenue", "value": 2e9, "unit": "GHS", "source": "s"}]
+        m.to_naira(self.db, rows, "X")
+        self.assertIsNone(rows[0]["value"])                       # no rate: never mix currencies
+
+    def test_sector_pe_quartiles(self):
+        from ngx_reports import peers
+        mk = lambda eps, sector: {"latest": {"close": 100, "source": "s", "date": "d", "sector": sector},  # noqa: E731
+                                  "financials": [{"item": "Earnings Per Share", "period": "TTM", "value": eps,
+                                                  "source": "s", "period_end": "d"}]}
+        data = {f"C{i}": mk(100 / pe, "CONSUMER GOODS") for i, pe in enumerate([4, 6, 8, 10, 12])}
+        data["U1"] = mk(10, "UTILITIES")
+        data["L1"] = mk(-1, "CONSUMER GOODS")                     # loss-makers are left out
+        p = peers.build(data, self.cfg)
+        cg = p["groups"]["Consumer Goods"]
+        self.assertEqual((cg["n"], cg["base"], cg["bear"], cg["bull"]), (5, 8, 6, 10))
+        self.assertTrue(p["groups"]["Utilities"]["borrowed"])     # one stock: uses the whole market
+
+    def test_dividend_model(self):
+        from ngx_reports.scoring import two_stage_ddm
+        # With no near-term premium it is the Gordon model: 10 x 1.1 / (0.2 - 0.1) = 110.
+        self.assertAlmostEqual(two_stage_ddm(10, 0.10, 0.10, 0.20, 5), 110, places=6)
+        self.assertGreater(two_stage_ddm(10, 0.20, 0.10, 0.20, 5), 110)
+
+    def test_no_dividend_caps_the_label_and_growth(self):
+        from ngx_reports.scoring import score
+        data = m.load(self.db, "MTNN")
+        data["dividends"] = [d for d in data["dividends"] if d["ex_date"] < "2025-06-01"]
+        dims, *_, x = score(data, None, self.cfg, self.today)
+        self.assertIn("Hold/Monitor (weak case)", [c[0] for c in x["caps"]])
+        g = next(c for d in dims for c in d.checks if c.name.startswith("Dividend per share growth"))
+        self.assertEqual(g.points, 0)
+
+    def fund_notes(self):
+        src = [{"title": "t", "url": "u", "date": "2026-11-01"}]
+        return {"kind": "reit", "figures": {
+            "nav_per_unit": {"value": 950.0, "period": "Q3", "period_end": "2026-09-30", "sources": src},
+            "occupancy": {"value": 0.96, "period": "Q3", "period_end": "2026-09-30", "sources": src}}}
+
+    def test_fund_model(self):
+        from ngx_reports.scoring import score
+        data = m.load(self.db, "MTNN")
+        dims, total, cov, val, x = score(data, None, self.cfg, self.today, None, None, "MTNN", self.fund_notes())
+        self.assertEqual(x["model"], "fund")
+        for d in dims:
+            self.assertEqual(sum(c.max for c in d.checks), d.weight, d.key)
+        pnav = next(c for d in dims for c in d.checks if c.name.startswith("Price / net asset value"))
+        self.assertIn("0.80x", pnav.detail)                       # 760 / 950
+        self.assertEqual(pnav.points, 6)
+        self.assertIn("net asset value", val["base_how"])
+
+    def test_portfolio_fit(self):
+        _, row = stock_report("MTNN", m.load(self.db, "MTNN"), None, self.cfg, self.today, None)
+        self.assertTrue(0 <= row["fit"] <= 10)
 
 
 class TbillFeed(unittest.TestCase):

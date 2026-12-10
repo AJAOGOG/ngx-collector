@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: C & I Leasing Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Fleet, marine vessel leasing and outsourcing. FY2025 gross earnings N50.2bn (+36.5%), PAT N3.9bn, net
+      margin 7.8%, EBITDA margin 52.9%. Q1 2026 PBT N533m (+9%).
+    sources:
+      - {title: "C&I Leasing posts N3.9bn profit as revenue climbs to N50.2bn in 2025 (Nairametrics)", url: "https://nairametrics.com/2026/05/22/ci-leasing-posts-n3-9bn-profit-as-revenue-climbs-to-n50-2bn-in-2025/", date: "2026-05-22"}
+      - {title: "C&I Leasing reports N533 million Q1 2026 pretax profit, up 9% (Nairametrics)", url: "https://nairametrics.com/2026/05/08/ci-leasing-reports-n533-million-q1-2026-pretax-profit-up-9-yoy/", date: "2026-05-08"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Filings were delayed in some jurisdictions; the board set up a compliance unit. FY2025 results came out
+      in May 2026.
+    sources:
+      - {title: "C&I Leasing posts N3.9bn profit as revenue climbs to N50.2bn in 2025 (Nairametrics)", url: "https://nairametrics.com/2026/05/22/ci-leasing-posts-n3-9bn-profit-as-revenue-climbs-to-n50-2bn-in-2025/", date: "2026-05-22"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Asset-heavy leasing exposed to oil-sector marine demand and rates.
+    sources:
+      - {title: "C&I Leasing posts N3.9bn profit as revenue climbs to N50.2bn in 2025 (Nairametrics)", url: "https://nairametrics.com/2026/05/22/ci-leasing-posts-n3-9bn-profit-as-revenue-climbs-to-n50-2bn-in-2025/", date: "2026-05-22"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Planned Sierra Leone operation.
+    sources:
+      - {title: "C&I Leasing posts N3.9bn profit as revenue climbs to N50.2bn in 2025 (Nairametrics)", url: "https://nairametrics.com/2026/05/22/ci-leasing-posts-n3-9bn-profit-as-revenue-climbs-to-n50-2bn-in-2025/", date: "2026-05-22"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      CEO cites rising interest rates, FX revaluation and inflation.
+    sources:
+      - {title: "C&I Leasing posts N3.9bn profit as revenue climbs to N50.2bn in 2025 (Nairametrics)", url: "https://nairametrics.com/2026/05/22/ci-leasing-posts-n3-9bn-profit-as-revenue-climbs-to-n50-2bn-in-2025/", date: "2026-05-22"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      Delayed regulatory filings in some jurisdictions.
+    sources:
+      - {title: "C&I Leasing posts N3.9bn profit as revenue climbs to N50.2bn in 2025 (Nairametrics)", url: "https://nairametrics.com/2026/05/22/ci-leasing-posts-n3-9bn-profit-as-revenue-climbs-to-n50-2bn-in-2025/", date: "2026-05-22"}
+notes:
+  thesis:
+    - "Growing leasing revenue."
+  concerns:
+    - "Thin net margin; compliance gaps."
+  catalysts:
+    - "FY 2026 results."
+  invalidation:
+    - "Further late filings."

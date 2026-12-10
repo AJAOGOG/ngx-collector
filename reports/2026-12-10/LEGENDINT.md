@@ -1,12 +1,12 @@
-# LEGENDINT: LEGENDINT
+# LEGENDINT: Legend Internet Plc
 
 Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: ICT.
 
 | | |
 |---|---|
-| **Investment score** | **1 / 100** |
-| Points that could be checked | 17 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 17 of 100 points could be checked (need 70)) |
+| **Investment score** | **9 / 100** |
+| Points that could be checked | 53 / 100 (confidence: low) |
+| Classification | **Not enough data to classify** (only 53 of 100 points could be checked (need 70)) |
 | Current share price | ₦3.00 (source: ngnmarket, 2026-12-10) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
@@ -17,23 +17,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Dimension | Points | Checked |
 |---|---|---|
-| Business quality and competitive advantage | 0.0 / 15 | 0 of 15 |
+| Business quality and competitive advantage | 2.0 / 15 | 10 of 15 |
 | Financial strength and earnings quality | 0.0 / 15 | 0 of 15 |
 | Valuation and margin of safety | 0.0 / 20 | 4 of 20 |
-| Management and corporate governance | 0.0 / 10 | 3 of 10 |
-| Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 0.0 / 10 | 0 of 10 |
-| Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
+| Management and corporate governance | 2.0 / 10 | 10 of 10 |
+| Industry and competitive positioning | 3.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 0.0 / 10 | 3 of 10 |
+| Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
-| Risk assessment | 0.0 / 5 | 3 of 5 |
+| Risk assessment | 0.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 0.0 / 5 | 3 of 5 |
-| **Total** | **1.0 / 100** | **17 of 100** |
+| **Total** | **9.0 / 100** | **53 of 100** |
 
 ### Why each score
 
-**Business quality and competitive advantage** (0.0/15)
+**Business quality and competitive advantage** (2.0/15)
 
-- Business model and moat (research): 0/10 [research] missing: no research notes yet
+- Business model and moat (research): 2/10 [research] Internet service provider. FY to July 2026 revenue N1.10bn (-7.44%), operating loss N344.05m; PBT N13.21m only because of a N672m asset gain.
+  - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
 - Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
 - Return on equity: 0/2 [measured] missing: 'Return on Equity (ROE)' not collected
 
@@ -53,24 +54,28 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Free cash flow yield: 0/3 [measured] missing: free cash flow / market value
 - Margin of safety vs base value: 0/5 [measured] missing: no intrinsic value estimate
 
-**Management and corporate governance** (0.0/10)
+**Management and corporate governance** (2.0/10)
 
-- Management track record and governance (research): 0/7 [research] missing: no research notes yet
+- Management track record and governance (research): 2/7 [research] Took a N1.12bn bridge loan at 35% due December 2026.
+  - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
 - Dividend paid in each of the last 5 years: 0/3 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
 
-**Industry and competitive positioning** (0.0/10)
+**Industry and competitive positioning** (3.0/10)
 
-- Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
+- Industry outlook and market position (research): 3/10 [research] Competitive broadband market.
+  - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
 
 **Growth prospects and catalysts** (0.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: needs 4 years of 'Earnings Per Share'
 - Dividend per share growth (3-year, yearly): 0/3 [measured] missing: no dividend in 2022 or 2025
-- Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
+- Upcoming catalysts (research): 0/3 [research] None found.
+  - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
 
-**Macroeconomic exposure** (0.0/5)
+**Macroeconomic exposure** (1.0/5)
 
-- Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
+- Exposure to naira, inflation, rates and policy (research): 1/5 [research] High interest rates; bridge loan costs 35%.
+  - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
 
 **Market sentiment and technical analysis** (1.0/5)
 
@@ -85,7 +90,8 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Price volatility: 0/2 [measured] 69.4%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Largest fall from a high: 0/1 [measured] -26.0%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
-- Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
+- Red flags: governance, legal, regulatory (research): 0/1 [research] Expensive short-term bridge loan maturing December 2026 with an operating loss.
+  - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
 
 **Liquidity and ownership structure** (0.0/5)
 
@@ -118,19 +124,19 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 
 ## Investment thesis
 
-_Not researched yet. This needs research notes (research/LEGENDINT.yaml)._
+- None strong.
 
 ## Key concerns
 
-_Not researched yet. This needs research notes (research/LEGENDINT.yaml)._
+- Operating loss; refinancing risk on a 35% loan due Dec 2026.
 
 ## Catalysts to watch
 
-_Not researched yet. This needs research notes (research/LEGENDINT.yaml)._
+- Refinancing of the bridge loan.
 
 ## What would break the thesis
 
-_Not researched yet. This needs research notes (research/LEGENDINT.yaml)._
+- Not applicable: weak case already.
 
 ## Assumptions
 
@@ -141,7 +147,6 @@ _Not researched yet. This needs research notes (research/LEGENDINT.yaml)._
 
 ## Missing information
 
-- Business quality and competitive advantage: Business model and moat (research) (no research notes yet)
 - Business quality and competitive advantage: Operating margin (no 'Operating Margin' in financial statements)
 - Business quality and competitive advantage: Return on equity ('Return on Equity (ROE)' not collected)
 - Financial strength and earnings quality: Revenue growth (3-year, yearly) (needs 4 years of 'Revenue')
@@ -153,15 +158,12 @@ _Not researched yet. This needs research notes (research/LEGENDINT.yaml)._
 - Valuation and margin of safety: Price / book (share price / book value per share)
 - Valuation and margin of safety: Free cash flow yield (free cash flow / market value)
 - Valuation and margin of safety: Margin of safety vs base value (no intrinsic value estimate)
-- Management and corporate governance: Management track record and governance (research) (no research notes yet)
-- Industry and competitive positioning: Industry outlook and market position (research) (no research notes yet)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2022 or 2025)
-- Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
-- Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
-- Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
+
+Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 
 _Research aid, not financial advice. Figures come from free public sources and can be wrong or late; check the company's own filings on ngxgroup.com before acting._

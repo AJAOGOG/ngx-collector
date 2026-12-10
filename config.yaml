@@ -29,6 +29,9 @@ sources:
     enabled: true
   stockanalysis_fin:                   # company financial statements (same website)
     enabled: true
+    statement_listing:                 # read statements from another listing of the same company
+      SEPLAT: lon/SEPL                 # no statement pages under the NGX code; London pages are in USD
+      AIRTELAFRI: lon/AAF
   cbn:                                 # Central Bank T-bill auction results (free JSON feed)
     enabled: true
   dmo:

@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: AXA Mansard Insurance Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Composite insurer strong in health. 9M 2026 insurance revenue N143.1bn (+19%), PBT N12.9bn (+111%), PAT
+      N10.9bn (+81%), ROE 17.8%. Health premiums +33%.
+    sources:
+      - {title: "AXA Mansard's profit rises 81% to N10.9 billion on stronger underwriting (Nairametrics)", url: "https://nairametrics.com/2026/11/05/axa-mansards-profit-rises-81-to-n10-9-billion-on-stronger-underwriting/", date: "2026-11-05"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Insurance service result up 86% from better underwriting; met NAICOM's new minimum capital.
+    sources:
+      - {title: "AXA Mansard's profit rises 81% to N10.9 billion on stronger underwriting (Nairametrics)", url: "https://nairametrics.com/2026/11/05/axa-mansards-profit-rises-81-to-n10-9-billion-on-stronger-underwriting/", date: "2026-11-05"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Insurance reform (NIIRA 2025) raised capital requirements, favouring larger, well-capitalised insurers.
+    sources:
+      - {title: "NAICOM issues recapitalisation guidelines, gives insurers July 2026 compliance deadline (TheCable)", url: "https://www.thecable.ng/naicom-issues-recapitalisation-guidelines-gives-insurers-july-2026-compliance-deadline", date: "2025-09-09"}
+      - {title: "AXA Mansard's profit rises 81% to N10.9 billion on stronger underwriting (Nairametrics)", url: "https://nairametrics.com/2026/11/05/axa-mansards-profit-rises-81-to-n10-9-billion-on-stronger-underwriting/", date: "2026-11-05"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Health insurance growth.
+    sources:
+      - {title: "AXA Mansard's profit rises 81% to N10.9 billion on stronger underwriting (Nairametrics)", url: "https://nairametrics.com/2026/11/05/axa-mansards-profit-rises-81-to-n10-9-billion-on-stronger-underwriting/", date: "2026-11-05"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Q3 FX loss rose to N4.3bn.
+    sources:
+      - {title: "AXA Mansard's profit rises 81% to N10.9 billion on stronger underwriting (Nairametrics)", url: "https://nairametrics.com/2026/11/05/axa-mansards-profit-rises-81-to-n10-9-billion-on-stronger-underwriting/", date: "2026-11-05"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "AXA Mansard's profit rises 81% to N10.9 billion on stronger underwriting (Nairametrics)", url: "https://nairametrics.com/2026/11/05/axa-mansards-profit-rises-81-to-n10-9-billion-on-stronger-underwriting/", date: "2026-11-05"}
+notes:
+  thesis:
+    - "Well-run insurer with fast-improving underwriting."
+  concerns:
+    - "FX losses; low dividend yield in collected data."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Insurance service result falls."
