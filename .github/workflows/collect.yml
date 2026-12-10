@@ -10,6 +10,10 @@ on:
         description: "Also scan all stocks for dividend payers"
         type: boolean
         default: false
+      email_now:
+        description: "Email the report now, whatever the day"
+        type: boolean
+        default: false
   push:                         # also runs after the code or settings change
     branches: [main]
     paths: ["ngx_collector/**", "ngx_reports/**", "config.yaml", "report_config.yaml", "research/**"]
@@ -52,4 +56,4 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
-        run: python -m ngx_reports.emailer || true
+        run: python -m ngx_reports.emailer ${{ inputs.email_now && '--force' || '' }} || true
