@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Berger Paints Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Small paint maker: 9M 2026 revenue N10.01bn (+7.4%), PAT N1.09bn (+12.4%), gross margin 52.1%.
+    sources:
+      - {title: "Berger Paints 9M pre-tax profit rises 14.8% to N1.68 billion, declares dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/31/berger-paints-9m-pre-tax-profit-rises-14-8-to-n1-68-billion-declares-dividend/", date: "2026-10-31"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Raised the FY2025 dividend 37.5% and declared a 50 kobo interim in 2026; borrowings halved to N110.54m.
+      Admin costs rose 60.5%.
+    sources:
+      - {title: "Berger Paints 9M pre-tax profit rises 14.8% to N1.68 billion, declares dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/31/berger-paints-9m-pre-tax-profit-rises-14-8-to-n1-68-billion-declares-dividend/", date: "2026-10-31"}
+      - {title: "Berger Paints grows profit by 157 percent, raises dividend by 37.5 percent (AllAfrica)", url: "https://allafrica.com/stories/202605220219.html", date: "2026-05-22"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Small player in paints; revenue grew 7.4% in 9M 2026.
+    sources:
+      - {title: "Berger Paints 9M pre-tax profit rises 14.8% to N1.68 billion, declares dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/31/berger-paints-9m-pre-tax-profit-rises-14-8-to-n1-68-billion-declares-dividend/", date: "2026-10-31"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      No specific catalyst found.
+    sources:
+      - {title: "Berger Paints 9M pre-tax profit rises 14.8% to N1.68 billion, declares dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/31/berger-paints-9m-pre-tax-profit-rises-14-8-to-n1-68-billion-declares-dividend/", date: "2026-10-31"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Imported inputs and consumer spending.
+    sources:
+      - {title: "Berger Paints 9M pre-tax profit rises 14.8% to N1.68 billion, declares dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/31/berger-paints-9m-pre-tax-profit-rises-14-8-to-n1-68-billion-declares-dividend/", date: "2026-10-31"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Berger Paints 9M pre-tax profit rises 14.8% to N1.68 billion, declares dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/31/berger-paints-9m-pre-tax-profit-rises-14-8-to-n1-68-billion-declares-dividend/", date: "2026-10-31"}
+notes:
+  thesis:
+    - "Small, debt-light paint company raising dividends."
+  concerns:
+    - "Share price up 207.5% in 2026 to Sep 30 (Nairametrics); yield about 1.2% in collected data."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Margin falls back below 45%."

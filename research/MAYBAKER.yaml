@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: May & Baker Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Local drug maker. 9M 2026 revenue N30.97bn (+4.89%), PBT N8.92bn (+81.53%), PAT N5.89bn (+76.19%);
+      profit growth far ahead of sales.
+    sources:
+      - {title: "May & Baker's 9M pre-tax profit rises 81.5% to N8.92 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/may-bakers-9m-pre-tax-profit-rises-81-5-to-n8-92-billion/", date: "2026-10-29"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Borrowings halved to N3.25bn, cash up 32% and operating cash flow up to N5.25bn; dividends paid
+      N862.62m.
+    sources:
+      - {title: "May & Baker's 9M pre-tax profit rises 81.5% to N8.92 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/may-bakers-9m-pre-tax-profit-rises-81-5-to-n8-92-billion/", date: "2026-10-29"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Local drug maker; sales grew only 4.9% in 9M 2026.
+    sources:
+      - {title: "May & Baker's 9M pre-tax profit rises 81.5% to N8.92 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/may-bakers-9m-pre-tax-profit-rises-81-5-to-n8-92-billion/", date: "2026-10-29"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      No specific catalyst found.
+    sources:
+      - {title: "May & Baker's 9M pre-tax profit rises 81.5% to N8.92 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/may-bakers-9m-pre-tax-profit-rises-81-5-to-n8-92-billion/", date: "2026-10-29"}
+  macro:
+    points: 3
+    max: 5
+    why: >-
+      Imported inputs; lower debt reduces rate risk.
+    sources:
+      - {title: "May & Baker's 9M pre-tax profit rises 81.5% to N8.92 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/may-bakers-9m-pre-tax-profit-rises-81-5-to-n8-92-billion/", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "May & Baker's 9M pre-tax profit rises 81.5% to N8.92 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/may-bakers-9m-pre-tax-profit-rises-81-5-to-n8-92-billion/", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Deleveraged pharma with sharply higher profit."
+  concerns:
+    - "Revenue growth only 4.9%; inventories nearly doubled. Share price up 140% in a year to Sep 30 (Nairametrics)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Margins fall back as sales stall."
