@@ -12,7 +12,7 @@ free source stops working you can switch one on without changing the code.
 | Price history (watchlist) | stockanalysis.com pages | NGN Market Hobby plan, NGX official, EODHD |
 | Dividend history (watchlist) | stockanalysis.com pages | NGN Market Starter plan, NGX official, EODHD |
 | Naira exchange rates | NGN Market API, free key | EODHD |
-| T-bill stop rates (91/182/364 days) | not yet: the DMO page stopped updating in Feb 2021 | none yet |
+| T-bill stop rates (91/182/364 days) | CBN website data feed (every auction since 2001) | DMO page (stale since Feb 2021, off) |
 
 Each dataset tries its sources top to bottom (see `datasets:` in `config.yaml`); the first one
 that works is saved. Every attempt is written to the `fetch_log` table, and every saved row
@@ -58,8 +58,8 @@ costs two page reads a day on stockanalysis.com, done 3 seconds apart.
 - NGN Market's terms allow personal use only and forbid sharing your key or reselling the data.
 - stockanalysis.com's terms of use were not checked. Its robots.txt allows these pages. Keep
   the watchlist modest and the data for personal use.
-- T-bill rates are not collected yet. The DMO page's newest result is from 10 Feb 2021, so its
-  reader is switched off. A current free source (likely the CBN website) still needs to be found.
+- T-bill rates come from the JSON feed behind the CBN "Government Securities" page
+  (cbn.gov.ng/api/GetAllSecuritiesNTB). It is undocumented, so it could change without notice.
 - The NGN Market price list field names follow their documentation; the first live run confirms them.
 
 ## Tests
