@@ -56,3 +56,8 @@ banks:
     cost_to_income_points: [[0.40, 3], [0.50, 2], [0.60, 1]]            # at or below (of 3)
     roe_points: [[0.25, 2], [0.15, 1]]                                  # ROE at or above (of 2); T-bills pay ~20%
     pb_vs_justified_points: [[0.70, 3], [1.00, 2], [1.30, 1]]           # price/book / justified price/book, at or below (of 3)
+
+email:
+  # When the report is emailed after the 4 PM run: weekdays | weekly (Mondays) | off.
+  # Who receives it is the REPORT_EMAIL_TO secret on GitHub, not this file.
+  frequency: weekdays

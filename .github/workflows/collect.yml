@@ -46,3 +46,10 @@ jobs:
           git add data reports
           git diff --cached --quiet || git commit -m "Data and reports for $(date -u +%F)"
           git push
+      - name: Email the report
+        if: github.event_name != 'push'
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        run: python -m ngx_reports.emailer || true
