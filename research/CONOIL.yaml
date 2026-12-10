@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Conoil Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 3
+    max: 10
+    why: >-
+      Fuel retailer (white products 97.9% of revenue). 9M 2026 revenue N280.12bn (+37.4%), PBT N5.98bn, gross
+      margin about 9.3%. Q3 PBT fell 73% to N206.51m.
+    sources:
+      - {title: "Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/", date: "2026-11-03"}
+  management:
+    points: 2
+    max: 7
+    why: >-
+      Borrowings rose 18% to N64.80bn, net debt N55.71bn, operating cash flow only N274.81m in nine months.
+      FY2025 accounts were filed in June 2026.
+    sources:
+      - {title: "Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/", date: "2026-11-03"}
+      - {title: "Conoil Plc year-end financial statement for 2025, filed June 2026 (NGX)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/47162_CONOIL_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2025_FINANCIAL_STATEMENTS_JUNE_2026.pdf", date: "2026-06"}
+  industry:
+    points: 3
+    max: 10
+    why: >-
+      Fuel retail with gross margin around 9%.
+    sources:
+      - {title: "Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/", date: "2026-11-03"}
+  growth_catalysts:
+    points: 0
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/", date: "2026-11-03"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      Fuel prices, naira and high interest costs (N12.99bn finance costs).
+    sources:
+      - {title: "Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/", date: "2026-11-03"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      Receivables rose 25.67% to N113.85bn, most of total assets; weak cash generation.
+    sources:
+      - {title: "Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)", url: "https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/", date: "2026-11-03"}
+notes:
+  thesis:
+    - "Profit recovering from a low base."
+  concerns:
+    - "Thin margins, rising debt, receivables-heavy balance sheet."
+  catalysts:
+    - "FY 2026 results."
+  invalidation:
+    - "Another quarter of near-zero profit."

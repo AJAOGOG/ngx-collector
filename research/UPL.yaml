@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: University Press Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 3
+    max: 10
+    why: >-
+      Small educational publisher. Year to March 2026 revenue N3.89bn (+14.47%) but PAT N213.67m (-52%); half-
+      year PBT to Sep 2026 fell 7.22%.
+    sources:
+      - {title: "University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)", url: "https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/", date: "2026-06-30"}
+      - {title: "University Press half-year pre-tax profit declines 7.22% to N747.07 million (Nairametrics)", url: "https://nairametrics.com/2026/10/30/university-press-half-year-pre-tax-profit-declines-7-22-to-n747-07-million/", date: "2026-10-30"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      No finance costs; dividend raised to 18 kobo. Inventory is 39% of assets and cash fell 6%.
+    sources:
+      - {title: "University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)", url: "https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/", date: "2026-06-30"}
+  industry:
+    points: 3
+    max: 10
+    why: >-
+      Small textbook market; costs rising faster than sales.
+    sources:
+      - {title: "University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)", url: "https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/", date: "2026-06-30"}
+  growth_catalysts:
+    points: 0
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)", url: "https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/", date: "2026-06-30"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Paper and printing costs.
+    sources:
+      - {title: "University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)", url: "https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/", date: "2026-06-30"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)", url: "https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/", date: "2026-06-30"}
+notes:
+  thesis:
+    - "Debt-free publisher with a rising dividend."
+  concerns:
+    - "Profit falling; inventory build-up."
+  catalysts:
+    - "FY 2027 results."
+  invalidation:
+    - "Dividend cut."

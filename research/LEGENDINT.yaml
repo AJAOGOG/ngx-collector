@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Legend Internet Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 2
+    max: 10
+    why: >-
+      Internet service provider. FY to July 2026 revenue N1.10bn (-7.44%), operating loss N344.05m; PBT
+      N13.21m only because of a N672m asset gain.
+    sources:
+      - {title: "Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)", url: "https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/", date: "2026-09-16"}
+  management:
+    points: 2
+    max: 7
+    why: >-
+      Took a N1.12bn bridge loan at 35% due December 2026.
+    sources:
+      - {title: "Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)", url: "https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/", date: "2026-09-16"}
+  industry:
+    points: 3
+    max: 10
+    why: >-
+      Competitive broadband market.
+    sources:
+      - {title: "Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)", url: "https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/", date: "2026-09-16"}
+  growth_catalysts:
+    points: 0
+    max: 3
+    why: >-
+      None found.
+    sources:
+      - {title: "Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)", url: "https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/", date: "2026-09-16"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      High interest rates; bridge loan costs 35%.
+    sources:
+      - {title: "Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)", url: "https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/", date: "2026-09-16"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      Expensive short-term bridge loan maturing December 2026 with an operating loss.
+    sources:
+      - {title: "Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)", url: "https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/", date: "2026-09-16"}
+notes:
+  thesis:
+    - "None strong."
+  concerns:
+    - "Operating loss; refinancing risk on a 35% loan due Dec 2026."
+  catalysts:
+    - "Refinancing of the bridge loan."
+  invalidation:
+    - "Not applicable: weak case already."

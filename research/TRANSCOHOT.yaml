@@ -1,0 +1,66 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Transcorp Hotels Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Hotel owner. 9M 2026 revenue N69.46bn (-2.58%), PBT N22.53bn (+0.55%), PAT N15.54bn (+4.85%), gross
+      margin about 76.8%. Rooms are two-thirds of revenue.
+    sources:
+      - {title: "Transcorp Hotels reports N22.53 billion pre-tax profit in 9 months 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/17/transcorp-hotels-reports-n22-53-billion-pre-tax-profit-in-9-months-2026/", date: "2026-10-17"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Paid N13.32bn of dividends but borrowings jumped to N54.96bn from N10.52bn and operating cash flow
+      turned negative (-N15.93bn). Finance income comes mainly from intercompany loans.
+    sources:
+      - {title: "Transcorp Hotels reports N22.53 billion pre-tax profit in 9 months 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/17/transcorp-hotels-reports-n22-53-billion-pre-tax-profit-in-9-months-2026/", date: "2026-10-17"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Premium hotels with high margins; revenue slipped in 2026 and Q3 PBT fell 13%.
+    sources:
+      - {title: "Transcorp Hotels reports N22.53 billion pre-tax profit in 9 months 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/17/transcorp-hotels-reports-n22-53-billion-pre-tax-profit-in-9-months-2026/", date: "2026-10-17"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Total assets up to N206.82bn, suggesting investment, but no specific project was reported.
+    sources:
+      - {title: "Transcorp Hotels reports N22.53 billion pre-tax profit in 9 months 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/17/transcorp-hotels-reports-n22-53-billion-pre-tax-profit-in-9-months-2026/", date: "2026-10-17"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Business travel and government spending; higher interest costs.
+    sources:
+      - {title: "Transcorp Hotels reports N22.53 billion pre-tax profit in 9 months 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/17/transcorp-hotels-reports-n22-53-billion-pre-tax-profit-in-9-months-2026/", date: "2026-10-17"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      Intercompany loans and a swing to negative operating cash flow while paying dividends.
+    sources:
+      - {title: "Transcorp Hotels reports N22.53 billion pre-tax profit in 9 months 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/17/transcorp-hotels-reports-n22-53-billion-pre-tax-profit-in-9-months-2026/", date: "2026-10-17"}
+  ownership:
+    points: 0
+    max: 2
+    why: >-
+      Listed among nine NGX 30 stocks with a free float below 20%.
+    sources:
+      - {title: "Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)", url: "https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/", date: "2026-11-20"}
+notes:
+  thesis:
+    - "Very high-margin hotel owner paying dividends."
+  concerns:
+    - "Debt up five-fold; negative operating cash flow; share price up 76% in 2026 to Oct 16 (Nairametrics)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Dividends paid from borrowing again in 2027."

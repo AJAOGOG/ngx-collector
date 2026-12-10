@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Japaul Gold & Ventures Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Dredging is 99% of revenue. 9M 2026 revenue N4.22bn (+59%), PBT N1.50bn (+202%).
+    sources:
+      - {title: "Japaul Gold and Ventures nine-month pre-tax profit rises 202% to N1.50 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/japaul-gold-and-ventures-nine-month-pre-tax-profit-rises-202-to-n1-50-billion/", date: "2026-10-29"}
+  management:
+    points: 2
+    max: 7
+    why: >-
+      Operating cash flow negative; cash only N142.68m.
+    sources:
+      - {title: "Japaul Gold and Ventures nine-month pre-tax profit rises 202% to N1.50 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/japaul-gold-and-ventures-nine-month-pre-tax-profit-rises-202-to-n1-50-billion/", date: "2026-10-29"}
+  industry:
+    points: 3
+    max: 10
+    why: >-
+      Marine dredging plus an early-stage gold venture.
+    sources:
+      - {title: "Japaul Gold and Ventures nine-month pre-tax profit rises 202% to N1.50 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/japaul-gold-and-ventures-nine-month-pre-tax-profit-rises-202-to-n1-50-billion/", date: "2026-10-29"}
+      - {title: "Japaul begins test runs of pilot gold processing plant in Niger State (Nairametrics)", url: "https://nairametrics.com/2026/02/18/japaul-begins-test-runs-of-pilot-gold-processing-plant-in-niger-state", date: "2026-02-18"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Pilot gold processing plant in test runs (Feb 2026).
+    sources:
+      - {title: "Japaul begins test runs of pilot gold processing plant in Niger State (Nairametrics)", url: "https://nairametrics.com/2026/02/18/japaul-begins-test-runs-of-pilot-gold-processing-plant-in-niger-state", date: "2026-02-18"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Depends on infrastructure and marine projects.
+    sources:
+      - {title: "Japaul Gold and Ventures nine-month pre-tax profit rises 202% to N1.50 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/japaul-gold-and-ventures-nine-month-pre-tax-profit-rises-202-to-n1-50-billion/", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Japaul Gold and Ventures nine-month pre-tax profit rises 202% to N1.50 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/japaul-gold-and-ventures-nine-month-pre-tax-profit-rises-202-to-n1-50-billion/", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Fast profit growth from dredging; gold optionality."
+  concerns:
+    - "Very low cash; negative operating cash flow."
+  catalysts:
+    - "Gold plant moving to production."
+  invalidation:
+    - "Cash shortfall forces a rights issue or debt."

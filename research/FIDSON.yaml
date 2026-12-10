@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Fidson Healthcare Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Local drug maker. 9M 2026 revenue N112.61bn (+20.98%), PAT N11.74bn (+47.23%), gross margin about 43.5%,
+      operating margin about 18.9%.
+    sources:
+      - {title: "Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)", url: "https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/", date: "2026-10-28"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Raised N21.36bn in an oversubscribed rights issue. Receivables up 165% to N29.32bn and borrowings up 70%
+      to N23.85bn.
+    sources:
+      - {title: "Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)", url: "https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/", date: "2026-10-28"}
+      - {title: "H1 2026: Fidson sales are booming but customers now owe N26 billion (Nairametrics)", url: "https://nairametrics.com/2026/08/08/h1-2026-fidson-sales-are-booming-but-customers-now-owe-n26-billion/", date: "2026-08-08"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Local drug maker with sales up 21% in 9M 2026, a sign of healthy demand.
+    sources:
+      - {title: "Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)", url: "https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/", date: "2026-10-28"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Fresh rights-issue capital and fast sales growth.
+    sources:
+      - {title: "Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)", url: "https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/", date: "2026-10-28"}
+  macro:
+    points: 3
+    max: 5
+    why: >-
+      FX losses fell to N104m from N4.16bn; imported inputs remain a risk.
+    sources:
+      - {title: "Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)", url: "https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/", date: "2026-10-28"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)", url: "https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/", date: "2026-10-28"}
+notes:
+  thesis:
+    - "Fast-growing local pharma with new capital."
+  concerns:
+    - "Receivables and debt growing much faster than sales; yield about 1.7%."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Receivables keep outgrowing revenue."

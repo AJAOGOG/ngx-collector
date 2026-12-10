@@ -1,0 +1,61 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: AIICO Insurance Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Composite (life and general) insurer. 9M 2026 PBT N19.42bn (+27.3%), PAT N17.28bn (+25.6%), insurance
+      revenue +14.7%. Profit leans on investment income (N58.80bn, +32.8%).
+    sources:
+      - {title: "AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)", url: "https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/", date: "2026-11-01"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Kept its composite licence without a capital raise under the new insurance law. Insurance service
+      expenses rose 22.3% and other expenses nearly doubled.
+    sources:
+      - {title: "AIICO retains composite licence without capital raise, posts solid Q2 performance (Vanguard)", url: "https://www.vanguardngr.com/2026/08/aiico-retains-composite-licence-without-capital-raise-posts-solid-q2-performance/amp/", date: "2026-08"}
+      - {title: "AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)", url: "https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/", date: "2026-11-01"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Insurance reform (NIIRA 2025) lifted minimum capital, favouring larger insurers like AIICO.
+    sources:
+      - {title: "NAICOM issues recapitalisation guidelines, gives insurers July 2026 compliance deadline (TheCable)", url: "https://www.thecable.ng/naicom-issues-recapitalisation-guidelines-gives-insurers-july-2026-compliance-deadline", date: "2025-09-09"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      No specific catalyst found.
+    sources:
+      - {title: "AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)", url: "https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/", date: "2026-11-01"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Investment income depends on rates; FX losses rose to N2.02bn.
+    sources:
+      - {title: "AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)", url: "https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/", date: "2026-11-01"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)", url: "https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/", date: "2026-11-01"}
+notes:
+  thesis:
+    - "Large composite insurer that met the new capital rules."
+  concerns:
+    - "Underwriting margin squeezed; profit relies on investments."
+    - "Share price down 6% in 2026 to Oct 30 (Nairametrics)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Insurance service result falls."

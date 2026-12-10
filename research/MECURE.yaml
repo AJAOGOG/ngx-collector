@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Mecure Industries Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Pharmaceutical maker. 9M 2026 revenue N70.24bn (+17%), PBT N8.64bn (+35.7%), PAT N6.05bn.
+    sources:
+      - {title: "Mecure Industries 9M 2026 pre-tax profit rises 35.71% to N8.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/mecure-industries-9m-2026-pre-tax-profit-rises-35-71-to-n8-64-billion/", date: "2026-10-29"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Growing profit, but debt N59.51bn and finance costs N8.84bn.
+    sources:
+      - {title: "Mecure Industries 9M 2026 pre-tax profit rises 35.71% to N8.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/mecure-industries-9m-2026-pre-tax-profit-rises-35-71-to-n8-64-billion/", date: "2026-10-29"}
+  industry:
+    points: 7
+    max: 10
+    why: >-
+      Local drug manufacturing; demand steady.
+    sources:
+      - {title: "Mecure Industries 9M 2026 pre-tax profit rises 35.71% to N8.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/mecure-industries-9m-2026-pre-tax-profit-rises-35-71-to-n8-64-billion/", date: "2026-10-29"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Revenue and profit still growing.
+    sources:
+      - {title: "Mecure Industries 9M 2026 pre-tax profit rises 35.71% to N8.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/mecure-industries-9m-2026-pre-tax-profit-rises-35-71-to-n8-64-billion/", date: "2026-10-29"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Finance costs high; imported inputs.
+    sources:
+      - {title: "Mecure Industries 9M 2026 pre-tax profit rises 35.71% to N8.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/mecure-industries-9m-2026-pre-tax-profit-rises-35-71-to-n8-64-billion/", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Mecure Industries 9M 2026 pre-tax profit rises 35.71% to N8.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/29/mecure-industries-9m-2026-pre-tax-profit-rises-35-71-to-n8-64-billion/", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Growing pharma maker."
+  concerns:
+    - "High debt; finance costs almost equal to PBT."
+  catalysts:
+    - "FY 2026 results; debt reduction."
+  invalidation:
+    - "Finance costs exceed operating profit."

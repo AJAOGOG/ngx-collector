@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: ABC Transport Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Road passenger and waybill (parcel) operator. FY2025 revenue N16.3bn, PBT N1.4bn, PAT N863.7m; waybills
+      are the top revenue line.
+    sources:
+      - {title: "ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)", url: "https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/", date: "2026-02-05"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Admin costs rose to N2.7bn from N1.6bn.
+    sources:
+      - {title: "ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)", url: "https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/", date: "2026-02-05"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Road transport and logistics; parcel demand growing.
+    sources:
+      - {title: "ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)", url: "https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/", date: "2026-02-05"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Diversification into waybill services.
+    sources:
+      - {title: "ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)", url: "https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/", date: "2026-02-05"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Fuel prices and road conditions drive costs.
+    sources:
+      - {title: "ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)", url: "https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/", date: "2026-02-05"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)", url: "https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/", date: "2026-02-05"}
+notes:
+  thesis:
+    - "Diversified transport firm now profitable."
+  concerns:
+    - "Thin margins; costs rising quickly."
+  catalysts:
+    - "9M/FY 2026 results."
+  invalidation:
+    - "Return to losses."

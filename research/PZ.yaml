@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: PZ Cussons Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Consumer goods and appliances. Year to May 2026 revenue N260.46bn (+22%), PAT N45.17bn, but about
+      N38.67bn of pre-tax profit was a one-off disposal gain; underlying PAT about N20.6bn.
+    sources:
+      - {title: "PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)", url: "https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/", date: "2026-09-04"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Equity turned positive (N66.64bn from -N17.34bn) and the first dividend since 2022 (N2.50) was paid.
+      Recurring operating profit +117%.
+    sources:
+      - {title: "PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)", url: "https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/", date: "2026-09-04"}
+      - {title: "PZ grows profit by 348.7% in 2026FY, declares N2.50 dividend (ThisDay)", url: "https://www.thisdaylive.com/2026/08/31/pz-grows-profit-by-348-7-in-2026fy-declares-n2-50-dividend/", date: "2026-08-31"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Household goods; revenue grew 22% in the year to May 2026.
+    sources:
+      - {title: "PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)", url: "https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/", date: "2026-09-04"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Recurring profit growth must replace one-off gains in 2027.
+    sources:
+      - {title: "PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)", url: "https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/", date: "2026-09-04"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Imported inputs and naira moves hit this business hard in past years (negative equity in 2025).
+    sources:
+      - {title: "PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)", url: "https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/", date: "2026-09-04"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)", url: "https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/", date: "2026-09-04"}
+notes:
+  thesis:
+    - "Recovery: dividends restarted and core profit doubled."
+  concerns:
+    - "2026 profit flattered by asset sales."
+  catalysts:
+    - "Half-year results (around January)."
+  invalidation:
+    - "Recurring operating profit falls in FY 2027."

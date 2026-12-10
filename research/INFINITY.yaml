@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Infinity Trust Mortgage Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Mortgage bank. 9M 2026 PBT N2.76bn (+26.94%), PAT N2.61bn; loans +46.48%.
+    sources:
+      - {title: "Infinity Trust Bank's 9M 2026 pre-tax profit rises 27% to N2.76 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/27/infinity-trust-banks-9m-2026-pre-tax-profit-rises-27-to-n2-76-billion/", date: "2026-10-27"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Steady profit growth; operating cash outflow of N5.80bn as lending grew.
+    sources:
+      - {title: "Infinity Trust Bank's 9M 2026 pre-tax profit rises 27% to N2.76 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/27/infinity-trust-banks-9m-2026-pre-tax-profit-rises-27-to-n2-76-billion/", date: "2026-10-27"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Small, niche mortgage market in Nigeria.
+    sources:
+      - {title: "Infinity Trust Bank's 9M 2026 pre-tax profit rises 27% to N2.76 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/27/infinity-trust-banks-9m-2026-pre-tax-profit-rises-27-to-n2-76-billion/", date: "2026-10-27"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Loan growth; no specific new project found.
+    sources:
+      - {title: "Infinity Trust Bank's 9M 2026 pre-tax profit rises 27% to N2.76 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/27/infinity-trust-banks-9m-2026-pre-tax-profit-rises-27-to-n2-76-billion/", date: "2026-10-27"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      High interest rates limit mortgage demand.
+    sources:
+      - {title: "Infinity Trust Bank's 9M 2026 pre-tax profit rises 27% to N2.76 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/27/infinity-trust-banks-9m-2026-pre-tax-profit-rises-27-to-n2-76-billion/", date: "2026-10-27"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Infinity Trust Bank's 9M 2026 pre-tax profit rises 27% to N2.76 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/27/infinity-trust-banks-9m-2026-pre-tax-profit-rises-27-to-n2-76-billion/", date: "2026-10-27"}
+notes:
+  thesis:
+    - "Steady, growing small mortgage lender."
+  concerns:
+    - "Cash burned by loan growth. Bank-specific ratios not collected (generic model)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Profit growth stops while loans keep rising."

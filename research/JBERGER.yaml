@@ -1,0 +1,60 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Julius Berger Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Civil engineering and building contractor. Order book N1.38trn. Core segments' operating profit rose 73%
+      to N53.14bn in 9M 2026, but PAT fell 44.2% to N10.19bn.
+    sources:
+      - {title: "Julius Berger's cashew and regional expansion unit loses N25.8 billion in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/30/julius-bergers-cashew-and-regional-expansion-unit-loses-n25-8-billion-in-9m-2026/", date: "2026-10-30"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Diversification unit (cashew processing and regional expansion) lost N25.77bn at a -73.4% margin, and
+      the filing does not explain it; effective tax rate 71.6%. Paid a N6.8bn dividend.
+    sources:
+      - {title: "Julius Berger's cashew and regional expansion unit loses N25.8 billion in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/30/julius-bergers-cashew-and-regional-expansion-unit-loses-n25-8-billion-in-9m-2026/", date: "2026-10-30"}
+      - {title: "Julius Berger approves N6.8 billion dividend payout as profit surges (Guardian)", url: "https://guardian.ng/?p=2862518", date: "2026"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Depends on government infrastructure spending; all Diversification revenue came from government clients.
+    sources:
+      - {title: "Julius Berger's cashew and regional expansion unit loses N25.8 billion in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/30/julius-bergers-cashew-and-regional-expansion-unit-loses-n25-8-billion-in-9m-2026/", date: "2026-10-30"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      N1.38trn order book gives years of work.
+    sources:
+      - {title: "Julius Berger's cashew and regional expansion unit loses N25.8 billion in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/30/julius-bergers-cashew-and-regional-expansion-unit-loses-n25-8-billion-in-9m-2026/", date: "2026-10-30"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Government budgets and payment timing; naira moves.
+    sources:
+      - {title: "Julius Berger's cashew and regional expansion unit loses N25.8 billion in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/30/julius-bergers-cashew-and-regional-expansion-unit-loses-n25-8-billion-in-9m-2026/", date: "2026-10-30"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      Large, poorly explained loss in the Diversification segment.
+    sources:
+      - {title: "Julius Berger's cashew and regional expansion unit loses N25.8 billion in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/30/julius-bergers-cashew-and-regional-expansion-unit-loses-n25-8-billion-in-9m-2026/", date: "2026-10-30"}
+notes:
+  thesis:
+    - "Strong order book and rising core profit."
+  concerns:
+    - "Cashew/regional unit losses; share price up about 103% in 2026 to Oct 30 (Nairametrics)."
+  catalysts:
+    - "FY 2026 results; explanation of Diversification losses."
+  invalidation:
+    - "Diversification losses grow again in 2027."

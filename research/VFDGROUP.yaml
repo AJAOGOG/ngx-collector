@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: VFD Group Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Investment holding company. H1 2026 PAT N10.06bn (+100.8%); 91.5% of gross earnings is investment
+      income.
+    sources:
+      - {title: "VFD Group Plc doubles half-year PAT to N10.06b (Guardian)", url: "https://guardian.ng/?p=2889115", date: "2026-07-31"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Used rights-issue money to cut borrowings 7% to N116.18bn; shareholders' funds more than doubled to
+      N91.02bn; 24 kobo interim dividend.
+    sources:
+      - {title: "VFD Group Plc doubles half-year PAT to N10.06b (Guardian)", url: "https://guardian.ng/?p=2889115", date: "2026-07-31"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Investment income is 91.5% of gross earnings, so returns depend on its portfolio.
+    sources:
+      - {title: "VFD Group Plc doubles half-year PAT to N10.06b (Guardian)", url: "https://guardian.ng/?p=2889115", date: "2026-07-31"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Deleveraging and restructuring of the operating model.
+    sources:
+      - {title: "VFD Group Plc doubles half-year PAT to N10.06b (Guardian)", url: "https://guardian.ng/?p=2889115", date: "2026-07-31"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Investment returns depend on rates and market prices.
+    sources:
+      - {title: "VFD Group Plc doubles half-year PAT to N10.06b (Guardian)", url: "https://guardian.ng/?p=2889115", date: "2026-07-31"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "VFD Group Plc doubles half-year PAT to N10.06b (Guardian)", url: "https://guardian.ng/?p=2889115", date: "2026-07-31"}
+notes:
+  thesis:
+    - "Profit doubling after a rights issue cut debt."
+  concerns:
+    - "Earnings are mostly investment income; still N116bn of debt."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Investment income falls."

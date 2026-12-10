@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Livingtrust Mortgage Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 3
+    max: 10
+    why: >-
+      Mortgage bank. H1 2026 PBT N133.33m (-76%) with a net interest loss, although deposits grew.
+    sources:
+      - {title: "Livingtrust Mortgage Bank's profit crashes 76% despite stronger deposits (Nairametrics)", url: "https://nairametrics.com/2026/08/03/livingtrust-mortgage-banks-profit-crashes-76-despite-stronger-deposits/", date: "2026-08-03"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Funding costs grew faster than lending income.
+    sources:
+      - {title: "Livingtrust Mortgage Bank's profit crashes 76% despite stronger deposits (Nairametrics)", url: "https://nairametrics.com/2026/08/03/livingtrust-mortgage-banks-profit-crashes-76-despite-stronger-deposits/", date: "2026-08-03"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Small, niche mortgage market.
+    sources:
+      - {title: "Livingtrust Mortgage Bank's profit crashes 76% despite stronger deposits (Nairametrics)", url: "https://nairametrics.com/2026/08/03/livingtrust-mortgage-banks-profit-crashes-76-despite-stronger-deposits/", date: "2026-08-03"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Deposit growth.
+    sources:
+      - {title: "Livingtrust Mortgage Bank's profit crashes 76% despite stronger deposits (Nairametrics)", url: "https://nairametrics.com/2026/08/03/livingtrust-mortgage-banks-profit-crashes-76-despite-stronger-deposits/", date: "2026-08-03"}
+  macro:
+    points: 1
+    max: 5
+    why: >-
+      High rates squeeze margins.
+    sources:
+      - {title: "Livingtrust Mortgage Bank's profit crashes 76% despite stronger deposits (Nairametrics)", url: "https://nairametrics.com/2026/08/03/livingtrust-mortgage-banks-profit-crashes-76-despite-stronger-deposits/", date: "2026-08-03"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Livingtrust Mortgage Bank's profit crashes 76% despite stronger deposits (Nairametrics)", url: "https://nairametrics.com/2026/08/03/livingtrust-mortgage-banks-profit-crashes-76-despite-stronger-deposits/", date: "2026-08-03"}
+notes:
+  thesis:
+    - "Small mortgage lender with growing deposits."
+  concerns:
+    - "Net interest loss; profit down 76%. Bank-specific ratios not collected (generic model)."
+  catalysts:
+    - "FY 2026 results."
+  invalidation:
+    - "Net interest income stays negative."

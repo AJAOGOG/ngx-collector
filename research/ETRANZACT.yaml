@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: eTranzact International Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 4
+    max: 10
+    why: >-
+      Payments technology firm. 9M 2026 revenue N20.99bn (+4.4%), PBT N1.97bn and PAT N1.38bn (both -42.7%).
+    sources:
+      - {title: "eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/", date: "2026-10-30"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Cash fell to N17.15bn; profit falling despite revenue growth.
+    sources:
+      - {title: "eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/", date: "2026-10-30"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Fintech payments: growing but very competitive.
+    sources:
+      - {title: "eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/", date: "2026-10-30"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      None specific found.
+    sources:
+      - {title: "eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/", date: "2026-10-30"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Consumer spending and transaction volumes.
+    sources:
+      - {title: "eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/", date: "2026-10-30"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/", date: "2026-10-30"}
+notes:
+  thesis:
+    - "Listed payments firm with a cash buffer."
+  concerns:
+    - "Profit down 43% in 9M 2026."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Profit falls again in FY 2026."
