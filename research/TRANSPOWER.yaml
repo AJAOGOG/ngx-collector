@@ -1,0 +1,65 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Transcorp Power Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      Power generator. 9M 2026 revenue N266.1bn (-13.7%), PBT N83.1bn (from N91.18bn), PBT margin 31.2%.
+    sources:
+      - {title: "Transcorp Power Plc posts resilient Q3 2026 performance (Nairametrics)", url: "https://nairametrics.com/2026/10/23/transcorp-power-plc-posts-resilient-q3-2026-performance/", date: "2026-10-23"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Improved collections and partial settlement of legacy market debts; cash up 365% to N10.3bn.
+    sources:
+      - {title: "Transcorp Power Plc posts resilient Q3 2026 performance (Nairametrics)", url: "https://nairametrics.com/2026/10/23/transcorp-power-plc-posts-resilient-q3-2026-performance/", date: "2026-10-23"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Grid vandalism, gas supply limits and delayed turbine parts cut output; sector payments historically
+      slow.
+    sources:
+      - {title: "Transcorp Power Plc posts resilient Q3 2026 performance (Nairametrics)", url: "https://nairametrics.com/2026/10/23/transcorp-power-plc-posts-resilient-q3-2026-performance/", date: "2026-10-23"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Further settlement of legacy debts; no capacity catalyst found.
+    sources:
+      - {title: "Transcorp Power Plc posts resilient Q3 2026 performance (Nairametrics)", url: "https://nairametrics.com/2026/10/23/transcorp-power-plc-posts-resilient-q3-2026-performance/", date: "2026-10-23"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Depends on regulated tariffs, gas prices and government payments.
+    sources:
+      - {title: "Transcorp Power Plc posts resilient Q3 2026 performance (Nairametrics)", url: "https://nairametrics.com/2026/10/23/transcorp-power-plc-posts-resilient-q3-2026-performance/", date: "2026-10-23"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Transcorp Power Plc posts resilient Q3 2026 performance (Nairametrics)", url: "https://nairametrics.com/2026/10/23/transcorp-power-plc-posts-resilient-q3-2026-performance/", date: "2026-10-23"}
+  ownership:
+    points: 0
+    max: 2
+    why: >-
+      Listed among nine NGX 30 stocks with a free float below 20%.
+    sources:
+      - {title: "Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)", url: "https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/", date: "2026-11-20"}
+notes:
+  thesis:
+    - "Profitable generator with improving collections."
+  concerns:
+    - "Revenue down 13.7%; small free float; low yield (about 2.4%)."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Collections worsen again."

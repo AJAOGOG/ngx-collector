@@ -1,0 +1,61 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: NASCON Allied Industries Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Salt and seasoning maker. 9M 2026 revenue flat at N116.9bn but PBT +19% to N43.5bn, PBT margin 37%,
+      EBITDA margin 34%. Strong brands in household staples.
+    sources:
+      - {title: "Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf", date: "2026-10-29"}
+      - {title: "NASCON reports N36.6 billion 9M profit as salt and seasoning sales boom (Nairametrics)", url: "https://nairametrics.com/2025/11/06/nascon-reports-n36-6-billion-9m-profit-as-salt-and-seasoning-sales-boom/", date: "2025-11-06"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Cost cuts lifted margins; cash up 47% to N62.3bn; liabilities fell in 2025. No debt concern found.
+    sources:
+      - {title: "Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf", date: "2026-10-29"}
+      - {title: "NASCON reports N36.6 billion 9M profit as salt and seasoning sales boom (Nairametrics)", url: "https://nairametrics.com/2025/11/06/nascon-reports-n36-6-billion-9m-profit-as-salt-and-seasoning-sales-boom/", date: "2025-11-06"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Staple products with steady demand, strongest in the northern region; volume growth stalled in 2026.
+    sources:
+      - {title: "Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf", date: "2026-10-29"}
+      - {title: "NASCON reports N36.6 billion 9M profit as salt and seasoning sales boom (Nairametrics)", url: "https://nairametrics.com/2025/11/06/nascon-reports-n36-6-billion-9m-profit-as-salt-and-seasoning-sales-boom/", date: "2025-11-06"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      No new capacity or product catalyst found.
+    sources:
+      - {title: "Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf", date: "2026-10-29"}
+  macro:
+    points: 3
+    max: 5
+    why: >-
+      Consumer purchasing power and input costs matter; net cash protects against high rates.
+    sources:
+      - {title: "Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)", url: "https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Cash-rich staples company with rising margins."
+  concerns:
+    - "Revenue flat in 9M 2026; growth comes from costs."
+  catalysts:
+    - "FY 2026 results and dividend (yield about 3.8% in collected data)."
+  invalidation:
+    - "PBT margin falls below 30%."

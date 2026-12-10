@@ -1,0 +1,68 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: International Breweries Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 5
+    max: 10
+    why: >-
+      AB InBev's Nigerian brewer. 9M 2026 revenue N482.61bn (+2.12%), PBT N90.44bn (+21.86%), PAT N54.51bn
+      (-5.74%) after tax rose 119%. Gross margin 40.61%.
+    sources:
+      - {title: "International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/", date: "2026-10-26"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      No bank debt and strong operating cash (N121.10bn). Returned N84bn of capital to shareholders; ordinary
+      dividends are blocked by N191.03bn of accumulated losses until a capital reduction.
+    sources:
+      - {title: "International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/", date: "2026-10-26"}
+  industry:
+    points: 4
+    max: 10
+    why: >-
+      Beer market with weak consumer spending and heavy promotion (marketing costs +36.68%).
+    sources:
+      - {title: "International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/", date: "2026-10-26"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Capital reduction to restore distributable reserves could allow ordinary dividends.
+    sources:
+      - {title: "International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/", date: "2026-10-26"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      FX losses N8.63bn and consumer purchasing power.
+    sources:
+      - {title: "International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/", date: "2026-10-26"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/", date: "2026-10-26"}
+  ownership:
+    points: 0
+    max: 2
+    why: >-
+      AB InBev entities hold 97.42% combined; one of the lowest free floats on the NGX 30.
+    sources:
+      - {title: "International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/", date: "2026-10-26"}
+      - {title: "Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)", url: "https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/", date: "2026-11-20"}
+notes:
+  thesis:
+    - "Debt-free brewer back in profit, returning capital."
+  concerns:
+    - "Payout so far is a capital return, not a dividend."
+    - "Free float under 3%."
+  catalysts:
+    - "Capital reduction approval."
+  invalidation:
+    - "Return to losses."

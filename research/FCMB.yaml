@@ -1,0 +1,66 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: bank-specific figures live in research/bank/FCMB.yaml (bank model).
+name: FCMB Group Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Bank plus consumer lending, pensions and asset management (non-bank units N27.2bn profit). 9M 2026 PBT
+      N272.77bn (+102.8%), PAT N232.91bn (+85.7%), ROE 30%. Loans fell 8.3% to N2.17trn.
+    sources:
+      - {title: "FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/", date: "2026-11-20"}
+      - {title: "FCMB's non-banking subsidiaries post N27.2 billion profit in 9M 2026, led by Credit Direct (Nairametrics)", url: "https://nairametrics.com/2026/11/22/fcmbs-non-banking-subsidiaries-post-n27-2-billion-profit-in-9m-2026-led-by-credit-direct/", date: "2026-11-22"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Raised about N227bn of capital in Q1 2026 (CAR 24.6%). Did not announce a 2025 dividend after
+      impairments doubled. Results deadlines were extended.
+    sources:
+      - {title: "FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/", date: "2026-11-20"}
+      - {title: "Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+      - {title: "FCMB Group extends deadline for release of Q3 2026 financial results (Nairametrics)", url: "https://nairametrics.com/2026/09/26/fcmb-group-extends-deadline-for-release-of-q3-2026-financial-results/", date: "2026-09-26"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Sector recapitalised; asset quality under pressure after forbearance ended.
+    sources:
+      - {title: "Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      Profit recovery could restore dividends; no date given.
+    sources:
+      - {title: "FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/", date: "2026-11-20"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Loan book shrinking; earnings rely on high interest rates.
+    sources:
+      - {title: "FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/", date: "2026-11-20"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: >-
+      Bank NPL ratio rose to 6.4% from 4.7% (June 2026), above the 5% level the CBN uses for dividend
+      restrictions; no 2025 dividend.
+    sources:
+      - {title: "FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/", date: "2026-11-20"}
+      - {title: "Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+notes:
+  thesis:
+    - "Profit doubled in 9M 2026 after a clean-up; diversified non-bank income."
+  concerns:
+    - "NPL ratio 6.4% and no 2025 dividend."
+    - "Loan book shrinking."
+  catalysts:
+    - "Dividend restart once NPLs fall below 5%."
+  invalidation:
+    - "NPL ratio keeps rising."

@@ -1,0 +1,66 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: bank-specific figures live in research/bank/WEMABANK.yaml (bank model).
+name: Wema Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Fast-growing mid-tier bank with the ALAT digital brand. 9M 2026 PBT N258.64bn (+76.62%), PAT N219.84bn
+      (+72.56%), loans +44.49% to N2.51trn, deposits +17.40% to N3.86trn. EPS fell 1.06% because of new
+      shares.
+    sources:
+      - {title: "Wema Bank's 9M pre-tax profit jumps 76.62% to N258.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/wema-banks-9m-pre-tax-profit-jumps-76-62-to-n258-64-billion-on-strong-interest-income/", date: "2026-10-31"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Strong growth with impairment charges of only N18.54bn; 2025 impairment rose a modest 19%. Met the new
+      CBN capital requirement. Aims for Tier-1 status.
+    sources:
+      - {title: "Wema Bank's 9M pre-tax profit jumps 76.62% to N258.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/wema-banks-9m-pre-tax-profit-jumps-76-62-to-n258-64-billion-on-strong-interest-income/", date: "2026-10-31"}
+      - {title: "Forbearance burden: nine banks' N3.24trn exposure (ThisDay)", url: "https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/", date: "2026-05-02"}
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+      - {title: "Wema targets Tier-1 status as profit jumps to N221.9bn in 2025 (AllAfrica)", url: "https://allafrica.com/stories/202605210421.html", date: "2026-05-21"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Mid-tier bank gaining share in a recapitalised sector; sector asset quality is under pressure.
+    sources:
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Loan book growth of 44% and the stated Tier-1 ambition.
+    sources:
+      - {title: "Wema Bank's 9M pre-tax profit jumps 76.62% to N258.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/wema-banks-9m-pre-tax-profit-jumps-76-62-to-n258-64-billion-on-strong-interest-income/", date: "2026-10-31"}
+      - {title: "Wema targets Tier-1 status as profit jumps to N221.9bn in 2025 (AllAfrica)", url: "https://allafrica.com/stories/202605210421.html", date: "2026-05-21"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Interest paid on deposits rose 66.51%; margins depend on rates staying high.
+    sources:
+      - {title: "Wema Bank's 9M pre-tax profit jumps 76.62% to N258.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/wema-banks-9m-pre-tax-profit-jumps-76-62-to-n258-64-billion-on-strong-interest-income/", date: "2026-10-31"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Wema Bank's 9M pre-tax profit jumps 76.62% to N258.64 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/31/wema-banks-9m-pre-tax-profit-jumps-76-62-to-n258-64-billion-on-strong-interest-income/", date: "2026-10-31"}
+notes:
+  thesis:
+    - "One of the fastest-growing banks, still paying dividends (yield about 3.7% in collected data)."
+  concerns:
+    - "Rapid loan growth can bring bad loans later."
+    - "Share issues dilute EPS."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Impairment charges jump or the dividend is cut."

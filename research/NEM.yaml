@@ -1,0 +1,68 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: NEM Insurance Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      General insurer. 9M 2026 PBT N31.02bn (+30.54%), already above full-year 2025 (N27.98bn). Insurance
+      revenue +7.68% and insurance service result +22.07%.
+    sources:
+      - {title: "NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)", url: "https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/", date: "2026-10-29"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Dividends paid rose to N7.52bn from N5.02bn. Reinsurance costs rose 38% and cash fell 55.64% to
+      N12.25bn.
+    sources:
+      - {title: "NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)", url: "https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/", date: "2026-10-29"}
+      - {title: "NEM Insurance reports N27.98bn pretax profit, proposes N7.5bn dividend in 2025 (Nairametrics)", url: "https://nairametrics.com/2026/04/03/nem-insurance-reports-n27-98bn-pretax-profit-proposes-n7-5bn-dividend-in-2025/", date: "2026-04-03"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Insurance reform (NIIRA 2025) raised non-life minimum capital to N15bn by July 2026, which favours
+      larger, profitable insurers.
+    sources:
+      - {title: "NAICOM issues recapitalisation guidelines, gives insurers July 2026 compliance deadline (TheCable)", url: "https://www.thecable.ng/naicom-issues-recapitalisation-guidelines-gives-insurers-july-2026-compliance-deadline", date: "2025-09-09"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: >-
+      No specific catalyst found.
+    sources:
+      - {title: "NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)", url: "https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/", date: "2026-10-29"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      FX losses rose to N3.61bn; investment income depends on rates.
+    sources:
+      - {title: "NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)", url: "https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)", url: "https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/", date: "2026-10-29"}
+  ownership:
+    points: 2
+    max: 2
+    why: >-
+      Substantial holders own 40.60% together, leaving a broad free float.
+    sources:
+      - {title: "NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)", url: "https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Profitable insurer with a rising dividend (yield about 5.4% in collected data)."
+  concerns:
+    - "Negative operating cash flow and falling cash in 9M 2026."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Insurance service result declines."

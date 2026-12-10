@@ -1,0 +1,69 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Guinness Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Brewer and spirits distributor (Guinness under long-term licence). 9M 2026 revenue N403.33bn (+20.37%),
+      PAT N40.69bn (+53.05%), gross margin 37.5%, operating margin about 16%.
+    sources:
+      - {title: "Guinness Nigeria's 9M 2026 pre-tax profit rises 55% to N61.65 billion, declares interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/21/guinness-nigerias-9m-2026-pre-tax-profit-rises-55-to-n61-65-billion-declares-interim-dividend/", date: "2026-10-21"}
+      - {title: "Tolaram completes acquisition of Guinness Nigeria, announces new board (ThisDay)", url: "https://www.thisdaylive.com/2024/10/01/tolaram-completes-acquisition-of-guinness-nigeria-announces-new-board/", date: "2024-10-01"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Turnaround under Tolaram: finance costs fell to N5.83bn from N15.30bn and three interim dividends were
+      declared in 2026 (latest N7). Cash is thin (N1.40bn) and inventories rose 43%.
+    sources:
+      - {title: "Guinness Nigeria's 9M 2026 pre-tax profit rises 55% to N61.65 billion, declares interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/21/guinness-nigerias-9m-2026-pre-tax-profit-rises-55-to-n61-65-billion-declares-interim-dividend/", date: "2026-10-21"}
+  industry:
+    points: 5
+    max: 10
+    why: >-
+      Beer and spirits face weak consumer spending and strong competition; Guinness brand is licensed, with
+      royalties paid.
+    sources:
+      - {title: "Guinness Nigeria's 9M 2026 pre-tax profit rises 55% to N61.65 billion, declares interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/21/guinness-nigerias-9m-2026-pre-tax-profit-rises-55-to-n61-65-billion-declares-interim-dividend/", date: "2026-10-21"}
+      - {title: "Tolaram completes acquisition of Guinness Nigeria, announces new board (ThisDay)", url: "https://www.thisdaylive.com/2024/10/01/tolaram-completes-acquisition-of-guinness-nigeria-announces-new-board/", date: "2024-10-01"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Regular interim dividends and rising profit.
+    sources:
+      - {title: "Guinness Nigeria's 9M 2026 pre-tax profit rises 55% to N61.65 billion, declares interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/21/guinness-nigerias-9m-2026-pre-tax-profit-rises-55-to-n61-65-billion-declares-interim-dividend/", date: "2026-10-21"}
+  macro:
+    points: 2
+    max: 5
+    why: >-
+      Imported inputs and consumer purchasing power; short-term debt is 77.5% of borrowings.
+    sources:
+      - {title: "Guinness Nigeria's 9M 2026 pre-tax profit rises 55% to N61.65 billion, declares interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/21/guinness-nigerias-9m-2026-pre-tax-profit-rises-55-to-n61-65-billion-declares-interim-dividend/", date: "2026-10-21"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: >-
+      No governance, legal or regulatory red flag found in these sources.
+    sources:
+      - {title: "Guinness Nigeria's 9M 2026 pre-tax profit rises 55% to N61.65 billion, declares interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/21/guinness-nigerias-9m-2026-pre-tax-profit-rises-55-to-n61-65-billion-declares-interim-dividend/", date: "2026-10-21"}
+  ownership:
+    points: 1
+    max: 2
+    why: >-
+      Tolaram owns 58.02% since 2024, leaving about 42% for others.
+    sources:
+      - {title: "Tolaram completes acquisition of Guinness Nigeria, announces new board (ThisDay)", url: "https://www.thisdaylive.com/2024/10/01/tolaram-completes-acquisition-of-guinness-nigeria-announces-new-board/", date: "2024-10-01"}
+notes:
+  thesis:
+    - "Profit recovering fast with frequent interim dividends."
+  concerns:
+    - "Thin cash and rising inventories; brand is licensed, not owned."
+  catalysts:
+    - "Next interim and FY 2026 results."
+  invalidation:
+    - "Return to large finance costs or a dividend pause."
