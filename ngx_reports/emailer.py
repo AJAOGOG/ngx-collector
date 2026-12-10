@@ -71,7 +71,9 @@ def md_to_html(md):
 def build(report_dir, named, today, repo_url=""):
     summary = (report_dir / "README.md").read_text()
     msg = EmailMessage()
-    msg["Subject"] = f"NGX stock report, {today:%a %d %b %Y}"
+    m = re.search(r"\d{4}-\d{2}-\d{2}", summary.splitlines()[0] if summary else "")
+    data_day = f" (prices to {date.fromisoformat(m.group()):%a %d %b})" if m else ""
+    msg["Subject"] = f"NGX stock report, {today:%a %d %b %Y}{data_day}"
     link = f"\n\nFull report with every stock: {repo_url}/blob/main/reports/latest/README.md" if repo_url else ""
     msg.set_content(summary + link)
     html = md_to_html(summary)
@@ -101,8 +103,11 @@ def main(argv=None):
     if not args.force and today.weekday() not in SEND_DAYS.get(freq, set()):
         print(f"Email: not a sending day (frequency: {freq}).")
         return 0
-    user, pwd = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
+    user = (os.environ.get("GMAIL_USER") or "").strip()
+    pwd = re.sub(r"\s", "", os.environ.get("GMAIL_APP_PASSWORD") or "")
     to = [a.strip() for a in os.environ.get("REPORT_EMAIL_TO", "").split(",") if a.strip()]
+    print(f"Email: sender set: {'@' in user}; app password length: {len(pwd)} (should be 16); "
+          f"recipients: {len(to)}.")
     if not (user and pwd and to):
         print("Email: skipped, the GMAIL_USER, GMAIL_APP_PASSWORD or REPORT_EMAIL_TO secret is not set.")
         return 0
@@ -115,11 +120,35 @@ def main(argv=None):
     msg = build(report_dir, cfg.get("watchlist", []), today, f"{server}/{repo}" if repo else "")
     msg["From"] = user
     msg["To"] = ", ".join(to)
+    errors = []
+    for attempt in (_send_ssl, _send_starttls):
+        try:
+            attempt(user, pwd, msg)
+            print(f"Email: sent to {len(to)} recipient(s).")
+            return 0
+        except smtplib.SMTPAuthenticationError as exc:
+            print(f"Email: Gmail refused the login ({exc.smtp_code}). Check GMAIL_USER and that "
+                  f"GMAIL_APP_PASSWORD is a 16-letter app password, not the normal password.")
+            return 1
+        except (smtplib.SMTPException, OSError) as exc:
+            errors.append(f"{attempt.__name__}: {type(exc).__name__}: {exc}")
+    print("Email: could not send. " + " | ".join(errors))
+    return 1
+
+
+def _send_ssl(user, pwd, msg):
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
-        s.login(user, pwd.replace(" ", ""))
+        s.login(user, pwd)
         s.send_message(msg)
-    print(f"Email: sent to {len(to)} recipient(s).")
-    return 0
+
+
+def _send_starttls(user, pwd, msg):
+    with smtplib.SMTP("smtp.gmail.com", 587, timeout=60) as s:
+        s.ehlo()
+        s.starttls()
+        s.ehlo()
+        s.login(user, pwd)
+        s.send_message(msg)
 
 
 if __name__ == "__main__":

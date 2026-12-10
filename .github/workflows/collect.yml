@@ -1,9 +1,11 @@
 # Runs the collector every weekday after the NGX close and saves the database back to the repo.
+# A separate morning run (8 AM Lagos) only emails the latest saved report, before the market opens.
 name: Collect NGX data
 on:
   schedule:
     - cron: "0 15 * * 1-5"     # 4:00 PM Lagos time, Monday to Friday
     - cron: "0 6 1 * *"        # 7:00 AM Lagos time on the 1st: scan all stocks for dividend payers
+    - cron: "0 7 * * 1-5"      # 8:00 AM Lagos time: email the latest report (see email: in report_config.yaml)
   workflow_dispatch:            # lets you run it by hand from the Actions tab
     inputs:
       discover:
@@ -19,8 +21,27 @@ on:
     paths: ["ngx_collector/**", "ngx_reports/**", "config.yaml", "report_config.yaml", "research/**"]
 permissions:
   contents: write
+concurrency:                    # one run at a time, so two runs never try to save the database together
+  group: collect-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
+  email:
+    if: github.event.schedule == '0 7 * * 1-5'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Email the latest report
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        run: python -m ngx_reports.emailer
   collect:
+    if: github.event.schedule != '0 7 * * 1-5'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -43,6 +64,13 @@ jobs:
       - run: python -m ngx_collector status
       - name: Write stock reports
         run: python -m ngx_reports || true
+      - name: Email the report now (manual runs with "email_now" ticked)
+        if: inputs.email_now
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        run: python -m ngx_reports.emailer --force || true
       - name: Save database
         run: |
           git config user.name "ngx-collector"
@@ -50,10 +78,3 @@ jobs:
           git add data reports
           git diff --cached --quiet || git commit -m "Data and reports for $(date -u +%F)"
           git push
-      - name: Email the report
-        if: github.event_name != 'push'
-        env:
-          GMAIL_USER: ${{ secrets.GMAIL_USER }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
-        run: python -m ngx_reports.emailer ${{ inputs.email_now && '--force' || '' }} || true
