@@ -304,5 +304,22 @@ class TbillFeed(unittest.TestCase):
             s.db.close()
 
 
+class Email(unittest.TestCase):
+    def test_build(self):
+        from ngx_reports.emailer import build, md_to_html
+        html = md_to_html("# T\n\n| a | b |\n|---|---|\n| **1** | [x](x.md) |\n\n- one\n- two")
+        self.assertIn("<table", html)
+        self.assertIn("<b>1</b>", html)
+        self.assertIn("<li>two</li>", html)
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            (d / "README.md").write_text("# Summary\n")
+            (d / "MTNN.md").write_text("# MTNN\n")
+            msg = build(d, ["MTNN", "NOPE"], date(2026, 12, 14), "https://github.com/o/r")
+            names = [p.get_filename() for p in msg.iter_attachments()]
+            self.assertEqual(names, ["MTNN.html"])
+            self.assertIn("Mon 14 Dec 2026", msg["Subject"])
+
+
 if __name__ == "__main__":
     unittest.main()

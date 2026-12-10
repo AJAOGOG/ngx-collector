@@ -108,3 +108,9 @@ portfolio:
   # across sectors and flags a sector holding more than max_sector_share of them.
   holdings: []
   max_sector_share: 0.35
+
+email:
+  # When the latest report is emailed, at 8 AM Lagos (before the 10 AM open, with the previous
+  # trading day's closing prices): weekdays | weekly (Mondays) | off.
+  # Who receives it is the REPORT_EMAIL_TO secret on GitHub, not this file.
+  frequency: weekly
