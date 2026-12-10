@@ -1,0 +1,63 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Presco Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Integrated palm oil producer and refiner. 9M 2026 group PBT N151.5bn (+8.5%), gross margin over 73%, but
+      revenue was flat (N276.54bn) and group PAT rose only 0.35% to N111.18bn. Nigeria revenue +12.7%.
+    sources:
+      - {title: "Presco grows profit by 8.5% to N151.5bn in nine months (ThisDay)", url: "https://www.thisdaylive.com/2026/11/05/presco-grows-profit-by-8-5-to-n151-5bn-in-nine-months/", date: "2026-11-05"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Expanding by buying assets, including $46.1m for Saro Oil Palm (10,000 ha, Edo), owned by chairman
+      Rasheed Sarumi's group, plus $124.9m for Ghana's GOPDC. Related-party deals at this size need
+      independent scrutiny.
+    sources:
+      - {title: "Presco to acquire company linked to chairman for $46 million (Premium Times)", url: "https://www.premiumtimesng.com/business/business-news/814299-presco-to-acquire-company-linked-to-chairman-for-46-million-in-expansion-push.html", date: "2025-08-14"}
+  industry:
+    points: 6
+    max: 10
+    why: "Steady local demand for palm oil; prices track world edible oil prices, which the company says are declining."
+    sources:
+      - {title: "ThisDay 9M 2026", url: "https://www.thisdaylive.com/2026/11/05/presco-grows-profit-by-8-5-to-n151-5bn-in-nine-months/", date: "2026-11-05"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: "Fresh fruit bunch production at the Saro plantation due to start in Q4 2026."
+    sources:
+      - {title: "ThisDay 9M 2026", url: "https://www.thisdaylive.com/2026/11/05/presco-grows-profit-by-8-5-to-n151-5bn-in-nine-months/", date: "2026-11-05"}
+  macro:
+    points: 3
+    max: 5
+    why: "Inflation lifts costs; naira weakness supports local palm oil prices against imports."
+    sources:
+      - {title: "ThisDay 9M 2026", url: "https://www.thisdaylive.com/2026/11/05/presco-grows-profit-by-8-5-to-n151-5bn-in-nine-months/", date: "2026-11-05"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: "Large acquisition from a company owned by the chairman (related party)."
+    sources:
+      - {title: "Premium Times", url: "https://www.premiumtimesng.com/business/business-news/814299-presco-to-acquire-company-linked-to-chairman-for-46-million-in-expansion-push.html", date: "2025-08-14"}
+  ownership:
+    points: 0
+    max: 2
+    why: "Oak and Saffron (Saro Africa's vehicle) bought SIAT's 86.7% stake, so free float is about 13% at most."
+    sources:
+      - {title: "Premium Times", url: "https://www.premiumtimesng.com/business/business-news/814299-presco-to-acquire-company-linked-to-chairman-for-46-million-in-expansion-push.html", date: "2025-08-14"}
+notes:
+  thesis:
+    - "Very high-margin palm oil business with new plantations coming on stream."
+  concerns:
+    - "Controlling owner sells its own assets to the company; 86.7% held by one group."
+    - "Group PAT flat in 9M 2026."
+  catalysts:
+    - "Saro plantation output from Q4 2026; FY 2026 dividend."
+  invalidation:
+    - "Further related-party deals without independent valuation, or margin below 60%."

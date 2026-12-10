@@ -1,0 +1,63 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Nigerian Exchange Group Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Owns the Nigerian stock exchange and 43.52% of CSCS (the depository). 9M 2026 revenue N27.26bn (+79.79%),
+      PAT N14.69bn (+86.44%), no finance costs. Transaction fees are 75.87% of revenue, so income swings with
+      trading volumes.
+    sources:
+      - {title: "NGX Group's pre-tax profit rises 83% to N20.58 billion in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/", date: "2026-10-24"}
+  management:
+    points: 5
+    max: 7
+    why: "Record results and an N1.30 interim dividend for H1 2026; costs rose 56.8%, slower than revenue."
+    sources:
+      - {title: "NGX Group posts N14.76 billion H1 2026 pre-tax profit, declares N1.30 interim dividend (Nairametrics)", url: "https://nairametrics.com/2026/07/27/ngx-group-posts-n14-76-billion-h1-2026-pre-tax-profit-declares-n1-30-interim-dividend/", date: "2026-07-27"}
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/", date: "2026-10-24"}
+  industry:
+    points: 6
+    max: 10
+    why: "Only stock exchange of scale in Nigeria (a near monopoly), but earnings depend on a market that is in a strong 2026 rally."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/", date: "2026-10-24"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: "Took a 10% strategic stake in the Nairobi Securities Exchange (Nov 2026); listings fees +24.44%."
+    sources:
+      - {title: "NGX Group acquires 10% strategic stake in Nairobi Securities Exchange (NGX)", url: "https://ngxgroup.com/ngx-group-acquires-10-strategic-stake-in-nairobi-securities-exchange/", date: "2026-11"}
+  macro:
+    points: 2
+    max: 5
+    why: "Highly cyclical: volumes fall when rates rise or sentiment turns."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/", date: "2026-10-24"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance, legal or regulatory red flag found in these sources."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/", date: "2026-10-24"}
+  ownership:
+    points: 2
+    max: 2
+    why: "Widely held; substantial holders disclosed at about 5% each (United Capital, FPNG Co-Invest)."
+    sources:
+      - {title: "United Capital acquires 5% equity stake in NGX (Nairametrics)", url: "https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/", date: "2026-06-15"}
+      - {title: "FPNG Co-Invest gains substantial shareholder status in NGX Group with 5% stake (BusinessDay)", url: "https://businessday.ng/markets/article/fpng-co-nvest-gains-substantial-shareholder-status-in-ngx-group-with-5-stake/", date: "undated"}
+notes:
+  thesis:
+    - "Debt-free exchange operator that earns more when the market is busy."
+  concerns:
+    - "Profit is cyclical; share price up about 118% in 2026 to Oct 23 (Nairametrics)."
+    - "Dividend yield low (about 2% in collected data)."
+  catalysts:
+    - "FY 2026 results and final dividend."
+  invalidation:
+    - "Transaction fees fall for two quarters in a row."

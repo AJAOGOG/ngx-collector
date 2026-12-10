@@ -1,0 +1,80 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Dangote Cement Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 9
+    max: 10
+    why: >-
+      Africa's largest cement producer: 55 MTA installed across Africa, 35.25 MTA of it in Nigeria (Q1 2026).
+      9M 2026 revenue N3.77trn (+19.6%), PAT N974.79bn (+31.2%), gross margin about 63.2% and pre-tax margin
+      about 39%. Scale, limestone and own power give a wide moat. Weak spot: Pan-Africa swung to a segment
+      loss of N7.86bn.
+    sources:
+      - {title: "Dangote Cement's 9M pre-tax profit jumps 41.5% to N1.47 trillion (Nairametrics)", url: "https://nairametrics.com/2026/10/28/dangote-cements-9m-pre-tax-profit-jumps-41-5-to-n1-47-trillion-as-finance-costs-fall-58/", date: "2026-10-28"}
+      - {title: "Dangote Cement grows exports by 71.6% in Q1 2026 as capacity hits 55mta (BusinessDay)", url: "https://businessday.ng/news/article/dangote-cement-grows-exports-by-71-6-in-q1-2026-as-capacity-hits-55mta/", date: "2026-04"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Strong cash discipline: moved from net debt of about N310bn to net cash of about N115bn, cut finance
+      costs 57.8%, and paid N753.85bn of dividends in 9M 2026. FY2025 profit N1.53trn (+109.2%). Minus: capital
+      commitments doubled to N2.31trn with no project detail in the press, and current ratio is 0.72x.
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/28/dangote-cements-9m-pre-tax-profit-jumps-41-5-to-n1-47-trillion-as-finance-costs-fall-58/", date: "2026-10-28"}
+      - {title: "2025FY: Dangote Cement grows profit by 109.2% to N1.53trn (ThisDay)", url: "https://www.thisdaylive.com/2026/03/03/2025fy-dangote-cement-grows-profit-by-109-2-to-n1-53trn/", date: "2026-03-03"}
+  industry:
+    points: 8
+    max: 10
+    why: >-
+      Market leader in a three-player Nigerian oligopoly (Dangote, BUA, HBM). Nigerian exports rose 71.6% in
+      Q1 2026, which gives an outlet beyond local demand. New Chinese-owned competitor (HBM/Huaxin) is adding
+      capacity.
+    sources:
+      - {title: "BusinessDay Q1 2026", url: "https://businessday.ng/news/article/dangote-cement-grows-exports-by-71-6-in-q1-2026-as-capacity-hits-55mta/", date: "2026-04"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: >-
+      Targets 80Mt capacity by 2030; Itori and Ethiopia projects in progress and a 3 Mta Cote d'Ivoire grinding
+      plant commissioned. An $800m Itori expansion aimed at exports was reported in August 2026. Timing and
+      funding of the N2.31trn commitments are unclear.
+    sources:
+      - {title: "BusinessDay Q1 2026", url: "https://businessday.ng/news/article/dangote-cement-grows-exports-by-71-6-in-q1-2026-as-capacity-hits-55mta/", date: "2026-04"}
+      - {title: "Dangote targets higher exports with $800m Itori cement plant expansion plan (AllAfrica)", url: "https://allafrica.com/stories/202608030144.html", date: "2026-08-03"}
+  macro:
+    points: 3
+    max: 5
+    why: >-
+      Net FX loss of N40.77bn and a N160.44bn translation loss on foreign operations in 9M 2026. Fuel and power
+      cost N580.49bn. Exports in dollars partly hedge the naira.
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/28/dangote-cements-9m-pre-tax-profit-jumps-41-5-to-n1-47-trillion-as-finance-costs-fall-58/", date: "2026-10-28"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance, legal or regulatory red flag found in these sources."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/28/dangote-cements-9m-pre-tax-profit-jumps-41-5-to-n1-47-trillion-as-finance-costs-fall-58/", date: "2026-10-28"}
+  ownership:
+    points: 0
+    max: 2
+    why: "Listed among nine NGX 30 stocks with a free float below 20% (exact figure not given)."
+    sources:
+      - {title: "Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)", url: "https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/", date: "2026-11-20"}
+notes:
+  thesis:
+    - "Market leader with very high margins and now net cash; pays most of its profit out as dividends."
+    - "Exports and pan-African capacity (80Mt target by 2030) add growth beyond Nigeria."
+  concerns:
+    - "Share price up about 120% in 2026 to Oct 27; the market already prices in strong earnings (Nairametrics)."
+    - "N2.31trn capital commitments could compete with dividends."
+    - "Pan-Africa segment loss and FX translation losses."
+  catalysts:
+    - "FY 2026 results and final dividend (usually around March)."
+    - "Progress on Itori expansion and export volumes."
+  invalidation:
+    - "Return to net debt to fund capex, or a dividend cut."
+    - "Pre-tax margin falls back below 30%."

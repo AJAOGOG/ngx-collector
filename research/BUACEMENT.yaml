@@ -1,0 +1,68 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: BUA Cement Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Second-largest Nigerian cement maker. 9M 2026 revenue N1.09trn (+26.55%), PAT N463.10bn (+59.77%),
+      EBITDA margin 52.7% and pre-tax margin 51.23%. Bagged cement is 93.82% of revenue, so the product range is
+      narrow.
+    sources:
+      - {title: "BUA Cement's nine-month pre-tax profit rises 64.43% as revenue crosses N1 trillion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/", date: "2026-10-30"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Margins widened sharply and net finance costs fell to N8.97bn from N46.15bn. Minus: external debt rose
+      24.73% to N656.85bn, and 9M dividends paid (N338.64bn) exceeded operating cash flow (N304.54bn).
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/", date: "2026-10-30"}
+  industry:
+    points: 7
+    max: 10
+    why: >-
+      High-barrier three-player oligopoly with Dangote and HBM. Logistics (heavy rain, poor roads) and energy
+      costs are the main operating constraints the company flagged.
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/", date: "2026-10-30"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: "Plans to raise installed capacity from 17m to 23m tonnes a year; a greenfield Ososo (Edo) plant is proposed, not built."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/", date: "2026-10-30"}
+  macro:
+    points: 2
+    max: 5
+    why: "Energy cost N216.62bn (+21.53%); exposed to fuel prices, logistics and higher tax. Small net FX gain (N29.16bn) in 9M 2026."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/", date: "2026-10-30"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance, legal or regulatory red flag found in these sources."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/", date: "2026-10-30"}
+  ownership:
+    points: 0
+    max: 2
+    why: "Free float only 2.32%, the lowest figure given among NGX 30 stocks. Price can move on very little trading."
+    sources:
+      - {title: "Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)", url: "https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/", date: "2026-11-20"}
+notes:
+  thesis:
+    - "Very high margins (pre-tax 51%) and strong profit growth in 9M 2026."
+    - "Capacity plan from 17m to 23m tonnes a year."
+  concerns:
+    - "Free float of 2.32%: hard to buy or sell, and minorities have little say."
+    - "Debt up 24.73% while dividends paid exceeded operating cash flow."
+  catalysts:
+    - "FY 2026 results and dividend."
+    - "Progress on new capacity."
+  invalidation:
+    - "Dividend funded by more borrowing for a second year."
+    - "EBITDA margin falls below 40%."

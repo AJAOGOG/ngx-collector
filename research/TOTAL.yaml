@@ -1,0 +1,54 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: TotalEnergies Marketing Nigeria Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 3
+    max: 10
+    why: >-
+      Fuel and lubricant retailer with thin margins: net margin below 1%, gross margin 11.86%. Back to a 9M 2026
+      PBT of N8.02bn after a N11.92bn loss a year earlier, and an FY2025 after-tax loss of about N17.18bn.
+    sources:
+      - {title: "TotalEnergies Nigeria returns to N8.02 billion pre-tax profit, misses Q3 forecast (Nairametrics)", url: "https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/", date: "2026-10-26"}
+  management:
+    points: 3
+    max: 7
+    why: "Q3 PBT of N1.31bn was about half its own N2.62bn forecast. Finance costs (N12.30bn) exceeded pre-tax profit. A new N22.50bn dollar intercompany loan was taken."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/", date: "2026-10-26"}
+  industry:
+    points: 3
+    max: 10
+    why: "Downstream fuel retail is low-margin and price-competitive; the company had losses in 2025."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/", date: "2026-10-26"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: "Recovery in profit; no other catalyst found."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/", date: "2026-10-26"}
+  macro:
+    points: 1
+    max: 5
+    why: "Exposed to fuel price deregulation, naira moves (dollar loan) and high overdraft rates (overdraft interest N11.58bn)."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/", date: "2026-10-26"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance or legal red flag found; receivables and 'other creditors' (N63.47bn) need watching."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/", date: "2026-10-26"}
+notes:
+  thesis:
+    - "Recognised brand returning to profit."
+  concerns:
+    - "Net margin below 1% and finance costs larger than profit; dividend capacity is weak."
+    - "Missed its own Q3 forecast."
+  catalysts:
+    - "FY 2026 results; any dividend restart."
+  invalidation:
+    - "Return to losses in Q4 2026."

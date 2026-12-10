@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Seplat Energy Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 7
+    max: 10
+    why: >-
+      Leading indigenous oil and gas producer: 144,999 boepd in 9M 2026 (+7%), over 155 kboepd in Q3.
+      Revenue N3.78trn (+12.51%), adjusted EBITDA margin 55%. Gas (ANOH) adds a domestic revenue stream. Unit
+      operating cost rose 14% to $16.00/boe.
+    sources:
+      - {title: "Seplat Energy's 9M pre-tax profit rises 52.75% to N1.34 trillion, declares dividend (Nairametrics)", url: "https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/", date: "2026-10-29"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Repaid the MPNU acquisition facility on 27 Oct 2026; net debt/EBITDA 0.14x. Dividends of 40 US cents a
+      share declared year to date, over $1bn since IPO. Leadership changed in June 2026: Tony Elumelu became
+      chairman and Effiong Okon replaced Roger Brown as CEO, so the new team is untested.
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/", date: "2026-10-29"}
+      - {title: "Tony Elumelu emerges Seplat chairman as Okon replaces Roger Brown (ThisDay)", url: "https://www.thisdaylive.com/2026/06/10/tony-elumelu-emerges-seplat-chairman-as-okon-replaces-roger-brown/", date: "2026-06-10"}
+  industry:
+    points: 6
+    max: 10
+    why: "Indigenous producers are taking over onshore and shallow-water assets from the majors. Oil is cyclical and Nigerian operations face pipeline and facility outages (Yoho restart delayed)."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/", date: "2026-10-29"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: "ANOH gas ramp-up (gas revenue +19%) and guidance at the upper half of the range."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/", date: "2026-10-29"}
+  macro:
+    points: 2
+    max: 5
+    why: "Dollar earnings protect against the naira, but profit depends on oil prices and a very high effective tax rate (74%)."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance, legal or regulatory red flag found in these sources."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Dollar dividend payer (40 US cents declared in 2026 to Q3) with low debt after repaying acquisition finance."
+  concerns:
+    - "Share price up 175% in 2026 to Oct 28 (Nairametrics); part of the dividend is special (14 cents of the Q3 19 cents)."
+    - "Oil price and outage risk; new CEO and chairman."
+  catalysts:
+    - "Q4 2026 results and dividend; ANOH gas growth."
+  invalidation:
+    - "Core dividend cut, or production falls below 130 kboepd."

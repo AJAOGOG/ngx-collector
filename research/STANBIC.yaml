@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: banks are scored with the generic model for now (no bank-specific checks).
+name: Stanbic IBTC Holdings Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 8
+    max: 10
+    why: >-
+      Diversified group: banking plus large pension and asset management arms (pension business 9M PBT
+      N52.58bn). 9M 2026 PBT +35.05% to N531.88bn, PAT +33% to N370.36bn, fees +26.48%. Net interest income
+      fell 14.93% and trading revenue (N210.13bn vs N23.86bn) drove much of the rise.
+    sources:
+      - {title: "Stanbic IBTC's pre-tax profit rises 35% in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/", date: "2026-10-24"}
+      - {title: "Stanbic IBTC pension business posts N52.58 billion pre-tax profit in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/24/stanbic-ibtc-pension-business-posts-n52-58-billion-pre-tax-profit-in-9m-2026/", date: "2026-10-24"}
+  management:
+    points: 6
+    max: 7
+    why: "Clean asset quality: 2025 impairment fell 86% to N14.22bn and 9M 2026 impairment was N507m. Paid an N4.50 interim with a cash or scrip option. Met the new CBN capital requirement."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/", date: "2026-10-24"}
+      - {title: "Forbearance burden (ThisDay)", url: "https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/", date: "2026-05-02"}
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  industry:
+    points: 6
+    max: 10
+    why: "Pensions and asset management give steady fee income; banking side faces the same sector asset-quality pressure as peers but has little exposure."
+    sources:
+      - {title: "Nairametrics pension 9M 2026", url: "https://nairametrics.com/2026/10/24/stanbic-ibtc-pension-business-posts-n52-58-billion-pre-tax-profit-in-9m-2026/", date: "2026-10-24"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: "Equity up 27.26% to N1.43trn and loans up 9.87%; scrip option lets holders reinvest dividends."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/", date: "2026-10-24"}
+  macro:
+    points: 3
+    max: 5
+    why: "Trading income depends on rates and FX markets; a quieter market would cut the 2026 trading windfall."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/", date: "2026-10-24"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance, legal or regulatory red flag found in these sources."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/", date: "2026-10-24"}
+notes:
+  thesis:
+    - "Clean loan book, strong fee businesses, and a growing dividend with a scrip option."
+  concerns:
+    - "2026 profit boosted by trading revenue that may not repeat."
+  catalysts:
+    - "FY 2026 results and final dividend."
+  invalidation:
+    - "Profit falls sharply once trading income normalises, or dividend is cut."

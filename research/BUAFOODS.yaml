@@ -1,0 +1,63 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: BUA Foods Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Sugar (43% of sales), flour (36%), pasta and rice. 9M 2026 revenue fell 19.35% to N1.15trn, but cost of
+      sales fell 34%, so gross margin rose to 48.3% and PAT rose 11.15% to N450.47bn. Profit growth came from
+      costs, not from selling more.
+    sources:
+      - {title: "BUA Foods' cost cuts lift pre-tax profit to N480.52 billion (Nairametrics)", url: "https://nairametrics.com/2026/10/30/bua-foods-cost-cuts-lift-pre-tax-profit-to-n480-52-billion/", date: "2026-10-30"}
+  management:
+    points: 4
+    max: 7
+    why: "Cut borrowings 19.52% to N315.22bn and raised cash to N132.99bn. Net finance costs still rose 146%. MD Ayodele Abioye blamed softer prices and demand for the revenue drop."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-foods-cost-cuts-lift-pre-tax-profit-to-n480-52-billion/", date: "2026-10-30"}
+  industry:
+    points: 5
+    max: 10
+    why: "Staple foods with steady need, but weak consumer demand and lower prices: flour sales -30%, rice -53%, sugar -17%. Pasta grew 32%."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-foods-cost-cuts-lift-pre-tax-profit-to-n480-52-billion/", date: "2026-10-30"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: "No expansion projects were reported in the 9M 2026 coverage. Pasta is the only growing segment."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-foods-cost-cuts-lift-pre-tax-profit-to-n480-52-billion/", date: "2026-10-30"}
+  macro:
+    points: 2
+    max: 5
+    why: "Revenue depends on household purchasing power and food price policy; lower selling prices cut 9M 2026 revenue by about a fifth."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-foods-cost-cuts-lift-pre-tax-profit-to-n480-52-billion/", date: "2026-10-30"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance, legal or regulatory red flag found in these sources."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/30/bua-foods-cost-cuts-lift-pre-tax-profit-to-n480-52-billion/", date: "2026-10-30"}
+  ownership:
+    points: 0
+    max: 2
+    why: "Listed among nine NGX 30 stocks with a free float below 20%. The press describes the share price as driven by the controlling shareholder."
+    sources:
+      - {title: "Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)", url: "https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/", date: "2026-11-20"}
+      - {title: "Why BUA Foods ticker only dances to the Abdul Samad tune (BusinessDay)", url: "https://businessday.ng/pro/article/why-bua-foods-ticker-only-dances-to-the-abdul-samad-tune/", date: "undated"}
+notes:
+  thesis:
+    - "Profitable staple-foods group with 48% gross margin after cost cuts."
+  concerns:
+    - "Revenue fell 19% in 9M 2026; growth is not visible."
+    - "P/E about 27.6x at N706.60 (Nairametrics, 2026-10-30), high for a shrinking top line."
+    - "Very small free float."
+  catalysts:
+    - "FY 2026 results and dividend."
+  invalidation:
+    - "Gross margin falls back toward 37% while revenue keeps falling."
