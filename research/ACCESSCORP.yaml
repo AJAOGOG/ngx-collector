@@ -1,0 +1,58 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: banks are scored with the generic model for now (no bank-specific checks).
+name: Access Holdings Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Nigeria's largest bank group by assets (N52.60trn). 9M 2026 PBT rose 8.29% to N667.36bn and PAT 5.95% to
+      N474.17bn, helped by impairments falling 73.45%. Interest expense grew faster than interest income and
+      personnel costs rose 20.51%.
+    sources:
+      - {title: "Access Holdings posts N667.4 billion nine-month pre-tax profit (Nairametrics)", url: "https://nairametrics.com/2026/11/02/access-holdings-posts-n667-4-billion-nine-month-pre-tax-profit-as-q3-earnings-rebound-78-4/", date: "2026-11-02"}
+  management:
+    points: 2
+    max: 7
+    why: >-
+      Foreign banking subsidiaries are about 19.3% of shareholders' funds against a 10% legal limit (BOFIA
+      s.19(8)(c)); regulators gave 12 months to fix it. FY2025 dividends were not approved and no 2026 interim
+      was paid. CEO Innocent Ike.
+    sources:
+      - {title: "Access Holdings explains why it may not pay dividends in 2026 (Nairametrics)", url: "https://nairametrics.com/2026/05/06/access-holdings-explains-why-it-may-not-pay-dividends-in-2026/", date: "2026-05-06"}
+  industry:
+    points: 6
+    max: 10
+    why: "Met the new CBN capital requirement. Sector asset quality under pressure after forbearance ended."
+    sources:
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: "Possible divestment or restructuring of foreign units to meet the limit and restart dividends; no date set."
+    sources:
+      - {title: "Nairametrics on dividends", url: "https://nairametrics.com/2026/05/06/access-holdings-explains-why-it-may-not-pay-dividends-in-2026/", date: "2026-05-06"}
+  macro:
+    points: 2
+    max: 5
+    why: "Large foreign footprint and rising funding costs (interest paid on deposits N1.25trn vs N805.62bn)."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/11/02/access-holdings-posts-n667-4-billion-nine-month-pre-tax-profit-as-q3-earnings-rebound-78-4/", date: "2026-11-02"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: "Open regulatory breach (foreign investment limit) blocking dividends."
+    sources:
+      - {title: "Nairametrics on dividends", url: "https://nairametrics.com/2026/05/06/access-holdings-explains-why-it-may-not-pay-dividends-in-2026/", date: "2026-05-06"}
+notes:
+  thesis:
+    - "Biggest balance sheet in Nigerian banking; profit growing modestly."
+  concerns:
+    - "No dividend for FY2025 or interim 2026 because of a regulatory breach: fails the dividend focus for now."
+  catalysts:
+    - "Fixing the foreign investment limit (12-month window from about May 2026)."
+  invalidation:
+    - "Breach not fixed by mid-2027, or a dilutive capital raise."

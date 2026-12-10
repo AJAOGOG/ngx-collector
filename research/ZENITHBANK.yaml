@@ -1,0 +1,61 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: banks are scored with the generic model for now (no bank-specific checks).
+name: Zenith Bank Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 8
+    max: 10
+    why: >-
+      Large deposit franchise: N27.11trn customer deposits and N34.39trn total assets. 9M 2026 PBT N928.8bn
+      (+1.24%), but PAT fell 11.6% to N675.83bn as tax rose 65.1% and trading swung to a N229.19bn loss. Net fee
+      income rose 26.6%.
+    sources:
+      - {title: "Zenith Bank records N928.8bn pre-tax profit in 9 months (Legit)", url: "https://www.legit.ng/business-economy/money/1738812-zenith-bank-records-n9288bn-pre-tax-profit-9-months/", date: "2026-10-30"}
+  management:
+    points: 5
+    max: 7
+    why: >-
+      Orderly succession: founder Jim Ovia retired as chairman and Mustafa Bello took over with CBN approval;
+      Adaora Umeoji is CEO. FY2025 dividend N10 per share (N410.69bn), and the 2026 interim rose 20% to N1.50.
+      Minus: 2025 impairment N742.19bn, the second highest among the nine banks listed.
+    sources:
+      - {title: "Ovia retires, Zenith Bank rewards investors with N10 total dividend (ThisDay)", url: "https://www.thisdaylive.com/2026/05/06/ovia-retires-zenith-bank-holds-agm-rewards-investors-with-n10-total-dividend-per-share-names-bello-new-chairman/", date: "2026-05-06"}
+      - {title: "Zenith Bank's pre-tax profit hits N637.6 billion, interim dividend rises 20% to N1.50 (Nairametrics)", url: "https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/", date: "2026-10-10"}
+      - {title: "Forbearance burden (ThisDay)", url: "https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/", date: "2026-05-02"}
+  industry:
+    points: 6
+    max: 10
+    why: "Tier-1 bank that met the new CBN capital requirement. Sector asset quality is under pressure after forbearance was withdrawn."
+    sources:
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: "Impairment charges fell 70.5% in 9M 2026, which supports profit; no other major catalyst found."
+    sources:
+      - {title: "Legit 9M 2026", url: "https://www.legit.ng/business-economy/money/1738812-zenith-bank-records-n9288bn-pre-tax-profit-9-months/", date: "2026-10-30"}
+  macro:
+    points: 3
+    max: 5
+    why: "Exposed to rates, bond prices (trading loss in 2026) and tax changes. Rest of Africa and Europe gave about N251bn of 9M PBT, a modest spread."
+    sources:
+      - {title: "Legit 9M 2026", url: "https://www.legit.ng/business-economy/money/1738812-zenith-bank-records-n9288bn-pre-tax-profit-9-months/", date: "2026-10-30"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance or legal red flag found; dividends were paid for 2025."
+    sources:
+      - {title: "ThisDay AGM", url: "https://www.thisdaylive.com/2026/05/06/ovia-retires-zenith-bank-holds-agm-rewards-investors-with-n10-total-dividend-per-share-names-bello-new-chairman/", date: "2026-05-06"}
+notes:
+  thesis:
+    - "Large, liquid bank still paying and growing its dividend (N10 for FY2025, interim up 20%)."
+  concerns:
+    - "9M 2026 PAT down 11.6%; costs up 18.4%."
+    - "Large 2025 impairments; asset quality worth watching."
+  catalysts:
+    - "FY 2026 results and final dividend."
+  invalidation:
+    - "Dividend cut, or impairments rise back toward 2025 levels."

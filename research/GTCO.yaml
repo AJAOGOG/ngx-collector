@@ -1,0 +1,66 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: banks are scored with the generic model for now (no bank-specific checks).
+name: Guaranty Trust Holding Company Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 8
+    max: 10
+    why: >-
+      One of Nigeria's most efficient banks: cost-to-income 31.2%, pre-tax return on average equity 34%,
+      capital adequacy 34.2% (group). Core earnings rose 4.4% to N1.505trn in 9M 2026, but PBT slipped 2.3% to
+      N879.9bn on N87.9bn of fair value losses.
+    sources:
+      - {title: "GTCO reports N879.9bn profit before tax in nine months (ThisDay)", url: "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/", date: "2026-10-29"}
+  management:
+    points: 6
+    max: 7
+    why: >-
+      Conservative lending: stage 3 loans 4% (group), coverage 130.7%, cost of risk 0.9%. Paid a N11.76 final
+      dividend for FY2025 (N12.76 total) and a N1 interim in 2026. Met the new CBN capital requirement.
+    sources:
+      - {title: "ThisDay 9M 2026", url: "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/", date: "2026-10-29"}
+      - {title: "GTCO declares final dividend of N11.76 for 2025 financial year (Nairametrics)", url: "https://nairametrics.com/2026/04/01/gtco-declares-final-dividend-of-n11-76-for-2025-financial-year", date: "2026-04-01"}
+      - {title: "GTCO posts N603bn profit in H1 2026, declares N1 interim dividend (Legit)", url: "https://legit.ng/1733371-gtco-posts-n603bn-profit-h1-2026-declares-n1-interim-dividend.html", date: "2026-07"}
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  industry:
+    points: 6
+    max: 10
+    why: >-
+      Banking sector is recapitalised but asset quality is mixed: CBN withdrew forbearance and several peers
+      (UBA, Access, FCMB) skipped 2025 dividends. GTCO was not among them and its 2025 impairment fell to
+      N66.42bn from N136.66bn.
+    sources:
+      - {title: "Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+      - {title: "Forbearance burden: nine banks' N3.24trn exposure (ThisDay)", url: "https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/", date: "2026-05-02"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: "Net loan book shrank 4.1%; management plans to lean on risk-free returns. No large new catalyst found."
+    sources:
+      - {title: "ThisDay 9M 2026", url: "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/", date: "2026-10-29"}
+  macro:
+    points: 3
+    max: 5
+    why: "Earnings tied to interest rates and bond prices (fair value loss N87.9bn); tax rule changes on capital allowances lowered PAT. A rate-cutting cycle would squeeze yields."
+    sources:
+      - {title: "ThisDay 9M 2026", url: "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/", date: "2026-10-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance, legal or regulatory red flag found in these sources."
+    sources:
+      - {title: "ThisDay 9M 2026", url: "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/", date: "2026-10-29"}
+notes:
+  thesis:
+    - "Best-in-class efficiency and capital (CAR 34.2%), with a steady cash dividend."
+    - "Not caught by the 2025 dividend freeze that hit several peers."
+  concerns:
+    - "9M 2026 PAT fell to N614.6bn from N699.6bn; profit is flat to down."
+    - "Loan book shrinking."
+  catalysts:
+    - "FY 2026 results and final dividend (around March/April)."
+  invalidation:
+    - "Stage 3 loans rise above 5% or the dividend is cut."

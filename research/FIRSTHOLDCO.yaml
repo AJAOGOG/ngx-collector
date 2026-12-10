@@ -1,0 +1,67 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: banks are scored with the generic model for now (no bank-specific checks).
+name: FirstHoldco Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      9M 2026 PBT rose 60.84% to N911.24bn and PAT 65.11% to N744.45bn, but net interest income fell 16.02%.
+      Growth came from fees (+48.08%), fair value gains and lower impairments. Deposits rose 21.32% to
+      N22.91trn.
+    sources:
+      - {title: "First HoldCo's pre-tax profit rises 60.84% to N911.24 billion in 9M 2026 (Nairametrics)", url: "https://nairametrics.com/2026/10/23/first-holdcos-pre-tax-profit-rises-60-84-to-n911-24-billion-in-9m-2026266/", date: "2026-10-23"}
+  management:
+    points: 4
+    max: 7
+    why: >-
+      Reset under chairman-shareholder Femi Otedola: a N748bn one-off impairment on legacy loans in FY2025 to
+      "clean house". The bank had over N2trn of bad loans and insider abuses before CBN intervened in 2021. Board
+      targets about a 60% payout ratio once capital allows.
+    sources:
+      - {title: "Otedola attributes First HoldCo's 2025 profit decline to N748bn impairment (Nairametrics)", url: "https://nairametrics.com/2026/02/01/otedola-attributes-first-holdcos-2025-profit-decline-to-n748bn-impairment/", date: "2026-02-01"}
+      - {title: "Otedola eyes over 50% stake in First HoldCo (ThisDay)", url: "https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/", date: "2026-08-04"}
+  industry:
+    points: 6
+    max: 10
+    why: "Met the new CBN capital requirement. Sector asset quality under pressure after forbearance ended."
+    sources:
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: "Profit recovery after the clean-up and a stated plan to pay about 60% of sustainable earnings."
+    sources:
+      - {title: "ThisDay on Otedola", url: "https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/", date: "2026-08-04"}
+  macro:
+    points: 2
+    max: 5
+    why: "Profit relies on FX gains (N86.24bn) and fair value gains; asset growth is in investment securities (+47.92%) more than loans."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/10/23/first-holdcos-pre-tax-profit-rises-60-84-to-n911-24-billion-in-9m-2026266/", date: "2026-10-23"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: "History of insider-related bad loans and a CBN-dissolved board (2021); FY2025 dividend expected to be skipped."
+    sources:
+      - {title: "ThisDay on Otedola", url: "https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/", date: "2026-08-04"}
+      - {title: "Nestoil's bad debt triggers dividend freeze (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+  ownership:
+    points: 1
+    max: 2
+    why: "Otedola holds 28.5% and wants over 51%. A committed anchor holder, but control could pass to one person."
+    sources:
+      - {title: "ThisDay on Otedola", url: "https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/", date: "2026-08-04"}
+notes:
+  thesis:
+    - "Turnaround: legacy loans written off, profit up 65% in 9M 2026, 60% payout target."
+  concerns:
+    - "Dividend not yet restored; recovery leans on non-interest income."
+    - "Share price up 173% in 2026 to Oct 22 (Nairametrics)."
+  catalysts:
+    - "First dividend after the clean-up (FY 2026 results)."
+  invalidation:
+    - "New large impairments, or no FY 2026 dividend."

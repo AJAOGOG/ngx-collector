@@ -1,0 +1,57 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: The Okomu Oil Palm Company Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Palm oil and rubber grower in Edo State: 19,045 ha oil palm and 7,335 ha rubber planted (end-2023), two
+      mills. High gross margin (about 64% in H1 2026). H1 2026 revenue fell 3.5% and PBT fell 12.03% to
+      N58.99bn after a record FY2025 (profit N87.3bn).
+    sources:
+      - {title: "Okomu Oil H1 2026 pre-tax profit falls 12% to N59 billion (Nairametrics)", url: "https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/", date: "2026-07-29"}
+      - {title: "Okomu plantation profile (Socfin)", url: "https://socfin.com/dashboard/en/plantations-en/okomu-en/", date: "figures at 2023-12-31"}
+      - {title: "Okomu Oil records N87.3 billion profit in 2025 (Nairametrics)", url: "https://nairametrics.com/2026/02/13/okomu-oil-records-n87-3-billion-profit-in-2025-as-palm-rubber-sales-increase/", date: "2026-02-13"}
+  management:
+    points: 5
+    max: 7
+    why: "Little debt (long-term loans N3.91bn), cash up 65% to N21.40bn, net current assets positive. Part of the Socfin group since 1990, RSPO certified."
+    sources:
+      - {title: "Nairametrics H1 2026", url: "https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/", date: "2026-07-29"}
+      - {title: "Socfin profile", url: "https://socfin.com/dashboard/en/plantations-en/okomu-en/", date: "figures at 2023-12-31"}
+  industry:
+    points: 6
+    max: 10
+    why: "Nigeria imports palm oil, so local growers sell into steady demand (90% of sales are local). Prices follow world edible oil prices."
+    sources:
+      - {title: "Nairametrics H1 2026", url: "https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/", date: "2026-07-29"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: "No new planting or capacity project found in 2026 coverage."
+    sources:
+      - {title: "Nairametrics H1 2026", url: "https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/", date: "2026-07-29"}
+  macro:
+    points: 3
+    max: 5
+    why: "Naira weakness raises the local price of imported substitutes, which helps; inflation lifts costs (operating expenses +12.23%)."
+    sources:
+      - {title: "Nairametrics H1 2026", url: "https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/", date: "2026-07-29"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "No governance, legal or regulatory red flag found in these sources."
+    sources:
+      - {title: "Nairametrics H1 2026", url: "https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/", date: "2026-07-29"}
+notes:
+  thesis:
+    - "Debt-light, high-margin plantation that has paid special dividends in good years."
+  concerns:
+    - "Profit falling in 2026 from a record 2025; no visible growth projects."
+  catalysts:
+    - "FY 2026 results and dividend (usually around February to April)."
+  invalidation:
+    - "Gross margin falls below 55% or dividend is cut sharply."

@@ -1,0 +1,61 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+name: Airtel Africa Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 8
+    max: 10
+    why: >-
+      Telecoms and mobile money in 14 African markets: 193.9m customers (+11.6%), 60.9m Airtel Money users. H1
+      to Sep 2026 revenue $3.823bn (+20.8% constant currency), EBITDA margin 50.3%, PAT $452m (+20.5%). Nigeria
+      revenue +24.4% in constant currency in the quarter.
+    sources:
+      - {title: "Airtel Africa's half-year profit rises 20.5% to $452 million (Nairametrics)", url: "https://nairametrics.com/2026/10/30/airtel-africas-half-year-profit-rises-20-5-to-452-million/", date: "2026-10-30"}
+  management:
+    points: 6
+    max: 7
+    why: "Listed Airtel Money in London (Oct 2026) without selling Airtel Africa shares; buyback of $108.7m; interim dividend 3.1 US cents (+9.2%)."
+    sources:
+      - {title: "Nairametrics H1 FY27", url: "https://nairametrics.com/2026/10/30/airtel-africas-half-year-profit-rises-20-5-to-452-million/", date: "2026-10-30"}
+  industry:
+    points: 8
+    max: 10
+    why: "Data revenue +28% and mobile money +25.8% in constant currency; young, under-penetrated markets."
+    sources:
+      - {title: "Nairametrics H1 FY27", url: "https://nairametrics.com/2026/10/30/airtel-africas-half-year-profit-rises-20-5-to-452-million/", date: "2026-10-30"}
+  growth_catalysts:
+    points: 2
+    max: 3
+    why: "Airtel Money now separately listed (77.85% retained), which can surface value; continuing buyback."
+    sources:
+      - {title: "Nairametrics H1 FY27", url: "https://nairametrics.com/2026/10/30/airtel-africas-half-year-profit-rises-20-5-to-452-million/", date: "2026-10-30"}
+  macro:
+    points: 2
+    max: 5
+    why: "Many African currencies; net finance costs rose to $477m from $304m and tax to $362m."
+    sources:
+      - {title: "Nairametrics H1 FY27", url: "https://nairametrics.com/2026/10/30/airtel-africas-half-year-profit-rises-20-5-to-452-million/", date: "2026-10-30"}
+  risk_flags:
+    points: 1
+    max: 1
+    why: "Only a $37m in-principle settlement of a subsidiary commercial dispute; no wider red flag found."
+    sources:
+      - {title: "Nairametrics H1 FY27", url: "https://nairametrics.com/2026/10/30/airtel-africas-half-year-profit-rises-20-5-to-452-million/", date: "2026-10-30"}
+  ownership:
+    points: 0
+    max: 2
+    why: "Bharti Airtel's effective stake rose to 79.22% in June 2026, leaving about a fifth for other holders across London and Lagos."
+    sources:
+      - {title: "Bharti Airtel raises stake in Airtel Africa to 79.22% (New Telegraph)", url: "https://newtelegraphng.com/bharti-airtel-raises-stake-in-airtel-africa-to-79-22-after-internal-share-transfer/", date: "2026-06-29"}
+notes:
+  thesis:
+    - "Fast-growing pan-African telecom and fintech with 50% EBITDA margin and a rising dollar dividend."
+  concerns:
+    - "Dividend yield on NGX is low; the Lagos line is thinly traded."
+    - "Bharti controls 79%."
+  catalysts:
+    - "FY to March 2027 results (around May) and final dividend."
+  invalidation:
+    - "Constant-currency revenue growth drops below 10%."

@@ -1,0 +1,59 @@
+# Research notes used for the judgement-based parts of the score.
+# Points are Claude's judgement from the sources listed, not measured data.
+# Note: banks are scored with the generic model for now (no bank-specific checks).
+name: United Bank for Africa Plc
+reviewed: 2026-12-10
+by: Claude (web research, first pass)
+dimensions:
+  business:
+    points: 6
+    max: 10
+    why: >-
+      Pan-African bank with N34.96trn assets and N24.60trn deposits. 9M 2026 PBT fell 13.07% to N502.98bn and
+      PAT fell 25.3% to N401.6bn as loan impairments rose to N255.1bn from N46.1bn.
+    sources:
+      - {title: "UBA's pre-tax profit declines 13.1% to N502.98 billion as credit loss provisions rise (Nairametrics)", url: "https://nairametrics.com/2026/11/21/ubas-pre-tax-profit-declines-13-1-to-n502-98-billion-as-credit-loss-provisions-rise/", date: "2026-11-21"}
+  management:
+    points: 3
+    max: 7
+    why: >-
+      Half-year and 9M results were filed late (20 November) pending CBN approval. No dividend for FY2025 and no
+      interim in 2026. Management calls the provisioning prudent.
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/11/21/ubas-pre-tax-profit-declines-13-1-to-n502-98-billion-as-credit-loss-provisions-rise/", date: "2026-11-21"}
+      - {title: "Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+  industry:
+    points: 6
+    max: 10
+    why: "Met the new CBN capital requirement. Sector asset quality under pressure; CBN bars dividends until NPLs fall below 5%."
+    sources:
+      - {title: "CBN confirms banks that have met new capital requirements (Legit)", url: "https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements", date: "2026-01-19"}
+      - {title: "Nairametrics dividend freeze", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+  growth_catalysts:
+    points: 1
+    max: 3
+    why: "Return to dividends depends on cleaning up loans; no date given."
+    sources:
+      - {title: "Nairametrics dividend freeze", url: "https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/", date: "2026-05-03"}
+  macro:
+    points: 2
+    max: 5
+    why: "African subsidiaries gave about 93% of H1 2026 group PBT (Nairametrics' calculation), so results swing with many currencies and economies."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/11/21/ubas-pre-tax-profit-declines-13-1-to-n502-98-billion-as-credit-loss-provisions-rise/", date: "2026-11-21"}
+  risk_flags:
+    points: 0
+    max: 1
+    why: "Regulatory dividend freeze and results delayed pending CBN approval."
+    sources:
+      - {title: "Nairametrics 9M 2026", url: "https://nairametrics.com/2026/11/21/ubas-pre-tax-profit-declines-13-1-to-n502-98-billion-as-credit-loss-provisions-rise/", date: "2026-11-21"}
+notes:
+  thesis:
+    - "Large pan-African franchise, cheap on book value if asset quality recovers."
+  concerns:
+    - "No dividend for FY2025 or interim 2026: fails the owner's dividend focus for now."
+    - "Profit falling, provisions rising, filings delayed."
+  catalysts:
+    - "CBN clearance to resume dividends."
+  invalidation:
+    - "Further delayed filings or another year without a dividend."
