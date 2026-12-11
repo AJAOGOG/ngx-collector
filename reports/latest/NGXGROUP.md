@@ -1,27 +1,27 @@
 # NGXGROUP: Nigerian Exchange Group Plc
 
-Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **53 / 100** |
+| **Investment score** | **52 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦168.80 (source: ngnmarket, 2026-12-10) |
+| Current share price | ₦158.90 (source: ngnmarket, 2026-12-11) |
 | Estimated value (base case) | ₦41.65 |
-| Margin of safety | -75.3% (price above value) |
-| Dividends, last 12 months | ₦3.30 per share (yield 2.0%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 2.0% is 0.09x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 160.1%); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦524.42 million a day) |
-| P/E vs peers | 28.7 vs 8.0 median of the Insurance and other financials group |
+| Margin of safety | -73.8% (price above value) |
+| Dividends, last 12 months | ₦3.30 per share (yield 2.1%) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 2.1% is 0.10x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 160.1%); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦572.80 million a day) |
+| P/E vs peers | 27.0 vs 8.0 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦29.59 | -82.5% | earnings ₦5.88 x 6.6 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦3.30 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦41.65 | -75.3% | earnings ₦5.88 x 8.0 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦3.30 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦83.47 | -50.6% | earnings ₦5.88 x 20.5 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦3.30 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bear | ₦29.99 | -81.1% | earnings ₦5.88 x 6.7 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦3.30 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Base | ₦41.65 | -73.8% | earnings ₦5.88 x 8.0 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦3.30 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bull | ₦83.47 | -47.5% | earnings ₦5.88 x 20.5 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦3.30 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
 **Entry price range (guide):** buy below ₦35.41 (15% under base value); strong value below ₦29.16 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -37,10 +37,10 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
 | Risk assessment | 4.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 5.0 / 5 | 5 of 5 |
-| **Total** | **53.3 / 100** | **96 of 100** |
+| **Total** | **52.3 / 100** | **96 of 100** |
 
 ### Why each score
 
@@ -63,19 +63,19 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 3.60x the peer median; P/E 28.7 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Price / book: 0/2 [measured] 8.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Dividend yield: 0/4 [measured] 2.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 0/2 [measured] 1.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / earnings vs sector peers: 0/4 [measured] 3.39x the peer median; P/E 27.0 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Price / book: 0/2 [measured] 7.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Dividend yield: 0/4 [measured] 2.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Free cash flow yield: 0/2 [measured] 1.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 18.2x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -75.3% (source: this report's valuation, 2026-12-10)
+- Margin of safety vs base value: 0/6 [measured] -73.8% (source: this report's valuation, 2026-12-11)
 
 **Management, governance and capital allocation** (4.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Record results and an N1.30 interim dividend for H1 2026; costs rose 56.8%, slower than revenue.
   - Source: [NGX Group posts N14.76 billion H1 2026 pre-tax profit, declares N1.30 interim dividend (Nairametrics)](https://nairametrics.com/2026/07/27/ngx-group-posts-n14-76-billion-h1-2026-pre-tax-profit-declares-n1-30-interim-dividend/) (2026-07-27)
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/) (2026-10-24)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +21.7 points; ROIC 28.3% minus cost of capital (WACC) 6.6% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 160.5%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -97,25 +97,25 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Highly cyclical: volumes fall when rates rise or sentiment turns.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/) (2026-10-24)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 1/1 [measured] 0.7% (source: ngnmarket, stockanalysis, 2026-12-10)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 50 (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price above 50-day average: 0/1 [measured] -5.1% (source: stockanalysis, 2026-12-11)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 38 (source: stockanalysis, 2026-12-11)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.65; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
-- Trading volume rising: 0/1 [measured] -54.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
+- MACD momentum positive: 0/1 [measured] -1.29; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-11)
+- Trading volume rising: 0/1 [measured] -49.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-11)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/2 [measured] 41.0%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Largest fall from a high: 1/1 [measured] -17.6%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price volatility: 1/2 [measured] 42.4%; annualised, from 60 trading days (source: stockanalysis, 2026-12-11)
+- Largest fall from a high: 1/1 [measured] -17.6%; over 60 trading days (source: stockanalysis, 2026-12-11)
 - Interest cover: 1/1 [measured] 368.6x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/) (2026-10-24)
 
 **Liquidity and ownership structure** (5.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦524.42 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Average value traded per day: 3/3 [measured] ₦572.80 million; average over 20 trading days (source: stockanalysis, 2026-12-11)
 - Free float at least 20% of shares: 1/1 [measured] 98.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-07)
 - Ownership and free float (research): 1/1 [research] Widely held; substantial holders disclosed at about 5% each (United Capital, FPNG Co-Invest).
   - Source: [United Capital acquires 5% equity stake in NGX (Nairametrics)](https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/) (2026-06-15)
@@ -125,16 +125,16 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 2.3% |
+| 1-month return | -3.7% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦167.56 |
-| 200-day average price | n/a (needs 200 trading days, have 59) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 50 |
-| Volatility (yearly) | 41.0% |
+| 50-day average price | ₦167.36 |
+| 200-day average price | n/a (needs 200 trading days, have 60) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 38 |
+| Volatility (yearly) | 42.4% |
 | Largest fall from a high | -17.6% |
-| Average value traded per day | ₦524.42 million |
+| Average value traded per day | ₦572.80 million |
 | Support / resistance (recent low / high) | ₦152.50 / ₦185.00 |
 
 ## Dividends
@@ -168,7 +168,7 @@ Source: stockanalysis. 3-year dividend growth: 160.1%. Payout ratio: 60.4%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.6/8.0/20.5: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/8.0/20.5: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

@@ -1,17 +1,17 @@
 # LEGENDINT: Legend Internet Plc
 
-Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: ICT.
+Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: ICT.
 
 | | |
 |---|---|
 | **Investment score** | **8 / 100** |
 | Points that could be checked | 50 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 50 of 100 points could be checked (need 70)) |
-| Current share price | ₦3.00 (source: ngnmarket, 2026-12-10) |
+| Current share price | ₦2.90 (source: ngnmarket, 2026-12-11) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦1.77 million a day) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦2.33 million a day) |
 | P/E vs peers | n/a (company made a loss or earnings missing) vs 11.1 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -46,7 +46,7 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 - Profitable and growing profit: 0/2 [measured] missing: no net income figure
 - Debt to equity: 0/2 [measured] missing: 'Debt / Equity' not collected
 - Free cash flow margin: 0/2 [measured] missing: no 'FCF Margin' in financial statements
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-10)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-11)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] missing: needs positive net income and operating cash flow
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] missing: 'Piotroski F-Score' not collected
 
@@ -54,7 +54,7 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
 - Price / book: 0/2 [measured] missing: share price / book value per share
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
 - Free cash flow yield: 0/2 [measured] missing: free cash flow / market value
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
 - Margin of safety vs base value: 0/6 [measured] missing: no intrinsic value estimate
@@ -63,7 +63,7 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 - Management track record and governance (research): 1.1/4 [research] Took a N1.12bn bridge loan at 35% due December 2026.
   - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -87,16 +87,16 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -8.8% (source: ngnmarket, stockanalysis, 2026-12-10)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 23 (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price above 50-day average: 0/1 [measured] -11.4% (source: stockanalysis, 2026-12-11)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 21 (source: stockanalysis, 2026-12-11)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
-- Trading volume rising: 1/1 [measured] 24.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
+- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-11)
+- Trading volume rising: 1/1 [measured] 73.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-11)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 69.4%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Largest fall from a high: 0/1 [measured] -26.0%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price volatility: 0/1 [measured] 69.1%; annualised, from 60 trading days (source: stockanalysis, 2026-12-11)
+- Largest fall from a high: 0/1 [measured] -26.0%; over 60 trading days (source: stockanalysis, 2026-12-11)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Expensive short-term bridge loan maturing December 2026 with an operating loss.
@@ -104,7 +104,7 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 **Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.77 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Average value traded per day: 0/3 [measured] ₦2.33 million; average over 20 trading days (source: stockanalysis, 2026-12-11)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -112,16 +112,16 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 0.0% |
+| 1-month return | -3.3% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦3.29 |
-| 200-day average price | n/a (needs 200 trading days, have 59) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 23 |
-| Volatility (yearly) | 69.4% |
+| 50-day average price | ₦3.27 |
+| 200-day average price | n/a (needs 200 trading days, have 60) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 21 |
+| Volatility (yearly) | 69.1% |
 | Largest fall from a high | -26.0% |
-| Average value traded per day | ₦1.77 million |
+| Average value traded per day | ₦2.33 million |
 | Support / resistance (recent low / high) | ₦2.85 / ₦3.85 |
 
 ## Dividends
@@ -151,7 +151,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.1/20.1: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

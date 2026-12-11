@@ -1,17 +1,17 @@
 # NASCON: NASCON Allied Industries Plc
 
-Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **61 / 100** |
+| **Investment score** | **62 / 100** |
 | Points that could be checked | 97 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦159.00 (source: ngnmarket, 2026-12-10) |
+| Current share price | ₦159.00 (source: ngnmarket, 2026-12-11) |
 | Estimated value (base case) | ₦112.64 |
 | Margin of safety | -29.2% (price above value) |
 | Dividends, last 12 months | ₦6.00 per share (yield 3.8%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.8% is 0.17x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 45.2%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦49.76 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 3.8% is 0.17x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 45.2%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦51.09 million a day) |
 | P/E vs peers | 11.3 vs 11.3 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -19,7 +19,7 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦83.61 | -47.4% | earnings ₦14.02 x 9.2 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦6.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Bear | ₦85.37 | -46.3% | earnings ₦14.02 x 9.5 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦6.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
 | Base | ₦112.64 | -29.2% | earnings ₦14.02 x 11.3 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦6.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
 | Bull | ₦196.15 | 23.4% | earnings ₦14.02 x 21.9 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦6.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
@@ -39,8 +39,8 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
 | Risk assessment | 4.0 / 5 | 5 of 5 |
-| Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **61.2 / 100** | **97 of 100** |
+| Liquidity and ownership structure | 3.0 / 5 | 4 of 5 |
+| **Total** | **62.2 / 100** | **97 of 100** |
 
 ### Why each score
 
@@ -64,19 +64,19 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 **Valuation and margin of safety** (4.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 11.3 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Price / book: 0/2 [measured] 5.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Free cash flow yield: 1/2 [measured] 6.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-10)
+- Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 11.3 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Price / book: 0/2 [measured] 5.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Free cash flow yield: 1/2 [measured] 6.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 7.2x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -29.2% (source: this report's valuation, 2026-12-10)
+- Margin of safety vs base value: 0/6 [measured] -29.2% (source: this report's valuation, 2026-12-11)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Cost cuts lifted margins; cash up 47% to N62.3bn; liabilities fell in 2025. No debt concern found.
   - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
   - Source: [NASCON reports N36.6 billion 9M profit as salt and seasoning sales boom (Nairametrics)](https://nairametrics.com/2025/11/06/nascon-reports-n36-6-billion-9m-profit-as-salt-and-seasoning-sales-boom/) (2025-11-06)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +123.1 points; ROIC 132.0% minus cost of capital (WACC) 8.9% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 60.7%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -101,24 +101,24 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -8.9% (source: ngnmarket, stockanalysis, 2026-12-10)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price above 50-day average: 0/1 [measured] -8.6% (source: ngnmarket, stockanalysis, 2026-12-11)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-11)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +0.29; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-10)
-- Trading volume rising: 0/1 [measured] -60.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-10)
+- MACD momentum positive: 1/1 [measured] +0.40; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-11)
+- Trading volume rising: 0/1 [measured] -59.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-11)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 0/1 [measured] 40.7%; annualised, from 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
-- Largest fall from a high: 1/1 [measured] -15.8%; over 59 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Price volatility: 0/1 [measured] 40.3%; annualised, from 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
+- Largest fall from a high: 1/1 [measured] -15.8%; over 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
 - Interest cover: 1/1 [measured] 120.1x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.50; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
 
-**Liquidity and ownership structure** (2.0/5)
+**Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦49.76 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-10)
+- Average value traded per day: 2/3 [measured] ₦51.09 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
 - Free float at least 20% of shares: 1/1 [measured] 37.4%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-07)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -126,16 +126,16 @@ Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -13.4% |
+| 1-month return | -4.8% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦174.54 |
-| 200-day average price | n/a (needs 200 trading days, have 59) |
+| 50-day average price | ₦173.94 |
+| 200-day average price | n/a (needs 200 trading days, have 60) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 40.7% |
+| Volatility (yearly) | 40.3% |
 | Largest fall from a high | -15.8% |
-| Average value traded per day | ₦49.76 million |
+| Average value traded per day | ₦51.09 million |
 | Support / resistance (recent low / high) | ₦159.00 / ₦188.90 |
 
 ## Dividends
@@ -171,7 +171,7 @@ _Analyst price target published by stockanalysis.com: ₦225.78 (third-party est
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.2/11.3/21.9: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.5/11.3/21.9: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

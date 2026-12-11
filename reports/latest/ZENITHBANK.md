@@ -1,6 +1,6 @@
 # ZENITHBANK: Zenith Bank Plc
 
-Report date: **2026-12-10**. Price data up to 2026-12-10; price history 2026-09-18 to 2026-12-10 (59 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -9,11 +9,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | **Investment score** | **64 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦106.50 (source: ngnmarket, 2026-12-10) |
-| Estimated value (base case) | ₦101.06 |
-| Margin of safety | -5.1% (price above value) |
-| Dividends, last 12 months | ₦10.25 per share (yield 9.6%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 9.6% is 0.45x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 44.5%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦3.16 billion a day) |
+| Current share price | ₦106.00 (source: ngnmarket, 2026-12-11) |
+| Estimated value (base case) | ₦101.13 |
+| Margin of safety | -4.6% (price above value) |
+| Dividends, last 12 months | ₦10.25 per share (yield 9.7%) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 9.7% is 0.45x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 44.5%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦3.24 billion a day) |
 | P/E vs peers | 4.6 vs 5.2 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -21,11 +21,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦80.91 | -24.0% | earnings ₦23.13 x 4.2 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦10.25 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% averaged with book value ₦123.40 x 0.67 P/B justified by 19.4% ROE (5.0% growth) |
-| Base | ₦101.06 | -5.1% | earnings ₦23.13 x 5.2 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦10.25 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% averaged with book value ₦123.40 x 0.57 P/B justified by 19.4% ROE (10.0% growth) |
-| Bull | ₦109.27 | 2.6% | earnings ₦23.13 x 5.9 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦10.25 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% averaged with book value ₦123.40 x 0.38 P/B justified by 19.4% ROE (15.0% growth) |
+| Bear | ₦80.66 | -23.9% | earnings ₦23.13 x 4.1 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦10.25 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% averaged with book value ₦123.40 x 0.67 P/B justified by 19.4% ROE (5.0% growth) |
+| Base | ₦101.13 | -4.6% | earnings ₦23.13 x 5.2 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦10.25 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% averaged with book value ₦123.40 x 0.57 P/B justified by 19.4% ROE (10.0% growth) |
+| Bull | ₦108.21 | 2.1% | earnings ₦23.13 x 5.7 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦10.25 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% averaged with book value ₦123.40 x 0.38 P/B justified by 19.4% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦85.90 (15% under base value); strong value below ₦70.74 (30% under).  
+**Entry price range (guide):** buy below ₦85.96 (15% under base value); strong value below ₦70.79 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -67,11 +67,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (9.0/20)
 
-- Price / earnings vs sector peers: 3/4 [measured] 0.89x the peer median; P/E 4.6 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Dividend yield: 3/4 [measured] 9.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-10)
-- Price/book vs what its return on equity justifies: 0/4 [measured] 1.52x; price/book 0.86 vs 0.57 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-10)
-- Margin of safety vs base value: 1/6 [measured] -5.1% (source: this report's valuation, 2026-12-10)
+- Price / earnings vs sector peers: 3/4 [measured] 0.88x the peer median; P/E 4.6 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Dividend yield: 3/4 [measured] 9.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price/book vs what its return on equity justifies: 0/4 [measured] 1.51x; price/book 0.86 vs 0.57 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Margin of safety vs base value: 1/6 [measured] -4.6% (source: this report's valuation, 2026-12-11)
 
 **Management, governance and capital allocation** (4.9/10)
 
@@ -79,7 +79,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Ovia retires, Zenith Bank rewards investors with N10 total dividend (ThisDay)](https://www.thisdaylive.com/2026/05/06/ovia-retires-zenith-bank-holds-agm-rewards-investors-with-n10-total-dividend-per-share-names-bello-new-chairman/) (2026-05-06)
   - Source: [Zenith Bank's pre-tax profit hits N637.6 billion, interim dividend rises 20% to N1.50 (Nairametrics)](https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/) (2026-10-10)
   - Source: [Forbearance burden (ThisDay)](https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/) (2026-05-02)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-10)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
 - Return on equity above the required return: 0/2 [measured] -7.2 points; ROE 19.4% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-07)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 43.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 6.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
@@ -103,16 +103,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -9.3% (source: stockanalysis, 2026-12-10)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 43 (source: stockanalysis, 2026-12-10)
+- Price above 50-day average: 0/1 [measured] -9.2% (source: stockanalysis, 2026-12-11)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 45 (source: stockanalysis, 2026-12-11)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +0.54; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-10)
-- Trading volume rising: 1/1 [measured] 37.0%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-10)
+- MACD momentum positive: 1/1 [measured] +0.69; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-11)
+- Trading volume rising: 1/1 [measured] 43.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-11)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 27.5%; annualised, from 59 trading days (source: stockanalysis, 2026-12-10)
-- Largest fall from a high: 0/1 [measured] -25.3%; over 59 trading days (source: stockanalysis, 2026-12-10)
+- Price volatility: 1/1 [measured] 27.3%; annualised, from 60 trading days (source: stockanalysis, 2026-12-11)
+- Largest fall from a high: 0/1 [measured] -25.3%; over 60 trading days (source: stockanalysis, 2026-12-11)
 - Free to pay dividends (no CBN or legal hold): 2/2 [reported figure] yes: Declared a N1.50 interim dividend for 2026 (up 20%) after paying for FY2025. (source: research/bank notes, 2026-12-10)
   - Source: [Zenith Bank H1 2026 interim dividend (Nairametrics)](https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/) (2026-10-10)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flag found; dividends were paid for 2025.
@@ -120,7 +120,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦3.16 billion; average over 20 trading days (source: stockanalysis, 2026-12-10)
+- Average value traded per day: 3/3 [measured] ₦3.24 billion; average over 20 trading days (source: stockanalysis, 2026-12-11)
 - Free float at least 20% of shares: 1/1 [measured] 84.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-07)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -128,16 +128,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Measure | Value |
 |---|---|
-| 1-month return | -8.6% |
+| 1-month return | -8.5% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦117.37 |
-| 200-day average price | n/a (needs 200 trading days, have 59) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 43 |
-| Volatility (yearly) | 27.5% |
+| 50-day average price | ₦116.80 |
+| 200-day average price | n/a (needs 200 trading days, have 60) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 45 |
+| Volatility (yearly) | 27.3% |
 | Largest fall from a high | -25.3% |
-| Average value traded per day | ₦3.16 billion |
+| Average value traded per day | ₦3.24 billion |
 | Support / resistance (recent low / high) | ₦102.00 / ₦136.50 |
 
 ## Dividends
@@ -174,7 +174,7 @@ _Analyst price target published by stockanalysis.com: ₦148.39 (third-party est
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 4.2/5.2/5.9: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 4.1/5.2/5.7: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
