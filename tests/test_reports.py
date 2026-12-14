@@ -321,5 +321,61 @@ class Email(unittest.TestCase):
             self.assertIn("Mon 14 Dec 2026", msg["Subject"])
 
 
+class Opportunities(unittest.TestCase):
+    def test_find(self):
+        from ngx_reports.opportunities import find, opportunities_section
+        today = date(2026, 12, 14)
+        tb = m.Fact(0.20, "cbn", "2026-12-09")
+        rows = [
+            {"symbol": "CHEAP", "price": 80, "base_value": 100, "mos": 0.25, "score": 66, "coverage": 90,
+             "label": "Hold/Monitor", "yield": 0.05, "upcoming": []},
+            {"symbol": "NEAR", "price": 92, "base_value": 100, "mos": 0.087, "score": 55, "coverage": 90,
+             "label": "Hold/Monitor", "upcoming": []},
+            {"symbol": "DIV", "price": 100, "base_value": 50, "mos": -0.5, "score": 61, "coverage": 90,
+             "label": "Hold/Monitor", "yield": 0.22,
+             "upcoming": [{"ex_date": "2026-12-21", "amount": 5.0, "pay_date": "2027-01-05"},
+                          {"ex_date": "2026-12-14", "amount": 1.0, "pay_date": "2027-01-05"}]},
+            {"symbol": "REIT", "price": 70, "base_value": None, "mos": None, "score": 50, "coverage": 65,
+             "label": "Hold/Monitor (weak case)", "nav": 100, "upcoming": []},
+            {"symbol": "BAD", "price": 10, "base_value": 50, "mos": 4.0, "score": 50, "coverage": 70,
+             "label": "Hold/Monitor", "upcoming": []},
+            {"symbol": "DROP", "price": 85, "base_value": 60, "mos": -0.3, "score": 62, "coverage": 90,
+             "label": "Hold/Monitor", "upcoming": []},
+        ]
+        history = [{"date": "2026-12-07", "symbol": "DROP", "score": "62", "label": "Hold/Monitor", "price": "100"},
+                   {"date": "2026-12-07", "symbol": "CHEAP", "score": "55", "label": "Hold/Monitor (weak case)",
+                    "price": "80"}]
+        items, odd = find(rows, history, today, tb)
+        cats = {(o[1], o[2]) for o in items}
+        self.assertIn(("CHEAP", "Buy zone"), cats)
+        self.assertIn(("NEAR", "Close to the buy zone"), cats)
+        self.assertIn(("REIT", "Below net asset value"), cats)
+        self.assertIn(("DROP", "Sharp fall in a good stock"), cats)
+        self.assertIn(("CHEAP", "Upgraded"), cats)
+        divs = [o for o in items if o[1] == "DIV" and o[2] == "Dividend to catch"]
+        self.assertEqual(len(divs), 1)                       # the ex-date today has passed its buy-by day
+        self.assertIn("Buy by Fri 18 Dec", divs[0][4])
+        self.assertIn("above the T-bill yield", divs[0][4])
+        self.assertEqual(odd, ["BAD"])
+        md = "\n".join(opportunities_section(rows, history, today, tb, {}))
+        self.assertTrue(md.index("Buy zone") < md.index("Dividend to catch"))
+
+
+class Alerts(unittest.TestCase):
+    def test_new_items_and_email(self):
+        from ngx_reports.alerts import build, new_items
+        items = [{"priority": 1, "symbol": "A", "category": "Buy zone", "key": "A|buy", "text": "**A**: cheap"},
+                 {"priority": 2, "symbol": "B", "category": "Dividend to catch", "key": "B|div|2026-12-21",
+                  "text": "**B**: dividend"},
+                 {"priority": 7, "symbol": "C", "category": "High dividend yield", "key": "C|yield", "text": "c"}]
+        fresh = new_items(items, {"A|buy": "2026-12-01"}, {"Buy zone", "Dividend to catch"})
+        self.assertEqual([i["key"] for i in fresh], ["B|div|2026-12-21"])
+        msg = build(fresh, "2026-12-10", date(2026, 12, 10), "https://github.com/o/r")
+        self.assertIn("1 new opportunity", msg["Subject"])
+        body = msg.get_body(("plain",)).get_content()
+        self.assertIn("dividend", body)
+        self.assertIn("reports/latest/README.md", body)
+
+
 if __name__ == "__main__":
     unittest.main()
