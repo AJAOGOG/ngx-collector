@@ -1,29 +1,29 @@
 # NEM: NEM Insurance Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **67 / 100** |
-| Points that could be checked | 98 / 100 (confidence: high) |
+| **Investment score** | **65 / 100** |
+| Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
-| Current share price | ₦28.00 (source: ngnmarket, 2026-12-11) |
-| Estimated value (base case) | ₦32.19 |
-| Margin of safety | 15.0% (price below value) |
+| Current share price | ₦28.00 (source: ngnmarket, 2026-12-14) |
+| Estimated value (base case) | ₦30.08 |
+| Margin of safety | 7.4% (price below value) |
 | Dividends, last 12 months | ₦1.50 per share (yield 5.4%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 5.4% is 0.25x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 71.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦17.26 million a day) |
-| P/E vs peers | 4.7 vs 8.0 median of the Insurance and other financials group |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 5.4% is 0.25x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 71.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦15.01 million a day) |
+| P/E vs peers | 4.7 vs 7.3 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦24.76 | -11.6% | earnings ₦6.00 x 6.7 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦1.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦32.19 | 15.0% | earnings ₦6.00 x 8.0 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦1.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦71.97 | 157.0% | earnings ₦6.00 x 20.5 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦1.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bear | ₦24.50 | -12.5% | earnings ₦6.00 x 6.6 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦1.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Base | ₦30.08 | 7.4% | earnings ₦6.00 x 7.3 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦1.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bull | ₦70.61 | 152.2% | earnings ₦6.00 x 20.0 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦1.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦27.36 (15% under base value); strong value below ₦22.53 (30% under).  
+**Entry price range (guide):** buy below ₦25.57 (15% under base value); strong value below ₦21.06 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 0.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 5 of 5 |
-| **Total** | **67.3 / 100** | **98 of 100** |
+| **Total** | **65.3 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -49,26 +49,26 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 - Business model and moat (research): 5.4/9 [research] General insurer. 9M 2026 PBT N31.02bn (+30.54%), already above full-year 2025 (N27.98bn). Insurance revenue +7.68% and insurance service result +22.07%.
   - Source: [NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)](https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/) (2026-10-29)
 - Operating margin: 3/3 [measured] 30.9%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on invested capital (ROIC): 3/3 [measured] 34.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Return on invested capital (ROIC): 3/3 [measured] 34.9%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 
 **Financial strength and earnings quality** (11.0/15)
 
 - Revenue growth (3-year, yearly): 2/2 [measured] 65.5%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Profitable and growing profit: 2/2 [measured] net income ₦30.10 billion (TTM); last full year ₦23.83 billion (source: stockanalysis_fin)
-- Debt to equity: 2/2 [measured] 0.00x; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Debt to equity: 2/2 [measured] 0.00x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Free cash flow margin: 2/2 [measured] 15.6%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Dividend covered by earnings (EPS / dividend): 3/3 [measured] 4.00x; EPS ₦6.00 / dividend ₦1.50 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] 0.67x; operating cash flow ₦20.25 billion / net income ₦30.10 billion (TTM) (source: stockanalysis_fin, 2026-09-30)
-- Piotroski F-score (9 accounting health tests): 0/2 [measured] 4 of 9; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Piotroski F-score (9 accounting health tests): 0/2 [measured] 4 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
 
 **Valuation and margin of safety** (13.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.59x the peer median; P/E 4.7 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Price / book: 1/2 [measured] 1.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Price / earnings vs sector peers: 4/4 [measured] 0.64x the peer median; P/E 4.7 vs 7.3 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Price / book: 1/2 [measured] 1.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-14)
 - Dividend yield: 1/4 [measured] 5.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
-- Free cash flow yield: 2/2 [measured] 13.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Enterprise value / EBITDA: 2/2 [measured] 3.3x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 3/6 [measured] 15.0% (source: this report's valuation, 2026-12-14)
+- Free cash flow yield: 2/2 [measured] 13.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Enterprise value / EBITDA: 2/2 [measured] 3.3x; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Margin of safety vs base value: 3/6 [measured] 7.4% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (7.9/10)
 
@@ -76,8 +76,8 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
   - Source: [NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)](https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/) (2026-10-29)
   - Source: [NEM Insurance reports N27.98bn pretax profit, proposes N7.5bn dividend in 2025 (Nairametrics)](https://nairametrics.com/2026/04/03/nem-insurance-reports-n27-98bn-pretax-profit-proposes-n7-5bn-dividend-in-2025/) (2026-04-03)
 - Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
-- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +27.8 points; ROIC 34.9% minus cost of capital (WACC) 7.1% (source: stockanalysis_fin, 2026-12-07)
-- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 39.5%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +27.8 points; ROIC 34.9% minus cost of capital (WACC) 7.1% (source: stockanalysis_fin, 2026-12-14)
+- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 39.5%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
 
 **Industry and competitive positioning** (5.0/10)
@@ -97,26 +97,26 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] FX losses rose to N3.61bn; investment income depends on rates.
   - Source: [NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)](https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/) (2026-10-29)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.8% (source: ngnmarket, stockanalysis, 2026-12-11)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 50 (source: ngnmarket, stockanalysis, 2026-12-11)
-- 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-11)
-- Trading volume rising: 1/1 [measured] 21.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price above 50-day average: 0/1 [measured] -0.8% (source: ngnmarket, stockanalysis, 2026-12-14)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-14)
+- 3-month price trend positive: 0/1 [measured] -1.8% (source: ngnmarket, stockanalysis, 2026-12-14)
+- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
+- Trading volume rising: 0/1 [measured] -2.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/2 [measured] 31.7%; annualised, from 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
-- Largest fall from a high: 1/1 [measured] -9.1%; over 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
-- Interest cover: 1/1 [measured] 82.0x; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Price volatility: 1/2 [measured] 31.4%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Largest fall from a high: 1/1 [measured] -9.1%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Interest cover: 1/1 [measured] 82.0x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)](https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/) (2026-10-29)
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦17.26 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
-- Free float at least 20% of shares: 1/1 [measured] 61.2%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-07)
+- Average value traded per day: 1/3 [measured] ₦15.01 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Free float at least 20% of shares: 1/1 [measured] 61.2%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 1/1 [research] Substantial holders own 40.60% together, leaving a broad free float.
   - Source: [NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)](https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/) (2026-10-29)
 
@@ -124,16 +124,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -1.6% |
-| 3-month return | n/a (needs 91 days of history) |
+| 1-month return | -0.2% |
+| 3-month return | -1.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦28.23 |
-| 200-day average price | n/a (needs 200 trading days, have 60) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 50 |
-| Volatility (yearly) | 31.7% |
+| 50-day average price | ₦28.22 |
+| 200-day average price | n/a (needs 200 trading days, have 61) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 0 |
+| Volatility (yearly) | 31.4% |
 | Largest fall from a high | -9.1% |
-| Average value traded per day | ₦17.26 million |
+| Average value traded per day | ₦15.01 million |
 | Support / resistance (recent low / high) | ₦27.50 / ₦30.80 |
 
 ## Dividends
@@ -147,7 +147,7 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 | 2022 | ₦0.22 |
 | 2021 | ₦0.18 |
 
-Source: stockanalysis. 3-year dividend growth: 71.0%. Payout ratio: 21.9%.
+Source: stockanalysis. 3-year dividend growth: 71.0%. Payout ratio: 25.0%.
 
 ## Investment thesis
 
@@ -168,7 +168,7 @@ Source: stockanalysis. 3-year dividend growth: 71.0%. Payout ratio: 21.9%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/8.0/20.5: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.6/7.3/20.0: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
@@ -176,7 +176,6 @@ Source: stockanalysis. 3-year dividend growth: 71.0%. Payout ratio: 21.9%.
 ## Missing information
 
 - Management, governance and capital allocation: No big share dilution (share count change, 1 year) ('Shares Change (YoY)' not collected)
-- Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 
 Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 

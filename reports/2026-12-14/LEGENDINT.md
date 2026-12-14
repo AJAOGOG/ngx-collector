@@ -1,18 +1,18 @@
 # LEGENDINT: Legend Internet Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: ICT.
+Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: ICT.
 
 | | |
 |---|---|
 | **Investment score** | **8 / 100** |
-| Points that could be checked | 50 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 50 of 100 points could be checked (need 70)) |
-| Current share price | ₦2.90 (source: ngnmarket, 2026-12-11) |
+| Points that could be checked | 51 / 100 (confidence: low) |
+| Classification | **Not enough data to classify** (only 51 of 100 points could be checked (need 70)) |
+| Current share price | ₦2.90 (source: ngnmarket, 2026-12-14) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦2.33 million a day) |
-| P/E vs peers | n/a (company made a loss or earnings missing) vs 11.1 median of the ICT group |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦2.34 million a day) |
+| P/E vs peers | n/a (company made a loss or earnings missing) vs 11.3 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Score by dimension
@@ -26,10 +26,10 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 | Industry and competitive positioning | 3.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 0.0 / 10 | 3 of 10 |
 | Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 0.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 0.0 / 5 | 3 of 5 |
-| **Total** | **7.9 / 100** | **50 of 100** |
+| **Total** | **7.9 / 100** | **51 of 100** |
 
 ### Why each score
 
@@ -87,16 +87,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -11.4% (source: stockanalysis, 2026-12-11)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 21 (source: stockanalysis, 2026-12-11)
-- 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-11)
-- Trading volume rising: 1/1 [measured] 73.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-11)
+- Price above 50-day average: 0/1 [measured] -11.0% (source: ngnmarket, stockanalysis, 2026-12-14)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 29 (source: ngnmarket, stockanalysis, 2026-12-14)
+- 3-month price trend positive: 0/1 [measured] -20.5% (source: ngnmarket, stockanalysis, 2026-12-14)
+- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
+- Trading volume rising: 1/1 [measured] 150.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 69.1%; annualised, from 60 trading days (source: stockanalysis, 2026-12-11)
-- Largest fall from a high: 0/1 [measured] -26.0%; over 60 trading days (source: stockanalysis, 2026-12-11)
+- Price volatility: 0/1 [measured] 68.5%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Largest fall from a high: 0/1 [measured] -26.0%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Expensive short-term bridge loan maturing December 2026 with an operating loss.
@@ -104,7 +104,7 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 **Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦2.33 million; average over 20 trading days (source: stockanalysis, 2026-12-11)
+- Average value traded per day: 0/3 [measured] ₦2.34 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -112,16 +112,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -3.3% |
-| 3-month return | n/a (needs 91 days of history) |
+| 1-month return | -6.5% |
+| 3-month return | -20.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦3.27 |
-| 200-day average price | n/a (needs 200 trading days, have 60) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 21 |
-| Volatility (yearly) | 69.1% |
+| 50-day average price | ₦3.26 |
+| 200-day average price | n/a (needs 200 trading days, have 61) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 29 |
+| Volatility (yearly) | 68.5% |
 | Largest fall from a high | -26.0% |
-| Average value traded per day | ₦2.33 million |
+| Average value traded per day | ₦2.34 million |
 | Support / resistance (recent low / high) | ₦2.85 / ₦3.85 |
 
 ## Dividends
@@ -151,7 +151,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.9/11.3/20.0: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
@@ -177,7 +177,6 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 - Management, governance and capital allocation: No big share dilution (share count change, 1 year) ('Shares Change (YoY)' not collected)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2022 or 2025)
-- Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
 - Risk assessment: Altman Z-score (distress test; above 3 is safe) ('Altman Z-Score' not collected)
 - Liquidity and ownership structure: Free float at least 20% of shares (float or share count not collected)

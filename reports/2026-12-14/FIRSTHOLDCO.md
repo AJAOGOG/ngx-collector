@@ -1,19 +1,19 @@
 # FIRSTHOLDCO: FirstHoldco Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **34 / 100** |
-| Points that could be checked | 98 / 100 (confidence: high) |
+| **Investment score** | **33 / 100** |
+| Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦101.00 (source: ngnmarket, 2026-12-11) |
-| Estimated value (base case) | ₦30.49 |
-| Margin of safety | -69.8% (price above value) |
+| Current share price | ₦101.00 (source: ngnmarket, 2026-12-14) |
+| Estimated value (base case) | ₦30.43 |
+| Margin of safety | -69.9% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 19.7%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦723.61 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 19.7%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦738.37 million a day) |
 | P/E vs peers | 10.5 vs 5.2 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -21,11 +21,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦33.75 | -66.6% | earnings ₦9.63 x 4.1 P/E (bear of Banks peer group, 12 stocks) averaged with book value ₦83.44 x 0.33 P/B justified by 12.2% ROE (5.0% growth) |
-| Base | ₦30.49 | -69.8% | earnings ₦9.63 x 5.2 P/E (base of Banks peer group, 12 stocks) averaged with book value ₦83.44 x 0.13 P/B justified by 12.2% ROE (10.0% growth) |
-| Bull | ₦55.15 | -45.4% | earnings ₦9.63 x 5.7 P/E (bull of Banks peer group, 12 stocks) |
+| Bear | ₦33.25 | -67.1% | earnings ₦9.63 x 4.0 P/E (bear of Banks peer group, 12 stocks) averaged with book value ₦83.44 x 0.33 P/B justified by 12.2% ROE (5.0% growth) |
+| Base | ₦30.43 | -69.9% | earnings ₦9.63 x 5.2 P/E (base of Banks peer group, 12 stocks) averaged with book value ₦83.44 x 0.13 P/B justified by 12.2% ROE (10.0% growth) |
+| Bull | ₦56.33 | -44.2% | earnings ₦9.63 x 5.8 P/E (bull of Banks peer group, 12 stocks) |
 
-**Entry price range (guide):** buy below ₦25.92 (15% under base value); strong value below ₦21.34 (30% under).  
+**Entry price range (guide):** buy below ₦25.87 (15% under base value); strong value below ₦21.30 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -39,10 +39,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 2.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 0.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 4.5 / 5 | 5 of 5 |
-| **Total** | **34.2 / 100** | **98 of 100** |
+| **Total** | **33.2 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -52,7 +52,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [First HoldCo's pre-tax profit rises 60.84% to N911.24 billion in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/23/first-holdcos-pre-tax-profit-rises-60-84-to-n911-24-billion-in-9m-2026266/) (2026-10-23)
 - Cost-to-income ratio: 2/3 [reported figure] 44.2%; H1 2026, group (source: reported by the bank, via press coverage, 2026-06-30)
   - Source: [FirstHoldCo H1 2026 (ThisDay)](https://www.thisdaylive.com/2026/07/21/firstholdco-delivers-n1-93-trillion-gross-earnings-and-n653-5-billion-pbt-in-h1-2026/) (2026-07-21)
-- Return on equity: 0/3 [measured] 12.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- Return on equity: 0/3 [measured] 12.2%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 
 **Financial strength and earnings quality** (5.0/15)
 
@@ -66,11 +66,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 2.02x the peer median; P/E 10.5 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Price / earnings vs sector peers: 0/4 [measured] 2.03x the peer median; P/E 10.5 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-14)
 - Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
-- Price/book vs what its return on equity justifies: 0/4 [measured] 9.16x; price/book 1.21 vs 0.13 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Margin of safety vs base value: 0/6 [measured] -69.8% (source: this report's valuation, 2026-12-14)
+- Price/book vs what its return on equity justifies: 0/4 [measured] 9.16x; price/book 1.21 vs 0.13 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Margin of safety vs base value: 0/6 [measured] -69.9% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (4.3/10)
 
@@ -78,9 +78,9 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Otedola attributes First HoldCo's 2025 profit decline to N748bn impairment (Nairametrics)](https://nairametrics.com/2026/02/01/otedola-attributes-first-holdcos-2025-profit-decline-to-n748bn-impairment/) (2026-02-01)
   - Source: [Otedola eyes over 50% stake in First HoldCo (ThisDay)](https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/) (2026-08-04)
 - Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
-- Return on equity above the required return: 0/2 [measured] -14.4 points; ROE 12.2% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-07)
+- Return on equity above the required return: 0/2 [measured] -14.4 points; ROE 12.2% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-14)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 0/1 [measured] missing: 'Payout Ratio' not collected
-- No big share dilution (share count change, 1 year): 0/1 [measured] 9.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)
+- No big share dilution (share count change, 1 year): 0/1 [measured] 9.1%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 
 **Industry and competitive positioning** (6.0/10)
 
@@ -99,18 +99,18 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Profit relies on FX gains (N86.24bn) and fair value gains; asset growth is in investment securities (+47.92%) more than loans.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/23/first-holdcos-pre-tax-profit-rises-60-84-to-n911-24-billion-in-9m-2026266/) (2026-10-23)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -15.4% (source: ngnmarket, stockanalysis, 2026-12-11)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 39 (source: ngnmarket, stockanalysis, 2026-12-11)
-- 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +1.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-11)
-- Trading volume rising: 0/1 [measured] -79.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price above 50-day average: 0/1 [measured] -14.7% (source: stockanalysis, 2026-12-14)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 35 (source: stockanalysis, 2026-12-14)
+- 3-month price trend positive: 0/1 [measured] -36.9% (source: stockanalysis, 2026-12-14)
+- MACD momentum positive: 1/1 [measured] +1.01; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-14)
+- Trading volume rising: 0/1 [measured] -79.1%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-14)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 50.5%; annualised, from 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
-- Largest fall from a high: 0/1 [measured] -38.8%; over 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price volatility: 0/1 [measured] 50.1%; annualised, from 61 trading days (source: stockanalysis, 2026-12-14)
+- Largest fall from a high: 0/1 [measured] -38.8%; over 61 trading days (source: stockanalysis, 2026-12-14)
 - Free to pay dividends (no CBN or legal hold): 0/2 [reported figure] NO: Did not declare a FY2025 dividend after a N748bn impairment charge; the CBN requires full provisioning of legacy oil and gas loans before dividends resume. NPL ratio (13.9%) is far above the 5% limit. (source: research/bank notes, 2026-12-10)
   - Source: [Nigerian banks show stronger outlook amid loan clean-up, dividend pause (Peoples Gazette)](https://gazettengr.com/taofik-salako-nigerian-banks-show-stronger-outlook-amid-crucial-loan-clean-up-dividend-pause/) (2026-05-07)
   - Source: [Nestoil's bad debt triggers dividend freeze (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
@@ -120,8 +120,8 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (4.5/5)
 
-- Average value traded per day: 3/3 [measured] ₦723.61 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
-- Free float at least 20% of shares: 1/1 [measured] 59.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-07)
+- Average value traded per day: 3/3 [measured] ₦738.37 million; average over 20 trading days (source: stockanalysis, 2026-12-14)
+- Free float at least 20% of shares: 1/1 [measured] 59.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0.5/1 [research] Otedola holds 28.5% and wants over 51%. A committed anchor holder, but control could pass to one person.
   - Source: [ThisDay on Otedola](https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/) (2026-08-04)
 
@@ -129,16 +129,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Measure | Value |
 |---|---|
-| 1-month return | -1.9% |
-| 3-month return | n/a (needs 91 days of history) |
+| 1-month return | -7.3% |
+| 3-month return | -36.9% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦119.34 |
-| 200-day average price | n/a (needs 200 trading days, have 60) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 39 |
-| Volatility (yearly) | 50.5% |
+| 50-day average price | ₦118.36 |
+| 200-day average price | n/a (needs 200 trading days, have 61) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 35 |
+| Volatility (yearly) | 50.1% |
 | Largest fall from a high | -38.8% |
-| Average value traded per day | ₦723.61 million |
+| Average value traded per day | ₦738.37 million |
 | Support / resistance (recent low / high) | ₦101.00 / ₦165.00 |
 
 ## Dividends
@@ -175,7 +175,7 @@ _Analyst price target published by stockanalysis.com: ₦65.22 (third-party esti
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 4.1/5.2/5.7: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 4.0/5.2/5.8: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 0.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
@@ -185,7 +185,6 @@ _Analyst price target published by stockanalysis.com: ₦65.22 (third-party esti
 ## Missing information
 
 - Management, governance and capital allocation: Keeps enough profit to grow capital (payout ratio at most 60%) ('Payout Ratio' not collected)
-- Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 
 Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 

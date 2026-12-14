@@ -1,19 +1,19 @@
 # NIDF: Nigeria Infrastructure Debt Fund (Chapel Hill Denham)
 
-Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
 | | |
 |---|---|
-| **Investment score** | **43 / 100** |
-| Points that could be checked | 78 / 100 (confidence: medium) |
+| **Investment score** | **44 / 100** |
+| Points that could be checked | 79 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦158.00 (source: ngnmarket, 2026-12-11) |
+| Current share price | ₦158.00 (source: ngnmarket, 2026-12-14) |
 | Estimated value (base case) | ₦114.71 |
 | Margin of safety | -27.4% (price above value) |
 | Dividends, last 12 months | ₦18.14 per share (yield 11.5%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 2/4 (yield 11.5% is 0.53x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 1/2 (average ₦16.98 million a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 2/4 (yield 11.5% is 0.53x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 1/2 (average ₦16.84 million a day) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
@@ -38,10 +38,10 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Industry and competitive positioning | 7.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 2.0 / 10 | 3 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 5 of 5 |
-| **Total** | **43.2 / 100** | **78 of 100** |
+| **Total** | **44.2 / 100** | **79 of 100** |
 
 ### Why each score
 
@@ -64,7 +64,7 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (4.0/20)
 
-- Price / net asset value (discount = margin of safety): 0/8 [reported figure] 1.45x; price ₦158.00 / NAV ₦109.08 per unit (H1 2026 (unaudited), 2026-06-30) (source: ngnmarket, 2026-12-11)
+- Price / net asset value (discount = margin of safety): 0/8 [reported figure] 1.45x; price ₦158.00 / NAV ₦109.08 per unit (H1 2026 (unaudited), 2026-06-30) (source: ngnmarket, 2026-12-14)
   - Source: [NIDF Half-Year 2026 Investor Report (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CHD_NIDF_Q2_2026_Unitholder_Report_Final.pdf) (2026-07-06)
 - Distribution yield: 4/6 [measured] 11.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Distribution yield vs one-year T-bill: 0/6 [measured] -10.1 points; distribution yield 11.5% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-14)
@@ -93,24 +93,24 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 - Exposure to naira, inflation, rates and policy (research): 3/5 [research] Loans are naira and floating-rate, so income rises with interest rates; borrowers' ability to pay weakens if rates stay very high.
   - Source: [NIDF Half-Year 2026 Investor Report (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CHD_NIDF_Q2_2026_Unitholder_Report_Final.pdf) (2026-07-06)
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 1/1 [measured] 1.1% (source: ngnmarket, stockanalysis, 2026-12-11)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-11)
-- 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.17; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-11)
-- Trading volume rising: 0/1 [measured] -21.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price above 50-day average: 1/1 [measured] 0.9% (source: ngnmarket, stockanalysis, 2026-12-14)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-14)
+- 3-month price trend positive: 1/1 [measured] 7.0% (source: ngnmarket, stockanalysis, 2026-12-14)
+- MACD momentum positive: 0/1 [measured] -0.16; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
+- Trading volume rising: 0/1 [measured] -17.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 2/2 [measured] 13.9%; annualised, from 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
-- Largest fall from a high: 2/2 [measured] 0.0%; over 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price volatility: 2/2 [measured] 13.8%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Largest fall from a high: 2/2 [measured] 0.0%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [NIDF Half-Year 2026 Investor Report (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CHD_NIDF_Q2_2026_Unitholder_Report_Final.pdf) (2026-07-06)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦16.98 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
+- Average value traded per day: 1/3 [measured] ₦16.84 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Ownership and free float (research): 1/2 [research] About 1.2bn units, mainly institutional; trades regularly but thinly.
   - Source: [NIDF Half-Year 2026 Investor Report (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CHD_NIDF_Q2_2026_Unitholder_Report_Final.pdf) (2026-07-06)
 
@@ -119,15 +119,15 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Measure | Value |
 |---|---|
 | 1-month return | 0.0% |
-| 3-month return | n/a (needs 91 days of history) |
+| 3-month return | 7.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦156.35 |
-| 200-day average price | n/a (needs 200 trading days, have 60) |
+| 50-day average price | ₦156.56 |
+| 200-day average price | n/a (needs 200 trading days, have 61) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 13.9% |
+| Volatility (yearly) | 13.8% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦16.98 million |
+| Average value traded per day | ₦16.84 million |
 | Support / resistance (recent low / high) | ₦147.70 / ₦158.00 |
 
 ## Dividends
@@ -174,7 +174,6 @@ _Not researched yet. This needs research notes (research/NIDF.yaml)._
 - Financial strength and earnings quality: Profitable and growing profit (no net income figure)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2022 or 2025)
-- Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 
 Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 

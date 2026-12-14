@@ -1,18 +1,18 @@
 # HMCALL: HMCALL
 
-Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 | | |
 |---|---|
-| **Investment score** | **4 / 100** |
-| Points that could be checked | 25 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 25 of 100 points could be checked (need 70)) |
-| Current share price | ₦2.98 (source: ngnmarket, 2026-12-11) |
+| **Investment score** | **5 / 100** |
+| Points that could be checked | 26 / 100 (confidence: low) |
+| Classification | **Not enough data to classify** (only 26 of 100 points could be checked (need 70)) |
+| Current share price | ₦2.98 (source: ngnmarket, 2026-12-14) |
 | Estimated value (base case) | ₦0.33 |
 | Margin of safety | -88.9% (price above value) |
 | Dividends, last 12 months | ₦0.05 per share (yield 1.7%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.7% is 0.08x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦14.73 million a day) |
-| P/E vs peers | n/a (company made a loss or earnings missing) vs 11.1 median of the Construction/Real Estate group |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.7% is 0.08x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦14.44 million a day) |
+| P/E vs peers | n/a (company made a loss or earnings missing) vs 11.3 median of the Construction/Real Estate group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
@@ -37,10 +37,10 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 0.0 / 10 | 0 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 0.0 / 5 | 2 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **4.0 / 100** | **25 of 100** |
+| **Total** | **5.0 / 100** | **26 of 100** |
 
 ### Why each score
 
@@ -91,25 +91,25 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 - Exposure to naira, inflation, rates and policy (research): 0/5 [research] missing: no research notes yet
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -8.8% (source: stockanalysis, 2026-12-11)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 49 (source: stockanalysis, 2026-12-11)
-- 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.00; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-11)
-- Trading volume rising: 1/1 [measured] 1172.2%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-11)
+- Price above 50-day average: 0/1 [measured] -8.5% (source: ngnmarket, stockanalysis, 2026-12-14)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 49 (source: ngnmarket, stockanalysis, 2026-12-14)
+- 3-month price trend positive: 0/1 [measured] -17.2% (source: ngnmarket, stockanalysis, 2026-12-14)
+- MACD momentum positive: 1/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
+- Trading volume rising: 1/1 [measured] 925.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 54.2%; annualised, from 60 trading days (source: stockanalysis, 2026-12-11)
-- Largest fall from a high: 0/1 [measured] -22.2%; over 60 trading days (source: stockanalysis, 2026-12-11)
+- Price volatility: 0/1 [measured] 53.7%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Largest fall from a high: 0/1 [measured] -22.2%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦14.73 million; average over 20 trading days (source: stockanalysis, 2026-12-11)
+- Average value traded per day: 1/3 [measured] ₦14.44 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free float at least 20% of shares: 1/1 [measured] 38.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-10)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -117,17 +117,17 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -14.6% |
-| 3-month return | n/a (needs 91 days of history) |
+| 1-month return | -12.4% |
+| 3-month return | -17.2% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦3.27 |
-| 200-day average price | n/a (needs 200 trading days, have 60) |
+| 50-day average price | ₦3.26 |
+| 200-day average price | n/a (needs 200 trading days, have 61) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 49 |
-| Volatility (yearly) | 54.2% |
+| Volatility (yearly) | 53.7% |
 | Largest fall from a high | -22.2% |
-| Average value traded per day | ₦14.73 million |
-| Support / resistance (recent low / high) | ₦2.80 / ₦3.60 |
+| Average value traded per day | ₦14.44 million |
+| Support / resistance (recent low / high) | ₦2.80 / ₦3.50 |
 
 ## Dividends
 
@@ -157,7 +157,7 @@ _Not researched yet. This needs research notes (research/HMCALL.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.9/11.3/20.0: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
@@ -186,7 +186,6 @@ _Not researched yet. This needs research notes (research/HMCALL.yaml)._
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
 - Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
 - Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
-- Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
 - Risk assessment: Altman Z-score (distress test; above 3 is safe) ('Altman Z-Score' not collected)
 - Risk assessment: Red flags: governance, legal, regulatory (research) (no research notes yet)

@@ -1,19 +1,19 @@
 # NREIT: Nigeria Real Estate Investment Trust (Chapel Hill Denham)
 
-Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
 | | |
 |---|---|
-| **Investment score** | **33 / 100** |
-| Points that could be checked | 75 / 100 (confidence: medium) |
+| **Investment score** | **32 / 100** |
+| Points that could be checked | 76 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦113.00 (source: ngnmarket, 2026-12-11) |
+| Current share price | ₦113.00 (source: ngnmarket, 2026-12-14) |
 | Estimated value (base case) | ₦67.45 |
 | Margin of safety | -40.3% (price above value) |
 | Dividends, last 12 months | ₦3.24 per share (yield 2.9%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average ₦2.71 million a day) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average ₦2.73 million a day) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
@@ -38,10 +38,10 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 2.0 / 10 | 3 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 0.0 / 5 | 5 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 5 of 5 |
-| **Total** | **33.4 / 100** | **75 of 100** |
+| **Total** | **32.4 / 100** | **76 of 100** |
 
 ### Why each score
 
@@ -62,7 +62,7 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (4.0/20)
 
-- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 1.00x; price ₦113.00 / NAV ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-11)
+- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 1.00x; price ₦113.00 / NAV ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-14)
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion as income nearly doubles (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
 - Distribution yield: 0/6 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Distribution yield vs one-year T-bill: 0/6 [measured] -18.7 points; distribution yield 2.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-14)
@@ -90,24 +90,24 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Property values track the naira and inflation, but high T-bill rates raise the bar for its yield. FX losses rose to N399m.
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-11)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-11)
-- 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-11)
-- Trading volume rising: 1/1 [measured] 0.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-14)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-14)
+- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-14)
+- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
+- Trading volume rising: 0/1 [measured] -1.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 2/2 [measured] 0.0%; annualised, from 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
-- Largest fall from a high: 2/2 [measured] 0.0%; over 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price volatility: 2/2 [measured] 0.0%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Largest fall from a high: 2/2 [measured] 0.0%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦2.71 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
+- Average value traded per day: 0/3 [measured] ₦2.73 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Ownership and free float (research): 1/2 [research] Widely held by pension funds (pension holdings in Nigerian REITs rose 168% to March 2025); trades a few days a week.
   - Source: [Nigeria's five REITs worth $230 million market cap (Nairametrics)](https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/) (2026-09-17)
 
@@ -116,15 +116,15 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Measure | Value |
 |---|---|
 | 1-month return | 0.0% |
-| 3-month return | n/a (needs 91 days of history) |
+| 3-month return | 0.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦113.00 |
-| 200-day average price | n/a (needs 200 trading days, have 60) |
+| 200-day average price | n/a (needs 200 trading days, have 61) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦2.71 million |
+| Average value traded per day | ₦2.73 million |
 | Support / resistance (recent low / high) | ₦113.00 / ₦113.00 |
 
 ## Dividends
@@ -171,7 +171,6 @@ _Not researched yet. This needs research notes (research/NREIT.yaml)._
 - Financial strength and earnings quality: Profitable and growing profit (no net income figure)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 
 Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 

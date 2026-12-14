@@ -1,18 +1,18 @@
 # ZICHIS: Zichis Agro-Allied Industries Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: AGRICULTURE.
+Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: AGRICULTURE.
 
 | | |
 |---|---|
 | **Investment score** | **19 / 100** |
-| Points that could be checked | 57 / 100 (confidence: low) |
-| Classification | **Not enough data to classify** (only 57 of 100 points could be checked (need 70)) |
-| Current share price | ₦14.70 (source: ngnmarket, 2026-12-11) |
+| Points that could be checked | 58 / 100 (confidence: low) |
+| Classification | **Not enough data to classify** (only 58 of 100 points could be checked (need 70)) |
+| Current share price | ₦14.70 (source: ngnmarket, 2026-12-14) |
 | Estimated value (base case) | ₦1.33 |
 | Margin of safety | -91.0% (price above value) |
 | Dividends, last 12 months | ₦0.20 per share (yield 1.4%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.4% is 0.06x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦17.75 million a day) |
-| P/E vs peers | n/a (company made a loss or earnings missing) vs 11.1 median of the Agriculture group |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.4% is 0.06x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦16.52 million a day) |
+| P/E vs peers | n/a (company made a loss or earnings missing) vs 11.3 median of the Agriculture group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
@@ -37,10 +37,10 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 2.0 / 10 | 3 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 4 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 1.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **19.2 / 100** | **57 of 100** |
+| **Total** | **19.2 / 100** | **58 of 100** |
 
 ### Why each score
 
@@ -98,16 +98,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -9.7% (source: stockanalysis, 2026-12-11)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: stockanalysis, 2026-12-11)
-- 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-11)
-- Trading volume rising: 0/1 [measured] -1.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-11)
+- Price above 50-day average: 0/1 [measured] -9.4% (source: ngnmarket, stockanalysis, 2026-12-14)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: ngnmarket, stockanalysis, 2026-12-14)
+- 3-month price trend positive: 0/1 [measured] -6.4% (source: ngnmarket, stockanalysis, 2026-12-14)
+- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
+- Trading volume rising: 0/1 [measured] -13.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/1 [measured] 60.2%; annualised, from 60 trading days (source: stockanalysis, 2026-12-11)
-- Largest fall from a high: 0/1 [measured] -27.1%; over 60 trading days (source: stockanalysis, 2026-12-11)
+- Price volatility: 0/1 [measured] 59.7%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Largest fall from a high: 0/1 [measured] -27.1%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦17.75 million; average over 20 trading days (source: stockanalysis, 2026-12-11)
+- Average value traded per day: 1/3 [measured] ₦16.52 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free float at least 20% of shares: 1/1 [measured] 37.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-10)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,16 +123,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -8.1% |
-| 3-month return | n/a (needs 91 days of history) |
+| 1-month return | -10.1% |
+| 3-month return | -6.4% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦16.29 |
-| 200-day average price | n/a (needs 200 trading days, have 60) |
+| 50-day average price | ₦16.22 |
+| 200-day average price | n/a (needs 200 trading days, have 61) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 40 |
-| Volatility (yearly) | 60.2% |
+| Volatility (yearly) | 59.7% |
 | Largest fall from a high | -27.1% |
-| Average value traded per day | ₦17.75 million |
+| Average value traded per day | ₦16.52 million |
 | Support / resistance (recent low / high) | ₦14.50 / ₦19.90 |
 
 ## Dividends
@@ -162,7 +162,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.9/11.3/20.0: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
@@ -186,7 +186,6 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 - Management, governance and capital allocation: No big share dilution (share count change, 1 year) ('Shares Change (YoY)' not collected)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
 - Risk assessment: Altman Z-score (distress test; above 3 is safe) ('Altman Z-Score' not collected)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)

@@ -1,6 +1,6 @@
 # SFSREIT: SFS Real Estate Investment Trust
 
-Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-11-30 to 2026-12-11 (10 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-11-30 to 2026-12-14 (11 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -9,11 +9,11 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | **Investment score** | **42 / 100** |
 | Points that could be checked | 84 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦418.75 (source: ngnmarket, 2026-12-11) |
+| Current share price | ₦418.75 (source: ngnmarket, 2026-12-14) |
 | Estimated value (base case) | ₦312.39 |
 | Margin of safety | -25.4% (price above value) |
 | Dividends, last 12 months | ₦28.30 per share (yield 6.8%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 1/4 (yield 6.8% is 0.31x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 49.6%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦1.22 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 1/4 (yield 6.8% is 0.31x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 49.6%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦1.28 million a day) |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
@@ -61,7 +61,7 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / net asset value (discount = margin of safety): 0/8 [measured] 1.34x; price ₦418.75 / NAV ₦312.17 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-11)
+- Price / net asset value (discount = margin of safety): 0/8 [measured] 1.34x; price ₦418.75 / NAV ₦312.17 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-14)
 - Distribution yield: 2/6 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Distribution yield vs one-year T-bill: 0/6 [measured] -14.8 points; distribution yield 6.8% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-14)
 
@@ -90,7 +90,7 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 10
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 11
 - RSI not overbought or collapsing (35-70): 0/1 [measured] missing: needs 15 trading days
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
@@ -105,7 +105,7 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.22 million; average over 10 trading days (source: ngnmarket, 2026-12-11)
+- Average value traded per day: 0/3 [measured] ₦1.28 million; average over 11 trading days (source: ngnmarket, 2026-12-14)
 - Ownership and free float (research): 0/2 [research] Very small (about N8.4bn market value); trades rarely.
   - Source: [Nigeria's five REITs worth $230 million market cap (Nairametrics)](https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/) (2026-09-17)
 
@@ -117,12 +117,12 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 10) |
-| 200-day average price | n/a (needs 200 trading days, have 10) |
+| 50-day average price | n/a (needs 50 trading days, have 11) |
+| 200-day average price | n/a (needs 200 trading days, have 11) |
 | RSI (14 days; above 70 hot, below 30 oversold) | n/a (needs 15 trading days) |
 | Volatility (yearly) | n/a (needs 20 trading days) |
 | Largest fall from a high | n/a (needs 20 trading days) |
-| Average value traded per day | ₦1.22 million |
+| Average value traded per day | ₦1.28 million |
 | Support / resistance (recent low / high) | n/a / n/a |
 
 ## Dividends
@@ -166,7 +166,7 @@ _Not researched yet. This needs research notes (research/SFSREIT.yaml)._
 
 - Business quality and competitive advantage: Occupancy (share of space let) (no reported occupancy rate in research/fund notes)
 - Financial strength and earnings quality: Low borrowing (debt / total assets) (no reported gearing in research/fund notes)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 10)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 11)
 - Market sentiment and technical analysis: RSI not overbought or collapsing (35-70) (needs 15 trading days)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)
