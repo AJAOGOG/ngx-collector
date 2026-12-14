@@ -1,6 +1,6 @@
 # AFRIPRUD: Africa Prudential Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 1.57x the peer median; P/E 12.5 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 3.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 4.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 4.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 5.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -43.9% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -43.9% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (3.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Met the new N2.5bn minimum capital ahead of the June 2027 deadline. Staff and other costs rose about 40%.
   - Source: [Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)](https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/) (2026-10-24)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -20.2 points; ROIC -13.8% minus cost of capital (WACC) 6.4% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 85.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

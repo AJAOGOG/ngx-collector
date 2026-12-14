@@ -1,6 +1,6 @@
 # HBMNG: HBM Nigeria Plc (formerly Lafarge Africa; old code WAPCO)
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
@@ -66,17 +66,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 15.5 vs 15.5 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 8.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 2/4 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 2/4 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] 1.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 10.4x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 1/6 [measured] -14.4% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 1/6 [measured] -14.4% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (7.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] New controlling owner. Huaxin bought Holcim's 83.81% stake (about $1bn equity value) and renamed the company at the 30 April 2026 AGM. Results since then are strong and capex is rising fast (N141.47bn in H1 2026 vs N28.87bn). Track record under the new owner is short, and the press flags whether disclosure standards will hold.
   - Source: [Holcim completes $1b sale of Nigerian operations to Huaxin Cement (Guardian)](https://guardian.ng/business-services/industry/holcim-completes-1b-sale-of-nigerian-operations-to-huaxin-cement/) (undated)
   - Source: [Lafarge Africa becomes HBM Nigeria after takeover (Daba Finance)](https://dabafinance.com/en/news/lafarge-africa-becomes-hbm-nigeria-after-takeover) (2026-05-13)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +60.9 points; ROIC 67.2% minus cost of capital (WACC) 6.3% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 485.7%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)

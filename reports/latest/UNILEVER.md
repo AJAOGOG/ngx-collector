@@ -1,6 +1,6 @@
 # UNILEVER: Unilever Nigeria Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -65,17 +65,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 1.54x the peer median; P/E 17.4 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 6.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 2/4 [measured] 6.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 2/4 [measured] 6.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] 1.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 10.4x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -35.8% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -35.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Net cash: N91.34bn cash against N2.38bn of borrowings and leases. Declared a N2 interim dividend. Operating cash after tax fell to N10.26bn from N32.83bn.
   - Source: [Foods power Unilever Nigeria's profit growth as personal care sales slide (Nairametrics)](https://nairametrics.com/2026/11/02/foods-power-unilever-nigerias-profit-growth-as-personal-care-sales-slide/) (2026-11-02)
   - Source: [Unilever Nigeria 9M net profit rises 20% to N26.4bn, declares N2 interim dividend (NGN Market)](https://ngnmarket.com/blog/unilever-nigeria-9m-net-profit-rises-20-to-n26-4bn-declares-n2-interim-dividend) (2026-10)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +43.6 points; ROIC 51.3% minus cost of capital (WACC) 7.7% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 401.7%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)

@@ -1,6 +1,6 @@
 # UCAP: United Capital Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -65,10 +65,10 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.88x the peer median; P/E 7.0 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 2/4 [measured] 6.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 2/4 [measured] 6.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 40.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 1/6 [measured] -9.7% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 1/6 [measured] -9.7% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (5.9/10)
 
@@ -76,7 +76,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
   - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
   - Source: [United Capital reports N24.77 billion H1 pre-tax profit, declares 30 kobo dividend (Nairametrics)](https://nairametrics.com/2026/07/28/united-capital-reports-n24-77-billion-h1-pre-tax-profit-declares-30-kobo-dividend) (2026-07-28)
   - Source: [United Capital acquires 5% equity stake in NGX (Nairametrics)](https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/) (2026-06-15)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.5 points; ROIC 7.4% minus cost of capital (WACC) 2.9% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 14.9%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

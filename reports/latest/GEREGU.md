@@ -1,6 +1,6 @@
 # GEREGU: Geregu Power Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: UTILITIES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: UTILITIES.
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 |---|---|---|---|
 | Bear | ₦17.87 | -97.8% | earnings ₦3.22 x 6.7 P/E (bear of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦3.22 (capped at earnings per share) growing 2.0% a year for 5 years, then 5.0%, discounted at 26.6% |
 | Base | ₦26.58 | -96.8% | earnings ₦3.22 x 11.1 P/E (base of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦3.22 (capped at earnings per share) growing 4.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦43.80 | -94.7% | earnings ₦3.22 x 20.1 P/E (bull of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦3.22 (capped at earnings per share) growing 6.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bull | ₦43.92 | -94.7% | earnings ₦3.22 x 20.2 P/E (bull of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦3.22 (capped at earnings per share) growing 6.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
 **Entry price range (guide):** buy below ₦22.59 (15% under base value); strong value below ₦18.61 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 23.01x the peer median; P/E 256.4 vs 11.1 median of the whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 49.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] 2.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 121.5x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -96.8% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -96.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Receivables cut to N126.39bn from N201.11bn, but admin costs rose 127% and equity fell 28% after distributions.
   - Source: [Geregu Power's 9M pre-tax profit falls 79.85% despite beating Q3 forecast (Nairametrics)](https://nairametrics.com/2026/10/31/geregu-powers-9m-pre-tax-profit-falls-79-85-despite-beating-q3-forecast/) (2026-10-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +5.0 points; ROIC 10.2% minus cost of capital (WACC) 5.2% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 37.3%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -167,7 +167,7 @@ Source: stockanalysis. 3-year dividend growth: 4.0%. Payout ratio: 279.8%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.1: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 4.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

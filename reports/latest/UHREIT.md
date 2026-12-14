@@ -1,6 +1,6 @@
 # UHREIT: UH Real Estate Investment Trust
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-11-30 to 2026-12-11 (10 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-11-30 to 2026-12-11 (10 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -63,14 +63,14 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 **Valuation and margin of safety** (10.0/20)
 
 - Price / net asset value (discount = margin of safety): 8/8 [measured] 0.48x; price ₦70.00 / NAV ₦147.11 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-11)
-- Distribution yield: 2/6 [measured] 7.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -13.7 points; distribution yield 7.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-11)
+- Distribution yield: 2/6 [measured] 7.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -13.7 points; distribution yield 7.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Management, governance and capital allocation** (6.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Distributions rose about 9% in H1 2026 (N1.04bn paid). Managers' fees N139.6m are the largest cost, about a third of rental income.
   - Source: [UH Real Estate Investment Trust reports N518.5 million profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/uh-real-estate-investment-trust-reports-n518-5-million-profit-in-h1-2026/) (2026-07-22)
-- Distribution paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Distribution paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 
 **Industry and competitive positioning** (5.0/10)
 

@@ -1,6 +1,6 @@
 # NAHCO: Nigerian Aviation Handling Company Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 1/4 [measured] 1.29x the peer median; P/E 14.2 vs 11.0 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 9.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 4.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 4.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 6.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 8.7x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -34.3% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -34.3% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Finance costs fell 19.65%; admin costs fell 18%. Operating costs (+26%) grew faster than revenue and cash fell 15%.
   - Source: [NAHCO's nine-month pre-tax profit rises 18.39% to N21.24 billion (Nairametrics)](https://nairametrics.com/2026/10/31/nahcos-nine-month-pre-tax-profit-rises-18-39-to-n21-24-billion/) (2026-10-31)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +87.4 points; ROIC 91.1% minus cost of capital (WACC) 3.7% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 81.7%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

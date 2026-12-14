@@ -1,6 +1,6 @@
 # MCNICHOLS: McNichols Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -66,16 +66,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.84x the peer median; P/E 9.5 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 1.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 1.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] 3.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 1/2 [measured] 5.9x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -31.6% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -31.6% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Plans a N3.03bn rights issue and public offer, which will dilute holders who do not take part.
   - Source: [McNichols plans N3.03 billion capital raise through rights issue, public offer (Nairametrics)](https://nairametrics.com/2026/11/26/mcnichols-plans-n3-03-billion-capital-raise-through-rights-issue-public-offer/) (2026-11-26)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +60.2 points; ROIC 69.6% minus cost of capital (WACC) 9.4% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 46.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 2.4%; as published by the source (source: stockanalysis_fin, 2026-12-07)

@@ -1,6 +1,6 @@
 # BETAGLAS: Beta Glass Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.64x the peer median; P/E 9.9 vs 15.5 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 2.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 7.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 1/2 [measured] 5.4x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 1/6 [measured] -14.0% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 1/6 [measured] -14.0% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Paid N7.20 a share. But related-party receivables are N61.21bn, including a N48.38bn loan to its parent Packaging Industries (Nigeria) Ltd.
   - Source: [Beta Glass 9M pre-tax profit falls 6.4% to N37.64 billion as finance costs surge 45% (Nairametrics)](https://nairametrics.com/2026/11/01/beta-glass-9m-pre-tax-profit-falls-6-4-to-n37-64-billion-as-finance-costs-surge-45/) (2026-11-01)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +16.8 points; ROIC 25.1% minus cost of capital (WACC) 8.3% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 18.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

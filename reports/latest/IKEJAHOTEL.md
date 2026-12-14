@@ -1,6 +1,6 @@
 # IKEJAHOTEL: Ikeja Hotel Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.59x the peer median; P/E 6.5 vs 11.0 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 2.0x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 9.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 1/2 [measured] 4.9x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 1/6 [measured] -10.6% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 1/6 [measured] -10.6% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Loans to related parties fell; costs rising twice as fast as revenue.
   - Source: [Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)](https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings) (2026-10-27)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +106.8 points; ROIC 108.7% minus cost of capital (WACC) 1.9% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 9.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -18.7%; as published by the source (source: stockanalysis_fin, 2026-12-07)

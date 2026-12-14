@@ -1,6 +1,6 @@
 # CNIF: Coronation Infrastructure Fund
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -69,15 +69,15 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 - Price / net asset value (discount = margin of safety): 0/8 [reported figure] 1.44x; price ₦154.30 / NAV ₦107.29 per unit (Q3 2026 quarterly report (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-11)
   - Source: [Coronation Infrastructure Fund quarterly report, September 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf) (2026-10)
-- Distribution yield: 1/6 [measured] 5.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -15.7 points; distribution yield 5.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-11)
+- Distribution yield: 1/6 [measured] 5.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -15.7 points; distribution yield 5.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Management, governance and capital allocation** (4.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Coronation Asset Management. Expenses are low (11% of income). Paid N9.11 (H2 2025) and N8.985 (H1 2026) per unit. Projects are still in construction; commercial operations expected Q1 2027.
   - Source: [Coronation Infrastructure Fund quarterly report, September 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf) (2026-10)
   - Source: [Coronation Fund reports N791.5 million H1 2026 profit, proposes N8.985 per unit distribution (Nairametrics)](https://nairametrics.com/2026/07/21/coronation-fund-reports-n791-5-million-h1-2026-profit-proposes-n8-985-per-unit-income-distribution/) (2026-07-21)
-- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 
 **Industry and competitive positioning** (7.0/10)
 

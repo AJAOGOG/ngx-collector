@@ -1,6 +1,6 @@
 # NEM: NEM Insurance Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -65,17 +65,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.59x the peer median; P/E 4.7 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 5.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 5.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 13.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 2/2 [measured] 3.3x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 3/6 [measured] 15.0% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 3/6 [measured] 15.0% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (7.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Dividends paid rose to N7.52bn from N5.02bn. Reinsurance costs rose 38% and cash fell 55.64% to N12.25bn.
   - Source: [NEM Insurance reports N31.02 billion pre-tax profit in 9M 2026, up 31% (Nairametrics)](https://nairametrics.com/2026/10/29/nem-insurance-reports-n31-02-billion-pre-tax-profit-in-9m-2026-up-31/) (2026-10-29)
   - Source: [NEM Insurance reports N27.98bn pretax profit, proposes N7.5bn dividend in 2025 (Nairametrics)](https://nairametrics.com/2026/04/03/nem-insurance-reports-n27-98bn-pretax-profit-proposes-n7-5bn-dividend-in-2025/) (2026-04-03)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +27.8 points; ROIC 34.9% minus cost of capital (WACC) 7.1% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 39.5%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

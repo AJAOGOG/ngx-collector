@@ -1,6 +1,6 @@
 # TIP: The Initiates Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.79x the peer median; P/E 8.7 vs 11.0 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 2.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 2.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 2.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 11.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 1/2 [measured] 5.6x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -29.8% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -29.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (5.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Paid 50 kobo of dividends in 2026 (30k final, 20k interim); raised its Uganda stake to 55% from internal cash.
   - Source: [The Initiates Plc returns 20 kobo interim dividend, taking 2026 cash returns to 50 kobo ahead of final dividend (Nairametrics)](https://nairametrics.com/2026/09/04/the-initiates-plc-returns-20-kobo-interim-dividend-taking-2026-cash-returns-to-50-kobo-ahead-of-final-dividend/) (2026-09-04)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +54.5 points; ROIC 60.6% minus cost of capital (WACC) 6.1% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 18.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 93.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)

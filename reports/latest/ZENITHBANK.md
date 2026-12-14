@@ -1,6 +1,6 @@
 # ZENITHBANK: Zenith Bank Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -69,9 +69,9 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.88x the peer median; P/E 4.6 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 3/4 [measured] 9.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 3/4 [measured] 9.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Price/book vs what its return on equity justifies: 0/4 [measured] 1.51x; price/book 0.86 vs 0.57 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Margin of safety vs base value: 1/6 [measured] -4.6% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 1/6 [measured] -4.6% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (4.9/10)
 
@@ -79,7 +79,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Ovia retires, Zenith Bank rewards investors with N10 total dividend (ThisDay)](https://www.thisdaylive.com/2026/05/06/ovia-retires-zenith-bank-holds-agm-rewards-investors-with-n10-total-dividend-per-share-names-bello-new-chairman/) (2026-05-06)
   - Source: [Zenith Bank's pre-tax profit hits N637.6 billion, interim dividend rises 20% to N1.50 (Nairametrics)](https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/) (2026-10-10)
   - Source: [Forbearance burden (ThisDay)](https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/) (2026-05-02)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on equity above the required return: 0/2 [measured] -7.2 points; ROE 19.4% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-07)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 43.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 6.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)

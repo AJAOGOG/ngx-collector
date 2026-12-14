@@ -1,6 +1,6 @@
 # GTCO: Guaranty Trust Holding Company Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -70,9 +70,9 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 - Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 5.2 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 3/4 [measured] 11.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 3/4 [measured] 11.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Price/book vs what its return on equity justifies: 0/4 [measured] 1.52x; price/book 1.17 vs 0.77 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Margin of safety vs base value: 1/6 [measured] -2.0% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 1/6 [measured] -2.0% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (4.4/10)
 
@@ -81,7 +81,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [GTCO declares final dividend of N11.76 for 2025 financial year (Nairametrics)](https://nairametrics.com/2026/04/01/gtco-declares-final-dividend-of-n11-76-for-2025-financial-year) (2026-04-01)
   - Source: [GTCO posts N603bn profit in H1 2026, declares N1 interim dividend (Legit)](https://legit.ng/1733371-gtco-posts-n603bn-profit-h1-2026-declares-n1-interim-dividend.html) (2026-07)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on equity above the required return: 0/2 [measured] -3.8 points; ROE 22.8% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-07)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 0/1 [measured] 60.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 11.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)

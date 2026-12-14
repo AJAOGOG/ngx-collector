@@ -1,6 +1,6 @@
 # VITAFOAM: Vitafoam Nigeria Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -66,17 +66,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.86x the peer median; P/E 9.8 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 4.0x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 2.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 2.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 12.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 1/2 [measured] 5.2x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -29.4% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -29.4% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (8.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Turned a 2024 loss into a record profit and cut loans from N9.3bn to N3.3bn. Paid a N3 dividend plus a 1-for-5 bonus issue (approved at the 64th AGM). Management and ownership details were not found in the sources read.
   - Source: [Vitafoam shareholders approve N3.75bn dividend (Nairametrics)](https://nairametrics.com/2026/03/06/vitafoam-shareholders-approve-n3-75-billion-dividend-payout/) (2026-03-06)
   - Source: [Nairametrics Q2 2026](https://nairametrics.com/2026/04/29/vitafoams-pre-tax-profit-soars-48-to-n8-1-billion-in-q2-2026/) (2026-04-29)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +52.9 points; ROIC 63.0% minus cost of capital (WACC) 10.1% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 18.8%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)

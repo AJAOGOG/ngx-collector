@@ -1,6 +1,6 @@
 # MBENEFIT: Mutual Benefits Assurance Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.47x the peer median; P/E 3.8 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 2/2 [measured] 0.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 1.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 1.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] -10.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 2/2 [measured] 1.5x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 3/6 [measured] 13.8% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 3/6 [measured] 13.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (4.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Recapitalising: N8.65bn placed with the CBN and N8bn injected into the life unit by other shareholders. Paid N802.47m of dividends.
   - Source: [Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)](https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/) (2026-10-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +7.9 points; ROIC 21.2% minus cost of capital (WACC) 13.3% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

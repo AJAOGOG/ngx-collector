@@ -1,6 +1,6 @@
 # FIDELITYBK: Fidelity Bank Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -60,15 +60,15 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
 - Cost of risk (loan-loss provisions / loans): 2/2 [measured] 0.5%; TTM provisions ₦23.42 billion / average gross loans ₦4.69 trillion (source: stockanalysis_fin, 2026-03-31)
 - Profitable and growing profit: 2/3 [measured] net income ₦225.81 billion (TTM); last full year ₦242.44 billion (source: stockanalysis_fin)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-11)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-14)
 
 **Valuation and margin of safety** (4.0/20)
 
 - Price / earnings vs sector peers: 2/4 [measured] 1.05x the peer median; P/E 5.4 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Price/book vs what its return on equity justifies: 0/4 [measured] 1.55x; price/book 0.89 vs 0.57 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Margin of safety vs base value: 0/6 [measured] -20.2% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -20.2% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (3.7/10)
 
@@ -76,7 +76,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)](https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout) (2025-06-19)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
   - Source: [Fidelity bank delays H1 results to September (Guardian)](https://guardian.ng/?p=2904657) (2026)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on equity above the required return: 0/2 [measured] -7.1 points; ROE 19.5% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-07)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 0/1 [measured] missing: 'Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 36.2%; as published by the source (source: stockanalysis_fin, 2026-12-07)

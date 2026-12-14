@@ -1,6 +1,6 @@
 # CAP: Chemical and Allied Products Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
@@ -67,16 +67,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 2/4 [measured] 0.93x the peer median; P/E 14.5 vs 15.5 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 5.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 3.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 3.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 4.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 8.0x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -26.2% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -26.2% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Operating profit grew faster than revenue (+21.2%); tax charge rose 38%.
   - Source: [CAP Plc 9M profit rises 12% to N4.13bn as operating profit jumps 21% (NGN Market)](https://ngnmarket.com/blog/cap-plc-9m-profit-rises-12-to-n4-13bn-as-operating-profit-jumps-21) (2026-10-29)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +103.4 points; ROIC 111.5% minus cost of capital (WACC) 8.1% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 73.8%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

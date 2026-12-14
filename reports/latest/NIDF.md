@@ -1,6 +1,6 @@
 # NIDF: Nigeria Infrastructure Debt Fund (Chapel Hill Denham)
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -66,15 +66,15 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 - Price / net asset value (discount = margin of safety): 0/8 [reported figure] 1.45x; price ₦158.00 / NAV ₦109.08 per unit (H1 2026 (unaudited), 2026-06-30) (source: ngnmarket, 2026-12-11)
   - Source: [NIDF Half-Year 2026 Investor Report (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CHD_NIDF_Q2_2026_Unitholder_Report_Final.pdf) (2026-07-06)
-- Distribution yield: 4/6 [measured] 11.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -10.1 points; distribution yield 11.5% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-11)
+- Distribution yield: 4/6 [measured] 11.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -10.1 points; distribution yield 11.5% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Management, governance and capital allocation** (6.0/10)
 
 - Manager track record, fees and governance (research): 5/7 [research] 37 distributions paid without a miss since listing; beat the 10-year FGN bond by 415 basis points in FY2025. H1 2026 profit fell 9.8% as cash waited for deployment. Fees and loan-level impairments are not disclosed in the reports read.
   - Source: [NIDF Half-Year 2026 Investor Report (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CHD_NIDF_Q2_2026_Unitholder_Report_Final.pdf) (2026-07-06)
   - Source: [NIDF reports N23.6 billion profit in 2025 on strong loan returns (Nairametrics)](https://nairametrics.com/2026/01/16/nidf-reports-n23-6-billion-profit-in-2025-on-strong-loan-returns/) (2026-01-16)
-- Distribution paid in each of the last 5 years: 1/3 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Distribution paid in each of the last 5 years: 1/3 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 
 **Industry and competitive positioning** (7.0/10)
 

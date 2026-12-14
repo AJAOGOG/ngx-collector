@@ -1,6 +1,6 @@
 # NASCON: NASCON Allied Industries Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -66,17 +66,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 11.3 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 5.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 6.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 7.2x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -29.2% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -29.2% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Cost cuts lifted margins; cash up 47% to N62.3bn; liabilities fell in 2025. No debt concern found.
   - Source: [Nascon Allied Industries Plc results statement, 9M 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/48246_NASCON_ALLIED_INDUSTRIES_PLC-RESULTS_STATEMENT_CORPORATE_ACTIONS_OCTOBER_2026.pdf) (2026-10-29)
   - Source: [NASCON reports N36.6 billion 9M profit as salt and seasoning sales boom (Nairametrics)](https://nairametrics.com/2025/11/06/nascon-reports-n36-6-billion-9m-profit-as-salt-and-seasoning-sales-boom/) (2025-11-06)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +123.1 points; ROIC 132.0% minus cost of capital (WACC) 8.9% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 60.7%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

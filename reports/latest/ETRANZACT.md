@@ -1,6 +1,6 @@
 # ETRANZACT: eTranzact International Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: ICT.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: ICT.
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 |---|---|---|---|
 | Bear | ₦0.89 | -94.3% | earnings ₦0.16 x 6.7 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 9.5% a year for 5 years, then 5.0%, discounted at 26.6% |
 | Base | ₦1.46 | -90.6% | earnings ₦0.16 x 11.1 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 19.1% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦2.49 | -84.0% | earnings ₦0.16 x 20.1 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bull | ₦2.50 | -83.9% | earnings ₦0.16 x 20.2 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
 **Entry price range (guide):** buy below ₦1.24 (15% under base value); strong value below ₦1.02 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 8.72x the peer median; P/E 97.2 vs 11.1 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 8.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] 1.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 28.7x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -90.6% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -90.6% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Cash fell to N17.15bn; profit falling despite revenue growth.
   - Source: [eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)](https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +3.3 points; ROIC 9.6% minus cost of capital (WACC) 6.3% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 62.8%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -163,7 +163,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.1: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 19.1% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

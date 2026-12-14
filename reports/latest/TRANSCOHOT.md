@@ -1,6 +1,6 @@
 # TRANSCOHOT: Transcorp Hotels Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 11.95x the peer median; P/E 131.4 vs 11.0 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 30.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] -0.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 73.1x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -93.3% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -93.3% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (4.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Paid N13.32bn of dividends but borrowings jumped to N54.96bn from N10.52bn and operating cash flow turned negative (-N15.93bn). Finance income comes mainly from intercompany loans.
   - Source: [Transcorp Hotels reports N22.53 billion pre-tax profit in 9 months 2026 (Nairametrics)](https://nairametrics.com/2026/10/17/transcorp-hotels-reports-n22-53-billion-pre-tax-profit-in-9-months-2026/) (2026-10-17)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +16.9 points; ROIC 23.1% minus cost of capital (WACC) 6.2% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

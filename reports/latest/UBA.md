@@ -1,6 +1,6 @@
 # UBA: United Bank for Africa Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -65,22 +65,22 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [First Holdco, others' NPLs soar to N3.27tn on withdrawal of regulatory forbearance (ThisDay via AllAfrica)](https://allafrica.com/stories/202605130686.html) (2026-05-11)
 - Cost of risk (loan-loss provisions / loans): 0/2 [measured] 7.2%; TTM provisions ₦609.75 billion / average gross loans ₦8.51 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 2/3 [measured] net income ₦238.92 billion (TTM); last full year ₦373.65 billion (source: stockanalysis_fin)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-11)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-14)
 
 **Valuation and margin of safety** (3.0/20)
 
 - Price / earnings vs sector peers: 1/4 [measured] 1.27x the peer median; P/E 6.6 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 2/2 [measured] 0.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Price/book vs what its return on equity justifies: 0/4 [measured] missing: needs price/book, return on equity above growth, and a required return
-- Margin of safety vs base value: 0/6 [measured] -21.0% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -21.0% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (4.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Half-year and 9M results were filed late (20 November) pending CBN approval. No dividend for FY2025 and no interim in 2026. Management calls the provisioning prudent.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/11/21/ubas-pre-tax-profit-declines-13-1-to-n502-98-billion-as-credit-loss-provisions-rise/) (2026-11-21)
   - Source: [Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on equity above the required return: 0/2 [measured] -20.4 points; ROE 6.2% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-07)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 4.3%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 17.5%; as published by the source (source: stockanalysis_fin, 2026-12-07)

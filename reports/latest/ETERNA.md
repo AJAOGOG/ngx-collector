@@ -1,6 +1,6 @@
 # ETERNA: ETERNA
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
@@ -8,11 +8,11 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 | Points that could be checked | 65 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 65 of 100 points could be checked (need 70)) |
 | Current share price | ₦35.20 (source: ngnmarket, 2026-12-11) |
-| Estimated value (base case) | ₦46.27 |
-| Margin of safety | 31.4% (price below value) |
+| Estimated value (base case) | ₦46.36 |
+| Margin of safety | 31.7% (price below value) |
 | Dividends, last 12 months | ₦0.50 per share (yield 1.4%) |
 | Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 1.4% is 0.07x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 49.4%); reliability 0/2 (2 of 5 years paid); tradeable 1/2 (average ₦19.91 million a day) |
-| P/E vs peers | 7.0 vs 17.2 median of the Oil And Gas group |
+| P/E vs peers | 7.0 vs 17.3 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
@@ -20,10 +20,10 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
 | Bear | ₦25.25 | -28.3% | earnings ₦5.05 x 9.4 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦0.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦46.27 | 31.4% | earnings ₦5.05 x 17.2 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦61.96 | 76.0% | earnings ₦5.05 x 23.1 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Base | ₦46.36 | 31.7% | earnings ₦5.05 x 17.3 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bull | ₦62.01 | 76.2% | earnings ₦5.05 x 23.2 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦39.33 (15% under base value); strong value below ₦32.39 (30% under).  
+**Entry price range (guide):** buy below ₦39.41 (15% under base value); strong value below ₦32.45 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -62,17 +62,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 **Valuation and margin of safety** (11.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.40x the peer median; P/E 7.0 vs 17.2 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Price / earnings vs sector peers: 4/4 [measured] 0.40x the peer median; P/E 7.0 vs 17.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 2.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] -17.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 8.2x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 6/6 [measured] 31.4% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 6/6 [measured] 31.7% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (2.0/10)
 
 - Management track record and governance (research): 0/4 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +7.2 points; ROIC 13.2% minus cost of capital (WACC) 6.0% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 46.4%; as published by the source (source: stockanalysis_fin, 2026-12-07)
@@ -158,7 +158,7 @@ _Not researched yet. This needs research notes (research/ETERNA.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.4/17.2/23.1: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.4/17.3/23.2: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

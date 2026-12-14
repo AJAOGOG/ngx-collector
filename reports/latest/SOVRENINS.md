@@ -1,6 +1,6 @@
 # SOVRENINS: Sovereign Trust Insurance Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -58,7 +58,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 - Profitable and growing profit: 2/2 [measured] net income ₦1.61 billion (TTM); last full year ₦663.00 million (source: stockanalysis_fin)
 - Debt to equity: 2/2 [measured] 0.23x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Free cash flow margin: 0/2 [measured] -5.8%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-11)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-14)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] -1.02x; operating cash flow ₦-1.64 billion / net income ₦1.61 billion (TTM) (source: stockanalysis_fin, 2026-09-30)
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] 2 of 9; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -66,17 +66,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 2.57x the peer median; P/E 20.5 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] -6.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 7.7x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -61.0% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -61.0% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (3.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Met the NAICOM deadline with a N1.5bn statutory deposit; N5bn rights issue.
   - Source: [Sovereign Trust Insurance remits N1.5 billion statutory capital deposit to CBN (Nairametrics)](https://nairametrics.com/2026/06/05/sovereign-trust-insurance-remits-n1-5-billion-statutory-capital-deposit-to-cbn/) (2026-06-05)
   - Source: [Sovereign Trust board approves N5 billion capital raise through rights issue (Nairametrics)](https://nairametrics.com/2025/11/26/sovereign-trust-board-approves-n5-billion-capital-raise-through-rights-issue/) (2025-11-26)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +1.0 points; ROIC 7.2% minus cost of capital (WACC) 6.2% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

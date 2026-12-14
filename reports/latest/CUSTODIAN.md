@@ -1,6 +1,6 @@
 # CUSTODIAN: Custodian Investment Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONGLOMERATES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONGLOMERATES.
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 |---|---|---|---|
 | Bear | ₦48.45 | -28.7% | earnings ₦11.88 x 6.7 P/E (bear of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.75 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
 | Base | ₦81.38 | 19.7% | earnings ₦11.88 x 11.1 P/E (base of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.75 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦138.75 | 104.0% | earnings ₦11.88 x 20.1 P/E (bull of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.75 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bull | ₦139.21 | 104.7% | earnings ₦11.88 x 20.2 P/E (bull of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.75 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
 **Entry price range (guide):** buy below ₦69.17 (15% under base value); strong value below ₦56.96 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.51x the peer median; P/E 5.7 vs 11.1 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 4.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 4.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] -7.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 1/2 [measured] 4.5x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 5/6 [measured] 19.7% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 5/6 [measured] 19.7% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Equity up 26.36% to N276.16bn. Management expenses more than doubled and operating cash flow turned negative (-N27.03bn).
   - Source: [Custodian Investment's nine-month pre-tax profit rises 25.52% to N66.20 billion (Nairametrics)](https://nairametrics.com/2026/10/30/custodian-investments-nine-month-pre-tax-profit-rises-25-52-to-n66-20-billion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +16.4 points; ROIC 27.0% minus cost of capital (WACC) 10.6% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -167,7 +167,7 @@ Source: stockanalysis. 3-year dividend growth: 57.8%. Payout ratio: 29.0%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.1: lower quartile, median and upper quartile of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

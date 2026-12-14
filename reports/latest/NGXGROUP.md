@@ -1,6 +1,6 @@
 # NGXGROUP: Nigerian Exchange Group Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -65,17 +65,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 3.39x the peer median; P/E 27.0 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 7.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 2.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 2.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] 1.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 18.2x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -73.8% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -73.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (4.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Record results and an N1.30 interim dividend for H1 2026; costs rose 56.8%, slower than revenue.
   - Source: [NGX Group posts N14.76 billion H1 2026 pre-tax profit, declares N1.30 interim dividend (Nairametrics)](https://nairametrics.com/2026/07/27/ngx-group-posts-n14-76-billion-h1-2026-pre-tax-profit-declares-n1-30-interim-dividend/) (2026-07-27)
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/) (2026-10-24)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +21.7 points; ROIC 28.3% minus cost of capital (WACC) 6.6% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 160.5%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

@@ -1,6 +1,6 @@
 # NREIT: Nigeria Real Estate Investment Trust (Chapel Hill Denham)
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -64,14 +64,14 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 - Price / net asset value (discount = margin of safety): 4/8 [reported figure] 1.00x; price ₦113.00 / NAV ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-11)
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion as income nearly doubles (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
-- Distribution yield: 0/6 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -18.7 points; distribution yield 2.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-11)
+- Distribution yield: 0/6 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -18.7 points; distribution yield 2.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Management, governance and capital allocation** (4.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] 23 straight quarterly distributions, the latest (N1.52) fully funded from the quarter's cash. NAV per unit slipped 1.5% to N113.40 while units in issue grew to 1.66bn through repeated capital raises. 9M figures are unaudited.
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
-- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 
 **Industry and competitive positioning** (5.0/10)
 

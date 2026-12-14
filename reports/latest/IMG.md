@@ -1,6 +1,6 @@
 # IMG: Industrial and Medical Gases Nigeria Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: NATURAL RESOURCES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: NATURAL RESOURCES.
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 |---|---|---|---|
 | Bear | ₦5.69 | -81.5% | earnings ₦1.23 x 6.7 P/E (bear of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
 | Base | ₦9.61 | -68.8% | earnings ₦1.23 x 11.1 P/E (base of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦15.89 | -48.4% | earnings ₦1.23 x 20.1 P/E (bull of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bull | ₦15.93 | -48.3% | earnings ₦1.23 x 20.2 P/E (bull of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
 **Entry price range (guide):** buy below ₦8.17 (15% under base value); strong value below ₦6.73 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 2.25x the peer median; P/E 25.0 vs 11.1 median of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 1.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 1.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 0/2 [measured] -12.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 19.2x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -68.8% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -68.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Admin costs +29.3%, selling costs tripled; no finance costs.
   - Source: [Industrial & Medical Gases records N1.42bn profit in 2025 despite rising expenses (Nairametrics)](https://nairametrics.com/2026/02/09/industrial-medical-gases-records-n1-42bn-profit-in-2025-despite-rising-expenses/) (2026-02-09)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -1.2 points; ROIC 6.0% minus cost of capital (WACC) 7.2% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 1/1 [measured] -11.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)
@@ -166,7 +166,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.1: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

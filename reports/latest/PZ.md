@@ -1,6 +1,6 @@
 # PZ: PZ Cussons Nigeria Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -65,17 +65,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.0 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 3.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 13.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 7.1x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 3/6 [measured] 4.3% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 3/6 [measured] 4.3% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (5.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Equity turned positive (N66.64bn from -N17.34bn) and the first dividend since 2022 (N2.50) was paid. Recurring operating profit +117%.
   - Source: [PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)](https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/) (2026-09-04)
   - Source: [PZ grows profit by 348.7% in 2026FY, declares N2.50 dividend (ThisDay)](https://www.thisdaylive.com/2026/08/31/pz-grows-profit-by-348-7-in-2026fy-declares-n2-50-dividend/) (2026-08-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +77.2 points; ROIC 82.9% minus cost of capital (WACC) 5.7% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 30.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

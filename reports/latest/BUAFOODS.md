@@ -1,6 +1,6 @@
 # BUAFOODS: BUA Foods Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 2.14x the peer median; P/E 24.3 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 20.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 3.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 3.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 5.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 19.3x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -56.3% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -56.3% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (7.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Cut borrowings 19.52% to N315.22bn and raised cash to N132.99bn. Net finance costs still rose 146%. MD Ayodele Abioye blamed softer prices and demand for the revenue drop.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/30/bua-foods-cost-cuts-lift-pre-tax-profit-to-n480-52-billion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +75.9 points; ROIC 81.2% minus cost of capital (WACC) 5.3% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 68.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)

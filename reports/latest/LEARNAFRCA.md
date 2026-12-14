@@ -1,6 +1,6 @@
 # LEARNAFRCA: Learn Africa Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.57x the peer median; P/E 6.2 vs 11.0 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 5.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 5.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 11.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 2/2 [measured] 3.7x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 3/6 [measured] 13.1% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 3/6 [measured] 13.1% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Debt-free at year end after repaying bank facilities; proposed 35 kobo dividend.
   - Source: [Learn Africa grows profit by 59%, raises dividend (Brand Icon Image)](https://www.brandiconimage.com/2026/07/learn-africa-grows-profit-by-59-raises.html) (2026-07)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +15.4 points; ROIC 21.7% minus cost of capital (WACC) 6.3% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 50.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -98,16 +98,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -16.9% (source: ngnmarket, stockanalysis, 2026-12-11)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 35 (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price above 50-day average: 0/1 [measured] -16.9% (source: stockanalysis, 2026-12-11)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 35 (source: stockanalysis, 2026-12-11)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
-- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-11)
-- Trading volume rising: 1/1 [measured] 371.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-11)
+- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-11)
+- Trading volume rising: 1/1 [measured] 371.8%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-11)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 59.4%; annualised, from 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
-- Largest fall from a high: 0/1 [measured] -29.0%; over 60 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
+- Price volatility: 0/1 [measured] 59.4%; annualised, from 60 trading days (source: stockanalysis, 2026-12-11)
+- Largest fall from a high: 0/1 [measured] -29.0%; over 60 trading days (source: stockanalysis, 2026-12-11)
 - Interest cover: 1/1 [measured] 503.1x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 3.80; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦4.10 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-11)
+- Average value traded per day: 0/3 [measured] ₦4.10 million; average over 20 trading days (source: stockanalysis, 2026-12-11)
 - Free float at least 20% of shares: 1/1 [measured] 73.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-07)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 

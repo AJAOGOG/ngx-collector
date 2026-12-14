@@ -1,6 +1,6 @@
 # SFSREIT: SFS Real Estate Investment Trust
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-11-30 to 2026-12-11 (10 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-11-30 to 2026-12-11 (10 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -62,14 +62,14 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 **Valuation and margin of safety** (2.0/20)
 
 - Price / net asset value (discount = margin of safety): 0/8 [measured] 1.34x; price ₦418.75 / NAV ₦312.17 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-11)
-- Distribution yield: 2/6 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -14.8 points; distribution yield 6.8% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-11)
+- Distribution yield: 2/6 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -14.8 points; distribution yield 6.8% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-14)
 
 **Management, governance and capital allocation** (6.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Raised the final distribution to N28.30 from N21.50 per unit; manager's fee N45.2m. Liabilities small (N619.9m).
   - Source: [SFS REIT profit jumps 762% to N4.1 billion as property gains drive growth (Nairametrics)](https://nairametrics.com/2026/03/27/sfs-reit-profit-jumps-762-to-n4-1-billion-as-property-gains-drive-growth/) (2026-03-27)
-- Distribution paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Distribution paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 
 **Industry and competitive positioning** (5.0/10)
 

@@ -1,6 +1,6 @@
 # FIRSTHOLDCO: FirstHoldco Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -62,22 +62,22 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Who is really winning under CBN's new risk-based supervision regime (Business A.M.)](https://businessamlive.com/who-is-really-winning-under-cbns-new-risk-based-supervision-regime/) (2026-11-30)
 - Cost of risk (loan-loss provisions / loans): 0/2 [measured] 7.9%; TTM provisions ₦737.73 billion / average gross loans ₦9.38 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦424.73 billion (TTM); last full year ₦132.68 billion (source: stockanalysis_fin)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-11)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-14)
 
 **Valuation and margin of safety** (1.0/20)
 
 - Price / earnings vs sector peers: 0/4 [measured] 2.02x the peer median; P/E 10.5 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Price/book vs what its return on equity justifies: 0/4 [measured] 9.16x; price/book 1.21 vs 0.13 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Margin of safety vs base value: 0/6 [measured] -69.8% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -69.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (4.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Reset under chairman-shareholder Femi Otedola: a N748bn one-off impairment on legacy loans in FY2025 to "clean house". The bank had over N2trn of bad loans and insider abuses before CBN intervened in 2021. Board targets about a 60% payout ratio once capital allows.
   - Source: [Otedola attributes First HoldCo's 2025 profit decline to N748bn impairment (Nairametrics)](https://nairametrics.com/2026/02/01/otedola-attributes-first-holdcos-2025-profit-decline-to-n748bn-impairment/) (2026-02-01)
   - Source: [Otedola eyes over 50% stake in First HoldCo (ThisDay)](https://www.thisdaylive.com/2026/08/04/otedola-eyes-over-50-stake-in-first-holdco-says-he-has-invested-over-n600-billion-in-bank/) (2026-08-04)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on equity above the required return: 0/2 [measured] -14.4 points; ROE 12.2% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-07)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 0/1 [measured] missing: 'Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 9.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)

@@ -1,6 +1,6 @@
 # NNFM: Northern Nigeria Flour Mills Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-11-30 to 2026-12-11 (10 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-11-30 to 2026-12-11 (10 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-11-
 - Profitable and growing profit: 0/2 [measured] net income ₦-3.74 billion (TTM); last full year ₦25.60 million (source: stockanalysis_fin)
 - Debt to equity: 0/2 [measured] missing: 'Debt / Equity' not collected
 - Free cash flow margin: 2/2 [measured] 11.4%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-11)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-14)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] missing: needs positive net income and operating cash flow
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] 2 of 9; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -54,7 +54,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-11-
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
 - Price / book: 1/2 [measured] 1.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 9.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
 - Margin of safety vs base value: 0/6 [measured] missing: no intrinsic value estimate
@@ -63,7 +63,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-11-
 
 - Management track record and governance (research): 1.1/4 [research] Borrowings rose from zero to N15.02bn.
   - Source: [Northern Nigeria Flour Mills reports lower FY profit at N112.7 million on softer revenue (Nairametrics)](https://nairametrics.com/2026/05/28/northern-nigeria-flour-mills-reports-lower-fy-profit-at-n112-7-million-on-softer-revenue/) (2026-05-28)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -29.5 points; ROIC -24.5% minus cost of capital (WACC) 5.0% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 3.4%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)

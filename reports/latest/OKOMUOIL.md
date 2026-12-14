@@ -1,6 +1,6 @@
 # OKOMUOIL: The Okomu Oil Palm Company Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: AGRICULTURE.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: AGRICULTURE.
 
 | | |
 |---|---|
@@ -21,7 +21,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 |---|---|---|---|
 | Bear | ₦228.16 | -77.7% | earnings ₦43.30 x 6.7 P/E (bear of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
 | Base | ₦387.60 | -62.1% | earnings ₦43.30 x 11.1 P/E (base of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦622.22 | -39.2% | earnings ₦43.30 x 20.1 P/E (bull of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bull | ₦623.88 | -39.0% | earnings ₦43.30 x 20.2 P/E (bull of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
 **Entry price range (guide):** buy below ₦329.46 (15% under base value); strong value below ₦271.32 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -67,17 +67,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 2.12x the peer median; P/E 23.6 vs 11.1 median of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 12.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 5.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 9.5x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -62.1% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -62.1% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (7.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Little debt (long-term loans N3.91bn), cash up 65% to N21.40bn, net current assets positive. Part of the Socfin group since 1990, RSPO certified.
   - Source: [Nairametrics H1 2026](https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/) (2026-07-29)
   - Source: [Socfin profile](https://socfin.com/dashboard/en/plantations-en/okomu-en/) (figures at 2023-12-31)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +62.2 points; ROIC 69.3% minus cost of capital (WACC) 7.2% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 51.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)
@@ -171,7 +171,7 @@ _Analyst price target published by stockanalysis.com: ₦1,353.25 (third-party e
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.1/20.1: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.1/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

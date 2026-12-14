@@ -1,6 +1,6 @@
 # ARADEL: Aradel Holdings Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
@@ -8,11 +8,11 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦1,159.40 (source: ngnmarket, 2026-12-11) |
-| Estimated value (base case) | ₦1,460.45 |
-| Margin of safety | 26.0% (price below value) |
+| Estimated value (base case) | ₦1,463.32 |
+| Margin of safety | 26.2% (price below value) |
 | Dividends, last 12 months | ₦30.00 per share (yield 2.6%) |
 | Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 2.6% is 0.12x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦931.23 million a day) |
-| P/E vs peers | 7.7 vs 17.2 median of the Oil And Gas group |
+| P/E vs peers | 7.7 vs 17.3 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
@@ -20,10 +20,10 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
 | Bear | ₦798.69 | -31.1% | earnings ₦150.29 x 9.4 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦1,460.45 | 26.0% | earnings ₦150.29 x 17.2 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦1,950.96 | 68.3% | earnings ₦150.29 x 23.1 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Base | ₦1,463.32 | 26.2% | earnings ₦150.29 x 17.3 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bull | ₦1,952.40 | 68.4% | earnings ₦150.29 x 23.2 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦1,241.38 (15% under base value); strong value below ₦1,022.31 (30% under).  
+**Entry price range (guide):** buy below ₦1,243.82 (15% under base value); strong value below ₦1,024.33 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,19 +63,19 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 **Valuation and margin of safety** (13.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.45x the peer median; P/E 7.7 vs 17.2 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
+- Price / earnings vs sector peers: 4/4 [measured] 0.45x the peer median; P/E 7.7 vs 17.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 37.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 2/2 [measured] 2.4x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 5/6 [measured] 26.0% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 5/6 [measured] 26.2% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (5.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Executed a transformational acquisition and moved from net debt of N475.1bn to net cash. But the Renaissance earnout created a N529.1bn charge, which cut 9M profit after tax to N43.3bn (-82.3%), and a N1.32trn liability remains under renegotiation. The interim dividend was cut from N10 to N7.
   - Source: [NGN Market 9M 2026](https://ngnmarket.com/blog/aradel-9m-revenue-jumps-633-to-n3-95trn-as-earnout-charge-cuts-profit-to-n43-3bn) (2026-11-02)
   - Source: [Aradel reports N3.95trn revenue, declares interim dividend (Daba Finance)](https://dabafinance.com/en/news/aradel-holdings-reports-n3-95-trillion-revenue-declares-interim-dividend-2026-11-02) (2026-11-03)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +37.1 points; ROIC 48.4% minus cost of capital (WACC) 11.3% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 7.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -172,7 +172,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.4/17.2/23.1: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.4/17.3/23.2: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

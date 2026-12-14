@@ -1,8 +1,8 @@
 # SEPLAT: Seplat Energy Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-17 to 2026-12-11 (61 trading days). Sector: OIL AND GAS.
 
-_Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,495.38 per USD (ngnmarket, 2026-12-11). Growth rates are those of the USD figures._
+_Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,489.71 per USD (ngnmarket, 2026-12-14). Growth rates are those of the USD figures._
 
 | | |
 |---|---|
@@ -10,22 +10,22 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | Points that could be checked | 82 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦15,918.60 (source: ngnmarket, 2026-12-11) |
-| Estimated value (base case) | ₦11,205.18 |
-| Margin of safety | -29.6% (price above value) |
+| Estimated value (base case) | ₦11,177.78 |
+| Margin of safety | -29.8% (price above value) |
 | Dividends, last 12 months | ₦971.54 per share (yield 6.1%) |
 | Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 6.1% is 0.28x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 116.5%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦1.30 billion a day) |
-| P/E vs peers | 20.1 vs 17.2 median of the Oil And Gas group |
+| P/E vs peers | 20.2 vs 17.3 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦6,196.49 | -61.1% | earnings ₦792.55 x 9.4 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦792.55 (capped at earnings per share) growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦11,205.18 | -29.6% | earnings ₦792.55 x 17.2 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦792.55 (capped at earnings per share) growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦14,773.68 | -7.2% | earnings ₦792.55 x 23.1 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦792.55 (capped at earnings per share) growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bear | ₦6,172.99 | -61.2% | earnings ₦789.55 x 9.4 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦789.55 (capped at earnings per share) growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Base | ₦11,177.78 | -29.8% | earnings ₦789.55 x 17.3 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦789.55 (capped at earnings per share) growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bull | ₦14,725.21 | -7.5% | earnings ₦789.55 x 23.2 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦789.55 (capped at earnings per share) growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦9,524.40 (15% under base value); strong value below ₦7,843.63 (30% under).  
+**Entry price range (guide):** buy below ₦9,501.12 (15% under base value); strong value below ₦7,824.45 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -55,29 +55,29 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Financial strength and earnings quality** (8.0/15)
 
-- Revenue growth (3-year, yearly): 2/2 [measured] 42.0%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,495.38 per USD, ngnmarket 2026-12-11), FY2025)
-- Profitable and growing profit: 2/2 [measured] net income ₦483.05 billion (TTM); last full year ₦239.47 billion (source: stockanalysis_fin (converted from USD at ₦1,495.38 per USD, ngnmarket 2026-12-11))
+- Revenue growth (3-year, yearly): 2/2 [measured] 42.0%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,489.71 per USD, ngnmarket 2026-12-14), FY2025)
+- Profitable and growing profit: 2/2 [measured] net income ₦481.22 billion (TTM); last full year ₦238.56 billion (source: stockanalysis_fin (converted from USD at ₦1,489.71 per USD, ngnmarket 2026-12-14))
 - Debt to equity: 0/2 [measured] missing: 'Debt / Equity' not collected
 - Free cash flow margin: 2/2 [measured] 24.7%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.82x; EPS ₦792.55 / dividend ₦971.54 (last 12 months) (source: stockanalysis_fin (converted from USD at ₦1,495.38 per USD, ngnmarket 2026-12-11), 2026-09-30)
-- Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 3.33x; operating cash flow ₦1.61 trillion / net income ₦483.05 billion (TTM) (source: stockanalysis_fin (converted from USD at ₦1,495.38 per USD, ngnmarket 2026-12-11), 2026-09-30)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.81x; EPS ₦789.55 / dividend ₦971.54 (last 12 months) (source: stockanalysis_fin (converted from USD at ₦1,489.71 per USD, ngnmarket 2026-12-14), 2026-09-30)
+- Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 3.33x; operating cash flow ₦1.60 trillion / net income ₦481.22 billion (TTM) (source: stockanalysis_fin (converted from USD at ₦1,489.71 per USD, ngnmarket 2026-12-14), 2026-09-30)
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] missing: 'Piotroski F-Score' not collected
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.17x the peer median; P/E 20.1 vs 17.2 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,495.38 per USD, ngnmarket 2026-12-11), 2026-12-11)
-- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,495.38 per USD, ngnmarket 2026-12-11), 2026-12-11)
-- Dividend yield: 2/4 [measured] 6.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
-- Free cash flow yield: 2/2 [measured] 12.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,495.38 per USD, ngnmarket 2026-12-11), 2026-12-11)
+- Price / earnings vs sector peers: 1/4 [measured] 1.17x the peer median; P/E 20.2 vs 17.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,489.71 per USD, ngnmarket 2026-12-14), 2026-12-11)
+- Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,489.71 per USD, ngnmarket 2026-12-14), 2026-12-11)
+- Dividend yield: 2/4 [measured] 6.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
+- Free cash flow yield: 2/2 [measured] 12.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,489.71 per USD, ngnmarket 2026-12-14), 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -29.6% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -29.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (3.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Repaid the MPNU acquisition facility on 27 Oct 2026; net debt/EBITDA 0.14x. Dividends of 40 US cents a share declared year to date, over $1bn since IPO. Leadership changed in June 2026: Tony Elumelu became chairman and Effiong Okon replaced Roger Brown as CEO, so the new team is untested.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/) (2026-10-29)
   - Source: [Tony Elumelu emerges Seplat chairman as Okon replaces Roger Brown (ThisDay)](https://www.thisdaylive.com/2026/06/10/tony-elumelu-emerges-seplat-chairman-as-okon-replaces-roger-brown/) (2026-06-10)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -89,7 +89,7 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Growth prospects and catalysts** (9.0/10)
 
-- Earnings per share growth (3-year, yearly): 4/4 [measured] 34.9%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,495.38 per USD, ngnmarket 2026-12-11), FY2025)
+- Earnings per share growth (3-year, yearly): 4/4 [measured] 34.9%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,489.71 per USD, ngnmarket 2026-12-14), FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 116.5%; 2023 total ₦95.76 to 2026 total ₦971.54 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 2/3 [research] ANOH gas ramp-up (gas revenue +19%) and guidance at the upper half of the range.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/) (2026-10-29)
@@ -172,11 +172,11 @@ Source: stockanalysis. 3-year dividend growth: 116.5%. Payout ratio: n/a ('Payou
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.4/17.2/23.1: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.4/17.3/23.2: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
-- Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,495.38 per USD (ngnmarket, 2026-12-11). Growth rates are those of the USD figures.
+- Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,489.71 per USD (ngnmarket, 2026-12-14). Growth rates are those of the USD figures.
 
 ## Missing information
 

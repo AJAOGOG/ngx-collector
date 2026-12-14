@@ -1,4 +1,4 @@
-# NGX watchlist report, 2026-12-11
+# NGX watchlist report, 2026-12-14
 
 Ranked by investment score (out of 100). "Checked" is how many of the 100 points had data behind them; a stock only gets a Buy/Avoid label when at least 70 could be checked. "Fit" (out of 10) is how well the stock serves a dividend-plus-growth portfolio: yield against T-bills, dividend growth, payment record and ease of trading. It is not part of the score.
 
@@ -14,7 +14,7 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 8 | [FCMB](FCMB.md) FCMB Group Plc | 65 | 98 | 5 | Hold/Monitor | ₦12.65 | ₦16.00 | 26.5% | 2.8% | 40.1% |
 | 9 | [ZENITHBANK](ZENITHBANK.md) Zenith Bank Plc | 64 | 98 | 6 | Hold/Monitor (weak case) | ₦106.00 | ₦101.13 | -4.6% | 9.7% | 44.5% |
 | 10 | [GTCO](GTCO.md) Guaranty Trust Holding Company Plc | 64 | 98 | 7 | Hold/Monitor (weak case) | ₦110.50 | ₦108.28 | -2.0% | 11.5% | 57.0% |
-| 11 | [ARADEL](ARADEL.md) Aradel Holdings Plc | 63 | 95 | 2 | Hold/Monitor (weak case) | ₦1,159.40 | ₦1,460.45 | 26.0% | 2.6% | n/a |
+| 11 | [ARADEL](ARADEL.md) Aradel Holdings Plc | 63 | 95 | 2 | Hold/Monitor (weak case) | ₦1,159.40 | ₦1,463.32 | 26.2% | 2.6% | n/a |
 | 12 | [VITAFOAM](VITAFOAM.md) Vitafoam Nigeria Plc | 63 | 99 | 6 | Hold/Monitor (weak case) | ₦130.00 | ₦91.76 | -29.4% | 2.3% | 33.3% |
 | 13 | [NASCON](NASCON.md) NASCON Allied Industries Plc | 62 | 97 | 5 | Hold/Monitor (weak case) | ₦159.00 | ₦112.64 | -29.2% | 3.8% | 45.2% |
 | 14 | [BETAGLAS](BETAGLAS.md) Beta Glass Plc | 62 | 98 | 5 | Hold/Monitor (weak case) | ₦511.50 | ₦440.04 | -14.0% | 1.4% | 83.3% |
@@ -23,7 +23,7 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 17 | [HBMNG](HBMNG.md) HBM Nigeria Plc (formerly Lafarge Africa; old code WAPCO) | 61 | 98 | 7 | Hold/Monitor (weak case) | ₦325.00 | ₦278.15 | -14.4% | 6.8% | 122.4% |
 | 18 | [CUSTODIAN](CUSTODIAN.md) Custodian Investment Plc | 60 | 95 | 5 | Hold/Monitor (weak case) | ₦68.00 | ₦81.38 | 19.7% | 4.0% | 57.8% |
 | 19 | [AIICO](AIICO.md) AIICO Insurance Plc | 59 | 95 | 5 | Hold/Monitor (weak case) | ₦3.88 | ₦2.97 | -23.4% | 3.1% | 58.7% |
-| 20 | [ETI](ETI.md) Ecobank Transnational Incorporated | 59 | 93 | 4 | Hold/Monitor (weak case) | ₦68.00 | ₦97.37 | 43.2% | 3.2% | 62.5% |
+| 20 | [ETI](ETI.md) Ecobank Transnational Incorporated | 59 | 93 | 4 | Hold/Monitor (weak case) | ₦68.00 | ₦97.03 | 42.7% | 3.2% | 62.5% |
 | 21 | [MAYBAKER](MAYBAKER.md) May & Baker Nigeria Plc | 58 | 97 | 4 | Hold/Monitor (weak case) | ₦40.30 | ₦24.79 | -38.5% | 1.2% | 18.6% |
 | 22 | [CONHALLPLC](CONHALLPLC.md) Consolidated Hallmark Holdings Plc | 58 | 97 | 5 | Hold/Monitor (weak case) | ₦6.93 | ₦12.78 | 84.4% | 2.2% | 71.0% |
 | 23 | [NAHCO](NAHCO.md) Nigerian Aviation Handling Company Plc | 58 | 97 | 6 | Hold/Monitor (weak case) | ₦128.00 | ₦84.13 | -34.3% | 4.9% | 81.2% |
@@ -49,8 +49,8 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 43 | [UACN](UACN.md) UAC of Nigeria Plc | 50 | 94 | 6 | Avoid | ₦164.40 | ₦55.89 | -66.0% | 0.6% | 65.7% |
 | 44 | [CILEASING](CILEASING.md) C & I Leasing Plc | 49 | 95 | 0 | Avoid | ₦5.30 | ₦5.45 | 2.8% | 3.8% | n/a |
 | 45 | [MCNICHOLS](MCNICHOLS.md) McNichols Plc | 49 | 95 | 5 | Avoid | ₦3.80 | ₦2.60 | -31.6% | 1.6% | 81.7% |
-| 46 | [SEPLAT](SEPLAT.md) Seplat Energy Plc | 49 | 82 | 6 | Avoid | ₦15,918.60 | ₦11,205.18 | -29.6% | 6.1% | 116.5% |
-| 47 | [AIRTELAFRI](AIRTELAFRI.md) Airtel Africa Plc | 49 | 83 | 5 | Avoid | ₦6,258.20 | ₦1,998.54 | -68.1% | 1.6% | 66.9% |
+| 46 | [SEPLAT](SEPLAT.md) Seplat Energy Plc | 49 | 82 | 6 | Avoid | ₦15,918.60 | ₦11,177.78 | -29.8% | 6.1% | 116.5% |
+| 47 | [AIRTELAFRI](AIRTELAFRI.md) Airtel Africa Plc | 49 | 83 | 5 | Avoid | ₦6,258.20 | ₦1,991.91 | -68.2% | 1.6% | 66.9% |
 | 48 | [JAIZBANK](JAIZBANK.md) Jaiz Bank Plc | 48 | 88 | 6 | Avoid | ₦7.15 | ₦2.77 | -61.3% | 1.5% | 30.1% |
 | 49 | [NPFMCRFBK](NPFMCRFBK.md) NPF Microfinance Bank Plc | 48 | 89 | 4 | Avoid | ₦4.50 | ₦3.65 | -18.8% | 4.4% | 26.0% |
 | 50 | [MEYER](MEYER.md) Meyer Plc | 47 | 94 | 0 | Avoid | ₦15.80 | ₦10.05 | -36.4% | 2.8% | n/a |
@@ -62,13 +62,13 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 56 | [SFSREIT](SFSREIT.md) SFS Real Estate Investment Trust | 42 | 84 | 4 | Avoid | ₦418.75 | ₦312.39 | -25.4% | 6.8% | 49.6% |
 | 57 | [JBERGER](JBERGER.md) Julius Berger Nigeria Plc | 42 | 97 | 4 | Avoid | ₦279.80 | ₦94.99 | -66.1% | 1.5% | 19.3% |
 | 58 | [UPL](UPL.md) University Press Plc | 42 | 95 | 4 | Avoid | ₦4.40 | ₦2.91 | -33.9% | 4.1% | 21.6% |
-| 59 | [JAPAULGOLD](JAPAULGOLD.md) Japaul Gold & Ventures Plc | 42 | 93 | 1 | Avoid | ₦2.30 | ₦2.76 | 19.9% | 0.0% | n/a |
+| 59 | [JAPAULGOLD](JAPAULGOLD.md) Japaul Gold & Ventures Plc | 42 | 93 | 1 | Avoid | ₦2.30 | ₦2.76 | 20.1% | 0.0% | n/a |
 | 60 | [ABCTRANS](ABCTRANS.md) ABC Transport Plc | 41 | 97 | 2 | Avoid | ₦5.30 | ₦2.26 | -57.4% | 1.1% | 58.7% |
 | 61 | [MANSARD](MANSARD.md) AXA Mansard Insurance Plc | 41 | 96 | 5 | Avoid | ₦11.00 | ₦7.01 | -36.3% | 0.0% | 13.2% |
 | 62 | [MECURE](MECURE.md) Mecure Industries Plc | 41 | 93 | 0 | Avoid | ₦56.20 | ₦11.94 | -78.8% | 0.6% | n/a |
 | 63 | [MOFIREIF](MOFIREIF.md) MOFI Real Estate Investment Fund (MREIF) | 40 | 67 | 3 | Not enough data to classify | ₦100.00 | ₦114.17 | 14.2% | 18.3% | n/a |
 | 64 | [FIDELITYBK](FIDELITYBK.md) Fidelity Bank Plc | 40 | 89 | 6 | Avoid | ₦19.45 | ₦15.53 | -20.2% | 0.0% | 40.6% |
-| 65 | [ETERNA](ETERNA.md)  | 37 | 65 | 3 | Not enough data to classify | ₦35.20 | ₦46.27 | 31.4% | 1.4% | 49.4% |
+| 65 | [ETERNA](ETERNA.md)  | 37 | 65 | 3 | Not enough data to classify | ₦35.20 | ₦46.36 | 31.7% | 1.4% | 49.4% |
 | 66 | [INTBREW](INTBREW.md) International Breweries Plc | 37 | 92 | 2 | Avoid | ₦8.70 | ₦2.52 | -71.1% | 5.7% | n/a |
 | 67 | [INFINITY](INFINITY.md) Infinity Trust Mortgage Bank Plc | 37 | 88 | 4 | Avoid | ₦11.25 | ₦3.49 | -69.0% | 3.1% | 126.8% |
 | 68 | [UBA](UBA.md) United Bank for Africa Plc | 36 | 94 | 6 | Avoid | ₦36.10 | ₦28.53 | -21.0% | 0.0% | 48.1% |
@@ -80,10 +80,10 @@ Ranked by investment score (out of 100). "Checked" is how many of the 100 points
 | 74 | [FIRSTHOLDCO](FIRSTHOLDCO.md) FirstHoldco Plc | 34 | 98 | 6 | Avoid | ₦101.00 | ₦30.49 | -69.8% | 0.0% | 19.7% |
 | 75 | [AFRIPRUD](AFRIPRUD.md) Africa Prudential Plc | 34 | 92 | 4 | Avoid | ₦10.50 | ₦5.89 | -43.9% | 4.8% | 40.9% |
 | 76 | [NREIT](NREIT.md) Nigeria Real Estate Investment Trust (Chapel Hill Denham) | 33 | 75 | 0 | Avoid | ₦113.00 | ₦67.45 | -40.3% | 2.9% | n/a |
-| 77 | [TOTAL](TOTAL.md) TotalEnergies Marketing Nigeria Plc | 32 | 92 | 5 | Avoid | ₦518.40 | ₦309.28 | -40.3% | 0.0% | 21.7% |
-| 78 | [CNIF](CNIF.md) Coronation Infrastructure Fund | 31 | 78 | 1 | Avoid | ₦154.30 | ₦83.86 | -45.6% | 5.9% | n/a |
-| 79 | [CHAMS](CHAMS.md) Chams Holding Company Plc | 31 | 89 | 1 | Avoid | ₦3.00 | ₦0.49 | -83.7% | 1.0% | n/a |
-| 80 | [CONOIL](CONOIL.md) Conoil Plc | 31 | 96 | 4 | Avoid | ₦208.00 | ₦78.82 | -62.1% | 1.0% | 11.9% |
+| 77 | [TOTAL](TOTAL.md) TotalEnergies Marketing Nigeria Plc | 32 | 92 | 5 | Avoid | ₦518.40 | ₦309.97 | -40.2% | 0.0% | 21.7% |
+| 78 | [CONOIL](CONOIL.md) Conoil Plc | 32 | 96 | 4 | Avoid | ₦208.00 | ₦78.99 | -62.0% | 1.0% | 11.9% |
+| 79 | [CNIF](CNIF.md) Coronation Infrastructure Fund | 31 | 78 | 1 | Avoid | ₦154.30 | ₦83.86 | -45.6% | 5.9% | n/a |
+| 80 | [CHAMS](CHAMS.md) Chams Holding Company Plc | 31 | 89 | 1 | Avoid | ₦3.00 | ₦0.49 | -83.7% | 1.0% | n/a |
 | 81 | [GEREGU](GEREGU.md) Geregu Power Plc | 30 | 94 | 3 | Avoid | ₦825.70 | ₦26.58 | -96.8% | 1.1% | 4.0% |
 | 82 | [SOVRENINS](SOVRENINS.md) Sovereign Trust Insurance Plc | 28 | 93 | 1 | Avoid | ₦2.25 | ₦0.88 | -61.0% | 0.0% | n/a |
 | 83 | [CHAMPION](CHAMPION.md) Champion Breweries Plc | 26 | 95 | 1 | Avoid | ₦9.55 | ₦0.61 | -93.6% | 0.7% | n/a |
@@ -104,33 +104,30 @@ Each stock's earnings value uses its peer group's P/E: lower quartile (bear), me
 
 | Peer group | Stocks with a usable P/E | Bear | Base | Bull |
 |---|---|---|---|---|
-| Agriculture | 2 (too few: whole market used) | 6.7 | 11.1 | 20.1 |
+| Agriculture | 2 (too few: whole market used) | 6.7 | 11.1 | 20.2 |
 | Banks | 12 | 4.1 | 5.2 | 5.7 |
-| Conglomerates | 3 (too few: whole market used) | 6.7 | 11.1 | 20.1 |
-| Construction/Real Estate | 1 (too few: whole market used) | 6.7 | 11.1 | 20.1 |
+| Conglomerates | 3 (too few: whole market used) | 6.7 | 11.1 | 20.2 |
+| Construction/Real Estate | 1 (too few: whole market used) | 6.7 | 11.1 | 20.2 |
 | Consumer Goods | 9 | 9.5 | 11.3 | 21.9 |
-| Healthcare | 3 (too few: whole market used) | 6.7 | 11.1 | 20.1 |
-| ICT | 4 (too few: whole market used) | 6.7 | 11.1 | 20.1 |
+| Healthcare | 3 (too few: whole market used) | 6.7 | 11.1 | 20.2 |
+| ICT | 4 (too few: whole market used) | 6.7 | 11.1 | 20.2 |
 | Industrial Goods | 7 | 14.2 | 15.5 | 16.6 |
 | Insurance and other financials | 13 | 6.7 | 8.0 | 20.5 |
-| Investment | 1 (too few: whole market used) | 6.7 | 11.1 | 20.1 |
-| Natural Resources | 2 (too few: whole market used) | 6.7 | 11.1 | 20.1 |
-| Oil And Gas | 6 | 9.4 | 17.2 | 23.1 |
+| Investment | 1 (too few: whole market used) | 6.7 | 11.1 | 20.2 |
+| Natural Resources | 2 (too few: whole market used) | 6.7 | 11.1 | 20.2 |
+| Oil And Gas | 6 | 9.4 | 17.3 | 23.2 |
 | Services | 9 | 6.7 | 11.0 | 15.1 |
-| Utilities | 1 (too few: whole market used) | 6.7 | 11.1 | 20.1 |
-| Whole market | 73 | 6.7 | 11.1 | 20.1 |
+| Utilities | 1 (too few: whole market used) | 6.7 | 11.1 | 20.2 |
+| Whole market | 73 | 6.7 | 11.1 | 20.2 |
 
 ## Alerts since the last report
 
-- **UCAP** classification changed: Hold/Monitor (weak case) to Hold/Monitor.
-- **FCMB** classification changed: Hold/Monitor (weak case) to Hold/Monitor.
-- **JAIZBANK** price moved 10.0% (₦6.50 to ₦7.15).
+- No major changes.
 
 ## Dividend calendar (upcoming)
 
 | Stock | Amount | Qualification (ex) date | Payment date |
 |---|---|---|---|
-| AIRTELAFRI | ₦41.77 | 2026-11-13 | 2026-12-11 |
 | CONOIL | ₦2.00 | 2026-12-07 | 2026-12-29 |
 | SEPLAT | ₦317.00 | 2026-12-09 | 2026-12-22 |
 | NREIT | ₦1.52 | 2026-12-11 | 2026-12-21 |

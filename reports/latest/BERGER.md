@@ -1,6 +1,6 @@
 # BERGER: Berger Paints Nigeria Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
@@ -65,17 +65,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 1.63x the peer median; P/E 25.2 vs 15.5 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 0/2 [measured] 7.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 1.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 1.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 1/2 [measured] 5.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 14.5x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -62.7% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -62.7% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (7.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Raised the FY2025 dividend 37.5% and declared a 50 kobo interim in 2026; borrowings halved to N110.54m. Admin costs rose 60.5%.
   - Source: [Berger Paints 9M pre-tax profit rises 14.8% to N1.68 billion, declares dividend (Nairametrics)](https://nairametrics.com/2026/10/31/berger-paints-9m-pre-tax-profit-rises-14-8-to-n1-68-billion-declares-dividend/) (2026-10-31)
   - Source: [Berger Paints grows profit by 157 percent, raises dividend by 37.5 percent (AllAfrica)](https://allafrica.com/stories/202605220219.html) (2026-05-22)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +37.3 points; ROIC 48.1% minus cost of capital (WACC) 10.8% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 21.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)

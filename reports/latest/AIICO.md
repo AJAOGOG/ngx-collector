@@ -1,6 +1,6 @@
 # AIICO: AIICO Insurance Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -65,17 +65,17 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.84x the peer median; P/E 6.7 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 3.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 3.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 54.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 2/2 [measured] 1.0x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 0/6 [measured] -23.4% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 0/6 [measured] -23.4% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Kept its composite licence without a capital raise under the new insurance law. Insurance service expenses rose 22.3% and other expenses nearly doubled.
   - Source: [AIICO retains composite licence without capital raise, posts solid Q2 performance (Vanguard)](https://www.vanguardngr.com/2026/08/aiico-retains-composite-licence-without-capital-raise-posts-solid-q2-performance/amp/) (2026-08)
   - Source: [AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)](https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/) (2026-11-01)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +77.9 points; ROIC 83.1% minus cost of capital (WACC) 5.2% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 5.6%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

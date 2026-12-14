@@ -1,6 +1,6 @@
 # CILEASING: C & I Leasing Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
@@ -66,16 +66,16 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.61x the peer median; P/E 6.7 vs 11.0 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Price / book: 2/2 [measured] 0.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 18.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 1/2 [measured] 4.0x; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- Margin of safety vs base value: 3/6 [measured] 2.8% (source: this report's valuation, 2026-12-11)
+- Margin of safety vs base value: 3/6 [measured] 2.8% (source: this report's valuation, 2026-12-14)
 
 **Management, governance and capital allocation** (2.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Filings were delayed in some jurisdictions; the board set up a compliance unit. FY2025 results came out in May 2026.
   - Source: [C&I Leasing posts N3.9bn profit as revenue climbs to N50.2bn in 2025 (Nairametrics)](https://nairametrics.com/2026/05/22/ci-leasing-posts-n3-9bn-profit-as-revenue-climbs-to-n50-2bn-in-2025/) (2026-05-22)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -1.1 points; ROIC 13.7% minus cost of capital (WACC) 14.8% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 20.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 198.1%; as published by the source (source: stockanalysis_fin, 2026-12-07)

@@ -1,6 +1,6 @@
 # CUTIX: Cutix Plc
 
-Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-14**. Price data up to 2026-12-11; price history 2026-09-18 to 2026-12-11 (60 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 - Profitable and growing profit: 0/2 [measured] net income ₦-209.57 million (TTM); last full year ₦-198.02 million (source: stockanalysis_fin)
 - Debt to equity: 2/2 [measured] 0.44x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Free cash flow margin: 2/2 [measured] 28.6%; TTM (source: stockanalysis_fin, 2026-10-31)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-11)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-14)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] missing: needs positive net income and operating cash flow
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] 4 of 9; as published by the source (source: stockanalysis_fin, 2026-12-07)
 
@@ -54,7 +54,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
 - Price / book: 0/2 [measured] 4.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-11)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-11)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
 - Free cash flow yield: 2/2 [measured] 27.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-11)
 - Enterprise value / EBITDA: 0/2 [measured] 19.6x; as published by the source (source: stockanalysis_fin, 2026-12-07)
 - Margin of safety vs base value: 0/6 [measured] missing: no intrinsic value estimate
@@ -63,7 +63,7 @@ Report date: **2026-12-11**. Price data up to 2026-12-11; price history 2026-09-
 
 - Management track record and governance (research): 1.1/4 [research] Paid a N704.53m dividend while finance costs rose 170.68% to N1.04bn; retained earnings now negative.
   - Source: [Cutix posts pre-tax loss of N47.9 million FY 2026 as finance costs surge (Nairametrics)](https://nairametrics.com/2026/05/31/cutix-posts-pre-tax-loss-of-n47-9-million-fy-2026-as-finance-costs-surge/) (2026-05-31)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-11)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -1.2 points; ROIC 8.8% minus cost of capital (WACC) 10.0% (source: stockanalysis_fin, 2026-12-07)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-07)
