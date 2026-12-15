@@ -1,17 +1,17 @@
 # UPL: University Press Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: SERVICES.
+Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-18 to 2026-12-15 (62 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **42 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦4.35 (source: ngnmarket, 2026-12-14) |
+| Current share price | ₦4.35 (source: ngnmarket, 2026-12-15) |
 | Estimated value (base case) | ₦2.88 |
 | Margin of safety | -33.8% (price above value) |
 | Dividends, last 12 months | ₦0.18 per share (yield 4.1%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.1% is 0.19x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 21.6%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦1.24 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.1% is 0.19x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 21.6%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦1.14 million a day) |
 | P/E vs peers | 10.9 vs 10.9 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -64,18 +64,18 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Valuation and margin of safety** (9.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 10.9 vs 10.9 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Price / book: 2/2 [measured] 0.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Dividend yield: 1/4 [measured] 4.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
-- Free cash flow yield: 2/2 [measured] 15.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 10.9 vs 10.9 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Price / book: 2/2 [measured] 0.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Dividend yield: 1/4 [measured] 4.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
+- Free cash flow yield: 2/2 [measured] 15.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-15)
 - Enterprise value / EBITDA: 2/2 [measured] 3.7x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -33.8% (source: this report's valuation, 2026-12-14)
+- Margin of safety vs base value: 0/6 [measured] -33.8% (source: this report's valuation, 2026-12-15)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] No finance costs; dividend raised to 18 kobo. Inventory is 39% of assets and cash fell 6%.
   - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -1.3 points; ROIC 2.8% minus cost of capital (WACC) 4.2% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 26.9%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.4%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -99,16 +99,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -7.2% (source: ngnmarket, stockanalysis, 2026-12-14)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-14)
-- 3-month price trend positive: 0/1 [measured] -13.0% (source: ngnmarket, stockanalysis, 2026-12-14)
-- MACD momentum positive: 0/1 [measured] -0.04; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
-- Trading volume rising: 0/1 [measured] -43.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price above 50-day average: 0/1 [measured] -6.9% (source: ngnmarket, stockanalysis, 2026-12-15)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-15)
+- 3-month price trend positive: 0/1 [measured] -13.0% (source: ngnmarket, stockanalysis, 2026-12-15)
+- MACD momentum positive: 0/1 [measured] -0.04; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-15)
+- Trading volume rising: 0/1 [measured] -39.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-15)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 65.2%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
-- Largest fall from a high: 1/1 [measured] -18.4%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price volatility: 0/1 [measured] 64.7%; annualised, from 62 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
+- Largest fall from a high: 1/1 [measured] -18.4%; over 62 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.70; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -116,7 +116,7 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.24 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Average value traded per day: 0/3 [measured] ₦1.14 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Free float at least 20% of shares: 1/1 [measured] 56.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -128,12 +128,12 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 | 3-month return | -13.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦4.69 |
-| 200-day average price | n/a (needs 200 trading days, have 61) |
+| 50-day average price | ₦4.67 |
+| 200-day average price | n/a (needs 200 trading days, have 62) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 65.2% |
+| Volatility (yearly) | 64.7% |
 | Largest fall from a high | -18.4% |
-| Average value traded per day | ₦1.24 million |
+| Average value traded per day | ₦1.14 million |
 | Support / resistance (recent low / high) | ₦4.20 / ₦5.15 |
 
 ## Dividends

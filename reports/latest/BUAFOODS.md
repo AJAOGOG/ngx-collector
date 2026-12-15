@@ -1,17 +1,17 @@
 # BUAFOODS: BUA Foods Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-17 to 2026-12-14 (62 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-17 to 2026-12-15 (63 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **54 / 100** |
 | Points that could be checked | 100 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦760.60 (source: ngnmarket, 2026-12-14) |
-| Estimated value (base case) | ₦332.19 |
-| Margin of safety | -56.3% (price above value) |
+| Current share price | ₦760.60 (source: ngnmarket, 2026-12-15) |
+| Estimated value (base case) | ₦331.07 |
+| Margin of safety | -56.5% (price above value) |
 | Dividends, last 12 months | ₦28.00 per share (yield 3.7%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.7% is 0.17x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 83.9%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦23.30 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.7% is 0.17x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 83.9%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦22.63 million a day) |
 | P/E vs peers | 24.3 vs 11.3 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -19,11 +19,11 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦241.08 | -68.3% | earnings ₦31.31 x 9.8 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦28.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦332.19 | -56.3% | earnings ₦31.31 x 11.3 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦28.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bear | ₦238.28 | -68.7% | earnings ₦31.31 x 9.6 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦28.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Base | ₦331.07 | -56.5% | earnings ₦31.31 x 11.3 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦28.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
 | Bull | ₦541.29 | -28.8% | earnings ₦31.31 x 21.9 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦28.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦282.36 (15% under base value); strong value below ₦232.53 (30% under).  
+**Entry price range (guide):** buy below ₦281.41 (15% under base value); strong value below ₦231.75 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,18 +63,18 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 2.14x the peer median; P/E 24.3 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Price / book: 0/2 [measured] 20.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Dividend yield: 1/4 [measured] 3.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
-- Free cash flow yield: 1/2 [measured] 5.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Price / earnings vs sector peers: 0/4 [measured] 2.16x the peer median; P/E 24.3 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Price / book: 0/2 [measured] 20.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Dividend yield: 1/4 [measured] 3.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
+- Free cash flow yield: 1/2 [measured] 5.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-15)
 - Enterprise value / EBITDA: 0/2 [measured] 19.3x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -56.3% (source: this report's valuation, 2026-12-14)
+- Margin of safety vs base value: 0/6 [measured] -56.5% (source: this report's valuation, 2026-12-15)
 
 **Management, governance and capital allocation** (7.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Cut borrowings 19.52% to N315.22bn and raised cash to N132.99bn. Net finance costs still rose 146%. MD Ayodele Abioye blamed softer prices and demand for the revenue drop.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/30/bua-foods-cost-cuts-lift-pre-tax-profit-to-n480-52-billion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +75.9 points; ROIC 81.2% minus cost of capital (WACC) 5.3% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 68.6%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -98,16 +98,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-14)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-14)
-- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-14)
-- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
-- Trading volume rising: 0/1 [measured] -58.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-15)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-15)
+- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-15)
+- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-15)
+- Trading volume rising: 0/1 [measured] -58.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-15)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 0.0%; annualised, from 62 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
-- Largest fall from a high: 1/1 [measured] 0.0%; over 62 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price volatility: 1/1 [measured] 0.0%; annualised, from 63 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
+- Largest fall from a high: 1/1 [measured] 0.0%; over 63 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Interest cover: 1/1 [measured] 16.3x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 16.09; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦23.30 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Average value traded per day: 1/3 [measured] ₦22.63 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Free float at least 20% of shares: 0/1 [measured] 4.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] Listed among nine NGX 30 stocks with a free float below 20%. The press describes the share price as driven by the controlling shareholder.
   - Source: [Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)](https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/) (2026-11-20)
@@ -130,11 +130,11 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦760.60 |
-| 200-day average price | n/a (needs 200 trading days, have 62) |
+| 200-day average price | n/a (needs 200 trading days, have 63) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦23.30 million |
+| Average value traded per day | ₦22.63 million |
 | Support / resistance (recent low / high) | ₦760.60 / ₦760.60 |
 
 ## Dividends
@@ -172,7 +172,7 @@ _Analyst price target published by stockanalysis.com: ₦907.76 (third-party est
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.8/11.3/21.9: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.6/11.3/21.9: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

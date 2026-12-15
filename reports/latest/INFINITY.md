@@ -1,17 +1,17 @@
 # INFINITY: Infinity Trust Mortgage Bank Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-18 to 2026-12-15 (62 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **37 / 100** |
 | Points that could be checked | 89 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦11.25 (source: ngnmarket, 2026-12-14) |
+| Current share price | ₦11.25 (source: ngnmarket, 2026-12-15) |
 | Estimated value (base case) | ₦3.35 |
 | Margin of safety | -70.2% (price above value) |
 | Dividends, last 12 months | ₦0.35 per share (yield 3.1%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.1% is 0.14x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 126.8%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦70,312.50 a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.1% is 0.14x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 126.8%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦71,128.69 a day) |
 | P/E vs peers | 28.8 vs 7.3 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -19,9 +19,9 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦2.38 | -78.8% | earnings ₦0.39 x 6.6 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.35 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Bear | ₦2.36 | -79.1% | earnings ₦0.39 x 6.5 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.35 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
 | Base | ₦3.35 | -70.2% | earnings ₦0.39 x 7.3 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦6.37 | -43.3% | earnings ₦0.39 x 20.0 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bull | ₦6.46 | -42.5% | earnings ₦0.39 x 20.5 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
 **Entry price range (guide):** buy below ₦2.85 (15% under base value); strong value below ₦2.34 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -63,18 +63,18 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 3.97x the peer median; P/E 28.8 vs 7.3 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Price / book: 0/2 [measured] 7.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Dividend yield: 1/4 [measured] 3.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
-- Free cash flow yield: 0/2 [measured] -8.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Price / earnings vs sector peers: 0/4 [measured] 3.97x the peer median; P/E 28.8 vs 7.3 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Price / book: 0/2 [measured] 7.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Dividend yield: 1/4 [measured] 3.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
+- Free cash flow yield: 0/2 [measured] -8.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-15)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -70.2% (source: this report's valuation, 2026-12-14)
+- Margin of safety vs base value: 0/6 [measured] -70.2% (source: this report's valuation, 2026-12-15)
 
 **Management, governance and capital allocation** (4.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Steady profit growth; operating cash outflow of N5.80bn as lending grew.
   - Source: [Infinity Trust Bank's 9M 2026 pre-tax profit rises 27% to N2.76 billion (Nairametrics)](https://nairametrics.com/2026/10/27/infinity-trust-banks-9m-2026-pre-tax-profit-rises-27-to-n2-76-billion/) (2026-10-27)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -98,23 +98,23 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-14)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-14)
-- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-14)
-- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
-- Trading volume rising: 0/1 [measured] -47.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-15)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-15)
+- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-15)
+- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-15)
+- Trading volume rising: 0/1 [measured] -25.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-15)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 2/2 [measured] 0.0%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
-- Largest fall from a high: 1/1 [measured] 0.0%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price volatility: 2/2 [measured] 0.0%; annualised, from 62 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
+- Largest fall from a high: 1/1 [measured] 0.0%; over 62 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Infinity Trust Bank's 9M 2026 pre-tax profit rises 27% to N2.76 billion (Nairametrics)](https://nairametrics.com/2026/10/27/infinity-trust-banks-9m-2026-pre-tax-profit-rises-27-to-n2-76-billion/) (2026-10-27)
 
 **Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦70,312.50; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Average value traded per day: 0/3 [measured] ₦71,128.69; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Free float at least 20% of shares: 0/1 [measured] 10.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -127,11 +127,11 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦11.25 |
-| 200-day average price | n/a (needs 200 trading days, have 61) |
+| 200-day average price | n/a (needs 200 trading days, have 62) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦70,312.50 |
+| Average value traded per day | ₦71,128.69 |
 | Support / resistance (recent low / high) | ₦11.25 / ₦11.25 |
 
 ## Dividends
@@ -166,7 +166,7 @@ Source: stockanalysis. 3-year dividend growth: 126.8%. Payout ratio: 45.3%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.6/7.3/20.0: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.5/7.3/20.5: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

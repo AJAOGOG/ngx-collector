@@ -1,17 +1,17 @@
 # HONYFLOUR: Honeywell Flour Mills Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-18 to 2026-12-14 (61 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-18 to 2026-12-15 (62 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **51 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦33.00 (source: ngnmarket, 2026-12-14) |
-| Estimated value (base case) | ₦27.93 |
-| Margin of safety | -15.4% (price above value) |
+| Current share price | ₦33.00 (source: ngnmarket, 2026-12-15) |
+| Estimated value (base case) | ₦27.76 |
+| Margin of safety | -15.9% (price above value) |
 | Dividends, last 12 months | ₦0.20 per share (yield 0.6%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 0.6% is 0.03x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 2/2 (average ₦236.94 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 0.6% is 0.03x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 2/2 (average ₦214.95 million a day) |
 | P/E vs peers | 7.0 vs 11.3 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -19,11 +19,11 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦23.81 | -27.8% | earnings ₦4.73 x 9.8 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.20 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦27.93 | -15.4% | earnings ₦4.73 x 11.3 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.20 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bear | ₦23.39 | -29.1% | earnings ₦4.73 x 9.6 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.20 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Base | ₦27.76 | -15.9% | earnings ₦4.73 x 11.3 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.20 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
 | Bull | ₦53.28 | 61.4% | earnings ₦4.73 x 21.9 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.20 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦23.74 (15% under base value); strong value below ₦19.55 (30% under).  
+**Entry price range (guide):** buy below ₦23.59 (15% under base value); strong value below ₦19.43 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,19 +63,19 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Valuation and margin of safety** (7.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.0 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Dividend yield: 0/4 [measured] 0.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
-- Free cash flow yield: 2/2 [measured] 29.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.0 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Dividend yield: 0/4 [measured] 0.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
+- Free cash flow yield: 2/2 [measured] 29.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-15)
 - Enterprise value / EBITDA: 1/2 [measured] 6.3x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -15.4% (source: this report's valuation, 2026-12-14)
+- Margin of safety vs base value: 0/6 [measured] -15.9% (source: this report's valuation, 2026-12-15)
 
 **Management, governance and capital allocation** (5.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Pays a 20 kobo dividend. Borrowings up 61% to N52.27bn, mostly short-term, capex up to N21.47bn, and N89.74bn of intercompany loan receivables.
   - Source: [Honeywell Flour Mills H1 2027 pre-tax profit jumps 1115% to N31.40 billion as revenue rises 41% (Nairametrics)](https://nairametrics.com/2026/10/31/honeywell-flour-mills-h1-2027-pre-tax-profit-jumps-1115-to-n31-40-billion-as-revenue-rises-41/) (2026-10-31)
   - Source: [Honeywell Flour's FY 2026 profit hits N21.9 billion, declares 20 kobo dividend (Nairametrics)](https://nairametrics.com/2026/05/31/honeywell-flours-fy-2026-profit-hits-n21-9-billion-declares-20-kobo-dividend/) (2026-05-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +34.5 points; ROIC 38.6% minus cost of capital (WACC) 4.1% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 2.0%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -99,16 +99,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 1/1 [measured] 20.9% (source: ngnmarket, stockanalysis, 2026-12-14)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 22 (source: ngnmarket, stockanalysis, 2026-12-14)
-- 3-month price trend positive: 1/1 [measured] 111.5% (source: ngnmarket, stockanalysis, 2026-12-14)
-- MACD momentum positive: 0/1 [measured] -0.79; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
-- Trading volume rising: 0/1 [measured] -66.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price above 50-day average: 1/1 [measured] 19.5% (source: ngnmarket, stockanalysis, 2026-12-15)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 16 (source: ngnmarket, stockanalysis, 2026-12-15)
+- 3-month price trend positive: 1/1 [measured] 111.5% (source: ngnmarket, stockanalysis, 2026-12-15)
+- MACD momentum positive: 0/1 [measured] -0.74; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-15)
+- Trading volume rising: 0/1 [measured] -70.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-15)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 60.5%; annualised, from 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
-- Largest fall from a high: 1/1 [measured] -14.3%; over 61 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price volatility: 0/1 [measured] 60.0%; annualised, from 62 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
+- Largest fall from a high: 1/1 [measured] -14.3%; over 62 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Interest cover: 1/1 [measured] 16.5x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.49; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Large intercompany loans to group companies (N89.74bn).
@@ -116,7 +116,7 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦236.94 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Average value traded per day: 2/3 [measured] ₦214.95 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Free float at least 20% of shares: 0/1 [measured] 14.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -128,12 +128,12 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 | 3-month return | 111.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦27.30 |
-| 200-day average price | n/a (needs 200 trading days, have 61) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 22 |
-| Volatility (yearly) | 60.5% |
+| 50-day average price | ₦27.62 |
+| 200-day average price | n/a (needs 200 trading days, have 62) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 16 |
+| Volatility (yearly) | 60.0% |
 | Largest fall from a high | -14.3% |
-| Average value traded per day | ₦236.94 million |
+| Average value traded per day | ₦214.95 million |
 | Support / resistance (recent low / high) | ₦15.65 / ₦38.50 |
 
 ## Dividends
@@ -164,7 +164,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.8/11.3/21.9: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.6/11.3/21.9: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

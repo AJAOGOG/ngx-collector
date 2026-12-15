@@ -1,31 +1,31 @@
 # STANBIC: Stanbic IBTC Holdings Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-17 to 2026-12-14 (62 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-17 to 2026-12-15 (63 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **68 / 100** |
+| **Investment score** | **67 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
-| Current share price | ₦156.00 (source: ngnmarket, 2026-12-14) |
-| Estimated value (base case) | ₦132.05 |
-| Margin of safety | -15.4% (price above value) |
+| Current share price | ₦156.00 (source: ngnmarket, 2026-12-15) |
+| Estimated value (base case) | ₦130.92 |
+| Margin of safety | -16.1% (price above value) |
 | Dividends, last 12 months | ₦8.50 per share (yield 5.4%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 5.4% is 0.25x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 34.4%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦965.80 million a day) |
-| P/E vs peers | 5.3 vs 5.2 median of the Banks group |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 5.4% is 0.25x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 34.4%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦806.40 million a day) |
+| P/E vs peers | 5.3 vs 5.1 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦102.45 | -34.3% | earnings ₦29.40 x 4.0 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.52 P/B justified by 37.9% ROE (5.0% growth) |
-| Base | ₦132.05 | -15.4% | earnings ₦29.40 x 5.2 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.68 P/B justified by 37.9% ROE (10.0% growth) |
-| Bull | ₦156.17 | 0.1% | earnings ₦29.40 x 5.8 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.98 P/B justified by 37.9% ROE (15.0% growth) |
+| Bear | ₦102.31 | -34.4% | earnings ₦29.40 x 4.0 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.52 P/B justified by 37.9% ROE (5.0% growth) |
+| Base | ₦130.92 | -16.1% | earnings ₦29.40 x 5.1 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.68 P/B justified by 37.9% ROE (10.0% growth) |
+| Bull | ₦155.76 | -0.2% | earnings ₦29.40 x 5.8 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦8.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% averaged with book value ₦89.26 x 1.98 P/B justified by 37.9% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦112.25 (15% under base value); strong value below ₦92.44 (30% under).  
+**Entry price range (guide):** buy below ₦111.28 (15% under base value); strong value below ₦91.64 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -39,10 +39,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
-| **Total** | **67.6 / 100** | **96 of 100** |
+| **Total** | **66.6 / 100** | **96 of 100** |
 
 ### Why each score
 
@@ -66,11 +66,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 1.03x the peer median; P/E 5.3 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Price / book: 1/2 [measured] 1.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Dividend yield: 1/4 [measured] 5.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
-- Price/book vs what its return on equity justifies: 1/4 [measured] 1.04x; price/book 1.75 vs 1.68 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -15.4% (source: this report's valuation, 2026-12-14)
+- Price / earnings vs sector peers: 2/4 [measured] 1.05x the peer median; P/E 5.3 vs 5.1 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Price / book: 1/2 [measured] 1.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Dividend yield: 1/4 [measured] 5.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
+- Price/book vs what its return on equity justifies: 1/4 [measured] 1.04x; price/book 1.75 vs 1.68 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Margin of safety vs base value: 0/6 [measured] -16.1% (source: this report's valuation, 2026-12-15)
 
 **Management, governance and capital allocation** (7.4/10)
 
@@ -78,7 +78,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
   - Source: [Forbearance burden (ThisDay)](https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/) (2026-05-02)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
 - Return on equity above the required return: 2/2 [measured] +11.3 points; ROE 37.9% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-14)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 22.1%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 4.9%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -100,18 +100,18 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Exposure to naira, inflation, rates and policy (research): 3/5 [research] Trading income depends on rates and FX markets; a quieter market would cut the 2026 trading windfall.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -4.2% (source: stockanalysis, 2026-12-14)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 35 (source: stockanalysis, 2026-12-14)
-- 3-month price trend positive: 1/1 [measured] 3.0% (source: stockanalysis, 2026-12-14)
-- MACD momentum positive: 0/1 [measured] -0.86; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-14)
-- Trading volume rising: 1/1 [measured] 22.2%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-14)
+- Price above 50-day average: 0/1 [measured] -4.1% (source: stockanalysis, 2026-12-15)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 35 (source: stockanalysis, 2026-12-15)
+- 3-month price trend positive: 1/1 [measured] 3.0% (source: stockanalysis, 2026-12-15)
+- MACD momentum positive: 0/1 [measured] -0.95; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-15)
+- Trading volume rising: 0/1 [measured] -15.2%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-15)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 24.0%; annualised, from 62 trading days (source: stockanalysis, 2026-12-14)
-- Largest fall from a high: 1/1 [measured] -7.1%; over 62 trading days (source: stockanalysis, 2026-12-14)
+- Price volatility: 1/1 [measured] 23.8%; annualised, from 63 trading days (source: stockanalysis, 2026-12-15)
+- Largest fall from a high: 1/1 [measured] -7.1%; over 63 trading days (source: stockanalysis, 2026-12-15)
 - Free to pay dividends (no CBN or legal hold): 2/2 [reported figure] yes: Paid a N4.50 interim dividend for 2026 (cash or scrip) in November 2026. (source: research/bank notes, 2026-12-10)
   - Source: [Stanbic IBTC's pre-tax profit rises 35% in 9M 2026, sets N159.86 scrip dividend price (Nairametrics)](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -119,7 +119,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦965.80 million; average over 20 trading days (source: stockanalysis, 2026-12-14)
+- Average value traded per day: 3/3 [measured] ₦806.40 million; average over 20 trading days (source: stockanalysis, 2026-12-15)
 - Free float at least 20% of shares: 1/1 [measured] 30.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -131,13 +131,13 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | 3-month return | 3.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦162.77 |
-| 200-day average price | n/a (needs 200 trading days, have 62) |
+| 50-day average price | ₦162.65 |
+| 200-day average price | n/a (needs 200 trading days, have 63) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 35 |
-| Volatility (yearly) | 24.0% |
+| Volatility (yearly) | 23.8% |
 | Largest fall from a high | -7.1% |
-| Average value traded per day | ₦965.80 million |
-| Support / resistance (recent low / high) | ₦153.00 / ₦168.00 |
+| Average value traded per day | ₦806.40 million |
+| Support / resistance (recent low / high) | ₦156.00 / ₦168.00 |
 
 ## Dividends
 
@@ -172,7 +172,7 @@ _Analyst price target published by stockanalysis.com: ₦158.60 (third-party est
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 4.0/5.2/5.8: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 4.0/5.1/5.8: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

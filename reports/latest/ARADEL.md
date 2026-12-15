@@ -1,17 +1,17 @@
 # ARADEL: Aradel Holdings Plc
 
-Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-17 to 2026-12-14 (62 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-17 to 2026-12-15 (63 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
 | **Investment score** | **63 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦1,159.40 (source: ngnmarket, 2026-12-14) |
-| Estimated value (base case) | ₦1,460.22 |
+| Current share price | ₦1,159.40 (source: ngnmarket, 2026-12-15) |
+| Estimated value (base case) | ₦1,459.34 |
 | Margin of safety | 25.9% (price below value) |
 | Dividends, last 12 months | ₦30.00 per share (yield 2.6%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 2.6% is 0.12x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦941.01 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 2.6% is 0.12x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦955.42 million a day) |
 | P/E vs peers | 7.7 vs 17.2 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -19,11 +19,11 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦798.69 | -31.1% | earnings ₦150.29 x 9.4 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦1,460.22 | 25.9% | earnings ₦150.29 x 17.2 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦1,950.85 | 68.3% | earnings ₦150.29 x 23.1 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bear | ₦799.86 | -31.0% | earnings ₦150.29 x 9.4 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Base | ₦1,459.34 | 25.9% | earnings ₦150.29 x 17.2 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
+| Bull | ₦1,949.23 | 68.1% | earnings ₦150.29 x 23.1 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦30.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
-**Entry price range (guide):** buy below ₦1,241.18 (15% under base value); strong value below ₦1,022.15 (30% under).  
+**Entry price range (guide):** buy below ₦1,240.44 (15% under base value); strong value below ₦1,021.54 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,19 +63,19 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Valuation and margin of safety** (13.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.45x the peer median; P/E 7.7 vs 17.2 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-14)
-- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-14)
-- Free cash flow yield: 2/2 [measured] 37.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-14)
+- Price / earnings vs sector peers: 4/4 [measured] 0.45x the peer median; P/E 7.7 vs 17.2 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
+- Free cash flow yield: 2/2 [measured] 37.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-15)
 - Enterprise value / EBITDA: 2/2 [measured] 2.5x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 5/6 [measured] 25.9% (source: this report's valuation, 2026-12-14)
+- Margin of safety vs base value: 5/6 [measured] 25.9% (source: this report's valuation, 2026-12-15)
 
 **Management, governance and capital allocation** (5.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Executed a transformational acquisition and moved from net debt of N475.1bn to net cash. But the Renaissance earnout created a N529.1bn charge, which cut 9M profit after tax to N43.3bn (-82.3%), and a N1.32trn liability remains under renegotiation. The interim dividend was cut from N10 to N7.
   - Source: [NGN Market 9M 2026](https://ngnmarket.com/blog/aradel-9m-revenue-jumps-633-to-n3-95trn-as-earnout-charge-cuts-profit-to-n43-3bn) (2026-11-02)
   - Source: [Aradel reports N3.95trn revenue, declares interim dividend (Daba Finance)](https://dabafinance.com/en/news/aradel-holdings-reports-n3-95-trillion-revenue-declares-interim-dividend-2026-11-02) (2026-11-03)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-14)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +37.1 points; ROIC 48.4% minus cost of capital (WACC) 11.3% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 7.0%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -100,16 +100,16 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -11.1% (source: ngnmarket, stockanalysis, 2026-12-14)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-14)
-- 3-month price trend positive: 0/1 [measured] -25.2% (source: ngnmarket, stockanalysis, 2026-12-14)
-- MACD momentum positive: 1/1 [measured] +9.11; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-14)
-- Trading volume rising: 0/1 [measured] -46.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price above 50-day average: 0/1 [measured] -10.6% (source: ngnmarket, stockanalysis, 2026-12-15)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-15)
+- 3-month price trend positive: 0/1 [measured] -25.2% (source: ngnmarket, stockanalysis, 2026-12-15)
+- MACD momentum positive: 1/1 [measured] +9.29; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-15)
+- Trading volume rising: 0/1 [measured] -38.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-15)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/1 [measured] 41.8%; annualised, from 62 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
-- Largest fall from a high: 0/1 [measured] -25.2%; over 62 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Price volatility: 0/1 [measured] 41.5%; annualised, from 63 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
+- Largest fall from a high: 0/1 [measured] -25.2%; over 63 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Interest cover: 1/1 [measured] 6.1x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 1.22; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Earnout dispute with the seller of Renaissance (N1.32trn liability). Several large one-off items in FY2025 (royalty provision, overlift adjustment).
@@ -117,7 +117,7 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 
 **Liquidity and ownership structure** (4.5/5)
 
-- Average value traded per day: 3/3 [measured] ₦941.01 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-14)
+- Average value traded per day: 3/3 [measured] ₦955.42 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-15)
 - Free float at least 20% of shares: 1/1 [measured] 75.6%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0.5/1 [research] Ownership breakdown not found in the sources read; liquid by NGX standards (about N0.5bn traded a day).
 
@@ -129,12 +129,12 @@ Report date: **2026-12-14**. Price data up to 2026-12-14; price history 2026-09-
 | 3-month return | -25.2% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦1,304.17 |
-| 200-day average price | n/a (needs 200 trading days, have 62) |
+| 50-day average price | ₦1,296.76 |
+| 200-day average price | n/a (needs 200 trading days, have 63) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 41.8% |
+| Volatility (yearly) | 41.5% |
 | Largest fall from a high | -25.2% |
-| Average value traded per day | ₦941.01 million |
+| Average value traded per day | ₦955.42 million |
 | Support / resistance (recent low / high) | ₦1,159.40 / ₦1,530.00 |
 
 ## Dividends
