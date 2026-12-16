@@ -1,17 +1,17 @@
 # UPDC: UPDC
 
-Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-18 to 2026-12-15 (62 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-18 to 2026-12-16 (63 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 | | |
 |---|---|
 | **Investment score** | **21 / 100** |
 | Points that could be checked | 62 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 62 of 100 points could be checked (need 70)) |
-| Current share price | ₦3.50 (source: ngnmarket, 2026-12-15) |
+| Current share price | ₦3.50 (source: ngnmarket, 2026-12-16) |
 | Estimated value (base case) | ₦0.22 |
 | Margin of safety | -93.6% (price above value) |
 | Dividends, last 12 months | ₦0.01 per share (yield 0.3%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.3% is 0.01x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦4.81 million a day) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.3% is 0.01x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦4.73 million a day) |
 | P/E vs peers | 116.7 vs 11.3 median of the Construction/Real Estate group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -19,9 +19,9 @@ Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦0.13 | -96.1% | earnings ₦0.03 x 6.9 P/E (bear of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦0.01 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
+| Bear | ₦0.13 | -96.3% | earnings ₦0.03 x 6.6 P/E (bear of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦0.01 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
 | Base | ₦0.22 | -93.6% | earnings ₦0.03 x 11.3 P/E (base of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦0.01 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦0.37 | -89.4% | earnings ₦0.03 x 20.0 P/E (bull of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦0.01 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bull | ₦0.37 | -89.5% | earnings ₦0.03 x 19.8 P/E (bull of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦0.01 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
 
 **Entry price range (guide):** buy below ₦0.19 (15% under base value); strong value below ₦0.16 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -62,17 +62,17 @@ Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 10.35x the peer median; P/E 116.7 vs 11.3 median of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Price / book: 0/2 [measured] 5.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Dividend yield: 0/4 [measured] 0.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
-- Free cash flow yield: 0/2 [measured] -5.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Price / earnings vs sector peers: 0/4 [measured] 10.35x the peer median; P/E 116.7 vs 11.3 median of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Price / book: 0/2 [measured] 5.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Dividend yield: 0/4 [measured] 0.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-16)
+- Free cash flow yield: 0/2 [measured] -5.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-16)
 - Enterprise value / EBITDA: 0/2 [measured] 41.5x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -93.6% (source: this report's valuation, 2026-12-15)
+- Margin of safety vs base value: 0/6 [measured] -93.6% (source: this report's valuation, 2026-12-16)
 
 **Management, governance and capital allocation** (1.0/10)
 
 - Management track record and governance (research): 0/4 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-16)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +3.2 points; ROIC 7.8% minus cost of capital (WACC) 4.6% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -93,23 +93,23 @@ Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -5.4% (source: stockanalysis, 2026-12-15)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 44 (source: stockanalysis, 2026-12-15)
-- 3-month price trend positive: 1/1 [measured] 12.9% (source: stockanalysis, 2026-12-15)
-- MACD momentum positive: 0/1 [measured] -0.00; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-15)
-- Trading volume rising: 1/1 [measured] 13.5%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-15)
+- Price above 50-day average: 0/1 [measured] -5.0% (source: stockanalysis, 2026-12-16)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 44 (source: stockanalysis, 2026-12-16)
+- 3-month price trend positive: 1/1 [measured] 12.9% (source: stockanalysis, 2026-12-16)
+- MACD momentum positive: 0/1 [measured] -0.00; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-16)
+- Trading volume rising: 1/1 [measured] 14.3%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-16)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 66.5%; annualised, from 62 trading days (source: stockanalysis, 2026-12-15)
-- Largest fall from a high: 0/1 [measured] -23.3%; over 62 trading days (source: stockanalysis, 2026-12-15)
+- Price volatility: 0/1 [measured] 66.0%; annualised, from 63 trading days (source: stockanalysis, 2026-12-16)
+- Largest fall from a high: 0/1 [measured] -23.3%; over 63 trading days (source: stockanalysis, 2026-12-16)
 - Interest cover: 1/1 [measured] 4.1x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.40; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦4.81 million; average over 20 trading days (source: stockanalysis, 2026-12-15)
+- Average value traded per day: 0/3 [measured] ₦4.73 million; average over 20 trading days (source: stockanalysis, 2026-12-16)
 - Free float at least 20% of shares: 0/1 [measured] 7.4%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -121,12 +121,12 @@ Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-
 | 3-month return | 12.9% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦3.70 |
-| 200-day average price | n/a (needs 200 trading days, have 62) |
+| 50-day average price | ₦3.69 |
+| 200-day average price | n/a (needs 200 trading days, have 63) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 44 |
-| Volatility (yearly) | 66.5% |
+| Volatility (yearly) | 66.0% |
 | Largest fall from a high | -23.3% |
-| Average value traded per day | ₦4.81 million |
+| Average value traded per day | ₦4.73 million |
 | Support / resistance (recent low / high) | ₦3.30 / ₦4.30 |
 
 ## Dividends
@@ -157,7 +157,7 @@ _Not researched yet. This needs research notes (research/UPDC.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.9/11.3/20.0: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.6/11.3/19.8: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

@@ -1,19 +1,19 @@
 # FIDELITYBK: Fidelity Bank Plc
 
-Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-18 to 2026-12-15 (62 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-18 to 2026-12-16 (63 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **39 / 100** |
+| **Investment score** | **38 / 100** |
 | Points that could be checked | 90 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦19.00 (source: ngnmarket, 2026-12-15) |
-| Estimated value (base case) | ₦13.54 |
-| Margin of safety | -28.7% (price above value) |
+| Current share price | ₦19.00 (source: ngnmarket, 2026-12-16) |
+| Estimated value (base case) | ₦13.53 |
+| Margin of safety | -28.8% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 40.6%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦1.51 billion a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 40.6%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦1.49 billion a day) |
 | P/E vs peers | 5.6 vs 5.1 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
@@ -21,11 +21,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦13.32 | -29.9% | earnings ₦3.40 x 4.0 P/E (bear of Banks peer group, 12 stocks) averaged with book value ₦23.47 x 0.56 P/B justified by 17.0% ROE (5.0% growth) |
-| Base | ₦13.54 | -28.7% | earnings ₦3.40 x 5.1 P/E (base of Banks peer group, 12 stocks) averaged with book value ₦23.47 x 0.42 P/B justified by 17.0% ROE (10.0% growth) |
-| Bull | ₦11.88 | -37.5% | earnings ₦3.40 x 5.8 P/E (bull of Banks peer group, 12 stocks) averaged with book value ₦23.47 x 0.17 P/B justified by 17.0% ROE (15.0% growth) |
+| Bear | ₦13.28 | -30.1% | earnings ₦3.40 x 4.0 P/E (bear of Banks peer group, 12 stocks) averaged with book value ₦23.47 x 0.56 P/B justified by 17.0% ROE (5.0% growth) |
+| Base | ₦13.53 | -28.8% | earnings ₦3.40 x 5.1 P/E (base of Banks peer group, 12 stocks) averaged with book value ₦23.47 x 0.42 P/B justified by 17.0% ROE (10.0% growth) |
+| Bull | ₦11.86 | -37.6% | earnings ₦3.40 x 5.8 P/E (bull of Banks peer group, 12 stocks) averaged with book value ₦23.47 x 0.17 P/B justified by 17.0% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦11.51 (15% under base value); strong value below ₦9.48 (30% under).  
+**Entry price range (guide):** buy below ₦11.50 (15% under base value); strong value below ₦9.47 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -39,10 +39,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 5.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 0.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
-| **Total** | **39.2 / 100** | **90 of 100** |
+| **Total** | **38.2 / 100** | **90 of 100** |
 
 ### Why each score
 
@@ -60,15 +60,15 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
 - Cost of risk (loan-loss provisions / loans): 2/2 [measured] 0.6%; TTM provisions ₦25.88 billion / average gross loans ₦4.69 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 2/3 [measured] net income ₦215.75 billion (TTM); last full year ₦242.44 billion (source: stockanalysis_fin)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-15)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-16)
 
 **Valuation and margin of safety** (3.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.10x the peer median; P/E 5.6 vs 5.1 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Price / book: 2/2 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
-- Price/book vs what its return on equity justifies: 0/4 [measured] 1.92x; price/book 0.81 vs 0.42 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Margin of safety vs base value: 0/6 [measured] -28.7% (source: this report's valuation, 2026-12-15)
+- Price / earnings vs sector peers: 1/4 [measured] 1.11x the peer median; P/E 5.6 vs 5.1 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Price / book: 2/2 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-16)
+- Price/book vs what its return on equity justifies: 0/4 [measured] 1.92x; price/book 0.81 vs 0.42 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Margin of safety vs base value: 0/6 [measured] -28.8% (source: this report's valuation, 2026-12-16)
 
 **Management, governance and capital allocation** (3.7/10)
 
@@ -76,7 +76,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)](https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout) (2025-06-19)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
   - Source: [Fidelity bank delays H1 results to September (Guardian)](https://guardian.ng/?p=2904657) (2026)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-16)
 - Return on equity above the required return: 0/2 [measured] -9.6 points; ROE 17.0% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-14)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 0/1 [measured] missing: 'Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 14.4%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -98,18 +98,18 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Net interest income is shrinking as funding costs rise; earnings are sensitive to rates.
   - Source: [Fidelity Bank records N92.4 billion Q1 2026 profit (Nairametrics)](https://nairametrics.com/2026/05/26/fidelity-bank-records-n92-4-billion-q1-2026-profit/) (2026-05-26)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -14.3% (source: stockanalysis, 2026-12-15)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 35 (source: stockanalysis, 2026-12-15)
-- 3-month price trend positive: 0/1 [measured] -0.5% (source: stockanalysis, 2026-12-15)
-- MACD momentum positive: 0/1 [measured] -0.31; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-15)
-- Trading volume rising: 1/1 [measured] 331.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-15)
+- Price above 50-day average: 0/1 [measured] -13.9% (source: stockanalysis, 2026-12-16)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 32 (source: stockanalysis, 2026-12-16)
+- 3-month price trend positive: 0/1 [measured] -0.5% (source: stockanalysis, 2026-12-16)
+- MACD momentum positive: 0/1 [measured] -0.29; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-16)
+- Trading volume rising: 1/1 [measured] 322.2%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-16)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 62.1%; annualised, from 62 trading days (source: stockanalysis, 2026-12-15)
-- Largest fall from a high: 0/1 [measured] -23.8%; over 62 trading days (source: stockanalysis, 2026-12-15)
+- Price volatility: 0/1 [measured] 61.6%; annualised, from 63 trading days (source: stockanalysis, 2026-12-16)
+- Largest fall from a high: 0/1 [measured] -23.8%; over 63 trading days (source: stockanalysis, 2026-12-16)
 - Free to pay dividends (no CBN or legal hold): 0/2 [measured] missing: no cash dividend in the last 12 months and no research note on why
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Delayed half-year results and no dividend in the last 12 months despite a 2025 promise to pay.
   - Source: [Fidelity bank delays H1 results to September (Guardian)](https://guardian.ng/?p=2904657) (2026)
@@ -117,7 +117,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦1.51 billion; average over 20 trading days (source: stockanalysis, 2026-12-15)
+- Average value traded per day: 3/3 [measured] ₦1.49 billion; average over 20 trading days (source: stockanalysis, 2026-12-16)
 - Free float at least 20% of shares: 1/1 [measured] 99.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -129,12 +129,12 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | 3-month return | -0.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦22.18 |
-| 200-day average price | n/a (needs 200 trading days, have 62) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 35 |
-| Volatility (yearly) | 62.1% |
+| 50-day average price | ₦22.07 |
+| 200-day average price | n/a (needs 200 trading days, have 63) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 32 |
+| Volatility (yearly) | 61.6% |
 | Largest fall from a high | -23.8% |
-| Average value traded per day | ₦1.51 billion |
+| Average value traded per day | ₦1.49 billion |
 | Support / resistance (recent low / high) | ₦19.00 / ₦24.95 |
 
 ## Dividends

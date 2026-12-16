@@ -1,29 +1,29 @@
 # SUNUASSUR: SUNUASSUR
 
-Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-17 to 2026-12-15 (63 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-17 to 2026-12-16 (64 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **19 / 100** |
 | Points that could be checked | 63 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 63 of 100 points could be checked (need 70)) |
-| Current share price | ₦2.62 (source: ngnmarket, 2026-12-15) |
-| Estimated value (base case) | ₦0.80 |
-| Margin of safety | -69.5% (price above value) |
+| Current share price | ₦2.63 (source: ngnmarket, 2026-12-16) |
+| Estimated value (base case) | ₦0.88 |
+| Margin of safety | -66.7% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦1.00 million a day) |
-| P/E vs peers | 23.8 vs 7.3 median of the Insurance and other financials group |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦964,298.38 a day) |
+| P/E vs peers | 23.9 vs 8.0 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦0.71 | -72.9% | earnings ₦0.11 x 6.5 P/E (bear of Insurance and other financials peer group, 13 stocks) |
-| Base | ₦0.80 | -69.5% | earnings ₦0.11 x 7.3 P/E (base of Insurance and other financials peer group, 13 stocks) |
-| Bull | ₦2.25 | -14.1% | earnings ₦0.11 x 20.5 P/E (bull of Insurance and other financials peer group, 13 stocks) |
+| Bear | ₦0.71 | -73.0% | earnings ₦0.11 x 6.5 P/E (bear of Insurance and other financials peer group, 13 stocks) |
+| Base | ₦0.88 | -66.7% | earnings ₦0.11 x 8.0 P/E (base of Insurance and other financials peer group, 13 stocks) |
+| Bull | ₦2.14 | -18.6% | earnings ₦0.11 x 19.5 P/E (bull of Insurance and other financials peer group, 13 stocks) |
 
-**Entry price range (guide):** buy below ₦0.68 (15% under base value); strong value below ₦0.56 (30% under).  
+**Entry price range (guide):** buy below ₦0.75 (15% under base value); strong value below ₦0.61 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -56,23 +56,23 @@ Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-
 - Profitable and growing profit: 1/2 [measured] net income ₦809.33 million (TTM); last full year ₦1.44 billion (source: stockanalysis_fin)
 - Debt to equity: 2/2 [measured] 0.00x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Free cash flow margin: 0/2 [measured] -20.4%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-15)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-16)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] -6.57x; operating cash flow ₦-5.32 billion / net income ₦809.33 million (TTM) (source: stockanalysis_fin, 2026-09-30)
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] 4 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
 
 **Valuation and margin of safety** (4.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 3.28x the peer median; P/E 23.8 vs 7.3 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
-- Free cash flow yield: 0/2 [measured] -27.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-15)
+- Price / earnings vs sector peers: 0/4 [measured] 3.00x the peer median; P/E 23.9 vs 8.0 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-16)
+- Free cash flow yield: 0/2 [measured] -26.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-16)
 - Enterprise value / EBITDA: 2/2 [measured] 1.2x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -69.5% (source: this report's valuation, 2026-12-15)
+- Margin of safety vs base value: 0/6 [measured] -66.7% (source: this report's valuation, 2026-12-16)
 
 **Management, governance and capital allocation** (2.0/10)
 
 - Management track record and governance (research): 0/4 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-16)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +7.4 points; ROIC 8.9% minus cost of capital (WACC) 1.6% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 26.8%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -93,22 +93,22 @@ Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -9.2% (source: stockanalysis, 2026-12-15)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 12 (source: stockanalysis, 2026-12-15)
-- 3-month price trend positive: 0/1 [measured] -6.4% (source: stockanalysis, 2026-12-15)
-- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-15)
-- Trading volume rising: 0/1 [measured] -76.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-15)
+- Price above 50-day average: 0/1 [measured] -8.4% (source: ngnmarket, stockanalysis, 2026-12-16)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 14 (source: ngnmarket, stockanalysis, 2026-12-16)
+- 3-month price trend positive: 0/1 [measured] -6.1% (source: ngnmarket, stockanalysis, 2026-12-16)
+- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-16)
+- Trading volume rising: 0/1 [measured] -78.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-16)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 60.4%; annualised, from 63 trading days (source: stockanalysis, 2026-12-15)
-- Largest fall from a high: 0/1 [measured] -21.2%; over 63 trading days (source: stockanalysis, 2026-12-15)
+- Price volatility: 0/2 [measured] 59.9%; annualised, from 64 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
+- Largest fall from a high: 0/1 [measured] -21.2%; over 64 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
 - Interest cover: 1/1 [measured] 477.9x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.00 million; average over 20 trading days (source: stockanalysis, 2026-12-15)
+- Average value traded per day: 0/3 [measured] ₦964,298.38; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
 - Free float at least 20% of shares: 1/1 [measured] 38.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -116,16 +116,16 @@ Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -12.7% |
-| 3-month return | -6.4% |
+| 1-month return | -12.3% |
+| 3-month return | -6.1% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦2.88 |
-| 200-day average price | n/a (needs 200 trading days, have 63) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 12 |
-| Volatility (yearly) | 60.4% |
+| 50-day average price | ₦2.87 |
+| 200-day average price | n/a (needs 200 trading days, have 64) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 14 |
+| Volatility (yearly) | 59.9% |
 | Largest fall from a high | -21.2% |
-| Average value traded per day | ₦1.00 million |
+| Average value traded per day | ₦964,298.38 |
 | Support / resistance (recent low / high) | ₦2.60 / ₦3.30 |
 
 ## Dividends
@@ -157,7 +157,7 @@ _Not researched yet. This needs research notes (research/SUNUASSUR.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.5/7.3/20.5: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.5/8.0/19.5: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

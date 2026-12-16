@@ -1,6 +1,6 @@
 # JAIZBANK: Jaiz Bank Plc
 
-Report date: **2026-12-15**. Price data up to 2026-12-15; price history 2026-09-18 to 2026-12-15 (62 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-18 to 2026-12-16 (63 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -9,21 +9,21 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | **Investment score** | **49 / 100** |
 | Points that could be checked | 89 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦8.60 (source: ngnmarket, 2026-12-15) |
+| Current share price | ₦9.05 (source: ngnmarket, 2026-12-16) |
 | Estimated value (base case) | ₦2.74 |
-| Margin of safety | -68.1% (price above value) |
-| Dividends, last 12 months | ₦0.11 per share (yield 1.3%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 1.3% is 0.06x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 30.1%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦115.64 million a day) |
-| P/E vs peers | 12.5 vs 5.1 median of the Banks group |
+| Margin of safety | -69.7% (price above value) |
+| Dividends, last 12 months | ₦0.11 per share (yield 1.2%) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 1.2% is 0.06x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 30.1%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦171.35 million a day) |
+| P/E vs peers | 13.1 vs 5.1 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦2.21 | -74.3% | earnings ₦0.69 x 4.0 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦0.11 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% averaged with book value ₦2.10 x 1.52 P/B justified by 37.8% ROE (5.0% growth) |
-| Base | ₦2.74 | -68.1% | earnings ₦0.69 x 5.1 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦0.11 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% averaged with book value ₦2.10 x 1.67 P/B justified by 37.8% ROE (10.0% growth) |
-| Bull | ₦3.23 | -62.4% | earnings ₦0.69 x 5.8 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦0.11 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% averaged with book value ₦2.10 x 1.96 P/B justified by 37.8% ROE (15.0% growth) |
+| Bear | ₦2.21 | -75.6% | earnings ₦0.69 x 4.0 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦0.11 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% averaged with book value ₦2.10 x 1.52 P/B justified by 37.8% ROE (5.0% growth) |
+| Base | ₦2.74 | -69.7% | earnings ₦0.69 x 5.1 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦0.11 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% averaged with book value ₦2.10 x 1.67 P/B justified by 37.8% ROE (10.0% growth) |
+| Bull | ₦3.23 | -64.3% | earnings ₦0.69 x 5.8 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦0.11 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% averaged with book value ₦2.10 x 1.96 P/B justified by 37.8% ROE (15.0% growth) |
 
 **Entry price range (guide):** buy below ₦2.33 (15% under base value); strong value below ₦1.92 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -63,11 +63,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 2.46x the peer median; P/E 12.5 vs 5.1 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Price / book: 0/2 [measured] 4.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Dividend yield: 0/4 [measured] 1.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-15)
-- Price/book vs what its return on equity justifies: 0/4 [measured] 2.45x; price/book 4.10 vs 1.67 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-15)
-- Margin of safety vs base value: 0/6 [measured] -68.1% (source: this report's valuation, 2026-12-15)
+- Price / earnings vs sector peers: 0/4 [measured] 2.60x the peer median; P/E 13.1 vs 5.1 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Price / book: 0/2 [measured] 4.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Dividend yield: 0/4 [measured] 1.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-16)
+- Price/book vs what its return on equity justifies: 0/4 [measured] 2.57x; price/book 4.31 vs 1.67 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Margin of safety vs base value: 0/6 [measured] -69.7% (source: this report's valuation, 2026-12-16)
 
 **Management, governance and capital allocation** (7.3/10)
 
@@ -75,7 +75,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Jaiz Bank reports N31.3 billion profit in 2025 on higher investment income (Nairametrics)](https://nairametrics.com/2026/02/05/jaiz-bank-reports-n31-3-billion-profit-in-2025-on-higher-investment-income/) (2026-02-05)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
   - Source: [Jaiz Bank's assets hit N1.69tn as deposits rise to N1.52tn (ThisDay)](https://www.thisdaylive.com/2026/11/04/jaiz-banks-assets-hit-n1-69tn-as-deposits-rise-ton1-52tn/) (2026-11-04)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-15)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-16)
 - Return on equity above the required return: 2/2 [measured] +11.2 points; ROE 37.8% minus required return 26.6% (T-bill + premium) (source: stockanalysis_fin, 2026-12-14)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 16.1%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 3.9%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -99,23 +99,23 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 1/1 [measured] 16.9% (source: stockanalysis, 2026-12-15)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 71 (source: stockanalysis, 2026-12-15)
-- 3-month price trend positive: 1/1 [measured] 8.9% (source: stockanalysis, 2026-12-15)
-- MACD momentum positive: 1/1 [measured] +0.19; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-15)
-- Trading volume rising: 1/1 [measured] 47.0%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-15)
+- Price above 50-day average: 1/1 [measured] 22.7% (source: stockanalysis, 2026-12-16)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 78 (source: stockanalysis, 2026-12-16)
+- 3-month price trend positive: 1/1 [measured] 13.9% (source: stockanalysis, 2026-12-16)
+- MACD momentum positive: 1/1 [measured] +0.26; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-16)
+- Trading volume rising: 1/1 [measured] 99.1%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-16)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 44.8%; annualised, from 62 trading days (source: stockanalysis, 2026-12-15)
-- Largest fall from a high: 0/1 [measured] -22.0%; over 62 trading days (source: stockanalysis, 2026-12-15)
+- Price volatility: 0/1 [measured] 45.3%; annualised, from 63 trading days (source: stockanalysis, 2026-12-16)
+- Largest fall from a high: 0/1 [measured] -22.0%; over 63 trading days (source: stockanalysis, 2026-12-16)
 - Free to pay dividends (no CBN or legal hold): 2/2 [measured] yes: paid ₦0.11 per share (ex-date 2026-06-03); no restriction recorded in research notes (source: stockanalysis, 2026-06-03)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Jaiz Bank's assets hit N1.69tn as deposits rise to N1.52tn (ThisDay)](https://www.thisdaylive.com/2026/11/04/jaiz-banks-assets-hit-n1-69tn-as-deposits-rise-ton1-52tn/) (2026-11-04)
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦115.64 million; average over 20 trading days (source: stockanalysis, 2026-12-15)
+- Average value traded per day: 2/3 [measured] ₦171.35 million; average over 20 trading days (source: stockanalysis, 2026-12-16)
 - Free float at least 20% of shares: 1/1 [measured] 25.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,17 +123,17 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Measure | Value |
 |---|---|
-| 1-month return | 22.9% |
-| 3-month return | 8.9% |
+| 1-month return | 28.6% |
+| 3-month return | 13.9% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦7.36 |
-| 200-day average price | n/a (needs 200 trading days, have 62) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 71 |
-| Volatility (yearly) | 44.8% |
+| 50-day average price | ₦7.38 |
+| 200-day average price | n/a (needs 200 trading days, have 63) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 78 |
+| Volatility (yearly) | 45.3% |
 | Largest fall from a high | -22.0% |
-| Average value traded per day | ₦115.64 million |
-| Support / resistance (recent low / high) | ₦6.40 / ₦8.60 |
+| Average value traded per day | ₦171.35 million |
+| Support / resistance (recent low / high) | ₦6.40 / ₦9.00 |
 
 ## Dividends
 
