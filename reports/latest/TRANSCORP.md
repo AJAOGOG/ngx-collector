@@ -1,29 +1,29 @@
 # TRANSCORP: Transnational Corporation Plc
 
-Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-18 to 2026-12-16 (63 trading days). Sector: CONGLOMERATES.
+Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-18 to 2026-12-17 (64 trading days). Sector: CONGLOMERATES.
 
 | | |
 |---|---|
 | **Investment score** | **68 / 100** |
 | Points that could be checked | 94 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
-| Current share price | ₦29.50 (source: ngnmarket, 2026-12-16) |
-| Estimated value (base case) | ₦52.69 |
-| Margin of safety | 78.6% (price below value) |
+| Current share price | ₦29.40 (source: ngnmarket, 2026-12-17) |
+| Estimated value (base case) | ₦52.58 |
+| Margin of safety | 78.8% (price below value) |
 | Dividends, last 12 months | ₦2.00 per share (yield 6.8%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 6.8% is 0.31x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 115.4%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦87.85 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 6.8% is 0.31x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 115.4%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦85.48 million a day) |
 | P/E vs peers | 4.0 vs 11.3 median of the Conglomerates group |
-| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
+| One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦30.81 | 4.4% | earnings ₦7.39 x 6.6 P/E (bear of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦52.69 | 78.6% | earnings ₦7.39 x 11.3 P/E (base of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦87.26 | 195.8% | earnings ₦7.39 x 19.8 P/E (bull of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bear | ₦30.18 | 2.7% | earnings ₦7.39 x 6.5 P/E (bear of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
+| Base | ₦52.58 | 78.8% | earnings ₦7.39 x 11.3 P/E (base of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
+| Bull | ₦87.07 | 196.2% | earnings ₦7.39 x 19.8 P/E (bull of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
-**Entry price range (guide):** buy below ₦44.78 (15% under base value); strong value below ₦36.88 (30% under).  
+**Entry price range (guide):** buy below ₦44.69 (15% under base value); strong value below ₦36.81 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,19 +63,19 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 
 **Valuation and margin of safety** (17.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.35x the peer median; P/E 4.0 vs 11.3 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-16)
-- Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-16)
-- Dividend yield: 2/4 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-16)
-- Free cash flow yield: 2/2 [measured] 36.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Price / earnings vs sector peers: 4/4 [measured] 0.35x the peer median; P/E 4.0 vs 11.3 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-17)
+- Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-17)
+- Dividend yield: 2/4 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-17)
+- Free cash flow yield: 2/2 [measured] 36.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-17)
 - Enterprise value / EBITDA: 2/2 [measured] 2.7x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 6/6 [measured] 78.6% (source: this report's valuation, 2026-12-16)
+- Margin of safety vs base value: 6/6 [measured] 78.8% (source: this report's valuation, 2026-12-17)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Cost control lifted margins; cash doubled to N45.9bn; interim dividend declared for H1 2026. Hotels PAT +5%.
   - Source: [Transcorp Group delivers N111.4 billion profit before tax in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/28/transcorp-group-delivers-₦111-4-billion-profit-before-tax-in-9m-2026-expands-margins-and-strengthens-balance-sheet/) (2026-10-28)
   - Source: [Transcorp Group posts N241.5bn revenue, N75.9bn PBT, declares interim dividend (Nairametrics)](https://nairametrics.com/2026/07/24/hy-results-transcorp-group-posts-n241-5bn-revenue-n75-9bn-pbt-declares-interim-dividend/) (2026-07-24)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-16)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-17)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +20.0 points; ROIC 24.5% minus cost of capital (WACC) 4.5% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 18.7%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -99,16 +99,16 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -8.8% (source: ngnmarket, stockanalysis, 2026-12-16)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 41 (source: ngnmarket, stockanalysis, 2026-12-16)
-- 3-month price trend positive: 0/1 [measured] -14.9% (source: ngnmarket, stockanalysis, 2026-12-16)
-- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-16)
-- Trading volume rising: 1/1 [measured] 92.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-16)
+- Price above 50-day average: 0/1 [measured] -8.7% (source: ngnmarket, stockanalysis, 2026-12-17)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: ngnmarket, stockanalysis, 2026-12-17)
+- 3-month price trend positive: 0/1 [measured] -15.2% (source: ngnmarket, stockanalysis, 2026-12-17)
+- MACD momentum positive: 1/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-17)
+- Trading volume rising: 1/1 [measured] 73.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-17)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 41.4%; annualised, from 63 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
-- Largest fall from a high: 0/1 [measured] -21.3%; over 63 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
+- Price volatility: 0/1 [measured] 41.0%; annualised, from 64 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
+- Largest fall from a high: 0/1 [measured] -21.6%; over 64 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
 - Interest cover: 1/1 [measured] 12.7x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -116,7 +116,7 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦87.85 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
+- Average value traded per day: 2/3 [measured] ₦85.48 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
 - Free float at least 20% of shares: 1/1 [measured] 63.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,17 +124,17 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -7.8% |
-| 3-month return | -14.9% |
+| 1-month return | -8.1% |
+| 3-month return | -15.2% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦32.33 |
-| 200-day average price | n/a (needs 200 trading days, have 63) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 41 |
-| Volatility (yearly) | 41.4% |
-| Largest fall from a high | -21.3% |
-| Average value traded per day | ₦87.85 million |
-| Support / resistance (recent low / high) | ₦29.50 / ₦37.50 |
+| 50-day average price | ₦32.20 |
+| 200-day average price | n/a (needs 200 trading days, have 64) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 40 |
+| Volatility (yearly) | 41.0% |
+| Largest fall from a high | -21.6% |
+| Average value traded per day | ₦85.48 million |
+| Support / resistance (recent low / high) | ₦29.40 / ₦37.50 |
 
 ## Dividends
 
@@ -166,8 +166,8 @@ Source: stockanalysis. 3-year dividend growth: 115.4%. Payout ratio: 27.1%.
 
 ## Assumptions
 
-- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.6/11.3/19.8: lower quartile, median and upper quartile of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
+- P/E multiples bear/base/bull 6.5/11.3/19.8: lower quartile, median and upper quartile of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

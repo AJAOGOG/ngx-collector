@@ -1,6 +1,6 @@
 # MOFIREIF: MOFI Real Estate Investment Fund (MREIF)
 
-Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-11-30 to 2026-12-16 (13 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-11-30 to 2026-12-17 (14 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -12,22 +12,22 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | **Investment score** | **40 / 100** |
 | Points that could be checked | 67 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 67 of 100 points could be checked (need 70)) |
-| Current share price | ₦100.00 (source: ngnmarket, 2026-12-16) |
-| Estimated value (base case) | ₦114.17 |
-| Margin of safety | 14.2% (price below value) |
+| Current share price | ₦100.00 (source: ngnmarket, 2026-12-17) |
+| Estimated value (base case) | ₦113.63 |
+| Margin of safety | 13.6% (price below value) |
 | Dividends, last 12 months | ₦18.33 per share (yield 18.3%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 3/4 (yield 18.3% is 0.85x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average n/a a day) |
-| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 3/4 (yield 18.3% is 0.84x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average n/a a day) |
+| One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦97.95 | -2.0% | net asset value ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) averaged with dividend ₦18.33 growing 5.0% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦114.17 | 14.2% | net asset value ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) averaged with dividend ₦18.33 growing 10.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦144.38 | 44.4% | net asset value ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) averaged with dividend ₦18.33 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bear | ₦97.65 | -2.3% | net asset value ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) averaged with dividend ₦18.33 growing 5.0% a year for 5 years, then 5.0%, discounted at 26.7% |
+| Base | ₦113.63 | 13.6% | net asset value ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) averaged with dividend ₦18.33 growing 10.0% a year for 5 years, then 10.0%, discounted at 26.7% |
+| Bull | ₦143.23 | 43.2% | net asset value ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) averaged with dividend ₦18.33 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
-**Entry price range (guide):** buy below ₦97.04 (15% under base value); strong value below ₦79.92 (30% under).  
+**Entry price range (guide):** buy below ₦96.59 (15% under base value); strong value below ₦79.54 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -66,17 +66,17 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (12.0/20)
 
-- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 0.94x; price ₦100.00 / NAV ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) (source: ngnmarket, 2026-12-16)
+- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 0.94x; price ₦100.00 / NAV ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) (source: ngnmarket, 2026-12-17)
   - Source: [MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026) (2026-07-22)
-- Distribution yield: 6/6 [measured] 18.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-16)
-- Distribution yield vs one-year T-bill: 2/6 [measured] -3.2 points; distribution yield 18.3% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-16)
+- Distribution yield: 6/6 [measured] 18.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-17)
+- Distribution yield vs one-year T-bill: 2/6 [measured] -3.4 points; distribution yield 18.3% minus one-year T-bill yield 21.7% (source: ngnmarket, stockanalysis, 2026-12-17)
 
 **Management, governance and capital allocation** (4.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Government-sponsored (MOFI); listed its N1trn Series 2 programme on NGX in Nov 2025. Two unit series with different distributions make the product harder to read.
   - Source: [MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026) (2026-07-22)
   - Source: [MOFI lists N1 trillion Series 2 MREIF on NGX (Nairametrics)](https://nairametrics.com/2025/11/12/mofi-lists-n1-trillion-series-2-mreif-on-ngx-promises-affordable-housing-finance/) (2025-11-12)
-- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-16)
+- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-17)
 
 **Industry and competitive positioning** (6.0/10)
 
@@ -98,7 +98,7 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 13
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 14
 - RSI not overbought or collapsing (35-70): 0/1 [measured] missing: needs 15 trading days
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
@@ -125,8 +125,8 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 13) |
-| 200-day average price | n/a (needs 200 trading days, have 13) |
+| 50-day average price | n/a (needs 50 trading days, have 14) |
+| 200-day average price | n/a (needs 200 trading days, have 14) |
 | RSI (14 days; above 70 hot, below 30 oversold) | n/a (needs 15 trading days) |
 | Volatility (yearly) | n/a (needs 20 trading days) |
 | Largest fall from a high | n/a (needs 20 trading days) |
@@ -159,7 +159,7 @@ _Not researched yet. This needs research notes (research/MOFIREIF.yaml)._
 
 ## Assumptions
 
-- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
+- Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS: no peer group could be measured).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
@@ -174,7 +174,7 @@ _Not researched yet. This needs research notes (research/MOFIREIF.yaml)._
 - Financial strength and earnings quality: Profitable and growing profit (no net income figure)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 13)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 14)
 - Market sentiment and technical analysis: RSI not overbought or collapsing (35-70) (needs 15 trading days)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)

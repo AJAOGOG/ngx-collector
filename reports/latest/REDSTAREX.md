@@ -1,29 +1,29 @@
 # REDSTAREX: Red Star Express Plc
 
-Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-18 to 2026-12-16 (63 trading days). Sector: SERVICES.
+Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-18 to 2026-12-17 (64 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **46 / 100** |
+| **Investment score** | **45 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦10.55 (source: ngnmarket, 2026-12-16) |
-| Estimated value (base case) | ₦5.79 |
-| Margin of safety | -45.2% (price above value) |
+| Current share price | ₦10.55 (source: ngnmarket, 2026-12-17) |
+| Estimated value (base case) | ₦5.76 |
+| Margin of safety | -45.4% (price above value) |
 | Dividends, last 12 months | ₦0.45 per share (yield 4.3%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 4.3% is 0.20x the T-bill yield 21.6%); income growth 2/2 (3-year dividend growth 31.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦10.72 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 4.3% is 0.20x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 31.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦10.16 million a day) |
 | P/E vs peers | 16.5 vs 10.9 median of the Services group |
-| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
+| One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦3.48 | -67.0% | earnings ₦0.64 x 6.6 P/E (bear of Services peer group, 9 stocks) averaged with dividend ₦0.45 growing 11.4% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦5.79 | -45.2% | earnings ₦0.64 x 10.9 P/E (base of Services peer group, 9 stocks) averaged with dividend ₦0.45 growing 22.7% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦8.11 | -23.1% | earnings ₦0.64 x 15.4 P/E (bull of Services peer group, 9 stocks) averaged with dividend ₦0.45 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bear | ₦3.42 | -67.6% | earnings ₦0.64 x 6.5 P/E (bear of Services peer group, 9 stocks) averaged with dividend ₦0.45 growing 11.4% a year for 5 years, then 5.0%, discounted at 26.7% |
+| Base | ₦5.76 | -45.4% | earnings ₦0.64 x 10.9 P/E (base of Services peer group, 9 stocks) averaged with dividend ₦0.45 growing 22.7% a year for 5 years, then 10.0%, discounted at 26.7% |
+| Bull | ₦7.99 | -24.3% | earnings ₦0.64 x 15.1 P/E (bull of Services peer group, 9 stocks) averaged with dividend ₦0.45 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
-**Entry price range (guide):** buy below ₦4.92 (15% under base value); strong value below ₦4.05 (30% under).  
+**Entry price range (guide):** buy below ₦4.90 (15% under base value); strong value below ₦4.03 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 | Industry and competitive positioning | 3.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 6.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **46.0 / 100** | **98 of 100** |
+| **Total** | **45.0 / 100** | **98 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.52x the peer median; P/E 16.5 vs 10.9 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-16)
-- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-16)
-- Dividend yield: 1/4 [measured] 4.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-16)
-- Free cash flow yield: 2/2 [measured] 12.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-16)
+- Price / earnings vs sector peers: 0/4 [measured] 1.52x the peer median; P/E 16.5 vs 10.9 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-17)
+- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-17)
+- Dividend yield: 1/4 [measured] 4.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-17)
+- Free cash flow yield: 2/2 [measured] 12.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-17)
 - Enterprise value / EBITDA: 1/2 [measured] 4.9x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -45.2% (source: this report's valuation, 2026-12-16)
+- Margin of safety vs base value: 0/6 [measured] -45.4% (source: this report's valuation, 2026-12-17)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Impairment losses halved; finance costs small (N34.12m).
   - Source: [Red Star Express grows profit by 7.1% to N585.3m, revenue rises 7.7% in FY26 (New Telegraph)](https://newtelegraphng.com/red-star-express-grows-profit-by-7-1-to-n585-3m-revenue-rises-7-7-in-fy26/) (2026-07-02)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-16)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-17)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.6 points; ROIC 15.3% minus cost of capital (WACC) 10.7% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 33.9%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -96,18 +96,18 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Fuel and operating costs; effective tax about 46%.
   - Source: [Red Star Express grows profit by 7.1% to N585.3m, revenue rises 7.7% in FY26 (New Telegraph)](https://newtelegraphng.com/red-star-express-grows-profit-by-7-1-to-n585-3m-revenue-rises-7-7-in-fy26/) (2026-07-02)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -13.5% (source: ngnmarket, stockanalysis, 2026-12-16)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 57 (source: ngnmarket, stockanalysis, 2026-12-16)
-- 3-month price trend positive: 0/1 [measured] -28.5% (source: ngnmarket, stockanalysis, 2026-12-16)
-- MACD momentum positive: 1/1 [measured] +0.09; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-16)
-- Trading volume rising: 1/1 [measured] 148.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-16)
+- Price above 50-day average: 0/1 [measured] -12.9% (source: ngnmarket, stockanalysis, 2026-12-17)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 6 (source: ngnmarket, stockanalysis, 2026-12-17)
+- 3-month price trend positive: 0/1 [measured] -28.5% (source: ngnmarket, stockanalysis, 2026-12-17)
+- MACD momentum positive: 1/1 [measured] +0.09; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-17)
+- Trading volume rising: 1/1 [measured] 110.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-17)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 50.9%; annualised, from 63 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
-- Largest fall from a high: 0/1 [measured] -34.8%; over 63 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
+- Price volatility: 0/1 [measured] 50.5%; annualised, from 64 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
+- Largest fall from a high: 0/1 [measured] -34.8%; over 64 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
 - Interest cover: 1/1 [measured] 34.5x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.95; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦10.72 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
+- Average value traded per day: 1/3 [measured] ₦10.16 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
 - Free float at least 20% of shares: 1/1 [measured] 50.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,16 +123,16 @@ Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -15.6% |
+| 1-month return | -6.6% |
 | 3-month return | -28.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦12.19 |
-| 200-day average price | n/a (needs 200 trading days, have 63) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 57 |
-| Volatility (yearly) | 50.9% |
+| 50-day average price | ₦12.11 |
+| 200-day average price | n/a (needs 200 trading days, have 64) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 6 |
+| Volatility (yearly) | 50.5% |
 | Largest fall from a high | -34.8% |
-| Average value traded per day | ₦10.72 million |
+| Average value traded per day | ₦10.16 million |
 | Support / resistance (recent low / high) | ₦10.30 / ₦15.80 |
 
 ## Dividends
@@ -166,8 +166,8 @@ Source: stockanalysis. 3-year dividend growth: 31.0%. Payout ratio: 69.9%.
 
 ## Assumptions
 
-- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.6/10.9/15.4: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
+- P/E multiples bear/base/bull 6.5/10.9/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 22.7% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

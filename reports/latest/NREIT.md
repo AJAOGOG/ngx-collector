@@ -1,30 +1,30 @@
 # NREIT: Nigeria Real Estate Investment Trust (Chapel Hill Denham)
 
-Report date: **2026-12-16**. Price data up to 2026-12-16; price history 2026-09-18 to 2026-12-16 (63 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-18 to 2026-12-17 (64 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
 | | |
 |---|---|
-| **Investment score** | **32 / 100** |
+| **Investment score** | **33 / 100** |
 | Points that could be checked | 76 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦113.00 (source: ngnmarket, 2026-12-16) |
-| Estimated value (base case) | ₦67.45 |
-| Margin of safety | -40.3% (price above value) |
+| Current share price | ₦113.00 (source: ngnmarket, 2026-12-17) |
+| Estimated value (base case) | ₦67.35 |
+| Margin of safety | -40.4% (price above value) |
 | Dividends, last 12 months | ₦3.24 per share (yield 2.9%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.6%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average ₦2.65 million a day) |
-| One-year T-bill yield (risk-free) | 21.6% (auction 2026-12-09, source: cbn) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average ₦2.77 million a day) |
+| One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦64.58 | -42.8% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 5.0% a year for 5 years, then 5.0%, discounted at 26.6% |
-| Base | ₦67.45 | -40.3% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 10.0% a year for 5 years, then 10.0%, discounted at 26.6% |
-| Bull | ₦72.79 | -35.6% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.6% |
+| Bear | ₦64.53 | -42.9% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 5.0% a year for 5 years, then 5.0%, discounted at 26.7% |
+| Base | ₦67.35 | -40.4% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 10.0% a year for 5 years, then 10.0%, discounted at 26.7% |
+| Bull | ₦72.58 | -35.8% | net asset value ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) averaged with dividend ₦3.24 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
-**Entry price range (guide):** buy below ₦57.33 (15% under base value); strong value below ₦47.21 (30% under).  
+**Entry price range (guide):** buy below ₦57.25 (15% under base value); strong value below ₦47.15 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -38,10 +38,10 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 2.0 / 10 | 3 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 0.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 5 of 5 |
-| **Total** | **32.4 / 100** | **76 of 100** |
+| **Total** | **33.4 / 100** | **76 of 100** |
 
 ### Why each score
 
@@ -62,16 +62,16 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (4.0/20)
 
-- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 1.00x; price ₦113.00 / NAV ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-16)
+- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 1.00x; price ₦113.00 / NAV ₦113.40 per unit (9M 2026 (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-17)
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion as income nearly doubles (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
-- Distribution yield: 0/6 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-16)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -18.7 points; distribution yield 2.9% minus one-year T-bill yield 21.6% (source: ngnmarket, stockanalysis, 2026-12-16)
+- Distribution yield: 0/6 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-17)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -18.9 points; distribution yield 2.9% minus one-year T-bill yield 21.7% (source: ngnmarket, stockanalysis, 2026-12-17)
 
 **Management, governance and capital allocation** (4.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] 23 straight quarterly distributions, the latest (N1.52) fully funded from the quarter's cash. NAV per unit slipped 1.5% to N113.40 while units in issue grew to 1.66bn through repeated capital raises. 9M figures are unaudited.
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
-- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-16)
+- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-17)
 
 **Industry and competitive positioning** (5.0/10)
 
@@ -90,24 +90,24 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Property values track the naira and inflation, but high T-bill rates raise the bar for its yield. FX losses rose to N399m.
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
 
-**Market sentiment and technical analysis** (0.0/5)
+**Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-16)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-16)
-- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-16)
-- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-16)
-- Trading volume rising: 0/1 [measured] -8.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-16)
+- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-17)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-17)
+- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-17)
+- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-17)
+- Trading volume rising: 1/1 [measured] 26.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-17)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 2/2 [measured] 0.0%; annualised, from 63 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
-- Largest fall from a high: 2/2 [measured] 0.0%; over 63 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
+- Price volatility: 2/2 [measured] 0.0%; annualised, from 64 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
+- Largest fall from a high: 2/2 [measured] 0.0%; over 64 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [NREIT's 9M 2026 profit after tax rises 68% to N6.88 billion (Nairametrics)](https://nairametrics.com/2026/11/30/nreits-9m-2026-profit-after-tax-rises-68-to-n6-88-billion-as-income-nearly-doubles/) (2026-11-30)
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦2.65 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-16)
+- Average value traded per day: 0/3 [measured] ₦2.77 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
 - Ownership and free float (research): 1/2 [research] Widely held by pension funds (pension holdings in Nigerian REITs rose 168% to March 2025); trades a few days a week.
   - Source: [Nigeria's five REITs worth $230 million market cap (Nairametrics)](https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/) (2026-09-17)
 
@@ -120,11 +120,11 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦113.00 |
-| 200-day average price | n/a (needs 200 trading days, have 63) |
+| 200-day average price | n/a (needs 200 trading days, have 64) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦2.65 million |
+| Average value traded per day | ₦2.77 million |
 | Support / resistance (recent low / high) | ₦113.00 / ₦113.00 |
 
 ## Dividends
@@ -155,7 +155,7 @@ _Not researched yet. This needs research notes (research/NREIT.yaml)._
 
 ## Assumptions
 
-- Required yearly return: T-bill yield 21.58% (364-day bill, stop rate 17.75% (discount) = 21.58% yield; source: cbn, auction 2026-12-09) + 5.0% extra for stock risk (judgement).
+- Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull: 6/9/13 (GUESS: no peer group could be measured).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
