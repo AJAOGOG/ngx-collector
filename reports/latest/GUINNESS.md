@@ -1,17 +1,17 @@
 # GUINNESS: Guinness Nigeria Plc
 
-Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-17 to 2026-12-17 (65 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-17 to 2026-12-18 (66 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **45 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦416.00 (source: ngnmarket, 2026-12-17) |
+| Current share price | ₦416.00 (source: ngnmarket, 2026-12-18) |
 | Estimated value (base case) | ₦182.41 |
 | Margin of safety | -56.2% (price above value) |
 | Dividends, last 12 months | ₦16.00 per share (yield 3.8%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 3.8% is 0.18x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 2/2 (average ₦53.14 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 3.8% is 0.18x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 2/2 (average ₦56.98 million a day) |
 | P/E vs peers | 21.9 vs 11.3 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -64,18 +64,18 @@ Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.95x the peer median; P/E 21.9 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-17)
-- Price / book: 0/2 [measured] 14.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-17)
-- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-17)
-- Free cash flow yield: 0/2 [measured] -1.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-17)
+- Price / earnings vs sector peers: 0/4 [measured] 1.95x the peer median; P/E 21.9 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-18)
+- Price / book: 0/2 [measured] 14.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-18)
+- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-18)
+- Free cash flow yield: 0/2 [measured] -1.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-18)
 - Enterprise value / EBITDA: 0/2 [measured] 10.9x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -56.2% (source: this report's valuation, 2026-12-17)
+- Margin of safety vs base value: 0/6 [measured] -56.2% (source: this report's valuation, 2026-12-18)
 
 **Management, governance and capital allocation** (4.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Turnaround under Tolaram: finance costs fell to N5.83bn from N15.30bn and three interim dividends were declared in 2026 (latest N7). Cash is thin (N1.40bn) and inventories rose 43%.
   - Source: [Guinness Nigeria's 9M 2026 pre-tax profit rises 55% to N61.65 billion, declares interim dividend (Nairametrics)](https://nairametrics.com/2026/10/21/guinness-nigerias-9m-2026-pre-tax-profit-rises-55-to-n61-65-billion-declares-interim-dividend/) (2026-10-21)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-17)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-18)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +39.1 points; ROIC 42.4% minus cost of capital (WACC) 3.3% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -100,16 +100,16 @@ Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.4% (source: ngnmarket, stockanalysis, 2026-12-17)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-17)
-- 3-month price trend positive: 1/1 [measured] 8.1% (source: ngnmarket, stockanalysis, 2026-12-17)
-- MACD momentum positive: 0/1 [measured] -0.20; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-17)
-- Trading volume rising: 1/1 [measured] 75.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-17)
+- Price above 50-day average: 0/1 [measured] -0.5% (source: ngnmarket, stockanalysis, 2026-12-18)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-18)
+- 3-month price trend positive: 1/1 [measured] 8.1% (source: ngnmarket, stockanalysis, 2026-12-18)
+- MACD momentum positive: 0/1 [measured] -0.19; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-18)
+- Trading volume rising: 1/1 [measured] 102.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-18)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 19.0%; annualised, from 65 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
-- Largest fall from a high: 1/1 [measured] -1.7%; over 65 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
+- Price volatility: 1/1 [measured] 18.9%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Largest fall from a high: 1/1 [measured] -1.7%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
 - Interest cover: 1/1 [measured] 8.7x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.87; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -117,7 +117,7 @@ Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-
 
 **Liquidity and ownership structure** (3.5/5)
 
-- Average value traded per day: 2/3 [measured] ₦53.14 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
+- Average value traded per day: 2/3 [measured] ₦56.98 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
 - Free float at least 20% of shares: 1/1 [measured] 29.1%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0.5/1 [research] Tolaram owns 58.02% since 2024, leaving about 42% for others.
   - Source: [Tolaram completes acquisition of Guinness Nigeria, announces new board (ThisDay)](https://www.thisdaylive.com/2024/10/01/tolaram-completes-acquisition-of-guinness-nigeria-announces-new-board/) (2024-10-01)
@@ -130,12 +130,12 @@ Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-
 | 3-month return | 8.1% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦417.48 |
-| 200-day average price | n/a (needs 200 trading days, have 65) |
+| 50-day average price | ₦418.10 |
+| 200-day average price | n/a (needs 200 trading days, have 66) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 19.0% |
+| Volatility (yearly) | 18.9% |
 | Largest fall from a high | -1.7% |
-| Average value traded per day | ₦53.14 million |
+| Average value traded per day | ₦56.98 million |
 | Support / resistance (recent low / high) | ₦384.80 / ₦423.00 |
 
 ## Dividends

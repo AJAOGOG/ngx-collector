@@ -1,17 +1,17 @@
 # HONYFLOUR: Honeywell Flour Mills Plc
 
-Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-18 to 2026-12-17 (64 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-18 to 2026-12-18 (65 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **51 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦33.00 (source: ngnmarket, 2026-12-17) |
+| Current share price | ₦33.00 (source: ngnmarket, 2026-12-18) |
 | Estimated value (base case) | ₦27.75 |
 | Margin of safety | -15.9% (price above value) |
 | Dividends, last 12 months | ₦0.20 per share (yield 0.6%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 0.6% is 0.03x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 2/2 (average ₦177.40 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 0.6% is 0.03x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 2/2 (average ₦165.84 million a day) |
 | P/E vs peers | 7.0 vs 11.3 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -63,19 +63,19 @@ Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-
 
 **Valuation and margin of safety** (7.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.0 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-17)
-- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-17)
-- Dividend yield: 0/4 [measured] 0.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-17)
-- Free cash flow yield: 2/2 [measured] 29.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-17)
+- Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.0 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-18)
+- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-18)
+- Dividend yield: 0/4 [measured] 0.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-18)
+- Free cash flow yield: 2/2 [measured] 29.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-18)
 - Enterprise value / EBITDA: 1/2 [measured] 6.3x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -15.9% (source: this report's valuation, 2026-12-17)
+- Margin of safety vs base value: 0/6 [measured] -15.9% (source: this report's valuation, 2026-12-18)
 
 **Management, governance and capital allocation** (5.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Pays a 20 kobo dividend. Borrowings up 61% to N52.27bn, mostly short-term, capex up to N21.47bn, and N89.74bn of intercompany loan receivables.
   - Source: [Honeywell Flour Mills H1 2027 pre-tax profit jumps 1115% to N31.40 billion as revenue rises 41% (Nairametrics)](https://nairametrics.com/2026/10/31/honeywell-flour-mills-h1-2027-pre-tax-profit-jumps-1115-to-n31-40-billion-as-revenue-rises-41/) (2026-10-31)
   - Source: [Honeywell Flour's FY 2026 profit hits N21.9 billion, declares 20 kobo dividend (Nairametrics)](https://nairametrics.com/2026/05/31/honeywell-flours-fy-2026-profit-hits-n21-9-billion-declares-20-kobo-dividend/) (2026-05-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-17)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-18)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +34.5 points; ROIC 38.6% minus cost of capital (WACC) 4.1% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 2.0%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -99,16 +99,16 @@ Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 1/1 [measured] 16.8% (source: ngnmarket, stockanalysis, 2026-12-17)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-17)
-- 3-month price trend positive: 1/1 [measured] 111.5% (source: ngnmarket, stockanalysis, 2026-12-17)
-- MACD momentum positive: 0/1 [measured] -0.63; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-17)
-- Trading volume rising: 0/1 [measured] -76.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-17)
+- Price above 50-day average: 1/1 [measured] 15.5% (source: stockanalysis, 2026-12-18)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: stockanalysis, 2026-12-18)
+- 3-month price trend positive: 1/1 [measured] 111.5% (source: stockanalysis, 2026-12-18)
+- MACD momentum positive: 0/1 [measured] -0.57; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-18)
+- Trading volume rising: 0/1 [measured] -77.8%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-18)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 59.1%; annualised, from 64 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
-- Largest fall from a high: 1/1 [measured] -14.3%; over 64 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
+- Price volatility: 0/1 [measured] 58.7%; annualised, from 65 trading days (source: stockanalysis, 2026-12-18)
+- Largest fall from a high: 1/1 [measured] -14.3%; over 65 trading days (source: stockanalysis, 2026-12-18)
 - Interest cover: 1/1 [measured] 16.5x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.49; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Large intercompany loans to group companies (N89.74bn).
@@ -116,7 +116,7 @@ Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦177.40 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-17)
+- Average value traded per day: 2/3 [measured] ₦165.84 million; average over 20 trading days (source: stockanalysis, 2026-12-18)
 - Free float at least 20% of shares: 0/1 [measured] 14.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,16 +124,16 @@ Report date: **2026-12-17**. Price data up to 2026-12-17; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -6.0% |
+| 1-month return | -8.3% |
 | 3-month return | 111.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦28.26 |
-| 200-day average price | n/a (needs 200 trading days, have 64) |
+| 50-day average price | ₦28.58 |
+| 200-day average price | n/a (needs 200 trading days, have 65) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 59.1% |
+| Volatility (yearly) | 58.7% |
 | Largest fall from a high | -14.3% |
-| Average value traded per day | ₦177.40 million |
+| Average value traded per day | ₦165.84 million |
 | Support / resistance (recent low / high) | ₦16.85 / ₦38.50 |
 
 ## Dividends
