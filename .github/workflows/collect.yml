@@ -68,6 +68,13 @@ jobs:
       - run: python -m ngx_collector status
       - name: Write stock reports
         run: python -m ngx_reports || true
+      - name: Email alerts for new opportunities (weekday 4 PM runs)
+        if: github.event.schedule == '0 15 * * 1-5'
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        run: python -m ngx_reports.alerts || true
       - name: Email the report now (manual runs with "email_now" ticked)
         if: inputs.email_now
         env:
