@@ -1,17 +1,17 @@
 # BETAGLAS: Beta Glass Plc
 
-Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-18 to 2026-12-18 (65 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **60 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦511.50 (source: ngnmarket, 2026-12-18) |
-| Estimated value (base case) | ₦432.26 |
-| Margin of safety | -15.5% (price above value) |
+| Current share price | ₦511.50 (source: ngnmarket, 2026-12-21) |
+| Estimated value (base case) | ₦430.42 |
+| Margin of safety | -15.9% (price above value) |
 | Dividends, last 12 months | ₦7.20 per share (yield 1.4%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 1.4% is 0.06x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 83.3%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦13.13 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 1.4% is 0.06x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 83.3%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦8.95 million a day) |
 | P/E vs peers | 9.9 vs 15.2 median of the Industrial Goods group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -20,10 +20,10 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
 | Bear | ₦389.06 | -23.9% | earnings ₦51.58 x 14.2 P/E (bear of Industrial Goods peer group, 7 stocks) averaged with dividend ₦7.20 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
-| Base | ₦432.26 | -15.5% | earnings ₦51.58 x 15.2 P/E (base of Industrial Goods peer group, 7 stocks) averaged with dividend ₦7.20 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
+| Base | ₦430.42 | -15.9% | earnings ₦51.58 x 15.2 P/E (base of Industrial Goods peer group, 7 stocks) averaged with dividend ₦7.20 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
 | Bull | ₦487.55 | -4.7% | earnings ₦51.58 x 17.0 P/E (bull of Industrial Goods peer group, 7 stocks) averaged with dividend ₦7.20 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
-**Entry price range (guide):** buy below ₦367.42 (15% under base value); strong value below ₦302.58 (30% under).  
+**Entry price range (guide):** buy below ₦365.85 (15% under base value); strong value below ₦301.29 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,18 +63,18 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 **Valuation and margin of safety** (6.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.65x the peer median; P/E 9.9 vs 15.2 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-18)
-- Price / book: 0/2 [measured] 2.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-18)
-- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-18)
-- Free cash flow yield: 1/2 [measured] 7.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-18)
+- Price / earnings vs sector peers: 4/4 [measured] 0.65x the peer median; P/E 9.9 vs 15.2 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
+- Price / book: 0/2 [measured] 2.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
+- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
+- Free cash flow yield: 1/2 [measured] 7.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
 - Enterprise value / EBITDA: 1/2 [measured] 5.4x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -15.5% (source: this report's valuation, 2026-12-18)
+- Margin of safety vs base value: 0/6 [measured] -15.9% (source: this report's valuation, 2026-12-21)
 
 **Management, governance and capital allocation** (6.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Paid N7.20 a share. But related-party receivables are N61.21bn, including a N48.38bn loan to its parent Packaging Industries (Nigeria) Ltd.
   - Source: [Beta Glass 9M pre-tax profit falls 6.4% to N37.64 billion as finance costs surge 45% (Nairametrics)](https://nairametrics.com/2026/11/01/beta-glass-9m-pre-tax-profit-falls-6-4-to-n37-64-billion-as-finance-costs-surge-45/) (2026-11-01)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-18)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +16.8 points; ROIC 25.1% minus cost of capital (WACC) 8.3% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 18.2%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -98,16 +98,16 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-18)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-18)
-- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-18)
-- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-18)
-- Trading volume rising: 0/1 [measured] -35.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-18)
+- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-21)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-21)
+- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-21)
+- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
+- Trading volume rising: 0/1 [measured] -62.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 0.0%; annualised, from 65 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
-- Largest fall from a high: 1/1 [measured] 0.0%; over 65 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Price volatility: 1/1 [measured] 0.0%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
+- Largest fall from a high: 1/1 [measured] 0.0%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
 - Interest cover: 1/1 [measured] 4.5x; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.70; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Large loan to the parent company (related party).
@@ -115,7 +115,7 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 **Liquidity and ownership structure** (2.5/5)
 
-- Average value traded per day: 1/3 [measured] ₦13.13 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Average value traded per day: 1/3 [measured] ₦8.95 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
 - Free float at least 20% of shares: 1/1 [measured] 25.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0.5/1 [research] Packaging Industries holds 61.88% and Emerald 8.17%; free float 23.54%.
   - Source: [Beta Glass 9M pre-tax profit falls 6.4% to N37.64 billion as finance costs surge 45% (Nairametrics)](https://nairametrics.com/2026/11/01/beta-glass-9m-pre-tax-profit-falls-6-4-to-n37-64-billion-as-finance-costs-surge-45/) (2026-11-01)
@@ -129,11 +129,11 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦511.50 |
-| 200-day average price | n/a (needs 200 trading days, have 65) |
+| 200-day average price | n/a (needs 200 trading days, have 66) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦13.13 million |
+| Average value traded per day | ₦8.95 million |
 | Support / resistance (recent low / high) | ₦511.50 / ₦511.50 |
 
 ## Dividends

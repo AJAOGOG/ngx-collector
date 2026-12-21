@@ -1,6 +1,6 @@
 # CNIF: Coronation Infrastructure Fund
 
-Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-18 to 2026-12-18 (65 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -12,11 +12,11 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | **Investment score** | **31 / 100** |
 | Points that could be checked | 79 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦154.30 (source: ngnmarket, 2026-12-18) |
+| Current share price | ₦154.30 (source: ngnmarket, 2026-12-21) |
 | Estimated value (base case) | ₦83.60 |
 | Margin of safety | -45.8% (price above value) |
 | Dividends, last 12 months | ₦9.11 per share (yield 5.9%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 1/4 (yield 5.9% is 0.27x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average ₦831,298.97 a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 1/4 (yield 5.9% is 0.27x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average ₦931,516.82 a day) |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
 ## Valuation scenarios
@@ -67,17 +67,17 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / net asset value (discount = margin of safety): 0/8 [reported figure] 1.44x; price ₦154.30 / NAV ₦107.29 per unit (Q3 2026 quarterly report (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-18)
+- Price / net asset value (discount = margin of safety): 0/8 [reported figure] 1.44x; price ₦154.30 / NAV ₦107.29 per unit (Q3 2026 quarterly report (unaudited), 2026-09-30) (source: ngnmarket, 2026-12-21)
   - Source: [Coronation Infrastructure Fund quarterly report, September 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf) (2026-10)
-- Distribution yield: 1/6 [measured] 5.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-18)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -15.8 points; distribution yield 5.9% minus one-year T-bill yield 21.7% (source: ngnmarket, stockanalysis, 2026-12-18)
+- Distribution yield: 1/6 [measured] 5.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -15.8 points; distribution yield 5.9% minus one-year T-bill yield 21.7% (source: ngnmarket, stockanalysis, 2026-12-21)
 
 **Management, governance and capital allocation** (4.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Coronation Asset Management. Expenses are low (11% of income). Paid N9.11 (H2 2025) and N8.985 (H1 2026) per unit. Projects are still in construction; commercial operations expected Q1 2027.
   - Source: [Coronation Infrastructure Fund quarterly report, September 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf) (2026-10)
   - Source: [Coronation Fund reports N791.5 million H1 2026 profit, proposes N8.985 per unit distribution (Nairametrics)](https://nairametrics.com/2026/07/21/coronation-fund-reports-n791-5-million-h1-2026-profit-proposes-n8-985-per-unit-income-distribution/) (2026-07-21)
-- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-18)
+- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
 
 **Industry and competitive positioning** (7.0/10)
 
@@ -98,22 +98,22 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-18)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-18)
-- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-18)
-- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-18)
-- Trading volume rising: 1/1 [measured] 136.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-18)
+- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-21)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-21)
+- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-21)
+- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
+- Trading volume rising: 1/1 [measured] 139.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 2/2 [measured] 0.0%; annualised, from 65 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
-- Largest fall from a high: 2/2 [measured] 0.0%; over 65 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Price volatility: 2/2 [measured] 0.0%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
+- Largest fall from a high: 2/2 [measured] 0.0%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] The units trade at a 43.82% premium to NAV according to the manager's own report: buyers pay N1.44 for each N1 of assets.
   - Source: [Coronation Infrastructure Fund quarterly report, September 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf) (2026-10)
 
 **Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦831,298.97; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Average value traded per day: 0/3 [measured] ₦931,516.82; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
 - Ownership and free float (research): 0/2 [research] Only 87.9m units; the manager warns secondary-market liquidity may be limited.
   - Source: [Coronation Infrastructure Fund quarterly report, September 2026 (NGX filing)](https://doclib.ngxgroup.com/Financial_NewsDocs/CORONATION_INFRASTRUSTURE_FUND_QUARTERLY_REPORT_SEPTEMBER_2026.pdf) (2026-10)
 
@@ -126,11 +126,11 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦154.30 |
-| 200-day average price | n/a (needs 200 trading days, have 65) |
+| 200-day average price | n/a (needs 200 trading days, have 66) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦831,298.97 |
+| Average value traded per day | ₦931,516.82 |
 | Support / resistance (recent low / high) | ₦154.30 / ₦154.30 |
 
 ## Dividends

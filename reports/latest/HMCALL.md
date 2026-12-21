@@ -1,17 +1,17 @@
 # HMCALL: HMCALL
 
-Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-18 to 2026-12-18 (65 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 | | |
 |---|---|
 | **Investment score** | **3 / 100** |
 | Points that could be checked | 26 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 26 of 100 points could be checked (need 70)) |
-| Current share price | ₦2.70 (source: ngnmarket, 2026-12-18) |
+| Current share price | ₦2.70 (source: ngnmarket, 2026-12-21) |
 | Estimated value (base case) | ₦0.33 |
 | Margin of safety | -87.8% (price above value) |
 | Dividends, last 12 months | ₦0.05 per share (yield 1.9%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.9% is 0.09x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦12.45 million a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.9% is 0.09x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦12.52 million a day) |
 | P/E vs peers | n/a (company made a loss or earnings missing) vs 11.3 median of the Construction/Real Estate group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -56,7 +56,7 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 - Profitable and growing profit: 0/2 [measured] missing: no net income figure
 - Debt to equity: 0/2 [measured] missing: 'Debt / Equity' not collected
 - Free cash flow margin: 0/2 [measured] missing: no 'FCF Margin' in financial statements
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-18)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-21)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] missing: needs positive net income and operating cash flow
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] missing: 'Piotroski F-Score' not collected
 
@@ -64,15 +64,15 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
 - Price / book: 0/2 [measured] missing: share price / book value per share
-- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-18)
+- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
 - Free cash flow yield: 0/2 [measured] missing: free cash flow / market value
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -87.8% (source: this report's valuation, 2026-12-18)
+- Margin of safety vs base value: 0/6 [measured] -87.8% (source: this report's valuation, 2026-12-21)
 
 **Management, governance and capital allocation** (0.0/10)
 
 - Management track record and governance (research): 0/4 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-18)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -93,23 +93,23 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -16.0% (source: ngnmarket, stockanalysis, 2026-12-18)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 28 (source: ngnmarket, stockanalysis, 2026-12-18)
-- 3-month price trend positive: 0/1 [measured] -25.0% (source: ngnmarket, stockanalysis, 2026-12-18)
-- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-18)
-- Trading volume rising: 1/1 [measured] 275.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-18)
+- Price above 50-day average: 0/1 [measured] -15.6% (source: ngnmarket, stockanalysis, 2026-12-21)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 28 (source: ngnmarket, stockanalysis, 2026-12-21)
+- 3-month price trend positive: 0/1 [measured] -18.2% (source: ngnmarket, stockanalysis, 2026-12-21)
+- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
+- Trading volume rising: 1/1 [measured] 276.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 54.3%; annualised, from 65 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
-- Largest fall from a high: 0/1 [measured] -25.0%; over 65 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Price volatility: 0/1 [measured] 53.8%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
+- Largest fall from a high: 0/1 [measured] -25.0%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦12.45 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Average value traded per day: 1/3 [measured] ₦12.52 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
 - Free float at least 20% of shares: 1/1 [measured] 38.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-18)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -117,16 +117,16 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -17.4% |
-| 3-month return | -25.0% |
+| 1-month return | -10.0% |
+| 3-month return | -18.2% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦3.21 |
-| 200-day average price | n/a (needs 200 trading days, have 65) |
+| 50-day average price | ₦3.20 |
+| 200-day average price | n/a (needs 200 trading days, have 66) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 28 |
-| Volatility (yearly) | 54.3% |
+| Volatility (yearly) | 53.8% |
 | Largest fall from a high | -25.0% |
-| Average value traded per day | ₦12.45 million |
+| Average value traded per day | ₦12.52 million |
 | Support / resistance (recent low / high) | ₦2.70 / ₦3.50 |
 
 ## Dividends
@@ -157,7 +157,7 @@ _Not researched yet. This needs research notes (research/HMCALL.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.3/20.0: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.5/11.3/20.1: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

@@ -1,17 +1,17 @@
 # MEYER: Meyer Plc
 
-Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-18 to 2026-12-18 (65 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **47 / 100** |
+| **Investment score** | **46 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦15.80 (source: ngnmarket, 2026-12-18) |
-| Estimated value (base case) | ₦9.87 |
-| Margin of safety | -37.5% (price above value) |
+| Current share price | ₦15.80 (source: ngnmarket, 2026-12-21) |
+| Estimated value (base case) | ₦9.83 |
+| Margin of safety | -37.8% (price above value) |
 | Dividends, last 12 months | ₦0.45 per share (yield 2.8%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.8% is 0.13x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦992,160.69 a day) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.8% is 0.13x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦843,846.28 a day) |
 | P/E vs peers | 14.0 vs 15.2 median of the Industrial Goods group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -20,10 +20,10 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
 | Bear | ₦9.04 | -42.8% | earnings ₦1.13 x 14.2 P/E (bear of Industrial Goods peer group, 7 stocks) averaged with dividend ₦0.45 growing 2.8% a year for 5 years, then 5.0%, discounted at 26.7% |
-| Base | ₦9.87 | -37.5% | earnings ₦1.13 x 15.2 P/E (base of Industrial Goods peer group, 7 stocks) averaged with dividend ₦0.45 growing 5.6% a year for 5 years, then 10.0%, discounted at 26.7% |
+| Base | ₦9.83 | -37.8% | earnings ₦1.13 x 15.2 P/E (base of Industrial Goods peer group, 7 stocks) averaged with dividend ₦0.45 growing 5.6% a year for 5 years, then 10.0%, discounted at 26.7% |
 | Bull | ₦11.31 | -28.4% | earnings ₦1.13 x 17.0 P/E (bull of Industrial Goods peer group, 7 stocks) averaged with dividend ₦0.45 growing 8.4% a year for 5 years, then 15.0%, discounted at 26.7% |
 
-**Entry price range (guide):** buy below ₦8.39 (15% under base value); strong value below ₦6.91 (30% under).  
+**Entry price range (guide):** buy below ₦8.36 (15% under base value); strong value below ₦6.88 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 2.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 4 of 5 |
-| **Total** | **46.8 / 100** | **95 of 100** |
+| **Total** | **45.8 / 100** | **95 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 **Valuation and margin of safety** (3.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 0.92x the peer median; P/E 14.0 vs 15.2 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-18)
-- Price / book: 0/2 [measured] 3.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-18)
-- Dividend yield: 0/4 [measured] 2.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-18)
-- Free cash flow yield: 1/2 [measured] 7.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-18)
+- Price / earnings vs sector peers: 2/4 [measured] 0.92x the peer median; P/E 14.0 vs 15.2 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
+- Price / book: 0/2 [measured] 3.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
+- Dividend yield: 0/4 [measured] 2.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
+- Free cash flow yield: 1/2 [measured] 7.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
 - Enterprise value / EBITDA: 0/2 [measured] 9.4x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -37.5% (source: this report's valuation, 2026-12-18)
+- Margin of safety vs base value: 0/6 [measured] -37.8% (source: this report's valuation, 2026-12-21)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Cut debt 68% to N1.82bn.
   - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-18)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +21.4 points; ROIC 23.9% minus cost of capital (WACC) 2.5% (source: stockanalysis_fin, 2026-12-14)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 39.3%; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.7%; as published by the source (source: stockanalysis_fin, 2026-12-14)
@@ -96,18 +96,18 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Construction activity; input costs.
   - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -2.7% (source: ngnmarket, stockanalysis, 2026-12-18)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-18)
-- 3-month price trend positive: 0/1 [measured] -0.9% (source: ngnmarket, stockanalysis, 2026-12-18)
-- MACD momentum positive: 1/1 [measured] +0.13; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-18)
-- Trading volume rising: 1/1 [measured] 5.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-18)
+- Price above 50-day average: 0/1 [measured] -2.7% (source: ngnmarket, stockanalysis, 2026-12-21)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-21)
+- 3-month price trend positive: 0/1 [measured] -0.9% (source: ngnmarket, stockanalysis, 2026-12-21)
+- MACD momentum positive: 1/1 [measured] +0.12; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
+- Trading volume rising: 0/1 [measured] -23.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 37.2%; annualised, from 65 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
-- Largest fall from a high: 1/1 [measured] -17.4%; over 65 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Price volatility: 1/1 [measured] 36.9%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
+- Largest fall from a high: 1/1 [measured] -17.4%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.66; as published by the source (source: stockanalysis_fin, 2026-12-14)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦992,160.69; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-18)
+- Average value traded per day: 0/3 [measured] ₦843,846.28; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
 - Free float at least 20% of shares: 1/1 [measured] 23.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,16 +123,16 @@ Report date: **2026-12-18**. Price data up to 2026-12-18; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -0.9% |
+| 1-month return | 9.3% |
 | 3-month return | -0.9% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦16.24 |
-| 200-day average price | n/a (needs 200 trading days, have 65) |
+| 50-day average price | ₦16.23 |
+| 200-day average price | n/a (needs 200 trading days, have 66) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 37.2% |
+| Volatility (yearly) | 36.9% |
 | Largest fall from a high | -17.4% |
-| Average value traded per day | ₦992,160.69 |
+| Average value traded per day | ₦843,846.28 |
 | Support / resistance (recent low / high) | ₦14.45 / ₦17.50 |
 
 ## Dividends
