@@ -1,17 +1,17 @@
 # ABCTRANS: ABC Transport Plc
 
-Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: SERVICES.
+Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **43 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦5.30 (source: ngnmarket, 2026-12-21) |
+| Current share price | ₦5.30 (source: ngnmarket, 2026-12-22) |
 | Estimated value (base case) | ₦2.23 |
 | Margin of safety | -57.9% (price above value) |
 | Dividends, last 12 months | ₦0.06 per share (yield 1.1%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 58.7%); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦2.16 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 58.7%); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦2.18 million a day) |
 | P/E vs peers | 15.1 vs 10.9 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -19,7 +19,7 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦1.32 | -75.1% | earnings ₦0.35 x 6.5 P/E (bear of Services peer group, 9 stocks) averaged with dividend ₦0.06 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
+| Bear | ₦1.31 | -75.4% | earnings ₦0.35 x 6.4 P/E (bear of Services peer group, 9 stocks) averaged with dividend ₦0.06 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
 | Base | ₦2.23 | -57.9% | earnings ₦0.35 x 10.9 P/E (base of Services peer group, 9 stocks) averaged with dividend ₦0.06 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
 | Bull | ₦3.07 | -42.1% | earnings ₦0.35 x 15.1 P/E (bull of Services peer group, 9 stocks) averaged with dividend ₦0.06 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
@@ -49,34 +49,34 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Business model and moat (research): 4.5/9 [research] Road passenger and waybill (parcel) operator. FY2025 revenue N16.3bn, PBT N1.4bn, PAT N863.7m; waybills are the top revenue line.
   - Source: [ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)](https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/) (2026-02-05)
 - Operating margin: 1/3 [measured] 9.5%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on invested capital (ROIC): 3/3 [measured] 34.0%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Return on invested capital (ROIC): 3/3 [measured] 34.0%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Financial strength and earnings quality** (10.0/15)
 
 - Revenue growth (3-year, yearly): 2/2 [measured] 27.9%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Profitable and growing profit: 1/2 [measured] net income ₦829.71 million (TTM); last full year ₦971.30 million (source: stockanalysis_fin)
-- Debt to equity: 1/2 [measured] 0.65x; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Debt to equity: 1/2 [measured] 0.65x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 1/2 [measured] 0.9%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Dividend covered by earnings (EPS / dividend): 3/3 [measured] 5.83x; EPS ₦0.35 / dividend ₦0.06 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
 - Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 5.97x; operating cash flow ₦4.95 billion / net income ₦829.71 million (TTM) (source: stockanalysis_fin, 2026-09-30)
-- Piotroski F-score (9 accounting health tests): 0/2 [measured] 4 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Piotroski F-score (9 accounting health tests): 0/2 [measured] 4 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.39x the peer median; P/E 15.1 vs 10.9 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Price / book: 0/2 [measured] 5.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free cash flow yield: 0/2 [measured] 1.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Enterprise value / EBITDA: 1/2 [measured] 4.4x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -57.9% (source: this report's valuation, 2026-12-21)
+- Price / earnings vs sector peers: 1/4 [measured] 1.39x the peer median; P/E 15.1 vs 10.9 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / book: 0/2 [measured] 5.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free cash flow yield: 0/2 [measured] 1.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Enterprise value / EBITDA: 1/2 [measured] 4.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Margin of safety vs base value: 0/6 [measured] -57.9% (source: this report's valuation, 2026-12-22)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Admin costs rose to N2.7bn from N1.6bn.
   - Source: [ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)](https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/) (2026-02-05)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
-- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +24.7 points; ROIC 34.0% minus cost of capital (WACC) 9.4% (source: stockanalysis_fin, 2026-12-14)
-- Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 92.1%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +24.7 points; ROIC 34.0% minus cost of capital (WACC) 9.4% (source: stockanalysis_fin, 2026-12-22)
+- Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 92.1%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
 
 **Industry and competitive positioning** (4.0/10)
@@ -98,25 +98,25 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -9.7% (source: ngnmarket, stockanalysis, 2026-12-21)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-21)
-- 3-month price trend positive: 1/1 [measured] 17.8% (source: ngnmarket, stockanalysis, 2026-12-21)
-- MACD momentum positive: 1/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
-- Trading volume rising: 0/1 [measured] -42.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
+- Price above 50-day average: 0/1 [measured] -9.5% (source: ngnmarket, stockanalysis, 2026-12-22)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-22)
+- 3-month price trend positive: 1/1 [measured] 17.8% (source: ngnmarket, stockanalysis, 2026-12-22)
+- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
+- Trading volume rising: 0/1 [measured] -42.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 64.8%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Largest fall from a high: 0/1 [measured] -28.4%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Interest cover: 1/1 [measured] 3.8x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 1.54; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Price volatility: 0/1 [measured] 64.3%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Largest fall from a high: 0/1 [measured] -28.4%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Interest cover: 1/1 [measured] 3.8x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 1.54; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)](https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/) (2026-02-05)
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦2.16 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free float at least 20% of shares: 1/1 [measured] 27.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
+- Average value traded per day: 0/3 [measured] ₦2.18 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free float at least 20% of shares: 1/1 [measured] 27.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -127,12 +127,12 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | 3-month return | 17.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦5.87 |
-| 200-day average price | n/a (needs 200 trading days, have 66) |
+| 50-day average price | ₦5.86 |
+| 200-day average price | n/a (needs 200 trading days, have 67) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 64.8% |
+| Volatility (yearly) | 64.3% |
 | Largest fall from a high | -28.4% |
-| Average value traded per day | ₦2.16 million |
+| Average value traded per day | ₦2.18 million |
 | Support / resistance (recent low / high) | ₦5.30 / ₦7.40 |
 
 ## Dividends
@@ -163,7 +163,7 @@ Source: stockanalysis. 3-year dividend growth: 58.7%. Payout ratio: 17.3%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.5/10.9/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.4/10.9/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

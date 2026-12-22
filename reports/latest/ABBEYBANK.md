@@ -1,27 +1,27 @@
 # ABBEYBANK: Abbey Mortgage Bank Plc
 
-Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **35 / 100** |
+| **Investment score** | **34 / 100** |
 | Points that could be checked | 87 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦6.75 (source: ngnmarket, 2026-12-21) |
+| Current share price | ₦6.40 (source: ngnmarket, 2026-12-22) |
 | Estimated value (base case) | ₦0.94 |
-| Margin of safety | -86.1% (price above value) |
-| Dividends, last 12 months | ₦0.12 per share (yield 1.8%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.8% is 0.08x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 1/2 (average ₦6.42 million a day) |
-| P/E vs peers | 67.5 vs 7.9 median of the Insurance and other financials group |
+| Margin of safety | -85.3% (price above value) |
+| Dividends, last 12 months | ₦0.12 per share (yield 1.9%) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.9% is 0.09x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 1/2 (average ₦6.15 million a day) |
+| P/E vs peers | 64.0 vs 7.9 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦0.63 | -90.7% | earnings ₦0.10 x 6.4 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.10 (capped at earnings per share) growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
-| Base | ₦0.94 | -86.1% | earnings ₦0.10 x 7.9 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.10 (capped at earnings per share) growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
-| Bull | ₦1.62 | -76.1% | earnings ₦0.10 x 18.4 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.10 (capped at earnings per share) growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
+| Bear | ₦0.63 | -90.2% | earnings ₦0.10 x 6.4 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.10 (capped at earnings per share) growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
+| Base | ₦0.94 | -85.3% | earnings ₦0.10 x 7.9 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.10 (capped at earnings per share) growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
+| Bull | ₦1.62 | -74.8% | earnings ₦0.10 x 18.4 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.10 (capped at earnings per share) growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
 **Entry price range (guide):** buy below ₦0.80 (15% under base value); strong value below ₦0.66 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -37,10 +37,10 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **34.7 / 100** | **87 of 100** |
+| **Total** | **33.7 / 100** | **87 of 100** |
 
 ### Why each score
 
@@ -49,35 +49,35 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Business model and moat (research): 5.4/9 [research] Mortgage lender becoming a regional commercial bank (CBN approval June 5, 2026; operations from Q4 2026). 9M 2026 PBT N3.23bn (+112.63%), PAT N2.26bn; deposits N263.81bn (+231%).
   - Source: [Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)](https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/) (2026-11-04)
 - Operating margin: 0/3 [measured] missing: no 'Operating Margin' in financial statements
-- Return on invested capital (ROIC): 1/3 [measured] ROIC not published, return on equity used: 7.1%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Return on invested capital (ROIC): 1/3 [measured] ROIC not published, return on equity used: 7.1%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Financial strength and earnings quality** (5.0/15)
 
 - Revenue growth (3-year, yearly): 1/2 [measured] 24.7%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Profitable and growing profit: 2/2 [measured] net income ₦2.98 billion (TTM); last full year ₦2.17 billion (source: stockanalysis_fin)
-- Debt to equity: 2/2 [measured] 0.37x; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Debt to equity: 2/2 [measured] 0.37x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 0/2 [measured] -324.9%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.83x; EPS ₦0.10 / dividend ₦0.12 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] -9.68x; operating cash flow ₦-28.80 billion / net income ₦2.98 billion (TTM) (source: stockanalysis_fin, 2026-09-30)
-- Piotroski F-score (9 accounting health tests): 0/2 [measured] 2 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Piotroski F-score (9 accounting health tests): 0/2 [measured] 2 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 8.55x the peer median; P/E 67.5 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Price / book: 0/2 [measured] 3.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Dividend yield: 0/4 [measured] 1.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free cash flow yield: 0/2 [measured] -13.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
+- Price / earnings vs sector peers: 0/4 [measured] 8.11x the peer median; P/E 64.0 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / book: 0/2 [measured] 3.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free cash flow yield: 0/2 [measured] -14.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -86.1% (source: this report's valuation, 2026-12-21)
+- Margin of safety vs base value: 0/6 [measured] -85.3% (source: this report's valuation, 2026-12-22)
 
 **Management, governance and capital allocation** (2.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Raised N61.93bn of new capital (equity N73.76bn) and beat its own Q3 forecast by 77.58%.
   - Source: [Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)](https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/) (2026-11-04)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
-- No big share dilution (share count change, 1 year): 0/1 [measured] 215.6%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- No big share dilution (share count change, 1 year): 0/1 [measured] 215.6%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Industry and competitive positioning** (5.0/10)
 
@@ -96,42 +96,42 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Interest expense up 123%; high rates raise funding costs.
   - Source: [Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)](https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/) (2026-11-04)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 1/1 [measured] 1.4% (source: ngnmarket, stockanalysis, 2026-12-21)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 43 (source: ngnmarket, stockanalysis, 2026-12-21)
-- 3-month price trend positive: 0/1 [measured] -4.3% (source: ngnmarket, stockanalysis, 2026-12-21)
-- MACD momentum positive: 1/1 [measured] +0.04; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
-- Trading volume rising: 0/1 [measured] -71.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
+- Price above 50-day average: 0/1 [measured] -3.7% (source: ngnmarket, stockanalysis, 2026-12-22)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 52 (source: ngnmarket, stockanalysis, 2026-12-22)
+- 3-month price trend positive: 0/1 [measured] -8.6% (source: ngnmarket, stockanalysis, 2026-12-22)
+- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
+- Trading volume rising: 0/1 [measured] -72.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/2 [measured] 56.1%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Largest fall from a high: 1/1 [measured] -18.4%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
+- Price volatility: 0/2 [measured] 56.6%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Largest fall from a high: 1/1 [measured] -18.4%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)](https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/) (2026-11-04)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦6.42 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free float at least 20% of shares: 1/1 [measured] 33.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
+- Average value traded per day: 1/3 [measured] ₦6.15 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free float at least 20% of shares: 1/1 [measured] 33.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | -2.2% |
-| 3-month return | -4.3% |
+| 1-month return | -7.2% |
+| 3-month return | -8.6% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦6.66 |
-| 200-day average price | n/a (needs 200 trading days, have 66) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 43 |
-| Volatility (yearly) | 56.1% |
+| 50-day average price | ₦6.64 |
+| 200-day average price | n/a (needs 200 trading days, have 67) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 52 |
+| Volatility (yearly) | 56.6% |
 | Largest fall from a high | -18.4% |
-| Average value traded per day | ₦6.42 million |
+| Average value traded per day | ₦6.15 million |
 | Support / resistance (recent low / high) | ₦5.75 / ₦7.05 |
 
 ## Dividends

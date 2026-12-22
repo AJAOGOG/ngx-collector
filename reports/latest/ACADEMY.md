@@ -1,17 +1,17 @@
 # ACADEMY: ACADEMY
 
-Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: SERVICES.
+Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **9 / 100** |
 | Points that could be checked | 56 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 56 of 100 points could be checked (need 70)) |
-| Current share price | ₦4.50 (source: ngnmarket, 2026-12-21) |
+| Current share price | ₦4.50 (source: ngnmarket, 2026-12-22) |
 | Estimated value (base case) | ₦0.98 |
 | Margin of safety | -78.2% (price above value) |
 | Dividends, last 12 months | ₦0.10 per share (yield 2.2%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 2.2% is 0.10x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 21.6%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦1.10 million a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 2.2% is 0.10x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 21.6%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦1.08 million a day) |
 | P/E vs peers | n/a (company made a loss or earnings missing) vs 10.9 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -48,34 +48,34 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 
 - Business model and moat (research): 0/9 [research] missing: no research notes yet
 - Operating margin: 0/3 [measured] -0.9%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on invested capital (ROIC): 0/3 [measured] -3.3%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Return on invested capital (ROIC): 0/3 [measured] -3.3%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Financial strength and earnings quality** (0.0/15)
 
 - Revenue growth (3-year, yearly): 0/2 [measured] -0.6%; FY2023 to FY2026 (source: stockanalysis_fin, FY2026)
 - Profitable and growing profit: 0/2 [measured] net income ₦-75.28 million (TTM); last full year ₦287.60 million (source: stockanalysis_fin)
-- Debt to equity: 0/2 [measured] 3.19x; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Debt to equity: 0/2 [measured] 3.19x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 0/2 [measured] -19.1%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Dividend covered by earnings (EPS / dividend): 0/3 [measured] -0.80x; EPS ₦-0.08 / dividend ₦0.10 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] missing: needs positive net income and operating cash flow
-- Piotroski F-score (9 accounting health tests): 0/2 [measured] 3 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Piotroski F-score (9 accounting health tests): 0/2 [measured] 3 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (0.0/20)
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
-- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Dividend yield: 0/4 [measured] 2.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free cash flow yield: 0/2 [measured] -17.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Enterprise value / EBITDA: 0/2 [measured] 20.3x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -78.2% (source: this report's valuation, 2026-12-21)
+- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Dividend yield: 0/4 [measured] 2.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free cash flow yield: 0/2 [measured] -17.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Enterprise value / EBITDA: 0/2 [measured] 24.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Margin of safety vs base value: 0/6 [measured] -78.2% (source: this report's valuation, 2026-12-22)
 
 **Management, governance and capital allocation** (2.0/10)
 
 - Management track record and governance (research): 0/4 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
-- Return on capital above its cost (ROIC - WACC): 0/2 [measured] -7.3 points; ROIC -3.3% minus cost of capital (WACC) 4.0% (source: stockanalysis_fin, 2026-12-14)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Return on capital above its cost (ROIC - WACC): 0/2 [measured] -7.4 points; ROIC -3.3% minus cost of capital (WACC) 4.1% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
-- No big share dilution (share count change, 1 year): 1/1 [measured] -76.9%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- No big share dilution (share count change, 1 year): 1/1 [measured] -76.9%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Industry and competitive positioning** (0.0/10)
 
@@ -93,24 +93,24 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -6.9% (source: ngnmarket, stockanalysis, 2026-12-21)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 36 (source: ngnmarket, stockanalysis, 2026-12-21)
-- 3-month price trend positive: 0/1 [measured] -11.8% (source: ngnmarket, stockanalysis, 2026-12-21)
-- MACD momentum positive: 1/1 [measured] +0.03; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
-- Trading volume rising: 1/1 [measured] 219.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
+- Price above 50-day average: 0/1 [measured] -6.7% (source: ngnmarket, stockanalysis, 2026-12-22)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 47 (source: ngnmarket, stockanalysis, 2026-12-22)
+- 3-month price trend positive: 0/1 [measured] -11.8% (source: ngnmarket, stockanalysis, 2026-12-22)
+- MACD momentum positive: 1/1 [measured] +0.06; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
+- Trading volume rising: 1/1 [measured] 205.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 43.3%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Largest fall from a high: 0/1 [measured] -26.5%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Interest cover: 0/1 [measured] -0.4x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 1.96; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Price volatility: 0/1 [measured] 42.9%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Largest fall from a high: 0/1 [measured] -26.5%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Interest cover: 0/1 [measured] -0.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 1.96; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.10 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free float at least 20% of shares: 1/1 [measured] 62.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
+- Average value traded per day: 0/3 [measured] ₦1.08 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free float at least 20% of shares: 1/1 [measured] 62.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -121,12 +121,12 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | 3-month return | -11.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦4.83 |
-| 200-day average price | n/a (needs 200 trading days, have 66) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 36 |
-| Volatility (yearly) | 43.3% |
+| 50-day average price | ₦4.82 |
+| 200-day average price | n/a (needs 200 trading days, have 67) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 47 |
+| Volatility (yearly) | 42.9% |
 | Largest fall from a high | -26.5% |
-| Average value traded per day | ₦1.10 million |
+| Average value traded per day | ₦1.08 million |
 | Support / resistance (recent low / high) | ₦3.75 / ₦5.10 |
 
 ## Dividends
@@ -160,7 +160,7 @@ _Not researched yet. This needs research notes (research/ACADEMY.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.5/10.9/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.4/10.9/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 21.6% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

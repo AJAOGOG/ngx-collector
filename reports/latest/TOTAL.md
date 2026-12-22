@@ -1,29 +1,29 @@
 # TOTAL: TotalEnergies Marketing Nigeria Plc
 
-Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-17 to 2026-12-21 (67 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-17 to 2026-12-22 (68 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
 | **Investment score** | **32 / 100** |
 | Points that could be checked | 93 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦518.40 (source: ngnmarket, 2026-12-21) |
-| Estimated value (base case) | ₦307.88 |
-| Margin of safety | -40.6% (price above value) |
+| Current share price | ₦518.40 (source: ngnmarket, 2026-12-22) |
+| Estimated value (base case) | ₦313.88 |
+| Margin of safety | -39.5% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 21.7%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦18.94 million a day) |
-| P/E vs peers | 28.9 vs 17.2 median of the Oil And Gas group |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 21.7%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦18.68 million a day) |
+| P/E vs peers | 28.9 vs 17.5 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦154.43 | -70.2% | earnings ₦17.95 x 8.6 P/E (bear of Oil And Gas peer group, 6 stocks) |
-| Base | ₦307.88 | -40.6% | earnings ₦17.95 x 17.2 P/E (base of Oil And Gas peer group, 6 stocks) |
-| Bull | ₦416.06 | -19.7% | earnings ₦17.95 x 23.2 P/E (bull of Oil And Gas peer group, 6 stocks) |
+| Bear | ₦154.99 | -70.1% | earnings ₦17.95 x 8.6 P/E (bear of Oil And Gas peer group, 6 stocks) |
+| Base | ₦313.88 | -39.5% | earnings ₦17.95 x 17.5 P/E (base of Oil And Gas peer group, 6 stocks) |
+| Bull | ₦418.50 | -19.3% | earnings ₦17.95 x 23.3 P/E (bull of Oil And Gas peer group, 6 stocks) |
 
-**Entry price range (guide):** buy below ₦261.69 (15% under base value); strong value below ₦215.51 (30% under).  
+**Entry price range (guide):** buy below ₦266.80 (15% under base value); strong value below ₦219.72 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -49,33 +49,33 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Business model and moat (research): 2.7/9 [research] Fuel and lubricant retailer with thin margins: net margin below 1%, gross margin 11.86%. Back to a 9M 2026 PBT of N8.02bn after a N11.92bn loss a year earlier, and an FY2025 after-tax loss of about N17.18bn.
   - Source: [TotalEnergies Nigeria returns to N8.02 billion pre-tax profit, misses Q3 forecast (Nairametrics)](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
 - Operating margin: 1/3 [measured] 1.9%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on invested capital (ROIC): 2/3 [measured] 16.7%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Return on invested capital (ROIC): 2/3 [measured] 16.7%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Financial strength and earnings quality** (8.0/15)
 
 - Revenue growth (3-year, yearly): 1/2 [measured] 16.7%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Profitable and growing profit: 2/2 [measured] net income ₦6.09 billion (TTM); last full year ₦-13.85 billion (source: stockanalysis_fin)
-- Debt to equity: 0/2 [measured] 1.56x; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Debt to equity: 0/2 [measured] 1.56x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 1/2 [measured] 0.5%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-21)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-22)
 - Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 2.94x; operating cash flow ₦17.91 billion / net income ₦6.09 billion (TTM) (source: stockanalysis_fin, 2026-09-30)
-- Piotroski F-score (9 accounting health tests): 2/2 [measured] 7 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Piotroski F-score (9 accounting health tests): 2/2 [measured] 7 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.68x the peer median; P/E 28.9 vs 17.2 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Price / book: 0/2 [measured] 3.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free cash flow yield: 0/2 [measured] 2.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Enterprise value / EBITDA: 1/2 [measured] 6.6x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -40.6% (source: this report's valuation, 2026-12-21)
+- Price / earnings vs sector peers: 0/4 [measured] 1.65x the peer median; P/E 28.9 vs 17.5 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / book: 0/2 [measured] 3.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free cash flow yield: 0/2 [measured] 2.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Enterprise value / EBITDA: 1/2 [measured] 6.6x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Margin of safety vs base value: 0/6 [measured] -39.5% (source: this report's valuation, 2026-12-22)
 
 **Management, governance and capital allocation** (5.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Q3 PBT of N1.31bn was about half its own N2.62bn forecast. Finance costs (N12.30bn) exceeded pre-tax profit. A new N22.50bn dollar intercompany loan was taken.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
-- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +7.2 points; ROIC 16.7% minus cost of capital (WACC) 9.4% (source: stockanalysis_fin, 2026-12-14)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +7.2 points; ROIC 16.7% minus cost of capital (WACC) 9.4% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
 
@@ -98,25 +98,25 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-21)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-21)
-- 3-month price trend positive: 0/1 [measured] -10.0% (source: ngnmarket, stockanalysis, 2026-12-21)
-- MACD momentum positive: 1/1 [measured] +0.24; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
-- Trading volume rising: 1/1 [measured] 1123.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
+- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-22)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-22)
+- 3-month price trend positive: 0/1 [measured] -10.0% (source: ngnmarket, stockanalysis, 2026-12-22)
+- MACD momentum positive: 1/1 [measured] +0.22; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
+- Trading volume rising: 1/1 [measured] 975.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 20.5%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Largest fall from a high: 1/1 [measured] -10.0%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Interest cover: 0/1 [measured] 0.9x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.59; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Price volatility: 1/1 [measured] 20.4%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Largest fall from a high: 1/1 [measured] -10.0%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Interest cover: 0/1 [measured] 0.9x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.59; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flag found; receivables and 'other creditors' (N63.47bn) need watching.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/26/totalenergies-nigeria-returns-to-n8-02-billion-pre-tax-profit-misses-q3-profit-forecast/) (2026-10-26)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦18.94 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free float at least 20% of shares: 1/1 [measured] 38.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
+- Average value traded per day: 1/3 [measured] ₦18.68 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free float at least 20% of shares: 1/1 [measured] 38.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -128,11 +128,11 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦518.40 |
-| 200-day average price | n/a (needs 200 trading days, have 67) |
+| 200-day average price | n/a (needs 200 trading days, have 68) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 20.5% |
+| Volatility (yearly) | 20.4% |
 | Largest fall from a high | -10.0% |
-| Average value traded per day | ₦18.94 million |
+| Average value traded per day | ₦18.68 million |
 | Support / resistance (recent low / high) | ₦518.40 / ₦518.40 |
 
 ## Dividends
@@ -168,7 +168,7 @@ Source: stockanalysis. 3-year dividend growth: 21.7%. Payout ratio: n/a ('Payout
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 8.6/17.2/23.2: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 8.6/17.5/23.3: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 21.7% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

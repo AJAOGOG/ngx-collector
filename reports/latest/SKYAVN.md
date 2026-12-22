@@ -1,17 +1,17 @@
 # SKYAVN: Skyway Aviation Handling Company Plc
 
-Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-17 to 2026-12-21 (67 trading days). Sector: SERVICES.
+Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-17 to 2026-12-22 (68 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **50 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦171.20 (source: ngnmarket, 2026-12-21) |
+| Current share price | ₦171.20 (source: ngnmarket, 2026-12-22) |
 | Estimated value (base case) | ₦33.32 |
 | Margin of safety | -80.5% (price above value) |
 | Dividends, last 12 months | ₦1.20 per share (yield 0.7%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 0.7% is 0.03x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 93.7%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦896,428.88 a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 0.7% is 0.03x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 93.7%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦897,216.40 a day) |
 | P/E vs peers | 34.8 vs 10.9 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -19,7 +19,7 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦19.68 | -88.5% | earnings ₦4.92 x 6.5 P/E (bear of Services peer group, 9 stocks) averaged with dividend ₦1.20 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
+| Bear | ₦19.46 | -88.6% | earnings ₦4.92 x 6.4 P/E (bear of Services peer group, 9 stocks) averaged with dividend ₦1.20 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
 | Base | ₦33.32 | -80.5% | earnings ₦4.92 x 10.9 P/E (base of Services peer group, 9 stocks) averaged with dividend ₦1.20 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
 | Bull | ₦45.62 | -73.4% | earnings ₦4.92 x 15.1 P/E (bull of Services peer group, 9 stocks) averaged with dividend ₦1.20 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
@@ -51,35 +51,35 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
   - Source: [SAHCO's H1 2026 pre-tax profit falls 41% as cost pressures weaken margins (Nairametrics)](https://nairametrics.com/2026/08/02/sahcos-h1-2026-pre-tax-profit-falls-41-as-cost-pressures-weaken-margins/) (2026-08-02)
   - Source: [2025FY: SAHCO reports N12.01bn profit, targets African, UAE expansion (ThisDay)](https://www.thisdaylive.com/2026/06/23/2025fy-sahco-reports-n12-01bn-profit-targets-african-uae-expansion/) (2026-06-23)
 - Operating margin: 2/3 [measured] 22.6%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on invested capital (ROIC): 2/3 [measured] 14.7%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Return on invested capital (ROIC): 2/3 [measured] 14.7%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Financial strength and earnings quality** (12.0/15)
 
 - Revenue growth (3-year, yearly): 2/2 [measured] 58.7%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Profitable and growing profit: 1/2 [measured] net income ₦6.66 billion (TTM); last full year ₦9.74 billion (source: stockanalysis_fin)
-- Debt to equity: 2/2 [measured] 0.06x; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Debt to equity: 2/2 [measured] 0.06x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 1/2 [measured] 3.9%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Dividend covered by earnings (EPS / dividend): 3/3 [measured] 4.10x; EPS ₦4.92 / dividend ₦1.20 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
 - Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 2.52x; operating cash flow ₦16.80 billion / net income ₦6.66 billion (TTM) (source: stockanalysis_fin, 2026-09-30)
-- Piotroski F-score (9 accounting health tests): 1/2 [measured] 5 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Piotroski F-score (9 accounting health tests): 1/2 [measured] 5 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 3.20x the peer median; P/E 34.8 vs 10.9 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Dividend yield: 0/4 [measured] 0.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free cash flow yield: 0/2 [measured] 0.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Enterprise value / EBITDA: 0/2 [measured] 16.2x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -80.5% (source: this report's valuation, 2026-12-21)
+- Price / earnings vs sector peers: 0/4 [measured] 3.20x the peer median; P/E 34.8 vs 10.9 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Dividend yield: 0/4 [measured] 0.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free cash flow yield: 0/2 [measured] 0.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Enterprise value / EBITDA: 0/2 [measured] 16.2x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Margin of safety vs base value: 0/6 [measured] -80.5% (source: this report's valuation, 2026-12-22)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Operating cash flow up 43% to N13.74bn; spent N11.60bn on equipment. Finance costs more than doubled.
   - Source: [Skyway Aviation revenue rises to N34.26 billion in nine months (Blueprint)](https://blueprint.ng/?p=863785) (2026-11-18)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
-- Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.7 points; ROIC 14.7% minus cost of capital (WACC) 10.0% (source: stockanalysis_fin, 2026-12-14)
-- Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 89.5%; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- No big share dilution (share count change, 1 year): 1/1 [measured] -0.1%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.7 points; ROIC 14.7% minus cost of capital (WACC) 10.0% (source: stockanalysis_fin, 2026-12-22)
+- Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 89.5%; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- No big share dilution (share count change, 1 year): 1/1 [measured] -0.1%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Industry and competitive positioning** (5.0/10)
 
@@ -100,25 +100,25 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-21)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-21)
-- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-21)
-- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
-- Trading volume rising: 1/1 [measured] 206.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
+- Price above 50-day average: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-22)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-22)
+- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-22)
+- MACD momentum positive: 0/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
+- Trading volume rising: 1/1 [measured] 206.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 0.0%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Largest fall from a high: 1/1 [measured] 0.0%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Interest cover: 1/1 [measured] 8.4x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.30; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Price volatility: 1/1 [measured] 0.0%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Largest fall from a high: 1/1 [measured] 0.0%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Interest cover: 1/1 [measured] 8.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.30; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Skyway Aviation revenue rises to N34.26 billion in nine months (Blueprint)](https://blueprint.ng/?p=863785) (2026-11-18)
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦896,428.88; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free float at least 20% of shares: 1/1 [measured] 70.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
+- Average value traded per day: 0/3 [measured] ₦897,216.40; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free float at least 20% of shares: 1/1 [measured] 70.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -130,11 +130,11 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦171.20 |
-| 200-day average price | n/a (needs 200 trading days, have 67) |
+| 200-day average price | n/a (needs 200 trading days, have 68) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦896,428.88 |
+| Average value traded per day | ₦897,216.40 |
 | Support / resistance (recent low / high) | ₦171.20 / ₦171.20 |
 
 ## Dividends
@@ -169,7 +169,7 @@ Source: stockanalysis. 3-year dividend growth: 93.7%. Payout ratio: 24.4%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.5/10.9/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.4/10.9/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

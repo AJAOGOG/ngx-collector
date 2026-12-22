@@ -1,17 +1,17 @@
 # PZ: PZ Cussons Nigeria Plc
 
-Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **57 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦60.00 (source: ngnmarket, 2026-12-21) |
+| Current share price | ₦60.00 (source: ngnmarket, 2026-12-22) |
 | Estimated value (base case) | ₦62.13 |
 | Margin of safety | 3.6% (price below value) |
 | Dividends, last 12 months | ₦2.50 per share (yield 4.2%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 35.3%); reliability 0/2 (2 of 5 years paid); tradeable 1/2 (average ₦33.36 million a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 35.3%); reliability 0/2 (2 of 5 years paid); tradeable 1/2 (average ₦32.12 million a day) |
 | P/E vs peers | 7.0 vs 11.3 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -21,7 +21,7 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 |---|---|---|---|
 | Bear | ₦49.15 | -18.1% | earnings ₦8.60 x 9.6 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
 | Base | ₦62.13 | 3.6% | earnings ₦8.60 x 11.3 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
-| Bull | ₦111.74 | 86.2% | earnings ₦8.60 x 21.9 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
+| Bull | ₦108.09 | 80.1% | earnings ₦8.60 x 21.1 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
 **Entry price range (guide):** buy below ₦52.81 (15% under base value); strong value below ₦43.49 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -49,35 +49,35 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Business model and moat (research): 3.6/9 [research] Consumer goods and appliances. Year to May 2026 revenue N260.46bn (+22%), PAT N45.17bn, but about N38.67bn of pre-tax profit was a one-off disposal gain; underlying PAT about N20.6bn.
   - Source: [PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)](https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/) (2026-09-04)
 - Operating margin: 1/3 [measured] 10.5%; TTM (source: stockanalysis_fin, 2026-08-31)
-- Return on invested capital (ROIC): 3/3 [measured] 82.9%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Return on invested capital (ROIC): 3/3 [measured] 82.9%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Financial strength and earnings quality** (14.0/15)
 
 - Revenue growth (3-year, yearly): 2/2 [measured] 31.7%; FY2023 to FY2026 (source: stockanalysis_fin, FY2026)
 - Profitable and growing profit: 1/2 [measured] net income ₦34.13 billion (TTM); last full year ₦43.16 billion (source: stockanalysis_fin)
-- Debt to equity: 2/2 [measured] 0.11x; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Debt to equity: 2/2 [measured] 0.11x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 2/2 [measured] 12.4%; TTM (source: stockanalysis_fin, 2026-08-31)
 - Dividend covered by earnings (EPS / dividend): 3/3 [measured] 3.44x; EPS ₦8.60 / dividend ₦2.50 (last 12 months) (source: stockanalysis_fin, 2026-08-31)
 - Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 1.12x; operating cash flow ₦38.16 billion / net income ₦34.13 billion (TTM) (source: stockanalysis_fin, 2026-08-31)
-- Piotroski F-score (9 accounting health tests): 2/2 [measured] 7 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Piotroski F-score (9 accounting health tests): 2/2 [measured] 7 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (11.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.0 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Price / book: 0/2 [measured] 3.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free cash flow yield: 2/2 [measured] 13.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Enterprise value / EBITDA: 1/2 [measured] 6.8x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 3/6 [measured] 3.6% (source: this report's valuation, 2026-12-21)
+- Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.0 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / book: 0/2 [measured] 3.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free cash flow yield: 2/2 [measured] 13.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Enterprise value / EBITDA: 1/2 [measured] 6.8x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Margin of safety vs base value: 3/6 [measured] 3.6% (source: this report's valuation, 2026-12-22)
 
 **Management, governance and capital allocation** (5.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Equity turned positive (N66.64bn from -N17.34bn) and the first dividend since 2022 (N2.50) was paid. Recurring operating profit +117%.
   - Source: [PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)](https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/) (2026-09-04)
   - Source: [PZ grows profit by 348.7% in 2026FY, declares N2.50 dividend (ThisDay)](https://www.thisdaylive.com/2026/08/31/pz-grows-profit-by-348-7-in-2026fy-declares-n2-50-dividend/) (2026-08-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
-- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +77.2 points; ROIC 82.9% minus cost of capital (WACC) 5.7% (source: stockanalysis_fin, 2026-12-14)
-- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 30.0%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +77.2 points; ROIC 82.9% minus cost of capital (WACC) 5.7% (source: stockanalysis_fin, 2026-12-22)
+- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 30.0%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
 
 **Industry and competitive positioning** (4.0/10)
@@ -99,25 +99,25 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -6.8% (source: ngnmarket, stockanalysis, 2026-12-21)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 16 (source: ngnmarket, stockanalysis, 2026-12-21)
-- 3-month price trend positive: 0/1 [measured] -18.5% (source: ngnmarket, stockanalysis, 2026-12-21)
-- MACD momentum positive: 0/1 [measured] -0.09; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
-- Trading volume rising: 0/1 [measured] -15.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
+- Price above 50-day average: 0/1 [measured] -6.7% (source: ngnmarket, stockanalysis, 2026-12-22)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 16 (source: ngnmarket, stockanalysis, 2026-12-22)
+- 3-month price trend positive: 0/1 [measured] -19.5% (source: ngnmarket, stockanalysis, 2026-12-22)
+- MACD momentum positive: 0/1 [measured] -0.03; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
+- Trading volume rising: 0/1 [measured] -19.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 45.3%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Largest fall from a high: 0/1 [measured] -20.3%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Interest cover: 1/1 [measured] 30.3x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 3.94; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Price volatility: 0/1 [measured] 45.0%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Largest fall from a high: 0/1 [measured] -20.3%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Interest cover: 1/1 [measured] 30.3x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 3.94; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)](https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/) (2026-09-04)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦33.36 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free float at least 20% of shares: 1/1 [measured] 26.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
+- Average value traded per day: 1/3 [measured] ₦32.12 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free float at least 20% of shares: 1/1 [measured] 26.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -125,16 +125,16 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | Measure | Value |
 |---|---|
 | 1-month return | -7.3% |
-| 3-month return | -18.5% |
+| 3-month return | -19.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦64.41 |
-| 200-day average price | n/a (needs 200 trading days, have 66) |
+| 50-day average price | ₦64.31 |
+| 200-day average price | n/a (needs 200 trading days, have 67) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 16 |
-| Volatility (yearly) | 45.3% |
+| Volatility (yearly) | 45.0% |
 | Largest fall from a high | -20.3% |
-| Average value traded per day | ₦33.36 million |
-| Support / resistance (recent low / high) | ₦59.40 / ₦73.80 |
+| Average value traded per day | ₦32.12 million |
+| Support / resistance (recent low / high) | ₦59.40 / ₦73.70 |
 
 ## Dividends
 
@@ -165,7 +165,7 @@ Source: stockanalysis. 3-year dividend growth: 35.3%. Payout ratio: 29.1%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.6/11.3/21.9: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.6/11.3/21.1: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

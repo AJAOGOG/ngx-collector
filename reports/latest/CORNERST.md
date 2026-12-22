@@ -1,17 +1,17 @@
 # CORNERST: Cornerstone Insurance Plc
 
-Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **42 / 100** |
+| **Investment score** | **43 / 100** |
 | Points that could be checked | 91 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦5.05 (source: ngnmarket, 2026-12-21) |
+| Current share price | ₦5.05 (source: ngnmarket, 2026-12-22) |
 | Estimated value (base case) | ₦4.06 |
 | Margin of safety | -19.7% (price above value) |
 | Dividends, last 12 months | ₦0.28 per share (yield 5.5%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 1/4 (yield 5.5% is 0.26x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 67.1%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦20.82 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 1/4 (yield 5.5% is 0.26x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 67.1%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦15.34 million a day) |
 | P/E vs peers | 7.9 vs 7.9 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
@@ -37,10 +37,10 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 4.0 / 10 | 6 of 10 |
 | Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 1.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **42.3 / 100** | **91 of 100** |
+| **Total** | **43.3 / 100** | **91 of 100** |
 
 ### Why each score
 
@@ -49,7 +49,7 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Business model and moat (research): 3.6/9 [research] Mid-sized insurer. 9M 2026 insurance revenue N43.31bn (+16.70%) but PBT N7.74bn (-6.93%) and PAT N7.41bn (-8.56%).
   - Source: [Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)](https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/) (2026-10-30)
 - Operating margin: 2/3 [measured] 24.8%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on invested capital (ROIC): 3/3 [measured] 23.4%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Return on invested capital (ROIC): 3/3 [measured] 23.4%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Financial strength and earnings quality** (8.0/15)
 
@@ -59,24 +59,24 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Free cash flow margin: 2/2 [measured] 10.7%; FY2025 (source: stockanalysis_fin, 2025-12-31)
 - Dividend covered by earnings (EPS / dividend): 3/3 [measured] 2.29x; EPS ₦0.64 / dividend ₦0.28 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] 0.66x; operating cash flow ₦7.65 billion / net income ₦11.59 billion (TTM) (source: stockanalysis_fin, 2025-12-31)
-- Piotroski F-score (9 accounting health tests): 0/2 [measured] 4 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Piotroski F-score (9 accounting health tests): 0/2 [measured] 4 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (6.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 7.9 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Price / book: 1/2 [measured] 1.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Dividend yield: 1/4 [measured] 5.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free cash flow yield: 1/2 [measured] 7.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Enterprise value / EBITDA: 1/2 [measured] 4.4x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -19.7% (source: this report's valuation, 2026-12-21)
+- Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 7.9 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / book: 1/2 [measured] 1.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Dividend yield: 1/4 [measured] 5.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free cash flow yield: 1/2 [measured] 7.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Enterprise value / EBITDA: 1/2 [measured] 4.3x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Margin of safety vs base value: 0/6 [measured] -19.7% (source: this report's valuation, 2026-12-22)
 
 **Management, governance and capital allocation** (5.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Plans a holding company structure. Reinsurance costs rose 75.52% and FX losses widened to N4.76bn; cash fell 38%.
   - Source: [Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)](https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
-- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +19.2 points; ROIC 23.4% minus cost of capital (WACC) 4.2% (source: stockanalysis_fin, 2026-12-14)
-- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 62.3%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +19.2 points; ROIC 23.4% minus cost of capital (WACC) 4.2% (source: stockanalysis_fin, 2026-12-22)
+- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 62.3%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
 
 **Industry and competitive positioning** (4.0/10)
@@ -96,26 +96,26 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 1/5 [research] Rising FX losses.
   - Source: [Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)](https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/) (2026-10-30)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 3.3% (source: stockanalysis, 2026-12-21)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 35 (source: stockanalysis, 2026-12-21)
-- 3-month price trend positive: 0/1 [measured] -1.0% (source: stockanalysis, 2026-12-21)
-- MACD momentum positive: 0/1 [measured] -0.06; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-21)
-- Trading volume rising: 1/1 [measured] 56.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-21)
+- Price above 50-day average: 1/1 [measured] 3.3% (source: ngnmarket, stockanalysis, 2026-12-22)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: ngnmarket, stockanalysis, 2026-12-22)
+- 3-month price trend positive: 1/1 [measured] 2.0% (source: ngnmarket, stockanalysis, 2026-12-22)
+- MACD momentum positive: 0/1 [measured] -0.05; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
+- Trading volume rising: 0/1 [measured] -16.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 80.1%; annualised, from 66 trading days (source: stockanalysis, 2026-12-21)
-- Largest fall from a high: 0/1 [measured] -30.4%; over 66 trading days (source: stockanalysis, 2026-12-21)
+- Price volatility: 0/2 [measured] 79.5%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Largest fall from a high: 0/1 [measured] -30.4%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Cornerstone Insurance's nine-month pre-tax profit declines 6.93% to N7.74 billion (Nairametrics)](https://nairametrics.com/2026/10/30/cornerstone-insurances-nine-month-pre-tax-profit-declines-6-93-to-n7-74-billion/) (2026-10-30)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦20.82 million; average over 20 trading days (source: stockanalysis, 2026-12-21)
-- Free float at least 20% of shares: 1/1 [measured] 89.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
+- Average value traded per day: 1/3 [measured] ₦15.34 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free float at least 20% of shares: 1/1 [measured] 89.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
@@ -123,15 +123,15 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | Measure | Value |
 |---|---|
 | 1-month return | -8.2% |
-| 3-month return | -1.0% |
+| 3-month return | 2.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦4.89 |
-| 200-day average price | n/a (needs 200 trading days, have 66) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 35 |
-| Volatility (yearly) | 80.1% |
+| 200-day average price | n/a (needs 200 trading days, have 67) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 40 |
+| Volatility (yearly) | 79.5% |
 | Largest fall from a high | -30.4% |
-| Average value traded per day | ₦20.82 million |
+| Average value traded per day | ₦15.34 million |
 | Support / resistance (recent low / high) | ₦3.90 / ₦6.65 |
 
 ## Dividends

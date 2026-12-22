@@ -1,27 +1,27 @@
 # FIDSON: Fidson Healthcare Plc
 
-Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-18 to 2026-12-21 (66 trading days). Sector: HEALTHCARE.
+Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: HEALTHCARE.
 
 | | |
 |---|---|
-| **Investment score** | **63 / 100** |
+| **Investment score** | **60 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦88.70 (source: ngnmarket, 2026-12-21) |
+| Current share price | ₦80.00 (source: ngnmarket, 2026-12-22) |
 | Estimated value (base case) | ₦34.46 |
-| Margin of safety | -61.1% (price above value) |
-| Dividends, last 12 months | ₦1.50 per share (yield 1.7%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 1.7% is 0.08x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 39.7%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦64.33 million a day) |
-| P/E vs peers | 19.0 vs 11.3 median of the Healthcare group |
+| Margin of safety | -56.9% (price above value) |
+| Dividends, last 12 months | ₦1.50 per share (yield 1.9%) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 1.9% is 0.09x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 39.7%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦54.69 million a day) |
+| P/E vs peers | 17.2 vs 11.3 median of the Healthcare group |
 | One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦19.77 | -77.7% | earnings ₦4.66 x 6.5 P/E (bear of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦1.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
-| Base | ₦34.46 | -61.1% | earnings ₦4.66 x 11.3 P/E (base of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦1.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
-| Bull | ₦57.26 | -35.4% | earnings ₦4.66 x 20.1 P/E (bull of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦1.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
+| Bear | ₦19.65 | -75.4% | earnings ₦4.66 x 6.4 P/E (bear of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦1.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
+| Base | ₦34.46 | -56.9% | earnings ₦4.66 x 11.3 P/E (base of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦1.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
+| Bull | ₦58.52 | -26.9% | earnings ₦4.66 x 20.6 P/E (bull of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦1.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
 
 **Entry price range (guide):** buy below ₦29.29 (15% under base value); strong value below ₦24.12 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -37,10 +37,10 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 0.0 / 5 | 5 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 4 of 5 |
-| **Total** | **62.7 / 100** | **99 of 100** |
+| **Total** | **59.7 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -49,36 +49,36 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Business model and moat (research): 5.4/9 [research] Local drug maker. 9M 2026 revenue N112.61bn (+20.98%), PAT N11.74bn (+47.23%), gross margin about 43.5%, operating margin about 18.9%.
   - Source: [Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)](https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/) (2026-10-28)
 - Operating margin: 2/3 [measured] 20.4%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Return on invested capital (ROIC): 3/3 [measured] 27.7%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Return on invested capital (ROIC): 3/3 [measured] 27.7%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Financial strength and earnings quality** (14.0/15)
 
 - Revenue growth (3-year, yearly): 2/2 [measured] 43.1%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
 - Profitable and growing profit: 2/2 [measured] net income ₦13.65 billion (TTM); last full year ₦9.88 billion (source: stockanalysis_fin)
-- Debt to equity: 2/2 [measured] 0.40x; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Debt to equity: 2/2 [measured] 0.40x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 2/2 [measured] 20.0%; TTM (source: stockanalysis_fin, 2026-09-30)
 - Dividend covered by earnings (EPS / dividend): 3/3 [measured] 3.11x; EPS ₦4.66 / dividend ₦1.50 (last 12 months) (source: stockanalysis_fin, 2026-09-30)
 - Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 2.98x; operating cash flow ₦40.62 billion / net income ₦13.65 billion (TTM) (source: stockanalysis_fin, 2026-09-30)
-- Piotroski F-score (9 accounting health tests): 1/2 [measured] 6 of 9; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Piotroski F-score (9 accounting health tests): 1/2 [measured] 6 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.69x the peer median; P/E 19.0 vs 11.3 median of the whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Price / book: 0/2 [measured] 4.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Dividend yield: 0/4 [measured] 1.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free cash flow yield: 2/2 [measured] 10.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-21)
-- Enterprise value / EBITDA: 0/2 [measured] 9.0x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Margin of safety vs base value: 0/6 [measured] -61.1% (source: this report's valuation, 2026-12-21)
+- Price / earnings vs sector peers: 0/4 [measured] 1.52x the peer median; P/E 17.2 vs 11.3 median of the whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / book: 0/2 [measured] 4.0x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
+- Free cash flow yield: 2/2 [measured] 11.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Enterprise value / EBITDA: 0/2 [measured] 9.0x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Margin of safety vs base value: 0/6 [measured] -56.9% (source: this report's valuation, 2026-12-22)
 
 **Management, governance and capital allocation** (7.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Raised N21.36bn in an oversubscribed rights issue. Receivables up 165% to N29.32bn and borrowings up 70% to N23.85bn.
   - Source: [Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)](https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/) (2026-10-28)
   - Source: [H1 2026: Fidson sales are booming but customers now owe N26 billion (Nairametrics)](https://nairametrics.com/2026/08/08/h1-2026-fidson-sales-are-booming-but-customers-now-owe-n26-billion/) (2026-08-08)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-21)
-- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +18.6 points; ROIC 27.7% minus cost of capital (WACC) 9.1% (source: stockanalysis_fin, 2026-12-14)
-- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 16.2%; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- No big share dilution (share count change, 1 year): 0/1 [measured] 3.7%; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Return on capital above its cost (ROIC - WACC): 2/2 [measured] +18.6 points; ROIC 27.7% minus cost of capital (WACC) 9.1% (source: stockanalysis_fin, 2026-12-22)
+- Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 16.2%; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- No big share dilution (share count change, 1 year): 0/1 [measured] 3.7%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Industry and competitive positioning** (6.0/10)
 
@@ -97,44 +97,44 @@ Report date: **2026-12-21**. Price data up to 2026-12-21; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 3/5 [research] FX losses fell to N104m from N4.16bn; imported inputs remain a risk.
   - Source: [Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)](https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/) (2026-10-28)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 1/1 [measured] 1.7% (source: ngnmarket, stockanalysis, 2026-12-21)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 36 (source: ngnmarket, stockanalysis, 2026-12-21)
-- 3-month price trend positive: 1/1 [measured] 10.9% (source: ngnmarket, stockanalysis, 2026-12-21)
-- MACD momentum positive: 0/1 [measured] -0.24; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-21)
-- Trading volume rising: 0/1 [measured] -5.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-21)
+- Price above 50-day average: 0/1 [measured] -8.2% (source: stockanalysis, 2026-12-22)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 16 (source: stockanalysis, 2026-12-22)
+- 3-month price trend positive: 0/1 [measured] 0.0% (source: stockanalysis, 2026-12-22)
+- MACD momentum positive: 0/1 [measured] -0.77; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-22)
+- Trading volume rising: 0/1 [measured] -31.3%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-22)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 27.0%; annualised, from 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Largest fall from a high: 1/1 [measured] -5.2%; over 66 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Interest cover: 1/1 [measured] 5.0x; as published by the source (source: stockanalysis_fin, 2026-12-14)
-- Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.47; as published by the source (source: stockanalysis_fin, 2026-12-14)
+- Price volatility: 1/1 [measured] 33.6%; annualised, from 67 trading days (source: stockanalysis, 2026-12-22)
+- Largest fall from a high: 1/1 [measured] -12.9%; over 67 trading days (source: stockanalysis, 2026-12-22)
+- Interest cover: 1/1 [measured] 5.0x; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.47; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Fidson Healthcare pre-tax profit rises 49.5% to N17.79 billion in 9 months (Nairametrics)](https://nairametrics.com/2026/10/28/fidson-healthcare-pre-tax-profit-rises-49-5-to-n17-79-billion-in-9-months/) (2026-10-28)
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦64.33 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-21)
-- Free float at least 20% of shares: 1/1 [measured] 68.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-14)
+- Average value traded per day: 2/3 [measured] ₦54.69 million; average over 20 trading days (source: stockanalysis, 2026-12-22)
+- Free float at least 20% of shares: 1/1 [measured] 68.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | -3.4% |
-| 3-month return | 10.9% |
+| 1-month return | -12.9% |
+| 3-month return | 0.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦87.18 |
-| 200-day average price | n/a (needs 200 trading days, have 66) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 36 |
-| Volatility (yearly) | 27.0% |
-| Largest fall from a high | -5.2% |
-| Average value traded per day | ₦64.33 million |
-| Support / resistance (recent low / high) | ₦82.00 / ₦91.80 |
+| 50-day average price | ₦87.12 |
+| 200-day average price | n/a (needs 200 trading days, have 67) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 16 |
+| Volatility (yearly) | 33.6% |
+| Largest fall from a high | -12.9% |
+| Average value traded per day | ₦54.69 million |
+| Support / resistance (recent low / high) | ₦80.00 / ₦91.80 |
 
 ## Dividends
 
@@ -168,7 +168,7 @@ Source: stockanalysis. 3-year dividend growth: 39.7%. Payout ratio: 32.2%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.5/11.3/20.1: lower quartile, median and upper quartile of the whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.4/11.3/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
