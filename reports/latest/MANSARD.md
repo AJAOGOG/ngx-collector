@@ -1,27 +1,27 @@
 # MANSARD: AXA Mansard Insurance Plc
 
-Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **42 / 100** |
 | Points that could be checked | 97 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦10.25 (source: ngnmarket, 2026-12-22) |
+| Current share price | ₦10.50 (source: ngnmarket, 2026-12-23) |
 | Estimated value (base case) | ₦6.94 |
-| Margin of safety | -32.3% (price above value) |
+| Margin of safety | -33.9% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 13.2%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦9.33 million a day) |
-| P/E vs peers | 11.6 vs 7.9 median of the Insurance and other financials group |
-| One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 13.2%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦9.15 million a day) |
+| P/E vs peers | 11.9 vs 7.9 median of the Insurance and other financials group |
+| One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦5.61 | -45.2% | earnings ₦0.88 x 6.4 P/E (bear of Insurance and other financials peer group, 13 stocks) |
-| Base | ₦6.94 | -32.3% | earnings ₦0.88 x 7.9 P/E (base of Insurance and other financials peer group, 13 stocks) |
-| Bull | ₦16.16 | 57.7% | earnings ₦0.88 x 18.4 P/E (bull of Insurance and other financials peer group, 13 stocks) |
+| Bear | ₦5.64 | -46.2% | earnings ₦0.88 x 6.4 P/E (bear of Insurance and other financials peer group, 13 stocks) |
+| Base | ₦6.94 | -33.9% | earnings ₦0.88 x 7.9 P/E (base of Insurance and other financials peer group, 13 stocks) |
+| Bull | ₦17.76 | 69.1% | earnings ₦0.88 x 20.2 P/E (bull of Insurance and other financials peer group, 13 stocks) |
 
 **Entry price range (guide):** buy below ₦5.90 (15% under base value); strong value below ₦4.86 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -57,24 +57,24 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 - Profitable and growing profit: 2/2 [measured] net income ₦7.99 billion (TTM); last full year ₦2.63 billion (source: stockanalysis_fin)
 - Debt to equity: 2/2 [measured] 0.11x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 1/2 [measured] 7.0%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-22)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-23)
 - Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 2.19x; operating cash flow ₦17.51 billion / net income ₦7.99 billion (TTM) (source: stockanalysis_fin, 2026-09-30)
 - Piotroski F-score (9 accounting health tests): 1/2 [measured] 6 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.48x the peer median; P/E 11.6 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
-- Price / book: 1/2 [measured] 1.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
-- Free cash flow yield: 2/2 [measured] 15.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / earnings vs sector peers: 0/4 [measured] 1.51x the peer median; P/E 11.9 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / book: 1/2 [measured] 1.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
+- Free cash flow yield: 2/2 [measured] 15.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
 - Enterprise value / EBITDA: 2/2 [measured] 3.9x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -32.3% (source: this report's valuation, 2026-12-22)
+- Margin of safety vs base value: 0/6 [measured] -33.9% (source: this report's valuation, 2026-12-23)
 
 **Management, governance and capital allocation** (5.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Insurance service result up 86% from better underwriting; met NAICOM's new minimum capital.
   - Source: [AXA Mansard's profit rises 81% to N10.9 billion on stronger underwriting (Nairametrics)](https://nairametrics.com/2026/11/05/axa-mansards-profit-rises-81-to-n10-9-billion-on-stronger-underwriting/) (2026-11-05)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.7 points; ROIC 10.4% minus cost of capital (WACC) 5.7% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -99,23 +99,23 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -14.1% (source: ngnmarket, stockanalysis, 2026-12-22)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-22)
-- 3-month price trend positive: 0/1 [measured] -8.5% (source: ngnmarket, stockanalysis, 2026-12-22)
-- MACD momentum positive: 0/1 [measured] -0.16; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
-- Trading volume rising: 0/1 [measured] -56.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
+- Price above 50-day average: 0/1 [measured] -12.0% (source: stockanalysis, 2026-12-23)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 12 (source: stockanalysis, 2026-12-23)
+- 3-month price trend positive: 0/1 [measured] -8.7% (source: stockanalysis, 2026-12-23)
+- MACD momentum positive: 0/1 [measured] -0.13; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-23)
+- Trading volume rising: 0/1 [measured] -57.4%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-23)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/2 [measured] 51.8%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
-- Largest fall from a high: 0/1 [measured] -27.0%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Price volatility: 0/2 [measured] 51.6%; annualised, from 68 trading days (source: stockanalysis, 2026-12-23)
+- Largest fall from a high: 0/1 [measured] -27.0%; over 68 trading days (source: stockanalysis, 2026-12-23)
 - Interest cover: 1/1 [measured] 24.6x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [AXA Mansard's profit rises 81% to N10.9 billion on stronger underwriting (Nairametrics)](https://nairametrics.com/2026/11/05/axa-mansards-profit-rises-81-to-n10-9-billion-on-stronger-underwriting/) (2026-11-05)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦9.33 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Average value traded per day: 1/3 [measured] ₦9.15 million; average over 20 trading days (source: stockanalysis, 2026-12-23)
 - Free float at least 20% of shares: 1/1 [measured] 99.1%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,16 +123,16 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -26.3% |
-| 3-month return | -8.5% |
+| 1-month return | -24.5% |
+| 3-month return | -8.7% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦11.94 |
-| 200-day average price | n/a (needs 200 trading days, have 67) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 51.8% |
+| 50-day average price | ₦11.93 |
+| 200-day average price | n/a (needs 200 trading days, have 68) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 12 |
+| Volatility (yearly) | 51.6% |
 | Largest fall from a high | -27.0% |
-| Average value traded per day | ₦9.33 million |
+| Average value traded per day | ₦9.15 million |
 | Support / resistance (recent low / high) | ₦10.25 / ₦14.05 |
 
 ## Dividends
@@ -165,8 +165,8 @@ Source: stockanalysis. 3-year dividend growth: 13.2%. Payout ratio: 51.1%.
 
 ## Assumptions
 
-- Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.4/7.9/18.4: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
+- P/E multiples bear/base/bull 6.4/7.9/20.2: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 0.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

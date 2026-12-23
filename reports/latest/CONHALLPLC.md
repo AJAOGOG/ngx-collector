@@ -1,29 +1,29 @@
 # CONHALLPLC: Consolidated Hallmark Holdings Plc
 
-Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **59 / 100** |
+| **Investment score** | **61 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦6.80 (source: ngnmarket, 2026-12-22) |
-| Estimated value (base case) | ₦12.66 |
-| Margin of safety | 86.1% (price below value) |
+| Current share price | ₦6.95 (source: ngnmarket, 2026-12-23) |
+| Estimated value (base case) | ₦12.67 |
+| Margin of safety | 82.3% (price below value) |
 | Dividends, last 12 months | ₦0.15 per share (yield 2.2%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 2.2% is 0.10x the T-bill yield 21.7%); income growth 2/2 (3-year dividend growth 71.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦14.10 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 2.2% is 0.10x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 71.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦13.90 million a day) |
 | P/E vs peers | 2.3 vs 7.9 median of the Insurance and other financials group |
-| One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
+| One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦10.03 | 47.6% | earnings ₦3.00 x 6.4 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.15 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
-| Base | ₦12.66 | 86.1% | earnings ₦3.00 x 7.9 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.15 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
-| Bull | ₦28.59 | 320.5% | earnings ₦3.00 x 18.4 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.15 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
+| Bear | ₦10.09 | 45.2% | earnings ₦3.00 x 6.4 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.15 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦12.67 | 82.3% | earnings ₦3.00 x 7.9 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.15 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦31.34 | 350.9% | earnings ₦3.00 x 20.2 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.15 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦10.76 (15% under base value); strong value below ₦8.86 (30% under).  
+**Entry price range (guide):** buy below ₦10.77 (15% under base value); strong value below ₦8.87 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **59.3 / 100** | **98 of 100** |
+| **Total** | **61.3 / 100** | **98 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 
 **Valuation and margin of safety** (13.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.29x the peer median; P/E 2.3 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
-- Price / book: 1/2 [measured] 1.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
-- Dividend yield: 0/4 [measured] 2.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
-- Free cash flow yield: 0/2 [measured] 1.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / earnings vs sector peers: 4/4 [measured] 0.29x the peer median; P/E 2.3 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Dividend yield: 0/4 [measured] 2.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
+- Free cash flow yield: 0/2 [measured] 1.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
 - Enterprise value / EBITDA: 2/2 [measured] 1.9x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 6/6 [measured] 86.1% (source: this report's valuation, 2026-12-22)
+- Margin of safety vs base value: 6/6 [measured] 82.3% (source: this report's valuation, 2026-12-23)
 
 **Management, governance and capital allocation** (6.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Core underwriting weakened; headline profit depends on market gains.
   - Source: [Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)](https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/) (2026-08-28)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +56.2 points; ROIC 63.0% minus cost of capital (WACC) 6.8% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 241.4%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.0%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -96,25 +96,25 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Profit swings with stock and bond prices.
   - Source: [Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)](https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/) (2026-08-28)
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -1.6% (source: ngnmarket, stockanalysis, 2026-12-22)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 44 (source: ngnmarket, stockanalysis, 2026-12-22)
-- 3-month price trend positive: 0/1 [measured] -4.9% (source: ngnmarket, stockanalysis, 2026-12-22)
-- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
-- Trading volume rising: 0/1 [measured] -55.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
+- Price above 50-day average: 1/1 [measured] 0.6% (source: ngnmarket, stockanalysis, 2026-12-23)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 66 (source: ngnmarket, stockanalysis, 2026-12-23)
+- 3-month price trend positive: 0/1 [measured] -2.8% (source: ngnmarket, stockanalysis, 2026-12-23)
+- MACD momentum positive: 1/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
+- Trading volume rising: 0/1 [measured] -56.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/2 [measured] 47.6%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
-- Largest fall from a high: 1/1 [measured] -14.6%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Price volatility: 1/2 [measured] 47.4%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Largest fall from a high: 1/1 [measured] -14.6%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)](https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/) (2026-08-28)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦14.10 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Average value traded per day: 1/3 [measured] ₦13.90 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
 - Free float at least 20% of shares: 1/1 [measured] 46.1%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -122,16 +122,16 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -11.5% |
-| 3-month return | -4.9% |
+| 1-month return | -9.5% |
+| 3-month return | -2.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦6.91 |
-| 200-day average price | n/a (needs 200 trading days, have 67) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 44 |
-| Volatility (yearly) | 47.6% |
+| 200-day average price | n/a (needs 200 trading days, have 68) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 66 |
+| Volatility (yearly) | 47.4% |
 | Largest fall from a high | -14.6% |
-| Average value traded per day | ₦14.10 million |
+| Average value traded per day | ₦13.90 million |
 | Support / resistance (recent low / high) | ₦6.47 / ₦7.68 |
 
 ## Dividends
@@ -165,8 +165,8 @@ Source: stockanalysis. 3-year dividend growth: 71.0%. Payout ratio: 10.0%.
 
 ## Assumptions
 
-- Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.4/7.9/18.4: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
+- P/E multiples bear/base/bull 6.4/7.9/20.2: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

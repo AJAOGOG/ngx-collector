@@ -1,29 +1,29 @@
 # IMG: Industrial and Medical Gases Nigeria Plc
 
-Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-18 to 2026-12-22 (67 trading days). Sector: NATURAL RESOURCES.
+Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: NATURAL RESOURCES.
 
 | | |
 |---|---|
 | **Investment score** | **34 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦29.00 (source: ngnmarket, 2026-12-22) |
-| Estimated value (base case) | ₦9.67 |
-| Margin of safety | -66.7% (price above value) |
+| Current share price | ₦29.00 (source: ngnmarket, 2026-12-23) |
+| Estimated value (base case) | ₦9.70 |
+| Margin of safety | -66.5% (price above value) |
 | Dividends, last 12 months | ₦0.50 per share (yield 1.7%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.7% is 0.08x the T-bill yield 21.7%); income growth 0/2 (3-year dividend growth n/a); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦1.70 million a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.7% is 0.08x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦1.67 million a day) |
 | P/E vs peers | 23.6 vs 11.3 median of the Natural Resources group |
-| One-year T-bill yield (risk-free) | 21.7% (auction 2026-12-16, source: cbn) |
+| One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦5.51 | -81.0% | earnings ₦1.23 x 6.4 P/E (bear of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.7% |
-| Base | ₦9.67 | -66.7% | earnings ₦1.23 x 11.3 P/E (base of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.7% |
-| Bull | ₦16.17 | -44.2% | earnings ₦1.23 x 20.6 P/E (bull of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.7% |
+| Bear | ₦5.68 | -80.4% | earnings ₦1.23 x 6.7 P/E (bear of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦9.70 | -66.5% | earnings ₦1.23 x 11.3 P/E (base of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦16.00 | -44.8% | earnings ₦1.23 x 20.2 P/E (bull of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦8.22 (15% under base value); strong value below ₦6.77 (30% under).  
+**Entry price range (guide):** buy below ₦8.25 (15% under base value); strong value below ₦6.79 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,18 +63,18 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 2.09x the peer median; P/E 23.6 vs 11.3 median of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-22)
-- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-22)
-- Dividend yield: 0/4 [measured] 1.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-22)
-- Free cash flow yield: 0/2 [measured] -13.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-22)
+- Price / earnings vs sector peers: 0/4 [measured] 2.09x the peer median; P/E 23.6 vs 11.3 median of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Dividend yield: 0/4 [measured] 1.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
+- Free cash flow yield: 0/2 [measured] -13.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
 - Enterprise value / EBITDA: 0/2 [measured] 18.0x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -66.7% (source: this report's valuation, 2026-12-22)
+- Margin of safety vs base value: 0/6 [measured] -66.5% (source: this report's valuation, 2026-12-23)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Admin costs +29.3%, selling costs tripled; no finance costs.
   - Source: [Industrial & Medical Gases records N1.42bn profit in 2025 despite rising expenses (Nairametrics)](https://nairametrics.com/2026/02/09/industrial-medical-gases-records-n1-42bn-profit-in-2025-despite-rising-expenses/) (2026-02-09)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-22)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -1.3 points; ROIC 6.0% minus cost of capital (WACC) 7.3% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 1/1 [measured] -11.0%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -98,16 +98,16 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.2% (source: ngnmarket, stockanalysis, 2026-12-22)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-22)
-- 3-month price trend positive: 1/1 [measured] 4.9% (source: ngnmarket, stockanalysis, 2026-12-22)
-- MACD momentum positive: 0/1 [measured] -0.31; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-22)
-- Trading volume rising: 1/1 [measured] 41.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-22)
+- Price above 50-day average: 0/1 [measured] -0.2% (source: ngnmarket, stockanalysis, 2026-12-23)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-23)
+- 3-month price trend positive: 1/1 [measured] 3.6% (source: ngnmarket, stockanalysis, 2026-12-23)
+- MACD momentum positive: 0/1 [measured] -0.29; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
+- Trading volume rising: 1/1 [measured] 39.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 22.2%; annualised, from 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
-- Largest fall from a high: 1/1 [measured] -5.8%; over 67 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Price volatility: 1/1 [measured] 22.0%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Largest fall from a high: 1/1 [measured] -5.8%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
 - Interest cover: 0/1 [measured] 1.6x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.67; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.70 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-22)
+- Average value traded per day: 0/3 [measured] ₦1.67 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
 - Free float at least 20% of shares: 1/1 [measured] 97.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,15 +124,15 @@ Report date: **2026-12-22**. Price data up to 2026-12-22; price history 2026-09-
 | Measure | Value |
 |---|---|
 | 1-month return | -5.8% |
-| 3-month return | 4.9% |
+| 3-month return | 3.6% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦29.05 |
-| 200-day average price | n/a (needs 200 trading days, have 67) |
+| 50-day average price | ₦29.07 |
+| 200-day average price | n/a (needs 200 trading days, have 68) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 22.2% |
+| Volatility (yearly) | 22.0% |
 | Largest fall from a high | -5.8% |
-| Average value traded per day | ₦1.70 million |
+| Average value traded per day | ₦1.67 million |
 | Support / resistance (recent low / high) | ₦28.00 / ₦30.80 |
 
 ## Dividends
@@ -165,8 +165,8 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 
 ## Assumptions
 
-- Required yearly return: T-bill yield 21.73% (364-day bill, stop rate 17.85% (discount) = 21.73% yield; source: cbn, auction 2026-12-16) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.4/11.3/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
+- P/E multiples bear/base/bull 6.7/11.3/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
