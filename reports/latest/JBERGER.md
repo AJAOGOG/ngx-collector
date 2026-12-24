@@ -1,13 +1,13 @@
 # JBERGER: Julius Berger Nigeria Plc
 
-Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 | | |
 |---|---|
 | **Investment score** | **40 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦279.80 (source: ngnmarket, 2026-12-23) |
+| Current share price | ₦279.80 (source: ngnmarket, 2026-12-24) |
 | Estimated value (base case) | ₦95.91 |
 | Margin of safety | -65.7% (price above value) |
 | Dividends, last 12 months | ₦4.25 per share (yield 1.5%) |
@@ -19,9 +19,9 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦57.49 | -79.5% | earnings ₦13.56 x 6.7 P/E (bear of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦4.25 growing 9.7% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Bear | ₦57.86 | -79.3% | earnings ₦13.56 x 6.7 P/E (bear of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦4.25 growing 9.7% a year for 5 years, then 5.0%, discounted at 26.5% |
 | Base | ₦95.91 | -65.7% | earnings ₦13.56 x 11.3 P/E (base of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦4.25 growing 19.3% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦167.42 | -40.2% | earnings ₦13.56 x 20.2 P/E (bull of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦4.25 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bull | ₦170.02 | -39.2% | earnings ₦13.56 x 20.6 P/E (bull of whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks) averaged with dividend ₦4.25 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
 **Entry price range (guide):** buy below ₦81.52 (15% under base value); strong value below ₦67.13 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -63,19 +63,19 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.83x the peer median; P/E 20.6 vs 11.3 median of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Price / book: 1/2 [measured] 1.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Dividend yield: 0/4 [measured] 1.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
-- Free cash flow yield: 0/2 [measured] -12.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / earnings vs sector peers: 0/4 [measured] 1.83x the peer median; P/E 20.6 vs 11.3 median of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / book: 1/2 [measured] 1.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Dividend yield: 0/4 [measured] 1.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
+- Free cash flow yield: 0/2 [measured] -12.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
 - Enterprise value / EBITDA: 0/2 [measured] 7.9x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -65.7% (source: this report's valuation, 2026-12-23)
+- Margin of safety vs base value: 0/6 [measured] -65.7% (source: this report's valuation, 2026-12-24)
 
 **Management, governance and capital allocation** (4.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Diversification unit (cashew processing and regional expansion) lost N25.77bn at a -73.4% margin, and the filing does not explain it; effective tax rate 71.6%. Paid a N6.8bn dividend.
   - Source: [Julius Berger's cashew and regional expansion unit loses N25.8 billion in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/30/julius-bergers-cashew-and-regional-expansion-unit-loses-n25-8-billion-in-9m-2026/) (2026-10-30)
   - Source: [Julius Berger approves N6.8 billion dividend payout as profit surges (Guardian)](https://guardian.ng/?p=2862518) (2026)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.4 points; ROIC 7.4% minus cost of capital (WACC) 3.0% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.1%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -99,16 +99,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -5.6% (source: ngnmarket, stockanalysis, 2026-12-23)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-23)
-- 3-month price trend positive: 0/1 [measured] -10.0% (source: ngnmarket, stockanalysis, 2026-12-23)
-- MACD momentum positive: 1/1 [measured] +1.11; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
-- Trading volume rising: 0/1 [measured] -67.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price above 50-day average: 0/1 [measured] -5.4% (source: ngnmarket, stockanalysis, 2026-12-24)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-24)
+- 3-month price trend positive: 0/1 [measured] -10.0% (source: ngnmarket, stockanalysis, 2026-12-24)
+- MACD momentum positive: 1/1 [measured] +1.12; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
+- Trading volume rising: 0/1 [measured] -67.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 20.3%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
-- Largest fall from a high: 1/1 [measured] -10.0%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price volatility: 1/1 [measured] 20.1%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Largest fall from a high: 1/1 [measured] -10.0%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Interest cover: 1/1 [measured] 7.6x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 1.59; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Large, poorly explained loss in the Diversification segment.
@@ -116,7 +116,7 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦2.46 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Average value traded per day: 0/3 [measured] ₦2.46 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Free float at least 20% of shares: 1/1 [measured] 36.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -128,10 +128,10 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 | 3-month return | -10.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦296.54 |
-| 200-day average price | n/a (needs 200 trading days, have 68) |
+| 50-day average price | ₦295.92 |
+| 200-day average price | n/a (needs 200 trading days, have 69) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 20.3% |
+| Volatility (yearly) | 20.1% |
 | Largest fall from a high | -10.0% |
 | Average value traded per day | ₦2.46 million |
 | Support / resistance (recent low / high) | ₦279.80 / ₦310.80 |
@@ -167,7 +167,7 @@ Source: stockanalysis. 3-year dividend growth: 19.3%. Payout ratio: 31.4%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.3/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.3/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Construction/Real Estate, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 19.3% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

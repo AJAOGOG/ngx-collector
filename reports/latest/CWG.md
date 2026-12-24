@@ -1,17 +1,17 @@
 # CWG: CWG Plc
 
-Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-17 to 2026-12-23 (69 trading days). Sector: ICT.
+Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-17 to 2026-12-24 (70 trading days). Sector: ICT.
 
 | | |
 |---|---|
 | **Investment score** | **57 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦18.50 (source: ngnmarket, 2026-12-23) |
+| Current share price | ₦18.50 (source: ngnmarket, 2026-12-24) |
 | Estimated value (base case) | ₦13.74 |
 | Margin of safety | -25.7% (price above value) |
 | Dividends, last 12 months | ₦0.70 per share (yield 3.8%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 3.8% is 0.18x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 159.6%); reliability 0/2 (3 of 5 years paid); tradeable 1/2 (average ₦13.46 million a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 3.8% is 0.18x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 159.6%); reliability 0/2 (3 of 5 years paid); tradeable 1/2 (average ₦12.63 million a day) |
 | P/E vs peers | 10.6 vs 11.3 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -19,9 +19,9 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦8.05 | -56.5% | earnings ₦1.75 x 6.7 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.70 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Bear | ₦8.10 | -56.2% | earnings ₦1.75 x 6.7 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.70 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
 | Base | ₦13.74 | -25.7% | earnings ₦1.75 x 11.3 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.70 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦22.68 | 22.6% | earnings ₦1.75 x 20.2 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.70 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bull | ₦23.02 | 24.4% | earnings ₦1.75 x 20.6 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.70 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
 **Entry price range (guide):** buy below ₦11.68 (15% under base value); strong value below ₦9.62 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -63,18 +63,18 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 0.94x the peer median; P/E 10.6 vs 11.3 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Price / book: 0/2 [measured] 4.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
-- Free cash flow yield: 1/2 [measured] 8.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / earnings vs sector peers: 2/4 [measured] 0.94x the peer median; P/E 10.6 vs 11.3 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / book: 0/2 [measured] 4.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Dividend yield: 1/4 [measured] 3.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
+- Free cash flow yield: 1/2 [measured] 8.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
 - Enterprise value / EBITDA: 1/2 [measured] 4.5x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -25.7% (source: this report's valuation, 2026-12-23)
+- Margin of safety vs base value: 0/6 [measured] -25.7% (source: this report's valuation, 2026-12-24)
 
 **Management, governance and capital allocation** (5.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Final dividend 70 kobo (+79%); finance costs fell to N61.1m. Admin costs up 47.6%.
   - Source: [CWG records N7.8 billion profit for 2025, declares dividend for investors (Nairametrics)](https://nairametrics.com/2026/03/25/cwg-records-n7-8-billion-profit-for-2025-declares-dividend-for-investors/) (2026-03-25)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +210.1 points; ROIC 217.3% minus cost of capital (WACC) 7.2% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 42.9%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -98,16 +98,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 0.9% (source: ngnmarket, stockanalysis, 2026-12-23)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 54 (source: ngnmarket, stockanalysis, 2026-12-23)
-- 3-month price trend positive: 1/1 [measured] 2.8% (source: ngnmarket, stockanalysis, 2026-12-23)
-- MACD momentum positive: 0/1 [measured] -0.06; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
-- Trading volume rising: 0/1 [measured] -54.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price above 50-day average: 1/1 [measured] 1.1% (source: ngnmarket, stockanalysis, 2026-12-24)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 37 (source: ngnmarket, stockanalysis, 2026-12-24)
+- 3-month price trend positive: 1/1 [measured] 2.8% (source: ngnmarket, stockanalysis, 2026-12-24)
+- MACD momentum positive: 0/1 [measured] -0.05; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
+- Trading volume rising: 0/1 [measured] -57.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 56.6%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
-- Largest fall from a high: 0/1 [measured] -24.8%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price volatility: 0/1 [measured] 56.2%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Largest fall from a high: 0/1 [measured] -24.8%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Interest cover: 1/1 [measured] 411.5x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 3.15; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦13.46 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Average value traded per day: 1/3 [measured] ₦12.63 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Free float at least 20% of shares: 1/1 [measured] 38.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,16 +123,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 2.8% |
+| 1-month return | 3.6% |
 | 3-month return | 2.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦18.34 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 54 |
-| Volatility (yearly) | 56.6% |
+| 50-day average price | ₦18.31 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 37 |
+| Volatility (yearly) | 56.2% |
 | Largest fall from a high | -24.8% |
-| Average value traded per day | ₦13.46 million |
+| Average value traded per day | ₦12.63 million |
 | Support / resistance (recent low / high) | ₦15.60 / ₦20.75 |
 
 ## Dividends
@@ -165,7 +165,7 @@ Source: stockanalysis. 3-year dividend growth: 159.6%. Payout ratio: 40.1%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.3/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.3/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

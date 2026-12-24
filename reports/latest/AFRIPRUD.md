@@ -1,17 +1,17 @@
 # AFRIPRUD: Africa Prudential Plc
 
-Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **35 / 100** |
+| **Investment score** | **34 / 100** |
 | Points that could be checked | 93 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦11.00 (source: ngnmarket, 2026-12-23) |
+| Current share price | ₦11.00 (source: ngnmarket, 2026-12-24) |
 | Estimated value (base case) | ₦5.86 |
 | Margin of safety | -46.7% (price above value) |
 | Dividends, last 12 months | ₦0.50 per share (yield 4.5%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.5% is 0.21x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 40.9%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦16.63 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.5% is 0.21x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 40.9%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦14.61 million a day) |
 | P/E vs peers | 13.1 vs 7.9 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -19,9 +19,9 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦4.20 | -61.8% | earnings ₦0.84 x 6.4 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.50 growing 11.2% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Bear | ₦4.26 | -61.3% | earnings ₦0.84 x 6.6 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.50 growing 11.2% a year for 5 years, then 5.0%, discounted at 26.5% |
 | Base | ₦5.86 | -46.7% | earnings ₦0.84 x 7.9 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.50 growing 22.5% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦12.03 | 9.3% | earnings ₦0.84 x 20.2 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bull | ₦12.37 | 12.5% | earnings ₦0.84 x 21.0 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
 **Entry price range (guide):** buy below ₦4.98 (15% under base value); strong value below ₦4.10 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -37,10 +37,10 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 1.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **34.9 / 100** | **93 of 100** |
+| **Total** | **33.9 / 100** | **93 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.66x the peer median; P/E 13.1 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Price / book: 0/2 [measured] 3.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Dividend yield: 1/4 [measured] 4.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
-- Free cash flow yield: 1/2 [measured] 5.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / earnings vs sector peers: 0/4 [measured] 1.66x the peer median; P/E 13.1 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / book: 0/2 [measured] 3.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Dividend yield: 1/4 [measured] 4.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
+- Free cash flow yield: 1/2 [measured] 5.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -46.7% (source: this report's valuation, 2026-12-23)
+- Margin of safety vs base value: 0/6 [measured] -46.7% (source: this report's valuation, 2026-12-24)
 
 **Management, governance and capital allocation** (3.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Met the new N2.5bn minimum capital ahead of the June 2027 deadline. Staff and other costs rose about 40%.
   - Source: [Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)](https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/) (2026-10-24)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -20.2 points; ROIC -13.8% minus cost of capital (WACC) 6.4% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 85.2%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -96,25 +96,25 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 1/5 [research] Highly exposed to falling interest rates.
   - Source: [Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)](https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/) (2026-10-24)
 
-**Market sentiment and technical analysis** (4.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 1.3% (source: ngnmarket, stockanalysis, 2026-12-23)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 50 (source: ngnmarket, stockanalysis, 2026-12-23)
-- 3-month price trend positive: 1/1 [measured] 8.9% (source: ngnmarket, stockanalysis, 2026-12-23)
-- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
-- Trading volume rising: 1/1 [measured] 1.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price above 50-day average: 1/1 [measured] 1.3% (source: ngnmarket, stockanalysis, 2026-12-24)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 58 (source: ngnmarket, stockanalysis, 2026-12-24)
+- 3-month price trend positive: 1/1 [measured] 4.8% (source: ngnmarket, stockanalysis, 2026-12-24)
+- MACD momentum positive: 0/1 [measured] -0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
+- Trading volume rising: 0/1 [measured] -16.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 69.9%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
-- Largest fall from a high: 0/1 [measured] -20.8%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price volatility: 0/2 [measured] 69.4%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Largest fall from a high: 0/1 [measured] -20.8%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)](https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/) (2026-10-24)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦16.63 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Average value traded per day: 1/3 [measured] ₦14.61 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Free float at least 20% of shares: 1/1 [measured] 73.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -122,16 +122,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -6.4% |
-| 3-month return | 8.9% |
+| 1-month return | -2.7% |
+| 3-month return | 4.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦10.86 |
-| 200-day average price | n/a (needs 200 trading days, have 68) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 50 |
-| Volatility (yearly) | 69.9% |
+| 200-day average price | n/a (needs 200 trading days, have 69) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 58 |
+| Volatility (yearly) | 69.4% |
 | Largest fall from a high | -20.8% |
-| Average value traded per day | ₦16.63 million |
+| Average value traded per day | ₦14.61 million |
 | Support / resistance (recent low / high) | ₦10.00 / ₦12.75 |
 
 ## Dividends
@@ -165,7 +165,7 @@ Source: stockanalysis. 3-year dividend growth: 40.9%. Payout ratio: 59.7%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.4/7.9/20.2: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.6/7.9/21.0: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 22.5% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

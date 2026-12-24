@@ -1,29 +1,29 @@
 # CONOIL: Conoil Plc
 
-Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
 | **Investment score** | **31 / 100** |
 | Points that could be checked | 97 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦208.00 (source: ngnmarket, 2026-12-23) |
-| Estimated value (base case) | ₦81.52 |
-| Margin of safety | -60.8% (price above value) |
+| Current share price | ₦208.00 (source: ngnmarket, 2026-12-24) |
+| Estimated value (base case) | ₦83.36 |
+| Margin of safety | -59.9% (price above value) |
 | Dividends, last 12 months | ₦2.00 per share (yield 1.0%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 1.0% is 0.04x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 11.9%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦4.07 million a day) |
-| P/E vs peers | 24.2 vs 17.9 median of the Oil And Gas group |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 1.0% is 0.04x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 11.9%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦3.45 million a day) |
+| P/E vs peers | 24.2 vs 18.3 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦42.49 | -79.6% | earnings ₦8.61 x 8.9 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦81.52 | -60.8% | earnings ₦8.61 x 17.9 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦105.63 | -49.2% | earnings ₦8.61 x 23.2 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦43.16 | -79.2% | earnings ₦8.61 x 9.1 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦83.36 | -59.9% | earnings ₦8.61 x 18.3 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦105.88 | -49.1% | earnings ₦8.61 x 23.3 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦69.29 (15% under base value); strong value below ₦57.06 (30% under).  
+**Entry price range (guide):** buy below ₦70.86 (15% under base value); strong value below ₦58.35 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,19 +63,19 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.35x the peer median; P/E 24.2 vs 17.9 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Price / book: 0/2 [measured] 3.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Dividend yield: 0/4 [measured] 1.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
-- Free cash flow yield: 0/2 [measured] -4.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / earnings vs sector peers: 1/4 [measured] 1.32x the peer median; P/E 24.2 vs 18.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / book: 0/2 [measured] 3.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Dividend yield: 0/4 [measured] 1.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
+- Free cash flow yield: 0/2 [measured] -4.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
 - Enterprise value / EBITDA: 0/2 [measured] 8.2x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -60.8% (source: this report's valuation, 2026-12-23)
+- Margin of safety vs base value: 0/6 [measured] -59.9% (source: this report's valuation, 2026-12-24)
 
 **Management, governance and capital allocation** (4.1/10)
 
 - Management track record and governance (research): 1.1/4 [research] Borrowings rose 18% to N64.80bn, net debt N55.71bn, operating cash flow only N274.81m in nine months. FY2025 accounts were filed in June 2026.
   - Source: [Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)](https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/) (2026-11-03)
   - Source: [Conoil Plc year-end financial statement for 2025, filed June 2026 (NGX)](https://doclib.ngxgroup.com/Financial_NewsDocs/47162_CONOIL_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2025_FINANCIAL_STATEMENTS_JUNE_2026.pdf) (2026-06)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +16.8 points; ROIC 24.1% minus cost of capital (WACC) 7.2% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -99,16 +99,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.7% (source: ngnmarket, stockanalysis, 2026-12-23)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-23)
-- 3-month price trend positive: 0/1 [measured] -1.0% (source: ngnmarket, stockanalysis, 2026-12-23)
-- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
-- Trading volume rising: 1/1 [measured] 66.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price above 50-day average: 0/1 [measured] -0.7% (source: ngnmarket, stockanalysis, 2026-12-24)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-24)
+- 3-month price trend positive: 0/1 [measured] -1.0% (source: ngnmarket, stockanalysis, 2026-12-24)
+- MACD momentum positive: 0/1 [measured] -0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
+- Trading volume rising: 1/1 [measured] 10.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 1.8%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
-- Largest fall from a high: 1/1 [measured] -1.0%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price volatility: 1/1 [measured] 1.8%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Largest fall from a high: 1/1 [measured] -1.0%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Interest cover: 0/1 [measured] 1.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.44; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Receivables rose 25.67% to N113.85bn, most of total assets; weak cash generation.
@@ -116,7 +116,7 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦4.07 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Average value traded per day: 0/3 [measured] ₦3.45 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Free float at least 20% of shares: 1/1 [measured] 25.6%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -128,12 +128,12 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 | 3-month return | -1.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦209.48 |
-| 200-day average price | n/a (needs 200 trading days, have 68) |
+| 50-day average price | ₦209.44 |
+| 200-day average price | n/a (needs 200 trading days, have 69) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
 | Volatility (yearly) | 1.8% |
 | Largest fall from a high | -1.0% |
-| Average value traded per day | ₦4.07 million |
+| Average value traded per day | ₦3.45 million |
 | Support / resistance (recent low / high) | ₦208.00 / ₦210.00 |
 
 ## Dividends
@@ -169,7 +169,7 @@ Source: stockanalysis. 3-year dividend growth: 11.9%. Payout ratio: 23.2%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 8.9/17.9/23.2: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.1/18.3/23.3: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 0.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

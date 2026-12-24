@@ -1,17 +1,17 @@
 # NPFMCRFBK: NPF Microfinance Bank Plc
 
-Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **47 / 100** |
 | Points that could be checked | 90 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦4.40 (source: ngnmarket, 2026-12-23) |
+| Current share price | ₦4.40 (source: ngnmarket, 2026-12-24) |
 | Estimated value (base case) | ₦3.63 |
 | Margin of safety | -17.4% (price above value) |
 | Dividends, last 12 months | ₦0.20 per share (yield 4.5%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 4.5% is 0.21x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦4.35 million a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 4.5% is 0.21x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦3.87 million a day) |
 | P/E vs peers | 6.9 vs 7.9 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -19,9 +19,9 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦2.68 | -39.1% | earnings ₦0.64 x 6.4 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.20 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Bear | ₦2.72 | -38.1% | earnings ₦0.64 x 6.6 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.20 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
 | Base | ₦3.63 | -17.4% | earnings ₦0.64 x 7.9 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.20 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦7.88 | 79.0% | earnings ₦0.64 x 20.2 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.20 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bull | ₦8.14 | 85.0% | earnings ₦0.64 x 21.0 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.20 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
 **Entry price range (guide):** buy below ₦3.09 (15% under base value); strong value below ₦2.54 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -63,18 +63,18 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 3/4 [measured] 0.87x the peer median; P/E 6.9 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Price / book: 1/2 [measured] 1.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Dividend yield: 1/4 [measured] 4.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
-- Free cash flow yield: 0/2 [measured] -4.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / earnings vs sector peers: 3/4 [measured] 0.87x the peer median; P/E 6.9 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / book: 1/2 [measured] 1.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Dividend yield: 1/4 [measured] 4.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
+- Free cash flow yield: 0/2 [measured] -4.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -17.4% (source: this report's valuation, 2026-12-23)
+- Margin of safety vs base value: 0/6 [measured] -17.4% (source: this report's valuation, 2026-12-24)
 
 **Management, governance and capital allocation** (4.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Loan book growing; interest expense up 121%.
   - Source: [NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)](https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/) (2026-07-25)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.1%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -98,23 +98,23 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.4% (source: stockanalysis, 2026-12-23)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 36 (source: stockanalysis, 2026-12-23)
-- 3-month price trend positive: 1/1 [measured] 8.6% (source: stockanalysis, 2026-12-23)
-- MACD momentum positive: 0/1 [measured] -0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-23)
-- Trading volume rising: 0/1 [measured] -23.9%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-23)
+- Price above 50-day average: 0/1 [measured] -0.3% (source: ngnmarket, stockanalysis, 2026-12-24)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 36 (source: ngnmarket, stockanalysis, 2026-12-24)
+- 3-month price trend positive: 1/1 [measured] 8.6% (source: ngnmarket, stockanalysis, 2026-12-24)
+- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
+- Trading volume rising: 0/1 [measured] -28.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/2 [measured] 61.4%; annualised, from 68 trading days (source: stockanalysis, 2026-12-23)
-- Largest fall from a high: 1/1 [measured] -12.4%; over 68 trading days (source: stockanalysis, 2026-12-23)
+- Price volatility: 0/2 [measured] 60.9%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Largest fall from a high: 1/1 [measured] -12.4%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)](https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/) (2026-07-25)
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦4.35 million; average over 20 trading days (source: stockanalysis, 2026-12-23)
+- Average value traded per day: 0/3 [measured] ₦3.87 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Free float at least 20% of shares: 1/1 [measured] 21.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -122,16 +122,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 0.0% |
+| 1-month return | 2.3% |
 | 3-month return | 8.6% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦4.42 |
-| 200-day average price | n/a (needs 200 trading days, have 68) |
+| 50-day average price | ₦4.41 |
+| 200-day average price | n/a (needs 200 trading days, have 69) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 36 |
-| Volatility (yearly) | 61.4% |
+| Volatility (yearly) | 60.9% |
 | Largest fall from a high | -12.4% |
-| Average value traded per day | ₦4.35 million |
+| Average value traded per day | ₦3.87 million |
 | Support / resistance (recent low / high) | ₦4.10 / ₦4.85 |
 
 ## Dividends
@@ -165,7 +165,7 @@ Source: stockanalysis. 3-year dividend growth: 26.0%. Payout ratio: 31.5%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.4/7.9/20.2: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.6/7.9/21.0: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

@@ -1,31 +1,31 @@
 # SEPLAT: Seplat Energy Plc
 
-Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-17 to 2026-12-23 (69 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-17 to 2026-12-24 (70 trading days). Sector: OIL AND GAS.
 
-_Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,472.60 per USD (ngnmarket, 2026-12-23). Growth rates are those of the USD figures._
+_Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,456.18 per USD (ngnmarket, 2026-12-24). Growth rates are those of the USD figures._
 
 | | |
 |---|---|
-| **Investment score** | **50 / 100** |
+| **Investment score** | **49 / 100** |
 | Points that could be checked | 83 / 100 (confidence: medium) |
-| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦15,918.60 (source: ngnmarket, 2026-12-23) |
-| Estimated value (base case) | ₦11,290.78 |
-| Margin of safety | -29.1% (price above value) |
+| Classification | **Avoid** (Avoid pending material improvement) |
+| Current share price | ₦15,918.60 (source: ngnmarket, 2026-12-24) |
+| Estimated value (base case) | ₦11,329.85 |
+| Margin of safety | -28.8% (price above value) |
 | Dividends, last 12 months | ₦971.54 per share (yield 6.1%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 6.1% is 0.28x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 116.5%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦1.33 billion a day) |
-| P/E vs peers | 20.4 vs 17.9 median of the Oil And Gas group |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 6.1% is 0.28x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 116.5%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦943.55 million a day) |
+| P/E vs peers | 20.6 vs 18.3 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦5,926.47 | -62.8% | earnings ₦780.48 x 8.9 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦780.48 (capped at earnings per share) growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦11,290.78 | -29.1% | earnings ₦780.48 x 17.9 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦780.48 (capped at earnings per share) growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦14,601.29 | -8.3% | earnings ₦780.48 x 23.2 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦780.48 (capped at earnings per share) growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦5,920.68 | -62.8% | earnings ₦771.78 x 9.1 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦771.78 (capped at earnings per share) growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦11,329.85 | -28.8% | earnings ₦771.78 x 18.3 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦771.78 (capped at earnings per share) growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦14,460.67 | -9.2% | earnings ₦771.78 x 23.3 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦771.78 (capped at earnings per share) growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦9,597.17 (15% under base value); strong value below ₦7,903.55 (30% under).  
+**Entry price range (guide):** buy below ₦9,630.37 (15% under base value); strong value below ₦7,930.90 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -39,10 +39,10 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 0.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 3 of 5 |
-| **Total** | **50.2 / 100** | **83 of 100** |
+| **Total** | **49.2 / 100** | **83 of 100** |
 
 ### Why each score
 
@@ -55,29 +55,29 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Financial strength and earnings quality** (8.0/15)
 
-- Revenue growth (3-year, yearly): 2/2 [measured] 42.0%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,472.60 per USD, ngnmarket 2026-12-23), FY2025)
-- Profitable and growing profit: 2/2 [measured] net income ₦475.69 billion (TTM); last full year ₦235.82 billion (source: stockanalysis_fin (converted from USD at ₦1,472.60 per USD, ngnmarket 2026-12-23))
+- Revenue growth (3-year, yearly): 2/2 [measured] 42.0%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), FY2025)
+- Profitable and growing profit: 2/2 [measured] net income ₦470.39 billion (TTM); last full year ₦233.19 billion (source: stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24))
 - Debt to equity: 0/2 [measured] missing: 'Debt / Equity' not collected
 - Free cash flow margin: 2/2 [measured] 24.7%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.80x; EPS ₦780.48 / dividend ₦971.54 (last 12 months) (source: stockanalysis_fin (converted from USD at ₦1,472.60 per USD, ngnmarket 2026-12-23), 2026-09-30)
-- Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 3.33x; operating cash flow ₦1.59 trillion / net income ₦475.69 billion (TTM) (source: stockanalysis_fin (converted from USD at ₦1,472.60 per USD, ngnmarket 2026-12-23), 2026-09-30)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.79x; EPS ₦771.78 / dividend ₦971.54 (last 12 months) (source: stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-09-30)
+- Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 3.33x; operating cash flow ₦1.57 trillion / net income ₦470.39 billion (TTM) (source: stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-09-30)
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] missing: 'Piotroski F-Score' not collected
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.14x the peer median; P/E 20.4 vs 17.9 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,472.60 per USD, ngnmarket 2026-12-23), 2026-12-23)
-- Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,472.60 per USD, ngnmarket 2026-12-23), 2026-12-23)
-- Dividend yield: 2/4 [measured] 6.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
-- Free cash flow yield: 2/2 [measured] 12.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,472.60 per USD, ngnmarket 2026-12-23), 2026-12-23)
+- Price / earnings vs sector peers: 1/4 [measured] 1.13x the peer median; P/E 20.6 vs 18.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
+- Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
+- Dividend yield: 2/4 [measured] 6.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
+- Free cash flow yield: 2/2 [measured] 12.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -29.1% (source: this report's valuation, 2026-12-23)
+- Margin of safety vs base value: 0/6 [measured] -28.8% (source: this report's valuation, 2026-12-24)
 
 **Management, governance and capital allocation** (3.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Repaid the MPNU acquisition facility on 27 Oct 2026; net debt/EBITDA 0.14x. Dividends of 40 US cents a share declared year to date, over $1bn since IPO. Leadership changed in June 2026: Tony Elumelu became chairman and Effiong Okon replaced Roger Brown as CEO, so the new team is untested.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/) (2026-10-29)
   - Source: [Tony Elumelu emerges Seplat chairman as Okon replaces Roger Brown (ThisDay)](https://www.thisdaylive.com/2026/06/10/tony-elumelu-emerges-seplat-chairman-as-okon-replaces-roger-brown/) (2026-06-10)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -89,7 +89,7 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Growth prospects and catalysts** (9.0/10)
 
-- Earnings per share growth (3-year, yearly): 4/4 [measured] 34.9%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,472.60 per USD, ngnmarket 2026-12-23), FY2025)
+- Earnings per share growth (3-year, yearly): 4/4 [measured] 34.9%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 116.5%; 2023 total ₦95.76 to 2026 total ₦971.54 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 2/3 [research] ANOH gas ramp-up (gas revenue +19%) and guidance at the upper half of the range.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/) (2026-10-29)
@@ -99,18 +99,18 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Dollar earnings protect against the naira, but profit depends on oil prices and a very high effective tax rate (74%).
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/) (2026-10-29)
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -1.0% (source: ngnmarket, stockanalysis, 2026-12-23)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-23)
-- 3-month price trend positive: 1/1 [measured] 6.8% (source: ngnmarket, stockanalysis, 2026-12-23)
-- MACD momentum positive: 0/1 [measured] -22.04; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
-- Trading volume rising: 0/1 [measured] -17.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price above 50-day average: 0/1 [measured] -1.0% (source: ngnmarket, stockanalysis, 2026-12-24)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-24)
+- 3-month price trend positive: 0/1 [measured] -0.5% (source: ngnmarket, stockanalysis, 2026-12-24)
+- MACD momentum positive: 0/1 [measured] -17.36; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
+- Trading volume rising: 0/1 [measured] -52.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 15.6%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
-- Largest fall from a high: 1/1 [measured] -3.5%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price volatility: 1/1 [measured] 15.5%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Largest fall from a high: 1/1 [measured] -3.5%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -118,7 +118,7 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦1.33 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Average value traded per day: 3/3 [measured] ₦943.55 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -127,15 +127,15 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | Measure | Value |
 |---|---|
 | 1-month return | -2.0% |
-| 3-month return | 6.8% |
+| 3-month return | -0.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦16,079.22 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
+| 50-day average price | ₦16,077.59 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 15.6% |
+| Volatility (yearly) | 15.5% |
 | Largest fall from a high | -3.5% |
-| Average value traded per day | ₦1.33 billion |
+| Average value traded per day | ₦943.55 million |
 | Support / resistance (recent low / high) | ₦15,918.60 / ₦16,500.00 |
 
 ## Dividends
@@ -170,11 +170,11 @@ Source: stockanalysis. 3-year dividend growth: 116.5%. Payout ratio: n/a ('Payou
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 8.9/17.9/23.2: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.1/18.3/23.3: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
-- Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,472.60 per USD (ngnmarket, 2026-12-23). Growth rates are those of the USD figures.
+- Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,456.18 per USD (ngnmarket, 2026-12-24). Growth rates are those of the USD figures.
 
 ## Missing information
 

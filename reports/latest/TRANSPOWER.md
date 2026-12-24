@@ -1,17 +1,17 @@
 # TRANSPOWER: Transcorp Power Plc
 
-Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: UTILITIES.
+Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: UTILITIES.
 
 | | |
 |---|---|
 | **Investment score** | **36 / 100** |
 | Points that could be checked | 92 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦232.00 (source: ngnmarket, 2026-12-23) |
+| Current share price | ₦232.00 (source: ngnmarket, 2026-12-24) |
 | Estimated value (base case) | ₦72.54 |
 | Margin of safety | -68.7% (price above value) |
 | Dividends, last 12 months | ₦5.50 per share (yield 2.4%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.4% is 0.11x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 0/2 (average ₦2.74 million a day) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.4% is 0.11x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 0/2 (average ₦2.87 million a day) |
 | P/E vs peers | 21.9 vs 11.3 median of the Utilities group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -19,9 +19,9 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦46.76 | -79.8% | earnings ₦10.60 x 6.7 P/E (bear of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦5.50 growing 0.0% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Bear | ₦47.05 | -79.7% | earnings ₦10.60 x 6.7 P/E (bear of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦5.50 growing 0.0% a year for 5 years, then 5.0%, discounted at 26.5% |
 | Base | ₦72.54 | -68.7% | earnings ₦10.60 x 11.3 P/E (base of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦5.50 growing 0.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦122.91 | -47.0% | earnings ₦10.60 x 20.2 P/E (bull of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦5.50 growing 0.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bull | ₦124.94 | -46.1% | earnings ₦10.60 x 20.6 P/E (bull of whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks) averaged with dividend ₦5.50 growing 0.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
 **Entry price range (guide):** buy below ₦61.66 (15% under base value); strong value below ₦50.78 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -63,18 +63,18 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.94x the peer median; P/E 21.9 vs 11.3 median of the whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Price / book: 0/2 [measured] 8.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Dividend yield: 0/4 [measured] 2.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
-- Free cash flow yield: 0/2 [measured] 3.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / earnings vs sector peers: 0/4 [measured] 1.94x the peer median; P/E 21.9 vs 11.3 median of the whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / book: 0/2 [measured] 8.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Dividend yield: 0/4 [measured] 2.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
+- Free cash flow yield: 0/2 [measured] 3.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
 - Enterprise value / EBITDA: 0/2 [measured] 13.9x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -68.7% (source: this report's valuation, 2026-12-23)
+- Margin of safety vs base value: 0/6 [measured] -68.7% (source: this report's valuation, 2026-12-24)
 
 **Management, governance and capital allocation** (5.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Improved collections and partial settlement of legacy market debts; cash up 365% to N10.3bn.
   - Source: [Transcorp Power Plc posts resilient Q3 2026 performance (Nairametrics)](https://nairametrics.com/2026/10/23/transcorp-power-plc-posts-resilient-q3-2026-performance/) (2026-10-23)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +30.8 points; ROIC 33.0% minus cost of capital (WACC) 2.3% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 77.4%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -98,16 +98,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 1/1 [measured] 7.4% (source: ngnmarket, stockanalysis, 2026-12-23)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-23)
-- 3-month price trend positive: 1/1 [measured] 30.3% (source: ngnmarket, stockanalysis, 2026-12-23)
-- MACD momentum positive: 0/1 [measured] -1.34; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
-- Trading volume rising: 0/1 [measured] -95.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price above 50-day average: 1/1 [measured] 6.9% (source: ngnmarket, stockanalysis, 2026-12-24)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-24)
+- 3-month price trend positive: 1/1 [measured] 30.3% (source: ngnmarket, stockanalysis, 2026-12-24)
+- MACD momentum positive: 0/1 [measured] -1.27; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
+- Trading volume rising: 0/1 [measured] -95.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 26.5%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
-- Largest fall from a high: 1/1 [measured] 0.0%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price volatility: 1/1 [measured] 26.3%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Largest fall from a high: 1/1 [measured] 0.0%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Interest cover: 1/1 [measured] 13.6x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦2.74 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Average value traded per day: 0/3 [measured] ₦2.87 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
 - Free float at least 20% of shares: 1/1 [measured] 42.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] Listed among nine NGX 30 stocks with a free float below 20%.
   - Source: [Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)](https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/) (2026-11-20)
@@ -128,12 +128,12 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 | 3-month return | 30.3% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦215.94 |
-| 200-day average price | n/a (needs 200 trading days, have 68) |
+| 50-day average price | ₦217.02 |
+| 200-day average price | n/a (needs 200 trading days, have 69) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 26.5% |
+| Volatility (yearly) | 26.3% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦2.74 million |
+| Average value traded per day | ₦2.87 million |
 | Support / resistance (recent low / high) | ₦178.00 / ₦232.00 |
 
 ## Dividends
@@ -165,7 +165,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.7/11.3/20.2: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.7/11.3/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Utilities, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 0.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

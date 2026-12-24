@@ -1,29 +1,29 @@
 # BUACEMENT: BUA Cement Plc
 
-Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-18 to 2026-12-23 (68 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **60 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦280.00 (source: ngnmarket, 2026-12-23) |
-| Estimated value (base case) | ₦175.53 |
-| Margin of safety | -37.3% (price above value) |
-| Dividends, last 12 months | ₦10.00 per share (yield 3.6%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 3.6% is 0.17x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 52.9%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦171.81 million a day) |
-| P/E vs peers | 17.9 vs 15.4 median of the Industrial Goods group |
+| Current share price | ₦270.00 (source: ngnmarket, 2026-12-24) |
+| Estimated value (base case) | ₦175.79 |
+| Margin of safety | -34.9% (price above value) |
+| Dividends, last 12 months | ₦10.00 per share (yield 3.7%) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 3.7% is 0.17x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 52.9%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦169.25 million a day) |
+| P/E vs peers | 17.3 vs 15.4 median of the Industrial Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦142.47 | -49.1% | earnings ₦15.63 x 14.2 P/E (bear of Industrial Goods peer group, 7 stocks) averaged with dividend ₦10.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦175.53 | -37.3% | earnings ₦15.63 x 15.4 P/E (base of Industrial Goods peer group, 7 stocks) averaged with dividend ₦10.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦203.51 | -27.3% | earnings ₦15.63 x 17.0 P/E (bull of Industrial Goods peer group, 7 stocks) averaged with dividend ₦10.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦142.47 | -47.2% | earnings ₦15.63 x 14.2 P/E (bear of Industrial Goods peer group, 7 stocks) averaged with dividend ₦10.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦175.79 | -34.9% | earnings ₦15.63 x 15.4 P/E (base of Industrial Goods peer group, 7 stocks) averaged with dividend ₦10.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦207.26 | -23.2% | earnings ₦15.63 x 17.4 P/E (bull of Industrial Goods peer group, 7 stocks) averaged with dividend ₦10.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦149.20 (15% under base value); strong value below ₦122.87 (30% under).  
+**Entry price range (guide):** buy below ₦149.42 (15% under base value); strong value below ₦123.05 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,18 +63,18 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.17x the peer median; P/E 17.9 vs 15.4 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Price / book: 0/2 [measured] 11.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-23)
-- Dividend yield: 1/4 [measured] 3.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-23)
-- Free cash flow yield: 0/2 [measured] 3.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-23)
+- Price / earnings vs sector peers: 1/4 [measured] 1.12x the peer median; P/E 17.3 vs 15.4 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / book: 0/2 [measured] 11.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Dividend yield: 1/4 [measured] 3.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
+- Free cash flow yield: 0/2 [measured] 3.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
 - Enterprise value / EBITDA: 0/2 [measured] 13.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -37.3% (source: this report's valuation, 2026-12-23)
+- Margin of safety vs base value: 0/6 [measured] -34.9% (source: this report's valuation, 2026-12-24)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Margins widened sharply and net finance costs fell to N8.97bn from N46.15bn. Minus: external debt rose 24.73% to N656.85bn, and 9M dividends paid (N338.64bn) exceeded operating cash flow (N304.54bn).
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-23)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +45.6 points; ROIC 48.6% minus cost of capital (WACC) 3.0% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 95.8%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -98,16 +98,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -4.5% (source: ngnmarket, stockanalysis, 2026-12-23)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 26 (source: ngnmarket, stockanalysis, 2026-12-23)
-- 3-month price trend positive: 0/1 [measured] -5.7% (source: ngnmarket, stockanalysis, 2026-12-23)
-- MACD momentum positive: 0/1 [measured] -0.31; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-23)
-- Trading volume rising: 0/1 [measured] -26.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price above 50-day average: 0/1 [measured] -7.7% (source: stockanalysis, 2026-12-24)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 21 (source: stockanalysis, 2026-12-24)
+- 3-month price trend positive: 0/1 [measured] -9.1% (source: stockanalysis, 2026-12-24)
+- MACD momentum positive: 0/1 [measured] -0.70; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-24)
+- Trading volume rising: 0/1 [measured] -17.5%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-24)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 22.5%; annualised, from 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
-- Largest fall from a high: 1/1 [measured] -9.4%; over 68 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Price volatility: 1/1 [measured] 23.4%; annualised, from 69 trading days (source: stockanalysis, 2026-12-24)
+- Largest fall from a high: 1/1 [measured] -9.4%; over 69 trading days (source: stockanalysis, 2026-12-24)
 - Interest cover: 1/1 [measured] 22.2x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.57; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦171.81 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-23)
+- Average value traded per day: 2/3 [measured] ₦169.25 million; average over 20 trading days (source: stockanalysis, 2026-12-24)
 - Free float at least 20% of shares: 1/1 [measured] 43.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] Free float only 2.32%, the lowest figure given among NGX 30 stocks. Price can move on very little trading.
   - Source: [Nine NGX 30 stocks with the lowest free float, all below 20% (Nairametrics)](https://nairametrics.com/2026/11/20/nine-ngx-30-stocks-with-the-lowest-free-float-all-below-20/) (2026-11-20)
@@ -124,16 +124,16 @@ Report date: **2026-12-23**. Price data up to 2026-12-23; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -6.0% |
-| 3-month return | -5.7% |
+| 1-month return | -9.4% |
+| 3-month return | -9.1% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦293.14 |
-| 200-day average price | n/a (needs 200 trading days, have 68) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 26 |
-| Volatility (yearly) | 22.5% |
+| 50-day average price | ₦292.60 |
+| 200-day average price | n/a (needs 200 trading days, have 69) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 21 |
+| Volatility (yearly) | 23.4% |
 | Largest fall from a high | -9.4% |
-| Average value traded per day | ₦171.81 million |
+| Average value traded per day | ₦169.25 million |
 | Support / resistance (recent low / high) | ₦270.00 / ₦298.00 |
 
 ## Dividends
@@ -174,7 +174,7 @@ _Analyst price target published by stockanalysis.com: ₦272.02 (third-party est
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 14.2/15.4/17.0: lower quartile, median and upper quartile of the Industrial Goods peer group, 7 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 14.2/15.4/17.4: lower quartile, median and upper quartile of the Industrial Goods peer group, 7 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
