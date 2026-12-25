@@ -1,19 +1,19 @@
 # UHREIT: UH Real Estate Investment Trust
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-11-30 to 2026-12-24 (19 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-11-30 to 2026-12-25 (20 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
 | | |
 |---|---|
-| **Investment score** | **52 / 100** |
-| Points that could be checked | 85 / 100 (confidence: high) |
+| **Investment score** | **56 / 100** |
+| Points that could be checked | 89 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦70.00 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦70.00 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦104.30 |
 | Margin of safety | 49.0% (price below value) |
 | Dividends, last 12 months | ₦5.55 per share (yield 7.9%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 1/4 (yield 7.9% is 0.37x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 541.7%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦1.19 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 1/4 (yield 7.9% is 0.37x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 541.7%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦1.13 million a day) |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
@@ -39,9 +39,9 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 0.0 / 5 | 1 of 5 |
-| Risk assessment | 1.0 / 5 | 1 of 5 |
+| Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 5 of 5 |
-| **Total** | **51.5 / 100** | **85 of 100** |
+| **Total** | **55.5 / 100** | **89 of 100** |
 
 ### Why each score
 
@@ -62,15 +62,15 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (10.0/20)
 
-- Price / net asset value (discount = margin of safety): 8/8 [measured] 0.48x; price ₦70.00 / NAV ₦147.11 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-24)
-- Distribution yield: 2/6 [measured] 7.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -13.6 points; distribution yield 7.9% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price / net asset value (discount = margin of safety): 8/8 [measured] 0.48x; price ₦70.00 / NAV ₦147.11 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-25)
+- Distribution yield: 2/6 [measured] 7.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -13.6 points; distribution yield 7.9% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Management, governance and capital allocation** (6.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Distributions rose about 9% in H1 2026 (N1.04bn paid). Managers' fees N139.6m are the largest cost, about a third of rental income.
   - Source: [UH Real Estate Investment Trust reports N518.5 million profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/uh-real-estate-investment-trust-reports-n518-5-million-profit-in-h1-2026/) (2026-07-22)
-- Distribution paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Distribution paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 
 **Industry and competitive positioning** (5.0/10)
 
@@ -91,22 +91,22 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 19
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 20
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, 2026-12-25)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
 - Trading volume rising: 0/1 [measured] missing: needs 40 days of volume
 
-**Risk assessment** (1.0/5)
+**Risk assessment** (5.0/5)
 
-- Price volatility: 0/2 [measured] missing: needs 20 trading days
-- Largest fall from a high: 0/2 [measured] missing: needs 20 trading days
+- Price volatility: 2/2 [measured] 0.0%; annualised, from 20 trading days (source: ngnmarket, 2026-12-25)
+- Largest fall from a high: 2/2 [measured] 0.0%; over 20 trading days (source: ngnmarket, 2026-12-25)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [UH Real Estate Investment Trust reports N518.5 million profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/uh-real-estate-investment-trust-reports-n518-5-million-profit-in-h1-2026/) (2026-07-22)
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.19 million; average over 19 trading days (source: ngnmarket, 2026-12-24)
+- Average value traded per day: 0/3 [measured] ₦1.13 million; average over 20 trading days (source: ngnmarket, 2026-12-25)
 - Ownership and free float (research): 1/2 [research] About 188m units (derived from the reported earnings per unit); thin trading.
   - Source: [UH Real Estate Investment Trust reports N518.5 million profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/uh-real-estate-investment-trust-reports-n518-5-million-profit-in-h1-2026/) (2026-07-22)
 
@@ -114,17 +114,17 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 | Measure | Value |
 |---|---|
-| 1-month return | n/a (needs 30 days of history) |
+| 1-month return | 0.0% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 19) |
-| 200-day average price | n/a (needs 200 trading days, have 19) |
+| 50-day average price | n/a (needs 50 trading days, have 20) |
+| 200-day average price | n/a (needs 200 trading days, have 20) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | n/a (needs 20 trading days) |
-| Largest fall from a high | n/a (needs 20 trading days) |
-| Average value traded per day | ₦1.19 million |
-| Support / resistance (recent low / high) | n/a / n/a |
+| Volatility (yearly) | 0.0% |
+| Largest fall from a high | 0.0% |
+| Average value traded per day | ₦1.13 million |
+| Support / resistance (recent low / high) | ₦70.00 / ₦70.00 |
 
 ## Dividends
 
@@ -167,12 +167,10 @@ _Not researched yet. This needs research notes (research/UHREIT.yaml)._
 
 - Business quality and competitive advantage: Occupancy (share of space let) (no reported occupancy rate in research/fund notes)
 - Financial strength and earnings quality: Low borrowing (debt / total assets) (no reported gearing in research/fund notes)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 19)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 20)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)
 - Market sentiment and technical analysis: Trading volume rising (needs 40 days of volume)
-- Risk assessment: Price volatility (needs 20 trading days)
-- Risk assessment: Largest fall from a high (needs 20 trading days)
 
 Research notes last reviewed 2026-12-10 by Claude (web research, first pass).
 

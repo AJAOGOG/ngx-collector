@@ -1,17 +1,17 @@
 # CHAMS: Chams Holding Company Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: ICT.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: ICT.
 
 | | |
 |---|---|
 | **Investment score** | **30 / 100** |
 | Points that could be checked | 90 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦3.05 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦3.05 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦0.49 |
 | Margin of safety | -83.8% (price above value) |
 | Dividends, last 12 months | ₦0.03 per share (yield 1.0%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.0% is 0.05x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦18.00 million a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.0% is 0.05x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦17.54 million a day) |
 | P/E vs peers | 43.6 vs 11.3 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -64,18 +64,18 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 3.87x the peer median; P/E 43.6 vs 11.3 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 1/2 [measured] 1.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 1.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 0/2 [measured] -11.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 0/4 [measured] 3.87x the peer median; P/E 43.6 vs 11.3 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 1/2 [measured] 1.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 1.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 0/2 [measured] -11.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] 27.3x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -83.8% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 0/6 [measured] -83.8% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (1.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Operating profit fell 44.2%; profit relied on finance income.
   - Source: [Chams Holding Company Plc reports resilient H1 2026 performance as profit after tax grows 13% (Chams)](https://www.chamsholdco.com/post/chams-holding-company-plc-reports-resilient-h1-2026-performance-as-profit-after-tax-grows-13) (2026-08)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -1.9 points; ROIC 3.7% minus cost of capital (WACC) 5.6% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 160.5%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -99,16 +99,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -2.7% (source: stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 48 (source: stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -9.0% (source: stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-24)
-- Trading volume rising: 0/1 [measured] -61.0%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -2.4% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 52 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -12.4% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -62.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 1/1 [measured] 37.8%; annualised, from 69 trading days (source: stockanalysis, 2026-12-24)
-- Largest fall from a high: 0/1 [measured] -20.0%; over 69 trading days (source: stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 37.5%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 0/1 [measured] -20.0%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 0/1 [measured] 1.1x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.31; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -116,7 +116,7 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦18.00 million; average over 20 trading days (source: stockanalysis, 2026-12-24)
+- Average value traded per day: 1/3 [measured] ₦17.54 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,16 +124,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 3.4% |
-| 3-month return | -9.0% |
+| 1-month return | 1.7% |
+| 3-month return | -12.4% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦3.13 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 48 |
-| Volatility (yearly) | 37.8% |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 52 |
+| Volatility (yearly) | 37.5% |
 | Largest fall from a high | -20.0% |
-| Average value traded per day | ₦18.00 million |
+| Average value traded per day | ₦17.54 million |
 | Support / resistance (recent low / high) | ₦2.88 / ₦3.60 |
 
 ## Dividends

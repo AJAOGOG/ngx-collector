@@ -1,17 +1,17 @@
 # UACN: UAC of Nigeria Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-17 to 2026-12-24 (70 trading days). Sector: CONGLOMERATES.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-17 to 2026-12-25 (71 trading days). Sector: CONGLOMERATES.
 
 | | |
 |---|---|
 | **Investment score** | **51 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦183.00 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦183.00 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦56.48 |
 | Margin of safety | -69.1% (price above value) |
 | Dividends, last 12 months | ₦1.00 per share (yield 0.5%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.5% is 0.03x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 65.7%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦132.09 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.5% is 0.03x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 65.7%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦137.62 million a day) |
 | P/E vs peers | 20.2 vs 11.3 median of the Conglomerates group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -63,18 +63,18 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.80x the peer median; P/E 20.2 vs 11.3 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 0/2 [measured] 7.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 0.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 2/2 [measured] 17.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 0/4 [measured] 1.80x the peer median; P/E 20.2 vs 11.3 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 0/2 [measured] 7.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 0.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 2/2 [measured] 17.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] 7.9x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -69.1% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 0/6 [measured] -69.1% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (8.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Bold CHI acquisition funded with debt: net finance costs N23.94bn, net debt about N231bn, net debt/EBITDA down to 2.2x from 5.9x. Selling DP World Logistics and Livestock Feeds stakes.
   - Source: [UAC's 9M pre-tax profit jumps 262.5% to N37.69bn as revenue triples (Nairametrics)](https://nairametrics.com/2026/10/31/uacs-9m-pre-tax-profit-jumps-262-5-to-n37-69bn-as-revenue-triples/) (2026-10-31)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +12.7 points; ROIC 22.5% minus cost of capital (WACC) 9.8% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 3.1%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.1%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -98,16 +98,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 5.9% (source: ngnmarket, stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 74 (source: ngnmarket, stockanalysis, 2026-12-24)
-- 3-month price trend positive: 1/1 [measured] 6.4% (source: ngnmarket, stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +2.43; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
-- Trading volume rising: 0/1 [measured] -49.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price above 50-day average: 1/1 [measured] 5.9% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 71 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 1/1 [measured] 4.3% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +2.40; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -46.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/1 [measured] 41.8%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
-- Largest fall from a high: 0/1 [measured] -20.7%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price volatility: 0/1 [measured] 41.5%; annualised, from 71 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 0/1 [measured] -20.7%; over 71 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 0/1 [measured] 1.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.48; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦132.09 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Average value traded per day: 2/3 [measured] ₦137.62 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 63.1%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,15 +124,15 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 | Measure | Value |
 |---|---|
 | 1-month return | 13.0% |
-| 3-month return | 6.4% |
+| 3-month return | 4.3% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦172.77 |
-| 200-day average price | n/a (needs 200 trading days, have 70) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 74 |
-| Volatility (yearly) | 41.8% |
+| 50-day average price | ₦172.75 |
+| 200-day average price | n/a (needs 200 trading days, have 71) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 71 |
+| Volatility (yearly) | 41.5% |
 | Largest fall from a high | -20.7% |
-| Average value traded per day | ₦132.09 million |
+| Average value traded per day | ₦137.62 million |
 | Support / resistance (recent low / high) | ₦145.90 / ₦184.00 |
 
 ## Dividends

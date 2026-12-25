@@ -1,6 +1,6 @@
 # AIRTELAFRI: Airtel Africa Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: ICT.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: ICT.
 
 _Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,456.18 per USD (ngnmarket, 2026-12-24). Growth rates are those of the USD figures._
 
@@ -9,11 +9,11 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | **Investment score** | **49 / 100** |
 | Points that could be checked | 84 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦6,258.20 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦6,258.20 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦1,972.68 |
 | Margin of safety | -68.5% (price above value) |
 | Dividends, last 12 months | ₦100.36 per share (yield 1.6%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 1.6% is 0.07x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 66.9%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦92.23 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 1.6% is 0.07x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 66.9%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦101.52 million a day) |
 | P/E vs peers | 20.5 vs 11.3 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -65,18 +65,18 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.82x the peer median; P/E 20.5 vs 11.3 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
-- Price / book: 0/2 [measured] 4.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
-- Dividend yield: 0/4 [measured] 1.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 2/2 [measured] 15.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
+- Price / earnings vs sector peers: 0/4 [measured] 1.82x the peer median; P/E 20.5 vs 11.3 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-25)
+- Price / book: 0/2 [measured] 4.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-25)
+- Dividend yield: 0/4 [measured] 1.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 2/2 [measured] 15.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -68.5% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 0/6 [measured] -68.5% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (4.4/10)
 
 - Management track record and governance (research): 3.4/4 [research] Listed Airtel Money in London (Oct 2026) without selling Airtel Africa shares; buyback of $108.7m; interim dividend 3.1 US cents (+9.2%).
   - Source: [Nairametrics H1 FY27](https://nairametrics.com/2026/10/30/airtel-africas-half-year-profit-rises-20-5-to-452-million/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -100,16 +100,16 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.3% (source: ngnmarket, stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -0.7% (source: ngnmarket, stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +1.33; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
-- Trading volume rising: 0/1 [measured] -22.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -0.3% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -0.7% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +1.27; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -14.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 1.3%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
-- Largest fall from a high: 1/1 [measured] -0.7%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 1.3%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 1/1 [measured] -0.7%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] Only a $37m in-principle settlement of a subsidiary commercial dispute; no wider red flag found.
@@ -117,7 +117,7 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦92.23 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Average value traded per day: 2/3 [measured] ₦101.52 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] Bharti Airtel's effective stake rose to 79.22% in June 2026, leaving about a fifth for other holders across London and Lagos.
   - Source: [Bharti Airtel raises stake in Airtel Africa to 79.22% (New Telegraph)](https://newtelegraphng.com/bharti-airtel-raises-stake-in-airtel-africa-to-79-22-after-internal-share-transfer/) (2026-06-29)
@@ -130,12 +130,12 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | 3-month return | -0.7% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦6,274.92 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
+| 50-day average price | ₦6,274.08 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 1.3% |
 | Largest fall from a high | -0.7% |
-| Average value traded per day | ₦92.23 million |
+| Average value traded per day | ₦101.52 million |
 | Support / resistance (recent low / high) | ₦6,258.20 / ₦6,300.00 |
 
 ## Dividends

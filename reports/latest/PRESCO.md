@@ -1,17 +1,17 @@
 # PRESCO: Presco Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-17 to 2026-12-24 (70 trading days). Sector: AGRICULTURE.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-17 to 2026-12-25 (71 trading days). Sector: AGRICULTURE.
 
 | | |
 |---|---|
 | **Investment score** | **56 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦1,620.70 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦1,620.70 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦743.19 |
 | Margin of safety | -54.1% (price above value) |
 | Dividends, last 12 months | ₦24.66 per share (yield 1.5%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 1.5% is 0.07x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 103.1%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦593.48 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 1.5% is 0.07x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 103.1%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦555.58 million a day) |
 | P/E vs peers | 15.1 vs 11.3 median of the Agriculture group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -63,18 +63,18 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.34x the peer median; P/E 15.1 vs 11.3 median of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 0/2 [measured] 3.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 1.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 0/2 [measured] -1.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 1/4 [measured] 1.34x the peer median; P/E 15.1 vs 11.3 median of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 0/2 [measured] 3.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 1.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 0/2 [measured] -1.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] 9.3x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -54.1% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 0/6 [measured] -54.1% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (5.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Expanding by buying assets, including $46.1m for Saro Oil Palm (10,000 ha, Edo), owned by chairman Rasheed Sarumi's group, plus $124.9m for Ghana's GOPDC. Related-party deals at this size need independent scrutiny.
   - Source: [Presco to acquire company linked to chairman for $46 million (Premium Times)](https://www.premiumtimesng.com/business/business-news/814299-presco-to-acquire-company-linked-to-chairman-for-46-million-in-expansion-push.html) (2025-08-14)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +25.7 points; ROIC 33.7% minus cost of capital (WACC) 8.0% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 13.0%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -98,16 +98,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -6.7% (source: ngnmarket, stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 44 (source: ngnmarket, stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -20.8% (source: ngnmarket, stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +3.82; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
-- Trading volume rising: 0/1 [measured] -38.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -6.3% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 44 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -20.8% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +1.96; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -45.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 38.1%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
-- Largest fall from a high: 0/1 [measured] -20.8%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 37.8%; annualised, from 71 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 0/1 [measured] -20.8%; over 71 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 1/1 [measured] 5.9x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.47; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Large acquisition from a company owned by the chairman (related party).
@@ -115,7 +115,7 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦593.48 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Average value traded per day: 3/3 [measured] ₦555.58 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 38.6%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] Oak and Saffron (Saro Africa's vehicle) bought SIAT's 86.7% stake, so free float is about 13% at most.
   - Source: [Premium Times](https://www.premiumtimesng.com/business/business-news/814299-presco-to-acquire-company-linked-to-chairman-for-46-million-in-expansion-push.html) (2025-08-14)
@@ -128,12 +128,12 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 | 3-month return | -20.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦1,737.66 |
-| 200-day average price | n/a (needs 200 trading days, have 70) |
+| 50-day average price | ₦1,729.17 |
+| 200-day average price | n/a (needs 200 trading days, have 71) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 44 |
-| Volatility (yearly) | 38.1% |
+| Volatility (yearly) | 37.8% |
 | Largest fall from a high | -20.8% |
-| Average value traded per day | ₦593.48 million |
+| Average value traded per day | ₦555.58 million |
 | Support / resistance (recent low / high) | ₦1,620.70 / ₦2,045.30 |
 
 ## Dividends

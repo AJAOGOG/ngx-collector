@@ -1,17 +1,17 @@
 # JAPAULGOLD: Japaul Gold & Ventures Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
 | **Investment score** | **42 / 100** |
 | Points that could be checked | 94 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦2.55 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦2.55 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦2.93 |
 | Margin of safety | 14.7% (price below value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦17.85 million a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦17.78 million a day) |
 | P/E vs peers | 15.9 vs 18.3 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -57,24 +57,24 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 - Profitable and growing profit: 2/2 [measured] net income ₦2.23 billion (TTM); last full year ₦1.22 billion (source: stockanalysis_fin)
 - Debt to equity: 2/2 [measured] 0.33x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Free cash flow margin: 0/2 [measured] -133.3%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-24)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-25)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] -2.53x; operating cash flow ₦-5.64 billion / net income ₦2.23 billion (TTM) (source: stockanalysis_fin, 2026-09-30)
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] 3 of 9; as published by the source (source: stockanalysis_fin, 2026-12-22)
 
 **Valuation and margin of safety** (7.0/20)
 
-- Price / earnings vs sector peers: 3/4 [measured] 0.87x the peer median; P/E 15.9 vs 18.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 1/2 [measured] 1.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 0/2 [measured] -25.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 3/4 [measured] 0.87x the peer median; P/E 15.9 vs 18.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 1/2 [measured] 1.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 0/2 [measured] -25.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] 11.3x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 3/6 [measured] 14.7% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 3/6 [measured] 14.7% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (2.1/10)
 
 - Management track record and governance (research): 1.1/4 [research] Operating cash flow negative; cash only N142.68m.
   - Source: [Japaul Gold and Ventures nine-month pre-tax profit rises 202% to N1.50 billion (Nairametrics)](https://nairametrics.com/2026/10/29/japaul-gold-and-ventures-nine-month-pre-tax-profit-rises-202-to-n1-50-billion/) (2026-10-29)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +2.1 points; ROIC 9.6% minus cost of capital (WACC) 7.5% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -99,16 +99,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 3.9% (source: stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 56 (source: stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -1.5% (source: stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-24)
-- Trading volume rising: 0/1 [measured] -16.5%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-24)
+- Price above 50-day average: 1/1 [measured] 3.9% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 58 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -3.8% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +0.03; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -13.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 38.1%; annualised, from 69 trading days (source: stockanalysis, 2026-12-24)
-- Largest fall from a high: 0/1 [measured] -24.1%; over 69 trading days (source: stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 37.8%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 0/1 [measured] -24.1%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 1/1 [measured] 288.1x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 1.30; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -116,7 +116,7 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦17.85 million; average over 20 trading days (source: stockanalysis, 2026-12-24)
+- Average value traded per day: 1/3 [measured] ₦17.78 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 72.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,17 +124,17 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 5.8% |
-| 3-month return | -1.5% |
+| 1-month return | 4.9% |
+| 3-month return | -3.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦2.45 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 56 |
-| Volatility (yearly) | 38.1% |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 58 |
+| Volatility (yearly) | 37.8% |
 | Largest fall from a high | -24.1% |
-| Average value traded per day | ₦17.85 million |
-| Support / resistance (recent low / high) | ₦2.20 / ₦2.88 |
+| Average value traded per day | ₦17.78 million |
+| Support / resistance (recent low / high) | ₦2.20 / ₦2.70 |
 
 ## Dividends
 

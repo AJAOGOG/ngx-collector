@@ -1,17 +1,17 @@
 # MBENEFIT: Mutual Benefits Assurance Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **51 / 100** |
+| **Investment score** | **50 / 100** |
 | Points that could be checked | 94 / 100 (confidence: high) |
-| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦2.81 (source: ngnmarket, 2026-12-24) |
+| Classification | **Avoid** (Avoid pending material improvement) |
+| Current share price | ₦2.81 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦2.94 |
 | Margin of safety | 4.8% (price below value) |
 | Dividends, last 12 months | ₦0.04 per share (yield 1.4%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.4% is 0.07x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦14.94 million a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.4% is 0.07x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦14.51 million a day) |
 | P/E vs peers | 4.1 vs 7.9 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -37,10 +37,10 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 5.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 2.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **50.9 / 100** | **94 of 100** |
+| **Total** | **49.9 / 100** | **94 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (11.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.52x the peer median; P/E 4.1 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 2/2 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 0/2 [measured] -9.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 4/4 [measured] 0.52x the peer median; P/E 4.1 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 2/2 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 0/2 [measured] -9.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 2/2 [measured] 1.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 3/6 [measured] 4.8% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 3/6 [measured] 4.8% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (4.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Recapitalising: N8.65bn placed with the CBN and N8bn injected into the life unit by other shareholders. Paid N802.47m of dividends.
   - Source: [Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)](https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/) (2026-10-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +7.8 points; ROIC 21.2% minus cost of capital (WACC) 13.4% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -96,25 +96,25 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] FX losses of N793.33m; investment income fell 14%.
   - Source: [Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)](https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/) (2026-10-31)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -1.7% (source: stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 50 (source: stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -14.3% (source: stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +0.03; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-24)
-- Trading volume rising: 1/1 [measured] 0.7%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -1.5% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 50 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -15.1% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +0.03; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -2.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/2 [measured] 58.7%; annualised, from 69 trading days (source: stockanalysis, 2026-12-24)
-- Largest fall from a high: 0/1 [measured] -34.6%; over 69 trading days (source: stockanalysis, 2026-12-24)
+- Price volatility: 0/2 [measured] 58.3%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 0/1 [measured] -34.6%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 1/1 [measured] 9.7x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Mutual Benefits records N13.89 billion pre-tax profit as insurance revenue hits N65.16 billion (Nairametrics)](https://nairametrics.com/2026/10/31/mutual-benefits-records-n13-89-billion-pre-tax-profit-as-insurance-revenue-hits-n65-16-billion/) (2026-10-31)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦14.94 million; average over 20 trading days (source: stockanalysis, 2026-12-24)
+- Average value traded per day: 1/3 [measured] ₦14.51 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 68.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -122,16 +122,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -7.9% |
-| 3-month return | -14.3% |
+| 1-month return | -2.4% |
+| 3-month return | -15.1% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦2.86 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
+| 50-day average price | ₦2.85 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 50 |
-| Volatility (yearly) | 58.7% |
+| Volatility (yearly) | 58.3% |
 | Largest fall from a high | -34.6% |
-| Average value traded per day | ₦14.94 million |
+| Average value traded per day | ₦14.51 million |
 | Support / resistance (recent low / high) | ₦2.50 / ₦3.28 |
 
 ## Dividends

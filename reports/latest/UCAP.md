@@ -1,17 +1,17 @@
 # UCAP: United Capital Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **64 / 100** |
+| **Investment score** | **63 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦16.95 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦16.95 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦14.69 |
 | Margin of safety | -13.3% (price above value) |
 | Dividends, last 12 months | ₦1.00 per share (yield 5.9%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 5.9% is 0.27x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦130.77 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 5.9% is 0.27x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦126.46 million a day) |
 | P/E vs peers | 7.3 vs 7.9 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -37,10 +37,10 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 4 of 5 |
-| **Total** | **64.3 / 100** | **95 of 100** |
+| **Total** | **63.3 / 100** | **95 of 100** |
 
 ### Why each score
 
@@ -63,12 +63,12 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (7.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 0.93x the peer median; P/E 7.3 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 1/4 [measured] 5.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 2/2 [measured] 39.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 2/4 [measured] 0.93x the peer median; P/E 7.3 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 1/4 [measured] 5.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 2/2 [measured] 39.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 1/6 [measured] -13.3% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 1/6 [measured] -13.3% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (5.9/10)
 
@@ -76,7 +76,7 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
   - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
   - Source: [United Capital reports N24.77 billion H1 pre-tax profit, declares 30 kobo dividend (Nairametrics)](https://nairametrics.com/2026/07/28/united-capital-reports-n24-77-billion-h1-pre-tax-profit-declares-30-kobo-dividend) (2026-07-28)
   - Source: [United Capital acquires 5% equity stake in NGX (Nairametrics)](https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/) (2026-06-15)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.5 points; ROIC 7.4% minus cost of capital (WACC) 2.9% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 14.9%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -99,25 +99,25 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Profit depends on interest rates and market conditions (said by the article).
   - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
 
-**Market sentiment and technical analysis** (4.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 3.1% (source: stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 57 (source: stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -0.9% (source: stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +0.08; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-24)
-- Trading volume rising: 1/1 [measured] 4.6%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-24)
+- Price above 50-day average: 1/1 [measured] 3.1% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 76 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -0.6% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +0.09; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 1/1 [measured] 0.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 2/2 [measured] 23.9%; annualised, from 69 trading days (source: stockanalysis, 2026-12-24)
-- Largest fall from a high: 1/1 [measured] -12.2%; over 69 trading days (source: stockanalysis, 2026-12-24)
+- Price volatility: 2/2 [measured] 23.8%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 1/1 [measured] -12.2%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦130.77 million; average over 20 trading days (source: stockanalysis, 2026-12-24)
+- Average value traded per day: 2/3 [measured] ₦126.46 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 73.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -125,16 +125,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 5.9% |
-| 3-month return | -0.9% |
+| 1-month return | 5.6% |
+| 3-month return | -0.6% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦16.45 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 57 |
-| Volatility (yearly) | 23.9% |
+| 50-day average price | ₦16.44 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 76 |
+| Volatility (yearly) | 23.8% |
 | Largest fall from a high | -12.2% |
-| Average value traded per day | ₦130.77 million |
+| Average value traded per day | ₦126.46 million |
 | Support / resistance (recent low / high) | ₦15.80 / ₦17.20 |
 
 ## Dividends

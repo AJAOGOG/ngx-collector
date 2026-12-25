@@ -1,17 +1,17 @@
 # MEYER: Meyer Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **46 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦15.80 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦15.80 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦9.99 |
 | Margin of safety | -36.8% (price above value) |
 | Dividends, last 12 months | ₦0.45 per share (yield 2.8%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.8% is 0.13x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦792,588.16 a day) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 2.8% is 0.13x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦836,891.72 a day) |
 | P/E vs peers | 14.0 vs 15.4 median of the Industrial Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -63,18 +63,18 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (3.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 0.91x the peer median; P/E 14.0 vs 15.4 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 0/2 [measured] 3.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 2.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 1/2 [measured] 7.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 2/4 [measured] 0.91x the peer median; P/E 14.0 vs 15.4 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 0/2 [measured] 3.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 2.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 1/2 [measured] 7.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] 9.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -36.8% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 0/6 [measured] -36.8% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Cut debt 68% to N1.82bn.
   - Source: [Meyer Plc reports a pre-tax profit of N737 million for 2025 (Nairametrics)](https://nairametrics.com/2026/01/29/meyer-plc-reports-a-pre-tax-profit-of-n737-million-for-2025/) (2026-01-29)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +21.4 points; ROIC 23.9% minus cost of capital (WACC) 2.5% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 39.3%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.7%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -98,16 +98,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -2.6% (source: ngnmarket, stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -0.9% (source: ngnmarket, stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +0.08; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
-- Trading volume rising: 0/1 [measured] -31.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -2.6% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -0.9% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +0.07; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -28.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 36.1%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
-- Largest fall from a high: 1/1 [measured] -17.4%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 35.8%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 1/1 [measured] -17.4%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.66; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦792,588.16; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Average value traded per day: 0/3 [measured] ₦836,891.72; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 23.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -127,12 +127,12 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 | 3-month return | -0.9% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦16.23 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
+| 50-day average price | ₦16.22 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 36.1% |
+| Volatility (yearly) | 35.8% |
 | Largest fall from a high | -17.4% |
-| Average value traded per day | ₦792,588.16 |
+| Average value traded per day | ₦836,891.72 |
 | Support / resistance (recent low / high) | ₦14.45 / ₦17.50 |
 
 ## Dividends

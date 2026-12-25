@@ -1,6 +1,6 @@
 # STERLINGNG: Sterling Financial Holdings Company Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -9,11 +9,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | **Investment score** | **36 / 100** |
 | Points that could be checked | 86 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦70.00 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦70.00 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦57.15 |
 | Margin of safety | -18.4% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 21.6%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦770.32 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 21.6%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦965.23 million a day) |
 | P/E vs peers | 5.0 vs 5.2 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -59,22 +59,22 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
 - Cost of risk (loan-loss provisions / loans): 0/2 [measured] 3.9%; TTM provisions ₦66.15 billion / average gross loans ₦1.69 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦89.41 billion (TTM); last full year ₦76.33 billion (source: stockanalysis_fin)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-24)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-25)
 
 **Valuation and margin of safety** (4.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 0.96x the peer median; P/E 5.0 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 2/2 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Price/book vs what its return on equity justifies: 0/4 [measured] 1.69x; price/book 0.81 vs 0.48 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Margin of safety vs base value: 0/6 [measured] -18.4% (source: this report's valuation, 2026-12-24)
+- Price / earnings vs sector peers: 2/4 [measured] 0.96x the peer median; P/E 5.0 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 2/2 [measured] 0.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Price/book vs what its return on equity justifies: 0/4 [measured] 1.69x; price/book 0.81 vs 0.48 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Margin of safety vs base value: 0/6 [measured] -18.4% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (3.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] NPL ratio 4.6%, slightly down. Credit impairment rose to N40.28bn from N8.09bn. Met the new CBN capital requirement via a public offering.
   - Source: [Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)](https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/) (2026-10-29)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on equity above the required return: 0/2 [measured] -8.7 points; ROE 17.9% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-22)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 0/1 [measured] missing: 'Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 44.5%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -98,23 +98,23 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -6.0% (source: stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 32 (source: stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -9.1% (source: stockanalysis, 2026-12-24)
-- MACD momentum positive: 0/1 [measured] -0.21; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-24)
-- Trading volume rising: 1/1 [measured] 496.1%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -5.9% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 32 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -9.1% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 0/1 [measured] -0.16; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 1/1 [measured] 670.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 17.0%; annualised, from 69 trading days (source: stockanalysis, 2026-12-24)
-- Largest fall from a high: 1/1 [measured] -9.1%; over 69 trading days (source: stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 16.9%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 1/1 [measured] -9.1%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free to pay dividends (no CBN or legal hold): 0/2 [measured] missing: no cash dividend in the last 12 months and no research note on why
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Sterling Financial Holdings 9M 2026 pre-tax profit rises 37% to N97.28 billion (Nairametrics)](https://nairametrics.com/2026/10/29/sterling-financial-holdings-9m-2026-pre-tax-profit-rises-37-to-n97-28-billion/) (2026-10-29)
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦770.32 million; average over 20 trading days (source: stockanalysis, 2026-12-24)
+- Average value traded per day: 3/3 [measured] ₦965.23 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 43.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -122,16 +122,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Measure | Value |
 |---|---|
-| 1-month return | -6.5% |
+| 1-month return | -6.7% |
 | 3-month return | -9.1% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦74.48 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
+| 50-day average price | ₦74.35 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 32 |
-| Volatility (yearly) | 17.0% |
+| Volatility (yearly) | 16.9% |
 | Largest fall from a high | -9.1% |
-| Average value traded per day | ₦770.32 million |
+| Average value traded per day | ₦965.23 million |
 | Support / resistance (recent low / high) | ₦70.00 / ₦77.00 |
 
 ## Dividends

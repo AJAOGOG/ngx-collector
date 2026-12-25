@@ -1,17 +1,17 @@
 # IKEJAHOTEL: Ikeja Hotel Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: SERVICES.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **54 / 100** |
 | Points that could be checked | 94 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦42.00 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦42.00 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦39.29 |
 | Margin of safety | -6.5% (price above value) |
 | Dividends, last 12 months | ₦0.36 per share (yield 0.9%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 0.9% is 0.04x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 68.7%); reliability 0/2 (3 of 5 years paid); tradeable 1/2 (average ₦5.68 million a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 0.9% is 0.04x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 68.7%); reliability 0/2 (3 of 5 years paid); tradeable 1/2 (average ₦5.63 million a day) |
 | P/E vs peers | 6.3 vs 11.2 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -63,18 +63,18 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (8.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.56x the peer median; P/E 6.3 vs 11.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 1/2 [measured] 1.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 0.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 1/2 [measured] 9.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 4/4 [measured] 0.56x the peer median; P/E 6.3 vs 11.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 1/2 [measured] 1.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 0.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 1/2 [measured] 9.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 1/2 [measured] 4.8x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 1/6 [measured] -6.5% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 1/6 [measured] -6.5% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Loans to related parties fell; costs rising twice as fast as revenue.
   - Source: [Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)](https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings) (2026-10-27)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +106.8 points; ROIC 108.7% minus cost of capital (WACC) 1.9% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 9.0%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -18.7%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -98,16 +98,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -3.4% (source: ngnmarket, stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -5.6% (source: ngnmarket, stockanalysis, 2026-12-24)
-- MACD momentum positive: 0/1 [measured] -0.08; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
-- Trading volume rising: 1/1 [measured] 3.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -3.3% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -5.6% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 0/1 [measured] -0.08; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 1/1 [measured] 17.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 8.4%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
-- Largest fall from a high: 1/1 [measured] -6.7%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 8.3%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 1/1 [measured] -6.7%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 3.10; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦5.68 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Average value traded per day: 1/3 [measured] ₦5.63 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 41.4%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -127,12 +127,12 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 | 3-month return | -5.6% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦43.48 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
+| 50-day average price | ₦43.42 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 8.4% |
+| Volatility (yearly) | 8.3% |
 | Largest fall from a high | -6.7% |
-| Average value traded per day | ₦5.68 million |
+| Average value traded per day | ₦5.63 million |
 | Support / resistance (recent low / high) | ₦42.00 / ₦45.00 |
 
 ## Dividends

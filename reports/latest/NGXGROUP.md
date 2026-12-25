@@ -1,17 +1,17 @@
 # NGXGROUP: Nigerian Exchange Group Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **54 / 100** |
 | Points that could be checked | 97 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦177.50 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦177.50 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦41.48 |
 | Margin of safety | -76.6% (price above value) |
 | Dividends, last 12 months | ₦3.30 per share (yield 1.9%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 1.9% is 0.09x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 160.1%); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦691.90 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 1.9% is 0.09x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 160.1%); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦680.16 million a day) |
 | P/E vs peers | 30.2 vs 7.9 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -63,19 +63,19 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 3.83x the peer median; P/E 30.2 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 0/2 [measured] 8.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 0/2 [measured] 1.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 0/4 [measured] 3.83x the peer median; P/E 30.2 vs 7.9 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 0/2 [measured] 8.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 0/2 [measured] 1.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] 18.2x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -76.6% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 0/6 [measured] -76.6% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (4.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Record results and an N1.30 interim dividend for H1 2026; costs rose 56.8%, slower than revenue.
   - Source: [NGX Group posts N14.76 billion H1 2026 pre-tax profit, declares N1.30 interim dividend (Nairametrics)](https://nairametrics.com/2026/07/27/ngx-group-posts-n14-76-billion-h1-2026-pre-tax-profit-declares-n1-30-interim-dividend/) (2026-07-27)
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/) (2026-10-24)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +21.7 points; ROIC 28.3% minus cost of capital (WACC) 6.6% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 160.5%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -99,23 +99,23 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 6.2% (source: stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 58 (source: stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -4.1% (source: stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +1.27; MACD line minus signal line (positive = upward momentum) (source: stockanalysis, 2026-12-24)
-- Trading volume rising: 0/1 [measured] -43.4%; last 20 days vs the 20 before (source: stockanalysis, 2026-12-24)
+- Price above 50-day average: 1/1 [measured] 6.1% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 58 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -4.1% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +1.51; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -43.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/2 [measured] 44.3%; annualised, from 69 trading days (source: stockanalysis, 2026-12-24)
-- Largest fall from a high: 1/1 [measured] -17.6%; over 69 trading days (source: stockanalysis, 2026-12-24)
+- Price volatility: 1/2 [measured] 43.9%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 1/1 [measured] -17.6%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 1/1 [measured] 368.6x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/ngx-groups-pre-tax-profit-rises-83-to-n20-58-billion-in-9m-2026/) (2026-10-24)
 
 **Liquidity and ownership structure** (5.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦691.90 million; average over 20 trading days (source: stockanalysis, 2026-12-24)
+- Average value traded per day: 3/3 [measured] ₦680.16 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 98.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 1/1 [research] Widely held; substantial holders disclosed at about 5% each (United Capital, FPNG Co-Invest).
   - Source: [United Capital acquires 5% equity stake in NGX (Nairametrics)](https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/) (2026-06-15)
@@ -125,16 +125,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 5.0% |
+| 1-month return | 6.3% |
 | 3-month return | -4.1% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦167.16 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
+| 50-day average price | ₦167.31 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 58 |
-| Volatility (yearly) | 44.3% |
+| Volatility (yearly) | 43.9% |
 | Largest fall from a high | -17.6% |
-| Average value traded per day | ₦691.90 million |
+| Average value traded per day | ₦680.16 million |
 | Support / resistance (recent low / high) | ₦152.50 / ₦182.60 |
 
 ## Dividends

@@ -1,17 +1,17 @@
 # MCNICHOLS: McNichols Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **51 / 100** |
+| **Investment score** | **49 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
-| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦4.05 (source: ngnmarket, 2026-12-24) |
+| Classification | **Avoid** (Avoid pending material improvement) |
+| Current share price | ₦4.05 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦2.59 |
 | Margin of safety | -36.1% (price above value) |
 | Dividends, last 12 months | ₦0.06 per share (yield 1.5%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 1.5% is 0.07x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 81.7%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦5.30 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 1.5% is 0.07x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 81.7%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦3.78 million a day) |
 | P/E vs peers | 10.1 vs 11.3 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -37,10 +37,10 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 5 of 5 |
-| Liquidity and ownership structure | 1.0 / 5 | 3 of 5 |
-| **Total** | **51.3 / 100** | **96 of 100** |
+| Liquidity and ownership structure | 0.0 / 5 | 3 of 5 |
+| **Total** | **49.3 / 100** | **96 of 100** |
 
 ### Why each score
 
@@ -64,18 +64,18 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 **Valuation and margin of safety** (4.0/20)
 
-- Price / earnings vs sector peers: 3/4 [measured] 0.90x the peer median; P/E 10.1 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 0/2 [measured] 3.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 0/4 [measured] 1.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 0/2 [measured] 3.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-24)
+- Price / earnings vs sector peers: 3/4 [measured] 0.90x the peer median; P/E 10.1 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 0/2 [measured] 3.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 0/4 [measured] 1.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 0/2 [measured] 3.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
 - Enterprise value / EBITDA: 1/2 [measured] 5.7x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -36.1% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 0/6 [measured] -36.1% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (6.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Plans a N3.03bn rights issue and public offer, which will dilute holders who do not take part.
   - Source: [McNichols plans N3.03 billion capital raise through rights issue, public offer (Nairametrics)](https://nairametrics.com/2026/11/26/mcnichols-plans-n3-03-billion-capital-raise-through-rights-issue-public-offer/) (2026-11-26)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +60.2 points; ROIC 69.6% minus cost of capital (WACC) 9.4% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 46.6%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 2.4%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -97,26 +97,26 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Consumer spending pressure.
   - Source: [McNichols 2025 profit attains N391.7 million as beverage sales hit N5.9 billion (Nairametrics)](https://nairametrics.com/2026/04/07/mcnichols-2025-profit-attains-n391-7-million-as-beverage-sales-hit-n5-9-billion/) (2026-04-07)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -8.9% (source: ngnmarket, stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 51 (source: ngnmarket, stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -19.8% (source: ngnmarket, stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +0.07; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
-- Trading volume rising: 1/1 [measured] 2.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -8.4% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 67 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -19.8% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +0.07; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -45.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 70.6%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
-- Largest fall from a high: 0/1 [measured] -34.6%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price volatility: 0/1 [measured] 70.1%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 0/1 [measured] -34.6%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 1/1 [measured] 257.7x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 6.31; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [McNichols 2025 profit attains N391.7 million as beverage sales hit N5.9 billion (Nairametrics)](https://nairametrics.com/2026/04/07/mcnichols-2025-profit-attains-n391-7-million-as-beverage-sales-hit-n5-9-billion/) (2026-04-07)
 
-**Liquidity and ownership structure** (1.0/5)
+**Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦5.30 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Average value traded per day: 0/3 [measured] ₦3.78 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,16 +124,16 @@ Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -13.8% |
+| 1-month return | -4.7% |
 | 3-month return | -19.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦4.45 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 51 |
-| Volatility (yearly) | 70.6% |
+| 50-day average price | ₦4.42 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 67 |
+| Volatility (yearly) | 70.1% |
 | Largest fall from a high | -34.6% |
-| Average value traded per day | ₦5.30 million |
+| Average value traded per day | ₦3.78 million |
 | Support / resistance (recent low / high) | ₦3.50 / ₦5.35 |
 
 ## Dividends

@@ -1,6 +1,6 @@
 # WEMABANK: Wema Bank Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-18 to 2026-12-24 (69 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -9,11 +9,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | **Investment score** | **69 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
-| Current share price | ₦34.95 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦34.95 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦30.51 |
 | Margin of safety | -12.7% (price above value) |
 | Dividends, last 12 months | ₦1.25 per share (yield 3.6%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 3.6% is 0.17x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 60.9%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦227.82 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 3.6% is 0.17x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 60.9%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦221.11 million a day) |
 | P/E vs peers | 4.9 vs 5.2 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -66,11 +66,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (8.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 0.94x the peer median; P/E 4.9 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Dividend yield: 1/4 [measured] 3.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Price/book vs what its return on equity justifies: 3/4 [measured] 0.86x; price/book 1.78 vs 2.06 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-24)
-- Margin of safety vs base value: 1/6 [measured] -12.7% (source: this report's valuation, 2026-12-24)
+- Price / earnings vs sector peers: 2/4 [measured] 0.94x the peer median; P/E 4.9 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Dividend yield: 1/4 [measured] 3.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Price/book vs what its return on equity justifies: 3/4 [measured] 0.86x; price/book 1.78 vs 2.06 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Margin of safety vs base value: 1/6 [measured] -12.7% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (7.9/10)
 
@@ -79,7 +79,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Forbearance burden: nine banks' N3.24trn exposure (ThisDay)](https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/) (2026-05-02)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
   - Source: [Wema targets Tier-1 status as profit jumps to N221.9bn in 2025 (AllAfrica)](https://allafrica.com/stories/202605210421.html) (2026-05-21)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on equity above the required return: 2/2 [measured] +17.5 points; ROE 44.1% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-22)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 17.5%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 110.7%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -104,16 +104,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 1/1 [measured] 7.1% (source: ngnmarket, stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 94 (source: ngnmarket, stockanalysis, 2026-12-24)
-- 3-month price trend positive: 1/1 [measured] 14.4% (source: ngnmarket, stockanalysis, 2026-12-24)
-- MACD momentum positive: 1/1 [measured] +0.07; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
-- Trading volume rising: 1/1 [measured] 12.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price above 50-day average: 1/1 [measured] 6.8% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 94 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 1/1 [measured] 13.7% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 1/1 [measured] +0.07; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 1/1 [measured] 16.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 24.2%; annualised, from 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
-- Largest fall from a high: 1/1 [measured] -9.4%; over 69 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 24.0%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 1/1 [measured] -9.4%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free to pay dividends (no CBN or legal hold): 2/2 [reported figure] yes: Paid N1.25 per share (N50.15bn) for FY2025 in 2026. (source: research/bank notes, 2026-12-10)
   - Source: [Wema Bank H1 2026 (Proshare)](https://proshare.co/articles/wema-bank-h1-2026-results-a-record-pbt-meets-a-market-pricing-dilution) (2026-08-11)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -121,7 +121,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦227.82 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Average value traded per day: 2/3 [measured] ₦221.11 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 1/1 [measured] 37.3%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -129,16 +129,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Measure | Value |
 |---|---|
-| 1-month return | 5.9% |
-| 3-month return | 14.4% |
+| 1-month return | 7.9% |
+| 3-month return | 13.7% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦32.64 |
-| 200-day average price | n/a (needs 200 trading days, have 69) |
+| 50-day average price | ₦32.72 |
+| 200-day average price | n/a (needs 200 trading days, have 70) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 94 |
-| Volatility (yearly) | 24.2% |
+| Volatility (yearly) | 24.0% |
 | Largest fall from a high | -9.4% |
-| Average value traded per day | ₦227.82 million |
+| Average value traded per day | ₦221.11 million |
 | Support / resistance (recent low / high) | ₦29.00 / ₦34.95 |
 
 ## Dividends

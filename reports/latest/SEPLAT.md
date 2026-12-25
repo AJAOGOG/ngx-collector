@@ -1,6 +1,6 @@
 # SEPLAT: Seplat Energy Plc
 
-Report date: **2026-12-24**. Price data up to 2026-12-24; price history 2026-09-17 to 2026-12-24 (70 trading days). Sector: OIL AND GAS.
+Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-17 to 2026-12-25 (71 trading days). Sector: OIL AND GAS.
 
 _Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,456.18 per USD (ngnmarket, 2026-12-24). Growth rates are those of the USD figures._
 
@@ -9,11 +9,11 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | **Investment score** | **49 / 100** |
 | Points that could be checked | 83 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦15,918.60 (source: ngnmarket, 2026-12-24) |
+| Current share price | ₦15,918.60 (source: ngnmarket, 2026-12-25) |
 | Estimated value (base case) | ₦11,329.85 |
 | Margin of safety | -28.8% (price above value) |
 | Dividends, last 12 months | ₦971.54 per share (yield 6.1%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 6.1% is 0.28x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 116.5%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦943.55 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 6.1% is 0.28x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 116.5%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦932.35 million a day) |
 | P/E vs peers | 20.6 vs 18.3 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -65,19 +65,19 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.13x the peer median; P/E 20.6 vs 18.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
-- Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
-- Dividend yield: 2/4 [measured] 6.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-24)
-- Free cash flow yield: 2/2 [measured] 12.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-24)
+- Price / earnings vs sector peers: 1/4 [measured] 1.13x the peer median; P/E 20.6 vs 18.3 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-25)
+- Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-25)
+- Dividend yield: 2/4 [measured] 6.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
+- Free cash flow yield: 2/2 [measured] 12.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,456.18 per USD, ngnmarket 2026-12-24), 2026-12-25)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -28.8% (source: this report's valuation, 2026-12-24)
+- Margin of safety vs base value: 0/6 [measured] -28.8% (source: this report's valuation, 2026-12-25)
 
 **Management, governance and capital allocation** (3.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Repaid the MPNU acquisition facility on 27 Oct 2026; net debt/EBITDA 0.14x. Dividends of 40 US cents a share declared year to date, over $1bn since IPO. Leadership changed in June 2026: Tony Elumelu became chairman and Effiong Okon replaced Roger Brown as CEO, so the new team is untested.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/) (2026-10-29)
   - Source: [Tony Elumelu emerges Seplat chairman as Okon replaces Roger Brown (ThisDay)](https://www.thisdaylive.com/2026/06/10/tony-elumelu-emerges-seplat-chairman-as-okon-replaces-roger-brown/) (2026-06-10)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-24)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -101,16 +101,16 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] -1.0% (source: ngnmarket, stockanalysis, 2026-12-24)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-24)
-- 3-month price trend positive: 0/1 [measured] -0.5% (source: ngnmarket, stockanalysis, 2026-12-24)
-- MACD momentum positive: 0/1 [measured] -17.36; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-24)
-- Trading volume rising: 0/1 [measured] -52.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price above 50-day average: 0/1 [measured] -1.0% (source: ngnmarket, stockanalysis, 2026-12-25)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-25)
+- 3-month price trend positive: 0/1 [measured] -0.5% (source: ngnmarket, stockanalysis, 2026-12-25)
+- MACD momentum positive: 0/1 [measured] -13.14; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
+- Trading volume rising: 0/1 [measured] -52.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 15.5%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
-- Largest fall from a high: 1/1 [measured] -3.5%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Price volatility: 1/1 [measured] 15.4%; annualised, from 71 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Largest fall from a high: 1/1 [measured] -3.5%; over 71 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -118,7 +118,7 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦943.55 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-24)
+- Average value traded per day: 3/3 [measured] ₦932.35 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -130,12 +130,12 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | 3-month return | -0.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦16,077.59 |
-| 200-day average price | n/a (needs 200 trading days, have 70) |
+| 50-day average price | ₦16,075.96 |
+| 200-day average price | n/a (needs 200 trading days, have 71) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 15.5% |
+| Volatility (yearly) | 15.4% |
 | Largest fall from a high | -3.5% |
-| Average value traded per day | ₦943.55 million |
+| Average value traded per day | ₦932.35 million |
 | Support / resistance (recent low / high) | ₦15,918.60 / ₦16,500.00 |
 
 ## Dividends
