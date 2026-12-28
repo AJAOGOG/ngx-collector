@@ -4,6 +4,7 @@ from datetime import date
 from pathlib import Path
 
 from . import metrics as m
+from .opportunities import opportunities_section
 from .scoring import classify, naira, pct, score
 
 DISCLAIMER = ("_Research aid, not financial advice. Figures come from free public sources and can be "
@@ -171,7 +172,9 @@ def stock_report(sym, data, research, cfg, today, tbill_rate, bank=None, fund=No
                "coverage": round(coverage), "label": label, "price": price.value,
                "base_value": val["base"], "mos": val["margin_of_safety"],
                "yield": x["dy"].value, "dps_growth": x["dps_g"].value, "sector": (data["latest"] or {}).get("sector"),
-               "model": x["model"], "fit": x["fit"]["points"]}
+               "model": x["model"], "fit": x["fit"]["points"],
+               "nav": x["nav"].value if x.get("nav") is not None and x["nav"].ok else None,
+               "r1m": x["r1m"].value, "upcoming": m.next_dividend(data, today)}
     return "\n".join(L) + "\n", summary
 
 
@@ -179,7 +182,8 @@ def confidence(coverage):
     return "high" if coverage >= 85 else "medium" if coverage >= 70 else "low"
 
 
-def summary_report(rows, previous, today, tbill_rate, data_by_sym, failures, peers=None, cfg=None):
+def summary_report(rows, previous, today, tbill_rate, data_by_sym, failures, peers=None, cfg=None,
+                   history=None):
     L = [f"# NGX watchlist report, {today.isoformat()}", "",
          "Ranked by investment score (out of 100). \"Checked\" is how many of the 100 points had data "
          "behind them; a stock only gets a Buy/Avoid label when at least 70 could be checked. \"Fit\" "
@@ -189,6 +193,7 @@ def summary_report(rows, previous, today, tbill_rate, data_by_sym, failures, pee
          "Dividend yield | Dividend growth (3y) |",
          "|---|---|---|---|---|---|---|---|---|---|---|"]
     ranked = sorted(rows, key=lambda r: (-r["score"], r["symbol"]))
+    L[2:2] = opportunities_section(rows, history or [], today, tbill_rate, cfg or {})
     for i, r in enumerate(ranked, 1):
         L.append(f"| {i} | [{r['symbol']}]({r['symbol']}.md) {r['name']} | {r['score']:.0f} | {r['coverage']} | "
                  f"{r.get('fit', '')} | {r['label']} | {naira(r['price'])} | {naira(r['base_value'])} | "
@@ -270,6 +275,10 @@ def peer_section(peers):
     if mk["n"]:
         L.append(f"| Whole market | {mk['n']} | {mk['bear']:.1f} | {mk['base']:.1f} | {mk['bull']:.1f} |")
     return L
+
+
+def read_history(path):
+    return list(csv.DictReader(path.open())) if path.exists() else []
 
 
 def read_previous(path):

@@ -114,3 +114,10 @@ email:
   # trading day's closing prices): weekdays | weekly (Mondays) | off.
   # Who receives it is the REPORT_EMAIL_TO secret on GitHub, not this file.
   frequency: weekly
+
+alerts:
+  # After each weekday 4 PM run, email only opportunities that are new since the last run
+  # (same recipients as the weekly email). Remove a kind from the list to stop alerts for it.
+  enabled: true
+  categories: ["Buy zone", "Dividend to catch", "Below net asset value", "Upgraded",
+               "Sharp fall in a good stock", "Close to the buy zone", "High dividend yield"]
