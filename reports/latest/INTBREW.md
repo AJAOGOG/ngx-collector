@@ -1,17 +1,17 @@
 # INTBREW: International Breweries Plc
 
-Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-28**. Price data up to 2026-12-28; price history 2026-09-18 to 2026-12-28 (71 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **37 / 100** |
+| **Investment score** | **38 / 100** |
 | Points that could be checked | 93 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦8.75 (source: ngnmarket, 2026-12-25) |
+| Current share price | ₦8.75 (source: ngnmarket, 2026-12-28) |
 | Estimated value (base case) | ₦2.51 |
 | Margin of safety | -71.3% (price above value) |
 | Dividends, last 12 months | ₦0.50 per share (yield 5.7%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 1/4 (yield 5.7% is 0.27x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦11.81 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 1/4 (yield 5.7% is 0.27x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦12.04 million a day) |
 | P/E vs peers | 31.2 vs 11.3 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -37,10 +37,10 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 1.0 / 10 | 3 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 5 of 5 |
-| **Total** | **36.8 / 100** | **93 of 100** |
+| **Total** | **37.8 / 100** | **93 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 2.77x the peer median; P/E 31.2 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
-- Price / book: 0/2 [measured] 3.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
-- Dividend yield: 1/4 [measured] 5.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
-- Free cash flow yield: 1/2 [measured] 7.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / earnings vs sector peers: 0/4 [measured] 2.77x the peer median; P/E 31.2 vs 11.3 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-28)
+- Price / book: 0/2 [measured] 3.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-28)
+- Dividend yield: 1/4 [measured] 5.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-28)
+- Free cash flow yield: 1/2 [measured] 7.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-28)
 - Enterprise value / EBITDA: 0/2 [measured] 8.7x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -71.3% (source: this report's valuation, 2026-12-25)
+- Margin of safety vs base value: 0/6 [measured] -71.3% (source: this report's valuation, 2026-12-28)
 
 **Management, governance and capital allocation** (4.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] No bank debt and strong operating cash (N121.10bn). Returned N84bn of capital to shareholders; ordinary dividends are blocked by N191.03bn of accumulated losses until a capital reduction.
   - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-28)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.8 points; ROIC 10.2% minus cost of capital (WACC) 5.4% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 76.9%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 72.5%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -96,18 +96,18 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] FX losses N8.63bn and consumer purchasing power.
   - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -3.5% (source: ngnmarket, stockanalysis, 2026-12-25)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 48 (source: ngnmarket, stockanalysis, 2026-12-25)
-- 3-month price trend positive: 0/1 [measured] -13.4% (source: ngnmarket, stockanalysis, 2026-12-25)
-- MACD momentum positive: 0/1 [measured] -0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
-- Trading volume rising: 0/1 [measured] -21.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
+- Price above 50-day average: 0/1 [measured] -3.2% (source: ngnmarket, stockanalysis, 2026-12-28)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 54 (source: ngnmarket, stockanalysis, 2026-12-28)
+- 3-month price trend positive: 0/1 [measured] -13.4% (source: ngnmarket, stockanalysis, 2026-12-28)
+- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-28)
+- Trading volume rising: 0/1 [measured] -17.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-28)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 0/1 [measured] 58.6%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
-- Largest fall from a high: 1/1 [measured] -17.8%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Price volatility: 0/1 [measured] 58.2%; annualised, from 71 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
+- Largest fall from a high: 1/1 [measured] -17.8%; over 71 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
 - Interest cover: 1/1 [measured] 6.0x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 7.40; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦11.81 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Average value traded per day: 1/3 [measured] ₦12.04 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
 - Free float at least 20% of shares: 0/1 [measured] 2.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] AB InBev entities hold 97.42% combined; one of the lowest free floats on the NGX 30.
   - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
@@ -129,12 +129,12 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 | 3-month return | -13.4% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦9.06 |
-| 200-day average price | n/a (needs 200 trading days, have 70) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 48 |
-| Volatility (yearly) | 58.6% |
+| 50-day average price | ₦9.04 |
+| 200-day average price | n/a (needs 200 trading days, have 71) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 54 |
+| Volatility (yearly) | 58.2% |
 | Largest fall from a high | -17.8% |
-| Average value traded per day | ₦11.81 million |
+| Average value traded per day | ₦12.04 million |
 | Support / resistance (recent low / high) | ₦8.30 / ₦10.10 |
 
 ## Dividends

@@ -1,6 +1,6 @@
 # MOFIREIF: MOFI Real Estate Investment Fund (MREIF)
 
-Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-11-30 to 2026-12-25 (20 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-28**. Price data up to 2026-12-28; price history 2026-11-30 to 2026-12-28 (21 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -12,7 +12,7 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | **Investment score** | **44 / 100** |
 | Points that could be checked | 72 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦100.00 (source: ngnmarket, 2026-12-25) |
+| Current share price | ₦100.00 (source: ngnmarket, 2026-12-28) |
 | Estimated value (base case) | ₦114.33 |
 | Margin of safety | 14.3% (price below value) |
 | Dividends, last 12 months | ₦18.33 per share (yield 18.3%) |
@@ -66,17 +66,17 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (12.0/20)
 
-- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 0.94x; price ₦100.00 / NAV ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) (source: ngnmarket, 2026-12-25)
+- Price / net asset value (discount = margin of safety): 4/8 [reported figure] 0.94x; price ₦100.00 / NAV ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) (source: ngnmarket, 2026-12-28)
   - Source: [MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026) (2026-07-22)
-- Distribution yield: 6/6 [measured] 18.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
-- Distribution yield vs one-year T-bill: 2/6 [measured] -3.2 points; distribution yield 18.3% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2026-12-25)
+- Distribution yield: 6/6 [measured] 18.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-28)
+- Distribution yield vs one-year T-bill: 2/6 [measured] -3.2 points; distribution yield 18.3% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2026-12-28)
 
 **Management, governance and capital allocation** (4.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Government-sponsored (MOFI); listed its N1trn Series 2 programme on NGX in Nov 2025. Two unit series with different distributions make the product harder to read.
   - Source: [MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026) (2026-07-22)
   - Source: [MOFI lists N1 trillion Series 2 MREIF on NGX (Nairametrics)](https://nairametrics.com/2025/11/12/mofi-lists-n1-trillion-series-2-mreif-on-ngx-promises-affordable-housing-finance/) (2025-11-12)
-- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
+- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-28)
 
 **Industry and competitive positioning** (6.0/10)
 
@@ -98,16 +98,16 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 20
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, 2026-12-25)
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 21
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, 2026-12-28)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
 - Trading volume rising: 0/1 [measured] missing: needs 40 days of volume
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 2/2 [measured] 0.0%; annualised, from 20 trading days (source: ngnmarket, 2026-12-25)
-- Largest fall from a high: 2/2 [measured] 0.0%; over 20 trading days (source: ngnmarket, 2026-12-25)
+- Price volatility: 2/2 [measured] 0.0%; annualised, from 21 trading days (source: ngnmarket, 2026-12-28)
+- Largest fall from a high: 2/2 [measured] 0.0%; over 21 trading days (source: ngnmarket, 2026-12-28)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026) (2026-07-22)
 
@@ -125,8 +125,8 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 20) |
-| 200-day average price | n/a (needs 200 trading days, have 20) |
+| 50-day average price | n/a (needs 50 trading days, have 21) |
+| 200-day average price | n/a (needs 200 trading days, have 21) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
@@ -174,7 +174,7 @@ _Not researched yet. This needs research notes (research/MOFIREIF.yaml)._
 - Financial strength and earnings quality: Profitable and growing profit (no net income figure)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 20)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 21)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)
 - Market sentiment and technical analysis: Trading volume rising (needs 40 days of volume)

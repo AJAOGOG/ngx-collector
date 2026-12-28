@@ -1,19 +1,19 @@
 # GTCO: Guaranty Trust Holding Company Plc
 
-Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-28**. Price data up to 2026-12-28; price history 2026-09-18 to 2026-12-28 (71 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **64 / 100** |
+| **Investment score** | **65 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦115.50 (source: ngnmarket, 2026-12-25) |
+| Current share price | ₦115.50 (source: ngnmarket, 2026-12-28) |
 | Estimated value (base case) | ₦108.49 |
 | Margin of safety | -6.1% (price above value) |
 | Dividends, last 12 months | ₦12.76 per share (yield 11.0%) |
-| Portfolio fit (dividend + growth goal) | 7 / 10: income 2/4 (yield 11.0% is 0.51x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.0%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦3.67 billion a day) |
+| Portfolio fit (dividend + growth goal) | 7 / 10: income 2/4 (yield 11.0% is 0.51x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.0%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦3.69 billion a day) |
 | P/E vs peers | 5.4 vs 5.2 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -39,10 +39,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
-| **Total** | **63.6 / 100** | **99 of 100** |
+| **Total** | **64.6 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -68,11 +68,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (7.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 1.04x the peer median; P/E 5.4 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
-- Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
-- Dividend yield: 3/4 [measured] 11.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
-- Price/book vs what its return on equity justifies: 0/4 [measured] 1.58x; price/book 1.22 vs 0.77 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-25)
-- Margin of safety vs base value: 1/6 [measured] -6.1% (source: this report's valuation, 2026-12-25)
+- Price / earnings vs sector peers: 2/4 [measured] 1.04x the peer median; P/E 5.4 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-28)
+- Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-28)
+- Dividend yield: 3/4 [measured] 11.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-28)
+- Price/book vs what its return on equity justifies: 0/4 [measured] 1.58x; price/book 1.22 vs 0.77 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-28)
+- Margin of safety vs base value: 1/6 [measured] -6.1% (source: this report's valuation, 2026-12-28)
 
 **Management, governance and capital allocation** (5.4/10)
 
@@ -81,7 +81,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [GTCO declares final dividend of N11.76 for 2025 financial year (Nairametrics)](https://nairametrics.com/2026/04/01/gtco-declares-final-dividend-of-n11-76-for-2025-financial-year) (2026-04-01)
   - Source: [GTCO posts N603bn profit in H1 2026, declares N1 interim dividend (Legit)](https://legit.ng/1733371-gtco-posts-n603bn-profit-h1-2026-declares-n1-interim-dividend.html) (2026-07)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-28)
 - Return on equity above the required return: 0/2 [measured] -3.7 points; ROE 22.8% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-22)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 59.7%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 11.6%; as published by the source (source: stockanalysis_fin, 2026-12-22)
@@ -104,18 +104,18 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Exposure to naira, inflation, rates and policy (research): 3/5 [research] Earnings tied to interest rates and bond prices (fair value loss N87.9bn); tax rule changes on capital allowances lowered PAT. A rate-cutting cycle would squeeze yields.
   - Source: [ThisDay 9M 2026](https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/) (2026-10-29)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.0% (source: ngnmarket, stockanalysis, 2026-12-25)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 64 (source: ngnmarket, stockanalysis, 2026-12-25)
-- 3-month price trend positive: 0/1 [measured] -15.7% (source: ngnmarket, stockanalysis, 2026-12-25)
-- MACD momentum positive: 1/1 [measured] +0.86; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
-- Trading volume rising: 1/1 [measured] 51.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
+- Price above 50-day average: 1/1 [measured] 0.1% (source: ngnmarket, stockanalysis, 2026-12-28)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 63 (source: ngnmarket, stockanalysis, 2026-12-28)
+- 3-month price trend positive: 0/1 [measured] -15.7% (source: ngnmarket, stockanalysis, 2026-12-28)
+- MACD momentum positive: 1/1 [measured] +1.04; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-28)
+- Trading volume rising: 1/1 [measured] 54.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-28)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 26.6%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
-- Largest fall from a high: 0/1 [measured] -22.7%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Price volatility: 1/1 [measured] 26.4%; annualised, from 71 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
+- Largest fall from a high: 0/1 [measured] -22.7%; over 71 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
 - Free to pay dividends (no CBN or legal hold): 2/2 [reported figure] yes: Paid a N11.76 final dividend for FY2025 and a N1 interim in 2026; not among the banks whose dividends were held back. (source: research/bank notes, 2026-12-10)
   - Source: [GTCO declares final dividend of N11.76 for 2025 (Nairametrics)](https://nairametrics.com/2026/04/01/gtco-declares-final-dividend-of-n11-76-for-2025-financial-year) (2026-04-01)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -123,7 +123,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦3.67 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Average value traded per day: 3/3 [measured] ₦3.69 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
 - Free float at least 20% of shares: 1/1 [measured] 99.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -131,16 +131,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Measure | Value |
 |---|---|
-| 1-month return | 5.0% |
+| 1-month return | 0.7% |
 | 3-month return | -15.7% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦115.54 |
-| 200-day average price | n/a (needs 200 trading days, have 70) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 64 |
-| Volatility (yearly) | 26.6% |
+| 50-day average price | ₦115.39 |
+| 200-day average price | n/a (needs 200 trading days, have 71) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 63 |
+| Volatility (yearly) | 26.4% |
 | Largest fall from a high | -22.7% |
-| Average value traded per day | ₦3.67 billion |
+| Average value traded per day | ₦3.69 billion |
 | Support / resistance (recent low / high) | ₦106.30 / ₦132.50 |
 
 ## Dividends

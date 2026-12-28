@@ -1,17 +1,17 @@
 # ABCTRANS: ABC Transport Plc
 
-Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-18 to 2026-12-25 (70 trading days). Sector: SERVICES.
+Report date: **2026-12-28**. Price data up to 2026-12-28; price history 2026-09-18 to 2026-12-28 (71 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **43 / 100** |
+| **Investment score** | **42 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦5.30 (source: ngnmarket, 2026-12-25) |
+| Current share price | ₦5.30 (source: ngnmarket, 2026-12-28) |
 | Estimated value (base case) | ₦2.30 |
 | Margin of safety | -56.6% (price above value) |
 | Dividends, last 12 months | ₦0.06 per share (yield 1.1%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 58.7%); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦1.87 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 58.7%); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦1.85 million a day) |
 | P/E vs peers | 15.1 vs 11.2 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -37,10 +37,10 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 2.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 4 of 5 |
-| **Total** | **43.2 / 100** | **98 of 100** |
+| **Total** | **42.2 / 100** | **98 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.35x the peer median; P/E 15.1 vs 11.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-25)
-- Price / book: 0/2 [measured] 5.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-25)
-- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-25)
-- Free cash flow yield: 0/2 [measured] 1.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-25)
+- Price / earnings vs sector peers: 1/4 [measured] 1.35x the peer median; P/E 15.1 vs 11.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-28)
+- Price / book: 0/2 [measured] 5.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-28)
+- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-28)
+- Free cash flow yield: 0/2 [measured] 1.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-28)
 - Enterprise value / EBITDA: 1/2 [measured] 4.4x; as published by the source (source: stockanalysis_fin, 2026-12-22)
-- Margin of safety vs base value: 0/6 [measured] -56.6% (source: this report's valuation, 2026-12-25)
+- Margin of safety vs base value: 0/6 [measured] -56.6% (source: this report's valuation, 2026-12-28)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Admin costs rose to N2.7bn from N1.6bn.
   - Source: [ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)](https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/) (2026-02-05)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-25)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-28)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +24.7 points; ROIC 34.0% minus cost of capital (WACC) 9.4% (source: stockanalysis_fin, 2026-12-22)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 92.1%; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -96,18 +96,18 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Fuel prices and road conditions drive costs.
   - Source: [ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)](https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/) (2026-02-05)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -8.8% (source: ngnmarket, stockanalysis, 2026-12-25)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-25)
-- 3-month price trend positive: 1/1 [measured] 3.9% (source: ngnmarket, stockanalysis, 2026-12-25)
-- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-25)
-- Trading volume rising: 0/1 [measured] -44.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-25)
+- Price above 50-day average: 0/1 [measured] -8.6% (source: ngnmarket, stockanalysis, 2026-12-28)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-28)
+- 3-month price trend positive: 0/1 [measured] -5.4% (source: ngnmarket, stockanalysis, 2026-12-28)
+- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-28)
+- Trading volume rising: 0/1 [measured] -42.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-28)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 62.8%; annualised, from 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
-- Largest fall from a high: 0/1 [measured] -28.4%; over 70 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Price volatility: 0/1 [measured] 62.4%; annualised, from 71 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
+- Largest fall from a high: 0/1 [measured] -28.4%; over 71 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
 - Interest cover: 1/1 [measured] 3.8x; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 1.54; as published by the source (source: stockanalysis_fin, 2026-12-22)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.87 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-25)
+- Average value traded per day: 0/3 [measured] ₦1.85 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
 - Free float at least 20% of shares: 1/1 [measured] 27.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,15 +124,15 @@ Report date: **2026-12-25**. Price data up to 2026-12-25; price history 2026-09-
 | Measure | Value |
 |---|---|
 | 1-month return | -4.5% |
-| 3-month return | 3.9% |
+| 3-month return | -5.4% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦5.81 |
-| 200-day average price | n/a (needs 200 trading days, have 70) |
+| 50-day average price | ₦5.80 |
+| 200-day average price | n/a (needs 200 trading days, have 71) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 62.8% |
+| Volatility (yearly) | 62.4% |
 | Largest fall from a high | -28.4% |
-| Average value traded per day | ₦1.87 million |
+| Average value traded per day | ₦1.85 million |
 | Support / resistance (recent low / high) | ₦5.30 / ₦7.30 |
 
 ## Dividends
