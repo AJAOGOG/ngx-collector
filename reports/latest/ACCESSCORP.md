@@ -1,6 +1,6 @@
 # ACCESSCORP: Access Holdings Plc
 
-Report date: **2026-12-28**. Price data up to 2026-12-28; price history 2026-09-18 to 2026-12-28 (71 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-18 to 2026-12-29 (72 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -12,23 +12,23 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | **Investment score** | **56 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦24.40 (source: ngnmarket, 2026-12-28) |
-| Estimated value (base case) | ₦52.91 |
-| Margin of safety | 116.9% (price below value) |
+| Current share price | ₦24.80 (source: ngnmarket, 2026-12-29) |
+| Estimated value (base case) | ₦53.58 |
+| Margin of safety | 116.1% (price below value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 31.6%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦938.26 million a day) |
-| P/E vs peers | 1.8 vs 5.2 median of the Banks group |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 31.6%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦945.90 million a day) |
+| P/E vs peers | 1.8 vs 5.3 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦50.24 | 105.9% | earnings ₦13.48 x 4.2 P/E (bear of Banks peer group, 12 stocks) averaged with book value ₦72.53 x 0.61 P/B justified by 18.2% ROE (5.0% growth) |
-| Base | ₦52.91 | 116.9% | earnings ₦13.48 x 5.2 P/E (base of Banks peer group, 12 stocks) averaged with book value ₦72.53 x 0.49 P/B justified by 18.2% ROE (10.0% growth) |
-| Bull | ₦50.78 | 108.1% | earnings ₦13.48 x 6.1 P/E (bull of Banks peer group, 12 stocks) averaged with book value ₦72.53 x 0.28 P/B justified by 18.2% ROE (15.0% growth) |
+| Bear | ₦49.95 | 101.4% | earnings ₦13.48 x 4.1 P/E (bear of Banks peer group, 12 stocks) averaged with book value ₦72.53 x 0.61 P/B justified by 18.2% ROE (5.0% growth) |
+| Base | ₦53.58 | 116.1% | earnings ₦13.48 x 5.3 P/E (base of Banks peer group, 12 stocks) averaged with book value ₦72.53 x 0.49 P/B justified by 18.2% ROE (10.0% growth) |
+| Bull | ₦51.35 | 107.1% | earnings ₦13.48 x 6.1 P/E (bull of Banks peer group, 12 stocks) averaged with book value ₦72.53 x 0.28 P/B justified by 18.2% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦44.98 (15% under base value); strong value below ₦37.04 (30% under).  
+**Entry price range (guide):** buy below ₦45.55 (15% under base value); strong value below ₦37.51 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -55,7 +55,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Access Holdings posts N667.4 billion nine-month pre-tax profit (Nairametrics)](https://nairametrics.com/2026/11/02/access-holdings-posts-n667-4-billion-nine-month-pre-tax-profit-as-q3-earnings-rebound-78-4/) (2026-11-02)
 - Cost-to-income ratio: 0/3 [reported figure] 63.0%; 9M 2026, group, calculated from the reported figures in the source (source: reported by the bank, via press coverage, 2026-09-30)
   - Source: [Access Holdings 9M 2026 results: building a stronger foundation (Nairametrics)](https://nairametrics.com/2026/11/02/access-holdings-9m-2026-results-building-a-stronger-foundation-for-sustainable-shareholder-returns/) (2026-11-02)
-- Return on equity: 1/3 [measured] 18.2%; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- Return on equity: 1/3 [measured] 18.2%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 
 **Financial strength and earnings quality** (10.0/15)
 
@@ -65,24 +65,24 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [First Holdco, others' NPLs soar to N3.27tn on withdrawal of regulatory forbearance (ThisDay via AllAfrica)](https://allafrica.com/stories/202605130686.html) (2026-05-11)
 - Cost of risk (loan-loss provisions / loans): 2/2 [measured] 0.6%; TTM provisions ₦106.33 billion / average gross loans ₦16.99 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 3/3 [measured] net income ₦721.97 billion (TTM); last full year ₦718.75 billion (source: stockanalysis_fin)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-28)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-29)
 
 **Valuation and margin of safety** (16.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.35x the peer median; P/E 1.8 vs 5.2 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-28)
-- Price / book: 2/2 [measured] 0.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-28)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-28)
-- Price/book vs what its return on equity justifies: 4/4 [measured] 0.68x; price/book 0.34 vs 0.49 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-28)
-- Margin of safety vs base value: 6/6 [measured] 116.9% (source: this report's valuation, 2026-12-28)
+- Price / earnings vs sector peers: 4/4 [measured] 0.35x the peer median; P/E 1.8 vs 5.3 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-29)
+- Price / book: 2/2 [measured] 0.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-29)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price/book vs what its return on equity justifies: 4/4 [measured] 0.69x; price/book 0.34 vs 0.49 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-29)
+- Margin of safety vs base value: 6/6 [measured] 116.1% (source: this report's valuation, 2026-12-29)
 
 **Management, governance and capital allocation** (4.1/10)
 
 - Management track record and governance (research): 1.1/4 [research] Foreign banking subsidiaries are about 19.3% of shareholders' funds against a 10% legal limit (BOFIA s.19(8)(c)); regulators gave 12 months to fix it. FY2025 dividends were not approved and no 2026 interim was paid. CEO Innocent Ike.
   - Source: [Access Holdings explains why it may not pay dividends in 2026 (Nairametrics)](https://nairametrics.com/2026/05/06/access-holdings-explains-why-it-may-not-pay-dividends-in-2026/) (2026-05-06)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-28)
-- Return on equity above the required return: 0/2 [measured] -8.4 points; ROE 18.2% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-22)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-29)
+- Return on equity above the required return: 0/2 [measured] -8.4 points; ROE 18.2% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-29)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 7.3%; as published by the source (source: stockanalysis_fin, 2026-12-07)
-- No big share dilution (share count change, 1 year): 0/1 [measured] 6.3%; as published by the source (source: stockanalysis_fin, 2026-12-22)
+- No big share dilution (share count change, 1 year): 0/1 [measured] 6.3%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 
 **Industry and competitive positioning** (6.0/10)
 
@@ -103,16 +103,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -5.9% (source: ngnmarket, stockanalysis, 2026-12-28)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 44 (source: ngnmarket, stockanalysis, 2026-12-28)
-- 3-month price trend positive: 0/1 [measured] -23.5% (source: ngnmarket, stockanalysis, 2026-12-28)
-- MACD momentum positive: 1/1 [measured] +0.17; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-28)
-- Trading volume rising: 1/1 [measured] 12.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-28)
+- Price above 50-day average: 0/1 [measured] -4.2% (source: ngnmarket, stockanalysis, 2026-12-29)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 49 (source: ngnmarket, stockanalysis, 2026-12-29)
+- 3-month price trend positive: 0/1 [measured] -20.3% (source: ngnmarket, stockanalysis, 2026-12-29)
+- MACD momentum positive: 1/1 [measured] +0.22; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-29)
+- Trading volume rising: 1/1 [measured] 17.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-29)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 35.9%; annualised, from 71 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
-- Largest fall from a high: 0/1 [measured] -28.7%; over 71 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
+- Price volatility: 0/1 [measured] 35.9%; annualised, from 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Largest fall from a high: 0/1 [measured] -28.7%; over 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
 - Free to pay dividends (no CBN or legal hold): 0/2 [reported figure] NO: Paid no FY2025 dividend after the CBN required full provisioning for legacy oil and gas loans first. The group says Access Bank's investment-in-subsidiaries ratio above the 10% BOFIA limit has constrained its capacity to pay dividends until capital recalls from subsidiaries are finished. (source: research/bank notes, 2026-12-10)
   - Source: [Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
   - Source: [Access Holdings 9M 2026 results (Nairametrics)](https://nairametrics.com/2026/11/02/access-holdings-9m-2026-results-building-a-stronger-foundation-for-sustainable-shareholder-returns/) (2026-11-02)
@@ -121,25 +121,25 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦938.26 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-28)
-- Free float at least 20% of shares: 1/1 [measured] 95.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-22)
+- Average value traded per day: 3/3 [measured] ₦945.90 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Free float at least 20% of shares: 1/1 [measured] 95.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | -5.4% |
-| 3-month return | -23.5% |
+| 1-month return | -3.9% |
+| 3-month return | -20.3% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦25.93 |
-| 200-day average price | n/a (needs 200 trading days, have 71) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 44 |
+| 50-day average price | ₦25.87 |
+| 200-day average price | n/a (needs 200 trading days, have 72) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 49 |
 | Volatility (yearly) | 35.9% |
 | Largest fall from a high | -28.7% |
-| Average value traded per day | ₦938.26 million |
-| Support / resistance (recent low / high) | ₦22.75 / ₦30.30 |
+| Average value traded per day | ₦945.90 million |
+| Support / resistance (recent low / high) | ₦22.75 / ₦30.00 |
 
 ## Dividends
 
@@ -175,7 +175,7 @@ _Analyst price target published by stockanalysis.com: ₦38.80 (third-party esti
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 4.2/5.2/6.1: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 4.1/5.3/6.1: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
