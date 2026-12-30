@@ -1,29 +1,29 @@
 # VFDGROUP: VFD Group Plc
 
-Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-18 to 2026-12-29 (72 trading days). Sector: INVESTMENT.
+Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: INVESTMENT.
 
 | | |
 |---|---|
-| **Investment score** | **54 / 100** |
+| **Investment score** | **55 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦11.00 (source: ngnmarket, 2026-12-29) |
-| Estimated value (base case) | ₦10.06 |
-| Margin of safety | -8.6% (price above value) |
-| Dividends, last 12 months | ₦0.49 per share (yield 4.5%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 4.5% is 0.21x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 2/2 (average ₦125.28 million a day) |
-| P/E vs peers | 7.0 vs 11.3 median of the Investment group |
+| Current share price | ₦12.00 (source: ngnmarket, 2026-12-30) |
+| Estimated value (base case) | ₦10.77 |
+| Margin of safety | -10.2% (price above value) |
+| Dividends, last 12 months | ₦0.49 per share (yield 4.1%) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 4.1% is 0.19x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 2/2 (average ₦127.83 million a day) |
+| P/E vs peers | 7.6 vs 12.2 median of the Investment group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦6.44 | -41.5% | earnings ₦1.57 x 6.9 P/E (bear of whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks) averaged with dividend ₦0.49 growing 0.2% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦10.06 | -8.6% | earnings ₦1.57 x 11.3 P/E (base of whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks) averaged with dividend ₦0.49 growing 0.4% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦17.55 | 59.6% | earnings ₦1.57 x 20.5 P/E (bull of whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks) averaged with dividend ₦0.49 growing 0.5% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦6.53 | -45.6% | earnings ₦1.57 x 7.0 P/E (bear of whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks) averaged with dividend ₦0.49 growing 0.2% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦10.77 | -10.2% | earnings ₦1.57 x 12.2 P/E (base of whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks) averaged with dividend ₦0.49 growing 0.4% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦17.62 | 46.8% | earnings ₦1.57 x 20.6 P/E (bull of whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks) averaged with dividend ₦0.49 growing 0.5% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦8.55 (15% under base value); strong value below ₦7.04 (30% under).  
+**Entry price range (guide):** buy below ₦9.16 (15% under base value); strong value below ₦7.54 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 2.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
 | Risk assessment | 1.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 4 of 5 |
-| **Total** | **53.9 / 100** | **96 of 100** |
+| **Total** | **54.9 / 100** | **96 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Valuation and margin of safety** (10.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.0 vs 11.3 median of the whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Dividend yield: 1/4 [measured] 4.5%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-29)
-- Free cash flow yield: 2/2 [measured] 87.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-29)
+- Price / earnings vs sector peers: 4/4 [measured] 0.62x the peer median; P/E 7.6 vs 12.2 median of the whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / book: 1/2 [measured] 1.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Dividend yield: 1/4 [measured] 4.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
+- Free cash flow yield: 2/2 [measured] 80.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
 - Enterprise value / EBITDA: 1/2 [measured] 4.4x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 1/6 [measured] -8.6% (source: this report's valuation, 2026-12-29)
+- Margin of safety vs base value: 1/6 [measured] -10.2% (source: this report's valuation, 2026-12-30)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Used rights-issue money to cut borrowings 7% to N116.18bn; shareholders' funds more than doubled to N91.02bn; 24 kobo interim dividend.
   - Source: [VFD Group Plc doubles half-year PAT to N10.06b (Guardian)](https://guardian.ng/?p=2889115) (2026-07-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-29)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +9.4 points; ROIC 23.1% minus cost of capital (WACC) 13.7% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 5.1%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -33.3%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -96,18 +96,18 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Investment returns depend on rates and market prices.
   - Source: [VFD Group Plc doubles half-year PAT to N10.06b (Guardian)](https://guardian.ng/?p=2889115) (2026-07-31)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 0/1 [measured] -5.4% (source: ngnmarket, stockanalysis, 2026-12-29)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 43 (source: ngnmarket, stockanalysis, 2026-12-29)
-- 3-month price trend positive: 0/1 [measured] -17.9% (source: ngnmarket, stockanalysis, 2026-12-29)
-- MACD momentum positive: 1/1 [measured] +0.03; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-29)
-- Trading volume rising: 1/1 [measured] 17.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price above 50-day average: 1/1 [measured] 3.2% (source: ngnmarket, stockanalysis, 2026-12-30)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 57 (source: ngnmarket, stockanalysis, 2026-12-30)
+- 3-month price trend positive: 0/1 [measured] -17.2% (source: ngnmarket, stockanalysis, 2026-12-30)
+- MACD momentum positive: 1/1 [measured] +0.09; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
+- Trading volume rising: 1/1 [measured] 20.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/1 [measured] 62.4%; annualised, from 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
-- Largest fall from a high: 0/1 [measured] -27.6%; over 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price volatility: 0/1 [measured] 61.9%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Largest fall from a high: 0/1 [measured] -27.6%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Interest cover: 0/1 [measured] 1.2x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 0.56; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦125.28 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Average value traded per day: 2/3 [measured] ₦127.83 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Free float at least 20% of shares: 1/1 [measured] 74.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,17 +123,17 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 0.0% |
-| 3-month return | -17.9% |
+| 1-month return | 9.1% |
+| 3-month return | -17.2% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦11.63 |
-| 200-day average price | n/a (needs 200 trading days, have 72) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 43 |
-| Volatility (yearly) | 62.4% |
+| 200-day average price | n/a (needs 200 trading days, have 73) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 57 |
+| Volatility (yearly) | 61.9% |
 | Largest fall from a high | -27.6% |
-| Average value traded per day | ₦125.28 million |
-| Support / resistance (recent low / high) | ₦10.50 / ₦13.50 |
+| Average value traded per day | ₦127.83 million |
+| Support / resistance (recent low / high) | ₦10.50 / ₦13.30 |
 
 ## Dividends
 
@@ -163,7 +163,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.9/11.3/20.5: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 1 usable P/E in Investment, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 0.4% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

@@ -1,29 +1,29 @@
 # UPL: University Press Plc
 
-Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-18 to 2026-12-29 (72 trading days). Sector: SERVICES.
+Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **43 / 100** |
+| **Investment score** | **46 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦4.50 (source: ngnmarket, 2026-12-29) |
-| Estimated value (base case) | ₦2.96 |
-| Margin of safety | -34.3% (price above value) |
-| Dividends, last 12 months | ₦0.18 per share (yield 4.0%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.0% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 21.6%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦1.33 million a day) |
-| P/E vs peers | 11.2 vs 11.2 median of the Services group |
+| Current share price | ₦4.90 (source: ngnmarket, 2026-12-30) |
+| Estimated value (base case) | ₦3.16 |
+| Margin of safety | -35.5% (price above value) |
+| Dividends, last 12 months | ₦0.18 per share (yield 3.7%) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.7% is 0.17x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 21.6%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦1.58 million a day) |
+| P/E vs peers | 12.2 vs 12.2 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦1.87 | -58.4% | earnings ₦0.40 x 7.0 P/E (bear of Services peer group, 9 stocks) averaged with dividend ₦0.18 growing 7.4% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦2.96 | -34.3% | earnings ₦0.40 x 11.2 P/E (base of Services peer group, 9 stocks) averaged with dividend ₦0.18 growing 14.9% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦4.19 | -6.9% | earnings ₦0.40 x 15.1 P/E (bull of Services peer group, 9 stocks) averaged with dividend ₦0.18 growing 22.3% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦2.00 | -59.2% | earnings ₦0.40 x 7.6 P/E (bear of Services peer group, 9 stocks) averaged with dividend ₦0.18 growing 7.4% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦3.16 | -35.5% | earnings ₦0.40 x 12.2 P/E (base of Services peer group, 9 stocks) averaged with dividend ₦0.18 growing 14.9% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦4.19 | -14.5% | earnings ₦0.40 x 15.1 P/E (bull of Services peer group, 9 stocks) averaged with dividend ₦0.18 growing 22.3% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦2.51 (15% under base value); strong value below ₦2.07 (30% under).  
+**Entry price range (guide):** buy below ₦2.68 (15% under base value); strong value below ₦2.21 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 | Industry and competitive positioning | 3.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 5.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
 | Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 4 of 5 |
-| **Total** | **43.0 / 100** | **96 of 100** |
+| **Total** | **46.0 / 100** | **96 of 100** |
 
 ### Why each score
 
@@ -64,18 +64,18 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Valuation and margin of safety** (9.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 11.2 vs 11.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Price / book: 2/2 [measured] 0.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Dividend yield: 1/4 [measured] 4.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-29)
-- Free cash flow yield: 2/2 [measured] 14.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-29)
+- Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 12.2 vs 12.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / book: 2/2 [measured] 0.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Dividend yield: 1/4 [measured] 3.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
+- Free cash flow yield: 2/2 [measured] 13.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
 - Enterprise value / EBITDA: 2/2 [measured] 3.9x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -34.3% (source: this report's valuation, 2026-12-29)
+- Margin of safety vs base value: 0/6 [measured] -35.5% (source: this report's valuation, 2026-12-30)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] No finance costs; dividend raised to 18 kobo. Inventory is 39% of assets and cash fell 6%.
   - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-29)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -1.3 points; ROIC 2.8% minus cost of capital (WACC) 4.2% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 26.9%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.4%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -97,18 +97,18 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Paper and printing costs.
   - Source: [University Press 2026 profit falls 52%, dividend rises to 18 kobo (Nairametrics)](https://nairametrics.com/2026/06/30/university-press-2026-profit-falls-52-dividend-rises-to-18-kobo/) (2026-06-30)
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 0/1 [measured] -1.9% (source: ngnmarket, stockanalysis, 2026-12-29)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 75 (source: ngnmarket, stockanalysis, 2026-12-29)
-- 3-month price trend positive: 0/1 [measured] -4.3% (source: ngnmarket, stockanalysis, 2026-12-29)
-- MACD momentum positive: 1/1 [measured] +0.03; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-29)
-- Trading volume rising: 0/1 [measured] -13.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price above 50-day average: 1/1 [measured] 6.7% (source: ngnmarket, stockanalysis, 2026-12-30)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 92 (source: ngnmarket, stockanalysis, 2026-12-30)
+- 3-month price trend positive: 1/1 [measured] 4.3% (source: ngnmarket, stockanalysis, 2026-12-30)
+- MACD momentum positive: 1/1 [measured] +0.05; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
+- Trading volume rising: 1/1 [measured] 7.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 60.3%; annualised, from 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
-- Largest fall from a high: 1/1 [measured] -18.4%; over 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price volatility: 0/1 [measured] 62.0%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Largest fall from a high: 1/1 [measured] -18.4%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.70; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -116,7 +116,7 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.33 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Average value traded per day: 0/3 [measured] ₦1.58 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Free float at least 20% of shares: 1/1 [measured] 55.6%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,16 +124,16 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -6.2% |
-| 3-month return | -4.3% |
+| 1-month return | 2.1% |
+| 3-month return | 4.3% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦4.59 |
-| 200-day average price | n/a (needs 200 trading days, have 72) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 75 |
-| Volatility (yearly) | 60.3% |
+| 200-day average price | n/a (needs 200 trading days, have 73) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 92 |
+| Volatility (yearly) | 62.0% |
 | Largest fall from a high | -18.4% |
-| Average value traded per day | ₦1.33 million |
+| Average value traded per day | ₦1.58 million |
 | Support / resistance (recent low / high) | ₦4.20 / ₦5.15 |
 
 ## Dividends
@@ -168,7 +168,7 @@ Source: stockanalysis. 3-year dividend growth: 21.6%. Payout ratio: 44.7%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 7.0/11.2/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.6/12.2/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 14.9% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

@@ -1,6 +1,6 @@
 # UPDCREIT: UPDC Real Estate Investment Trust
 
-Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-18 to 2026-12-29 (72 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -9,11 +9,11 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | **Investment score** | **54 / 100** |
 | Points that could be checked | 100 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦18.50 (source: ngnmarket, 2026-12-29) |
+| Current share price | ₦18.50 (source: ngnmarket, 2026-12-30) |
 | Estimated value (base case) | ₦10.83 |
 | Margin of safety | -41.5% (price above value) |
 | Dividends, last 12 months | ₦0.73 per share (yield 3.9%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 3.9% is 0.18x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 27.8%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦25.47 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 3.9% is 0.18x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 27.8%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦27.34 million a day) |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
@@ -38,10 +38,10 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 1.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 5 of 5 |
-| **Total** | **54.5 / 100** | **100 of 100** |
+| **Total** | **53.5 / 100** | **100 of 100** |
 
 ### Why each score
 
@@ -62,15 +62,15 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / net asset value (discount = margin of safety): 0/8 [measured] 1.36x; price ₦18.50 / NAV ₦13.57 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-29)
-- Distribution yield: 1/6 [measured] 3.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-29)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -17.6 points; distribution yield 3.9% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price / net asset value (discount = margin of safety): 0/8 [measured] 1.36x; price ₦18.50 / NAV ₦13.57 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-30)
+- Distribution yield: 1/6 [measured] 3.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -17.6 points; distribution yield 3.9% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2026-12-30)
 
 **Management, governance and capital allocation** (7.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Distributions have grown (N0.35 FY2021 to N0.55 FY2025 per stockanalysis.com). Sponsor UPDC is itself loss-making in recent years; no related-party issue found in the sources read.
   - Source: [Paus Pearl Hostel records 28.36% yield, highest among UPDC REIT's five properties (Nairametrics)](https://nairametrics.com/2026/11/03/paus-pearl-hostel-records-28-36-yield-highest-among-updc-reits-five-properties/) (2026-11-03)
-- Distribution paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-29)
+- Distribution paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
 
 **Industry and competitive positioning** (5.0/10)
 
@@ -90,24 +90,24 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Naira property income; high rates weigh on REIT prices.
   - Source: [Paus Pearl Hostel records 28.36% yield, highest among UPDC REIT's five properties (Nairametrics)](https://nairametrics.com/2026/11/03/paus-pearl-hostel-records-28-36-yield-highest-among-updc-reits-five-properties/) (2026-11-03)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -2.2% (source: ngnmarket, stockanalysis, 2026-12-29)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 54 (source: ngnmarket, stockanalysis, 2026-12-29)
-- 3-month price trend positive: 0/1 [measured] -7.3% (source: ngnmarket, stockanalysis, 2026-12-29)
-- MACD momentum positive: 1/1 [measured] +0.11; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-29)
-- Trading volume rising: 1/1 [measured] 34.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price above 50-day average: 0/1 [measured] -2.1% (source: ngnmarket, stockanalysis, 2026-12-30)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 78 (source: ngnmarket, stockanalysis, 2026-12-30)
+- 3-month price trend positive: 0/1 [measured] -10.4% (source: ngnmarket, stockanalysis, 2026-12-30)
+- MACD momentum positive: 1/1 [measured] +0.10; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
+- Trading volume rising: 1/1 [measured] 45.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 65.9%; annualised, from 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
-- Largest fall from a high: 0/2 [measured] -36.6%; over 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price volatility: 0/2 [measured] 65.4%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Largest fall from a high: 0/2 [measured] -36.6%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Paus Pearl Hostel records 28.36% yield, highest among UPDC REIT's five properties (Nairametrics)](https://nairametrics.com/2026/11/03/paus-pearl-hostel-records-28-36-yield-highest-among-updc-reits-five-properties/) (2026-11-03)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦25.47 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Average value traded per day: 1/3 [measured] ₦27.34 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Ownership and free float (research): 1/2 [research] Free float wide enough to trade daily, in small amounts.
   - Source: [Nigeria's five REITs worth $230 million market cap (Nairametrics)](https://nairametrics.com/2026/09/17/nigerias-five-reits-worth-230-million-market-cap-in-africas-30-billion-market/) (2026-09-17)
 
@@ -116,15 +116,15 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Measure | Value |
 |---|---|
 | 1-month return | -2.6% |
-| 3-month return | -7.3% |
+| 3-month return | -10.4% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦18.92 |
-| 200-day average price | n/a (needs 200 trading days, have 72) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 54 |
-| Volatility (yearly) | 65.9% |
+| 50-day average price | ₦18.90 |
+| 200-day average price | n/a (needs 200 trading days, have 73) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 78 |
+| Volatility (yearly) | 65.4% |
 | Largest fall from a high | -36.6% |
-| Average value traded per day | ₦25.47 million |
+| Average value traded per day | ₦27.34 million |
 | Support / resistance (recent low / high) | ₦16.75 / ₦26.40 |
 
 ## Dividends

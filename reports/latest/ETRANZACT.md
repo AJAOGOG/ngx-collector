@@ -1,29 +1,29 @@
 # ETRANZACT: eTranzact International Plc
 
-Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-18 to 2026-12-29 (72 trading days). Sector: ICT.
+Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: ICT.
 
 | | |
 |---|---|
-| **Investment score** | **33 / 100** |
+| **Investment score** | **34 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦14.00 (source: ngnmarket, 2026-12-29) |
-| Estimated value (base case) | ₦1.48 |
-| Margin of safety | -89.5% (price above value) |
+| Current share price | ₦14.00 (source: ngnmarket, 2026-12-30) |
+| Estimated value (base case) | ₦1.55 |
+| Margin of safety | -88.9% (price above value) |
 | Dividends, last 12 months | ₦0.12 per share (yield 0.9%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.9% is 0.04x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦1.98 million a day) |
-| P/E vs peers | 87.5 vs 11.3 median of the ICT group |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.9% is 0.04x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦2.06 million a day) |
+| P/E vs peers | 87.5 vs 12.2 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦0.91 | -93.5% | earnings ₦0.16 x 6.9 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 9.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦1.48 | -89.5% | earnings ₦0.16 x 11.3 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 19.1% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦2.53 | -81.9% | earnings ₦0.16 x 20.5 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦0.92 | -93.4% | earnings ₦0.16 x 7.0 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 9.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦1.55 | -88.9% | earnings ₦0.16 x 12.2 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 19.1% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦2.54 | -81.9% | earnings ₦0.16 x 20.6 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.12 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦1.25 (15% under base value); strong value below ₦1.03 (30% under).  
+**Entry price range (guide):** buy below ₦1.32 (15% under base value); strong value below ₦1.08 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 3.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 4 of 5 |
-| **Total** | **33.3 / 100** | **95 of 100** |
+| **Total** | **34.3 / 100** | **95 of 100** |
 
 ### Why each score
 
@@ -63,18 +63,18 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 7.72x the peer median; P/E 87.5 vs 11.3 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Price / book: 0/2 [measured] 7.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Dividend yield: 0/4 [measured] 0.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-29)
-- Free cash flow yield: 0/2 [measured] 1.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-29)
+- Price / earnings vs sector peers: 0/4 [measured] 7.14x the peer median; P/E 87.5 vs 12.2 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / book: 0/2 [measured] 7.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Dividend yield: 0/4 [measured] 0.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
+- Free cash flow yield: 0/2 [measured] 1.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
 - Enterprise value / EBITDA: 0/2 [measured] 25.4x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -89.5% (source: this report's valuation, 2026-12-29)
+- Margin of safety vs base value: 0/6 [measured] -88.9% (source: this report's valuation, 2026-12-30)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Cash fell to N17.15bn; profit falling despite revenue growth.
   - Source: [eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)](https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-29)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +3.3 points; ROIC 9.6% minus cost of capital (WACC) 6.3% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 62.8%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -96,18 +96,18 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Consumer spending and transaction volumes.
   - Source: [eTranzact's nine-month profit after tax declines 42.7% to N1.38 billion (Nairametrics)](https://nairametrics.com/2026/10/30/etranzacts-nine-month-profit-after-tax-declines-42-7-to-n1-38-billion/) (2026-10-30)
 
-**Market sentiment and technical analysis** (1.0/5)
+**Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -11.6% (source: ngnmarket, stockanalysis, 2026-12-29)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-29)
-- 3-month price trend positive: 1/1 [measured] 14.8% (source: ngnmarket, stockanalysis, 2026-12-29)
-- MACD momentum positive: 0/1 [measured] -0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-29)
-- Trading volume rising: 0/1 [measured] -80.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price above 50-day average: 0/1 [measured] -11.2% (source: ngnmarket, stockanalysis, 2026-12-30)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-30)
+- 3-month price trend positive: 1/1 [measured] 14.8% (source: ngnmarket, stockanalysis, 2026-12-30)
+- MACD momentum positive: 1/1 [measured] +0.00; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
+- Trading volume rising: 0/1 [measured] -78.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 71.0%; annualised, from 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
-- Largest fall from a high: 0/1 [measured] -24.9%; over 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price volatility: 0/1 [measured] 70.5%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Largest fall from a high: 0/1 [measured] -24.9%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Interest cover: 1/1 [measured] 513.3x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 8.03; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦1.98 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Average value traded per day: 0/3 [measured] ₦2.06 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Free float at least 20% of shares: 1/1 [measured] 84.6%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -127,13 +127,13 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 | 3-month return | 14.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦15.83 |
-| 200-day average price | n/a (needs 200 trading days, have 72) |
+| 50-day average price | ₦15.77 |
+| 200-day average price | n/a (needs 200 trading days, have 73) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 71.0% |
+| Volatility (yearly) | 70.5% |
 | Largest fall from a high | -24.9% |
-| Average value traded per day | ₦1.98 million |
-| Support / resistance (recent low / high) | ₦11.00 / ₦18.65 |
+| Average value traded per day | ₦2.06 million |
+| Support / resistance (recent low / high) | ₦12.10 / ₦18.65 |
 
 ## Dividends
 
@@ -163,7 +163,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.9/11.3/20.5: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 19.1% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

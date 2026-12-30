@@ -1,29 +1,29 @@
 # CHAMS: Chams Holding Company Plc
 
-Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-18 to 2026-12-29 (72 trading days). Sector: ICT.
+Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: ICT.
 
 | | |
 |---|---|
 | **Investment score** | **30 / 100** |
 | Points that could be checked | 90 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦3.00 (source: ngnmarket, 2026-12-29) |
-| Estimated value (base case) | ₦0.50 |
-| Margin of safety | -83.4% (price above value) |
+| Current share price | ₦3.10 (source: ngnmarket, 2026-12-30) |
+| Estimated value (base case) | ₦0.53 |
+| Margin of safety | -83.0% (price above value) |
 | Dividends, last 12 months | ₦0.03 per share (yield 1.0%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.0% is 0.05x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦18.29 million a day) |
-| P/E vs peers | 42.9 vs 11.3 median of the ICT group |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.0% is 0.04x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦18.75 million a day) |
+| P/E vs peers | 44.3 vs 12.2 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦0.31 | -89.5% | earnings ₦0.07 x 6.9 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.03 growing 5.0% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦0.50 | -83.4% | earnings ₦0.07 x 11.3 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.03 growing 10.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦0.87 | -71.0% | earnings ₦0.07 x 20.5 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.03 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦0.32 | -89.7% | earnings ₦0.07 x 7.0 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.03 growing 5.0% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦0.53 | -83.0% | earnings ₦0.07 x 12.2 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.03 growing 10.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦0.87 | -71.9% | earnings ₦0.07 x 20.6 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks) averaged with dividend ₦0.03 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦0.42 (15% under base value); strong value below ₦0.35 (30% under).  
+**Entry price range (guide):** buy below ₦0.45 (15% under base value); strong value below ₦0.37 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -64,18 +64,18 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 3.78x the peer median; P/E 42.9 vs 11.3 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Price / book: 1/2 [measured] 1.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Dividend yield: 0/4 [measured] 1.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-29)
-- Free cash flow yield: 0/2 [measured] -11.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-29)
+- Price / earnings vs sector peers: 0/4 [measured] 3.62x the peer median; P/E 44.3 vs 12.2 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / book: 1/2 [measured] 1.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Dividend yield: 0/4 [measured] 1.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
+- Free cash flow yield: 0/2 [measured] -11.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
 - Enterprise value / EBITDA: 0/2 [measured] 27.4x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -83.4% (source: this report's valuation, 2026-12-29)
+- Margin of safety vs base value: 0/6 [measured] -83.0% (source: this report's valuation, 2026-12-30)
 
 **Management, governance and capital allocation** (1.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Operating profit fell 44.2%; profit relied on finance income.
   - Source: [Chams Holding Company Plc reports resilient H1 2026 performance as profit after tax grows 13% (Chams)](https://www.chamsholdco.com/post/chams-holding-company-plc-reports-resilient-h1-2026-performance-as-profit-after-tax-grows-13) (2026-08)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-29)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -1.9 points; ROIC 3.7% minus cost of capital (WACC) 5.6% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 160.5%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -99,16 +99,16 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -3.4% (source: ngnmarket, stockanalysis, 2026-12-29)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 48 (source: ngnmarket, stockanalysis, 2026-12-29)
-- 3-month price trend positive: 0/1 [measured] -8.5% (source: ngnmarket, stockanalysis, 2026-12-29)
-- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-29)
-- Trading volume rising: 0/1 [measured] -57.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price above 50-day average: 0/1 [measured] -0.1% (source: ngnmarket, stockanalysis, 2026-12-30)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 59 (source: ngnmarket, stockanalysis, 2026-12-30)
+- 3-month price trend positive: 0/1 [measured] -2.8% (source: ngnmarket, stockanalysis, 2026-12-30)
+- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
+- Trading volume rising: 0/1 [measured] -53.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 1/1 [measured] 37.1%; annualised, from 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
-- Largest fall from a high: 0/1 [measured] -20.0%; over 72 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price volatility: 1/1 [measured] 36.9%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Largest fall from a high: 0/1 [measured] -20.0%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Interest cover: 0/1 [measured] 1.1x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.31; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -116,7 +116,7 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦18.29 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Average value traded per day: 1/3 [measured] ₦18.75 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -124,16 +124,16 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 0.0% |
-| 3-month return | -8.5% |
+| 1-month return | 3.3% |
+| 3-month return | -2.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦3.11 |
-| 200-day average price | n/a (needs 200 trading days, have 72) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 48 |
-| Volatility (yearly) | 37.1% |
+| 50-day average price | ₦3.10 |
+| 200-day average price | n/a (needs 200 trading days, have 73) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 59 |
+| Volatility (yearly) | 36.9% |
 | Largest fall from a high | -20.0% |
-| Average value traded per day | ₦18.29 million |
+| Average value traded per day | ₦18.75 million |
 | Support / resistance (recent low / high) | ₦2.88 / ₦3.60 |
 
 ## Dividends
@@ -163,7 +163,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.9/11.3/20.5: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

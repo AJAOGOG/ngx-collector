@@ -1,29 +1,29 @@
 # OKOMUOIL: The Okomu Oil Palm Company Plc
 
-Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-17 to 2026-12-29 (73 trading days). Sector: AGRICULTURE.
+Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-17 to 2026-12-30 (74 trading days). Sector: AGRICULTURE.
 
 | | |
 |---|---|
 | **Investment score** | **58 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦1,023.40 (source: ngnmarket, 2026-12-29) |
-| Estimated value (base case) | ₦392.33 |
-| Margin of safety | -61.7% (price above value) |
+| Current share price | ₦1,023.40 (source: ngnmarket, 2026-12-30) |
+| Estimated value (base case) | ₦412.01 |
+| Margin of safety | -59.7% (price above value) |
 | Dividends, last 12 months | ₦26.50 per share (yield 2.6%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 2.6% is 0.12x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.2%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦99.30 million a day) |
-| P/E vs peers | 23.6 vs 11.3 median of the Agriculture group |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 2.6% is 0.12x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.2%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦94.39 million a day) |
+| P/E vs peers | 23.6 vs 12.2 median of the Agriculture group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦232.65 | -77.3% | earnings ₦43.30 x 6.9 P/E (bear of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦392.33 | -61.7% | earnings ₦43.30 x 11.3 P/E (base of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦633.03 | -38.1% | earnings ₦43.30 x 20.5 P/E (bull of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦235.32 | -77.0% | earnings ₦43.30 x 7.0 P/E (bear of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦412.01 | -59.7% | earnings ₦43.30 x 12.2 P/E (base of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦634.87 | -38.0% | earnings ₦43.30 x 20.6 P/E (bull of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦333.48 (15% under base value); strong value below ₦274.63 (30% under).  
+**Entry price range (guide):** buy below ₦350.21 (15% under base value); strong value below ₦288.40 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -65,19 +65,19 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 2.08x the peer median; P/E 23.6 vs 11.3 median of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Price / book: 0/2 [measured] 12.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-29)
-- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-29)
-- Free cash flow yield: 1/2 [measured] 5.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-29)
+- Price / earnings vs sector peers: 0/4 [measured] 1.93x the peer median; P/E 23.6 vs 12.2 median of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / book: 0/2 [measured] 12.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
+- Free cash flow yield: 1/2 [measured] 5.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
 - Enterprise value / EBITDA: 0/2 [measured] 9.5x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -61.7% (source: this report's valuation, 2026-12-29)
+- Margin of safety vs base value: 0/6 [measured] -59.7% (source: this report's valuation, 2026-12-30)
 
 **Management, governance and capital allocation** (7.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Little debt (long-term loans N3.91bn), cash up 65% to N21.40bn, net current assets positive. Part of the Socfin group since 1990, RSPO certified.
   - Source: [Nairametrics H1 2026](https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/) (2026-07-29)
   - Source: [Socfin profile](https://socfin.com/dashboard/en/plantations-en/okomu-en/) (figures at 2023-12-31)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-29)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +62.2 points; ROIC 69.3% minus cost of capital (WACC) 7.2% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 51.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -101,16 +101,16 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -10.1% (source: ngnmarket, stockanalysis, 2026-12-29)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-29)
-- 3-month price trend positive: 0/1 [measured] -19.8% (source: ngnmarket, stockanalysis, 2026-12-29)
-- MACD momentum positive: 1/1 [measured] +6.67; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-29)
-- Trading volume rising: 1/1 [measured] 44.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price above 50-day average: 0/1 [measured] -9.7% (source: ngnmarket, stockanalysis, 2026-12-30)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-30)
+- 3-month price trend positive: 0/1 [measured] -19.8% (source: ngnmarket, stockanalysis, 2026-12-30)
+- MACD momentum positive: 1/1 [measured] +6.88; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
+- Trading volume rising: 1/1 [measured] 18.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 33.5%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
-- Largest fall from a high: 0/1 [measured] -27.8%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Price volatility: 1/1 [measured] 33.3%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Largest fall from a high: 0/1 [measured] -27.8%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Interest cover: 1/1 [measured] 17.9x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 13.28; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -118,7 +118,7 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦99.30 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-29)
+- Average value traded per day: 2/3 [measured] ₦94.39 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
 - Free float at least 20% of shares: 1/1 [measured] 31.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -130,12 +130,12 @@ Report date: **2026-12-29**. Price data up to 2026-12-29; price history 2026-09-
 | 3-month return | -19.8% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦1,138.13 |
-| 200-day average price | n/a (needs 200 trading days, have 73) |
+| 50-day average price | ₦1,133.07 |
+| 200-day average price | n/a (needs 200 trading days, have 74) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 33.5% |
+| Volatility (yearly) | 33.3% |
 | Largest fall from a high | -27.8% |
-| Average value traded per day | ₦99.30 million |
+| Average value traded per day | ₦94.39 million |
 | Support / resistance (recent low / high) | ₦1,023.40 / ₦1,276.20 |
 
 ## Dividends
@@ -171,7 +171,7 @@ _Analyst price target published by stockanalysis.com: ₦1,353.25 (third-party e
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.9/11.3/20.5: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
