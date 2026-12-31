@@ -1,17 +1,17 @@
 # CUSTODIAN: Custodian Investment Plc
 
-Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: CONGLOMERATES.
+Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONGLOMERATES.
 
 | | |
 |---|---|
 | **Investment score** | **64 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦66.85 (source: ngnmarket, 2026-12-30) |
+| Current share price | ₦66.85 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦88.00 |
 | Margin of safety | 31.6% (price below value) |
 | Dividends, last 12 months | ₦2.75 per share (yield 4.1%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 4.1% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.8%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦92.85 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 4.1% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.8%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦93.05 million a day) |
 | P/E vs peers | 5.6 vs 12.2 median of the Conglomerates group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -63,18 +63,18 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Valuation and margin of safety** (13.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.46x the peer median; P/E 5.6 vs 12.2 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Price / book: 1/2 [measured] 1.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Dividend yield: 1/4 [measured] 4.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
-- Free cash flow yield: 0/2 [measured] -8.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / earnings vs sector peers: 4/4 [measured] 0.46x the peer median; P/E 5.6 vs 12.2 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / book: 1/2 [measured] 1.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Dividend yield: 1/4 [measured] 4.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Free cash flow yield: 0/2 [measured] -8.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 1/2 [measured] 4.3x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 6/6 [measured] 31.6% (source: this report's valuation, 2026-12-30)
+- Margin of safety vs base value: 6/6 [measured] 31.6% (source: this report's valuation, 2026-12-31)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Equity up 26.36% to N276.16bn. Management expenses more than doubled and operating cash flow turned negative (-N27.03bn).
   - Source: [Custodian Investment's nine-month pre-tax profit rises 25.52% to N66.20 billion (Nairametrics)](https://nairametrics.com/2026/10/30/custodian-investments-nine-month-pre-tax-profit-rises-25-52-to-n66-20-billion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +16.2 points; ROIC 27.0% minus cost of capital (WACC) 10.8% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -98,16 +98,16 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 1/1 [measured] 4.5% (source: ngnmarket, stockanalysis, 2026-12-30)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 46 (source: ngnmarket, stockanalysis, 2026-12-30)
-- 3-month price trend positive: 0/1 [measured] -4.5% (source: ngnmarket, stockanalysis, 2026-12-30)
-- MACD momentum positive: 1/1 [measured] +0.23; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
-- Trading volume rising: 1/1 [measured] 207.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price above 50-day average: 1/1 [measured] 4.3% (source: ngnmarket, stockanalysis, 2026-12-31)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 46 (source: ngnmarket, stockanalysis, 2026-12-31)
+- 3-month price trend positive: 0/1 [measured] -4.5% (source: ngnmarket, stockanalysis, 2026-12-31)
+- MACD momentum positive: 1/1 [measured] +0.46; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
+- Trading volume rising: 1/1 [measured] 205.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 39.7%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
-- Largest fall from a high: 1/1 [measured] -20.0%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price volatility: 1/1 [measured] 39.4%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Largest fall from a high: 1/1 [measured] -20.0%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Interest cover: 0/1 [measured] 2.1x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦92.85 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Average value traded per day: 2/3 [measured] ₦93.05 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Free float at least 20% of shares: 1/1 [measured] 50.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,16 +123,16 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 3.3% |
+| 1-month return | -1.7% |
 | 3-month return | -4.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦64.00 |
-| 200-day average price | n/a (needs 200 trading days, have 73) |
+| 50-day average price | ₦64.11 |
+| 200-day average price | n/a (needs 200 trading days, have 74) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 46 |
-| Volatility (yearly) | 39.7% |
+| Volatility (yearly) | 39.4% |
 | Largest fall from a high | -20.0% |
-| Average value traded per day | ₦92.85 million |
+| Average value traded per day | ₦93.05 million |
 | Support / resistance (recent low / high) | ₦60.00 / ₦70.00 |
 
 ## Dividends

@@ -1,18 +1,18 @@
 # AIICO: AIICO Insurance Plc
 
-Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **60 / 100** |
+| **Investment score** | **59 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦3.92 (source: ngnmarket, 2026-12-30) |
-| Estimated value (base case) | ₦3.16 |
-| Margin of safety | -19.5% (price above value) |
+| Current share price | ₦3.93 (source: ngnmarket, 2026-12-31) |
+| Estimated value (base case) | ₦3.18 |
+| Margin of safety | -19.1% (price above value) |
 | Dividends, last 12 months | ₦0.12 per share (yield 3.1%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.1% is 0.14x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 58.7%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦21.09 million a day) |
-| P/E vs peers | 6.8 vs 8.6 median of the Insurance and other financials group |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.1% is 0.14x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 58.7%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦21.29 million a day) |
+| P/E vs peers | 6.8 vs 8.7 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
@@ -20,10 +20,10 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
 | Bear | ₦2.34 | -40.4% | earnings ₦0.58 x 6.8 P/E (bear of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.12 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦3.16 | -19.5% | earnings ₦0.58 x 8.6 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.12 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦7.81 | 99.3% | earnings ₦0.58 x 24.0 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.12 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Base | ₦3.18 | -19.1% | earnings ₦0.58 x 8.7 P/E (base of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.12 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦8.47 | 115.5% | earnings ₦0.58 x 26.3 P/E (bull of Insurance and other financials peer group, 13 stocks) averaged with dividend ₦0.12 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦2.68 (15% under base value); strong value below ₦2.21 (30% under).  
+**Entry price range (guide):** buy below ₦2.70 (15% under base value); strong value below ₦2.23 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 1.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **59.8 / 100** | **96 of 100** |
+| **Total** | **58.8 / 100** | **96 of 100** |
 
 ### Why each score
 
@@ -63,19 +63,19 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Valuation and margin of safety** (9.0/20)
 
-- Price / earnings vs sector peers: 3/4 [measured] 0.79x the peer median; P/E 6.8 vs 8.6 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Dividend yield: 1/4 [measured] 3.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
-- Free cash flow yield: 2/2 [measured] 54.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / earnings vs sector peers: 3/4 [measured] 0.78x the peer median; P/E 6.8 vs 8.7 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Dividend yield: 1/4 [measured] 3.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Free cash flow yield: 2/2 [measured] 54.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 2/2 [measured] 0.9x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -19.5% (source: this report's valuation, 2026-12-30)
+- Margin of safety vs base value: 0/6 [measured] -19.1% (source: this report's valuation, 2026-12-31)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Kept its composite licence without a capital raise under the new insurance law. Insurance service expenses rose 22.3% and other expenses nearly doubled.
   - Source: [AIICO retains composite licence without capital raise, posts solid Q2 performance (Vanguard)](https://www.vanguardngr.com/2026/08/aiico-retains-composite-licence-without-capital-raise-posts-solid-q2-performance/amp/) (2026-08)
   - Source: [AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)](https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/) (2026-11-01)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +77.9 points; ROIC 83.1% minus cost of capital (WACC) 5.2% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 5.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -97,25 +97,25 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Investment income depends on rates; FX losses rose to N2.02bn.
   - Source: [AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)](https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/) (2026-11-01)
 
-**Market sentiment and technical analysis** (4.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 1.3% (source: ngnmarket, stockanalysis, 2026-12-30)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 58 (source: ngnmarket, stockanalysis, 2026-12-30)
-- 3-month price trend positive: 1/1 [measured] 3.2% (source: ngnmarket, stockanalysis, 2026-12-30)
-- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
-- Trading volume rising: 0/1 [measured] -61.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price above 50-day average: 1/1 [measured] 1.5% (source: ngnmarket, stockanalysis, 2026-12-31)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 54 (source: ngnmarket, stockanalysis, 2026-12-31)
+- 3-month price trend positive: 0/1 [measured] -6.0% (source: ngnmarket, stockanalysis, 2026-12-31)
+- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
+- Trading volume rising: 0/1 [measured] -60.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 58.0%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
-- Largest fall from a high: 0/1 [measured] -22.4%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price volatility: 0/2 [measured] 57.6%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Largest fall from a high: 0/1 [measured] -22.4%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Interest cover: 0/1 [measured] 1.4x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [AIICO Insurance's 9M pre-tax profit rises 27.3% to N19.42 billion on investment gains (Nairametrics)](https://nairametrics.com/2026/11/01/aiico-insurances-9m-pre-tax-profit-rises-27-3-to-n19-42-billion-on-investment-gains/) (2026-11-01)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦21.09 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Average value traded per day: 1/3 [measured] ₦21.29 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Free float at least 20% of shares: 1/1 [measured] 27.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,16 +123,16 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -1.0% |
-| 3-month return | 3.2% |
+| 1-month return | -1.7% |
+| 3-month return | -6.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦3.87 |
-| 200-day average price | n/a (needs 200 trading days, have 73) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 58 |
-| Volatility (yearly) | 58.0% |
+| 200-day average price | n/a (needs 200 trading days, have 74) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 54 |
+| Volatility (yearly) | 57.6% |
 | Largest fall from a high | -22.4% |
-| Average value traded per day | ₦21.09 million |
+| Average value traded per day | ₦21.29 million |
 | Support / resistance (recent low / high) | ₦3.55 / ₦4.77 |
 
 ## Dividends
@@ -167,7 +167,7 @@ Source: stockanalysis. 3-year dividend growth: 58.7%. Payout ratio: 20.8%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 6.8/8.6/24.0: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 6.8/8.7/26.3: lower quartile, median and upper quartile of the Insurance and other financials peer group, 13 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

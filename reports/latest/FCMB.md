@@ -1,31 +1,31 @@
 # FCMB: FCMB Group Plc
 
-Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **64 / 100** |
+| **Investment score** | **65 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
-| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦12.55 (source: ngnmarket, 2026-12-30) |
-| Estimated value (base case) | ₦16.19 |
-| Margin of safety | 29.0% (price below value) |
-| Dividends, last 12 months | ₦0.35 per share (yield 2.8%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 2.8% is 0.13x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 40.1%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦387.25 million a day) |
-| P/E vs peers | 2.7 vs 5.3 median of the Banks group |
+| Classification | **Hold/Monitor** (Worth monitoring) |
+| Current share price | ₦13.45 (source: ngnmarket, 2026-12-31) |
+| Estimated value (base case) | ₦16.28 |
+| Margin of safety | 21.1% (price below value) |
+| Dividends, last 12 months | ₦0.35 per share (yield 2.6%) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 2.6% is 0.12x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 40.1%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦404.11 million a day) |
+| P/E vs peers | 2.9 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦13.80 | 9.9% | earnings ₦4.62 x 4.2 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.06 P/B justified by 27.9% ROE (5.0% growth) |
-| Base | ₦16.19 | 29.0% | earnings ₦4.62 x 5.3 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.08 P/B justified by 27.9% ROE (10.0% growth) |
-| Bull | ₦18.28 | 45.7% | earnings ₦4.62 x 6.3 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.12 P/B justified by 27.9% ROE (15.0% growth) |
+| Bear | ₦14.02 | 4.2% | earnings ₦4.62 x 4.3 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.06 P/B justified by 27.9% ROE (5.0% growth) |
+| Base | ₦16.28 | 21.1% | earnings ₦4.62 x 5.4 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.08 P/B justified by 27.9% ROE (10.0% growth) |
+| Bull | ₦18.35 | 36.5% | earnings ₦4.62 x 6.3 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.12 P/B justified by 27.9% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦13.76 (15% under base value); strong value below ₦11.33 (30% under).  
+**Entry price range (guide):** buy below ₦13.84 (15% under base value); strong value below ₦11.40 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -39,10 +39,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 4 of 5 |
-| **Total** | **64.1 / 100** | **99 of 100** |
+| **Total** | **65.1 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -67,11 +67,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (15.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.51x the peer median; P/E 2.7 vs 5.3 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Price / book: 2/2 [measured] 0.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Dividend yield: 0/4 [measured] 2.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
-- Price/book vs what its return on equity justifies: 4/4 [measured] 0.62x; price/book 0.67 vs 1.08 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Margin of safety vs base value: 5/6 [measured] 29.0% (source: this report's valuation, 2026-12-30)
+- Price / earnings vs sector peers: 4/4 [measured] 0.54x the peer median; P/E 2.9 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / book: 2/2 [measured] 0.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price/book vs what its return on equity justifies: 4/4 [measured] 0.66x; price/book 0.72 vs 1.08 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Margin of safety vs base value: 5/6 [measured] 21.1% (source: this report's valuation, 2026-12-31)
 
 **Management, governance and capital allocation** (4.7/10)
 
@@ -79,7 +79,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)](https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/) (2026-11-20)
   - Source: [Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
   - Source: [FCMB Group extends deadline for release of Q3 2026 financial results (Nairametrics)](https://nairametrics.com/2026/09/26/fcmb-group-extends-deadline-for-release-of-q3-2026-financial-results/) (2026-09-26)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
 - Return on equity above the required return: 1/2 [measured] +1.4 points; ROE 27.9% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-29)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 7.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 33.4%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -101,18 +101,18 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Loan book shrinking; earnings rely on high interest rates.
   - Source: [FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)](https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/) (2026-11-20)
 
-**Market sentiment and technical analysis** (3.0/5)
+**Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 1/1 [measured] 5.3% (source: ngnmarket, stockanalysis, 2026-12-30)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 40 (source: ngnmarket, stockanalysis, 2026-12-30)
-- 3-month price trend positive: 1/1 [measured] 9.6% (source: ngnmarket, stockanalysis, 2026-12-30)
-- MACD momentum positive: 0/1 [measured] -0.05; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
-- Trading volume rising: 0/1 [measured] -53.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price above 50-day average: 1/1 [measured] 12.4% (source: ngnmarket, stockanalysis, 2026-12-31)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 65 (source: ngnmarket, stockanalysis, 2026-12-31)
+- 3-month price trend positive: 1/1 [measured] 21.2% (source: ngnmarket, stockanalysis, 2026-12-31)
+- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
+- Trading volume rising: 0/1 [measured] -52.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 30.9%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
-- Largest fall from a high: 1/1 [measured] -10.9%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price volatility: 0/1 [measured] 33.1%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Largest fall from a high: 1/1 [measured] -10.9%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Free to pay dividends (no CBN or legal hold): 2/2 [reported figure] yes: Earlier reports grouped FCMB with banks skipping FY2025 dividends, but shareholders approved a N23.08bn FY2025 dividend in July 2026 and it was paid. Watch the NPL ratio (6.4%, above the CBN's 5% line). (source: research/bank notes, 2026-12-10)
   - Source: [FCMB Group shareholders approve N23.08bn 2025FY dividend payout (ThisDay)](https://www.thisdaylive.com/2026/07/06/fcmb-group-shareholders-approve-n23-08bn-2025fy-dividend-payout/) (2026-07-06)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Bank NPL ratio rose to 6.4% from 4.7% (June 2026), above the 5% level the CBN uses for dividend restrictions; no 2025 dividend.
@@ -121,7 +121,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦387.25 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Average value traded per day: 2/3 [measured] ₦404.11 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Free float at least 20% of shares: 1/1 [measured] 93.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -129,17 +129,17 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Measure | Value |
 |---|---|
-| 1-month return | -5.6% |
-| 3-month return | 9.6% |
+| 1-month return | 2.7% |
+| 3-month return | 21.2% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦11.92 |
-| 200-day average price | n/a (needs 200 trading days, have 73) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 40 |
-| Volatility (yearly) | 30.9% |
+| 50-day average price | ₦11.97 |
+| 200-day average price | n/a (needs 200 trading days, have 74) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 65 |
+| Volatility (yearly) | 33.1% |
 | Largest fall from a high | -10.9% |
-| Average value traded per day | ₦387.25 million |
-| Support / resistance (recent low / high) | ₦10.80 / ₦13.35 |
+| Average value traded per day | ₦404.11 million |
+| Support / resistance (recent low / high) | ₦10.80 / ₦13.45 |
 
 ## Dividends
 
@@ -175,7 +175,7 @@ _Analyst price target published by stockanalysis.com: ₦16.04 (third-party esti
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 4.2/5.3/6.3: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 4.3/5.4/6.3: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

@@ -1,17 +1,17 @@
 # MAYBAKER: May & Baker Nigeria Plc
 
-Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-17 to 2026-12-30 (74 trading days). Sector: HEALTHCARE.
+Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-17 to 2026-12-31 (75 trading days). Sector: HEALTHCARE.
 
 | | |
 |---|---|
 | **Investment score** | **61 / 100** |
 | Points that could be checked | 98 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦44.30 (source: ngnmarket, 2026-12-30) |
+| Current share price | ₦44.00 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦27.04 |
-| Margin of safety | -39.0% (price above value) |
+| Margin of safety | -38.5% (price above value) |
 | Dividends, last 12 months | ₦0.50 per share (yield 1.1%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 18.6%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦20.13 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 18.6%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦21.33 million a day) |
 | P/E vs peers | 10.9 vs 12.2 median of the Healthcare group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -19,9 +19,9 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦15.65 | -64.7% | earnings ₦4.05 x 7.0 P/E (bear of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 9.3% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦27.04 | -39.0% | earnings ₦4.05 x 12.2 P/E (base of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 18.6% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦45.33 | 2.3% | earnings ₦4.05 x 20.6 P/E (bull of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦15.65 | -64.4% | earnings ₦4.05 x 7.0 P/E (bear of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 9.3% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦27.04 | -38.5% | earnings ₦4.05 x 12.2 P/E (base of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 18.6% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦45.33 | 3.0% | earnings ₦4.05 x 20.6 P/E (bull of whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks) averaged with dividend ₦0.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
 **Entry price range (guide):** buy below ₦22.98 (15% under base value); strong value below ₦18.93 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -63,18 +63,18 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 3/4 [measured] 0.89x the peer median; P/E 10.9 vs 12.2 median of the whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Price / book: 0/2 [measured] 4.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
-- Free cash flow yield: 1/2 [measured] 6.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / earnings vs sector peers: 3/4 [measured] 0.89x the peer median; P/E 10.9 vs 12.2 median of the whole-market P/E (only 3 usable P/E in Healthcare, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / book: 0/2 [measured] 4.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Free cash flow yield: 1/2 [measured] 6.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 1/2 [measured] 6.2x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -39.0% (source: this report's valuation, 2026-12-30)
+- Margin of safety vs base value: 0/6 [measured] -38.5% (source: this report's valuation, 2026-12-31)
 
 **Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Borrowings halved to N3.25bn, cash up 32% and operating cash flow up to N5.25bn; dividends paid N862.62m.
   - Source: [May & Baker's 9M pre-tax profit rises 81.5% to N8.92 billion (Nairametrics)](https://nairametrics.com/2026/10/29/may-bakers-9m-pre-tax-profit-rises-81-5-to-n8-92-billion/) (2026-10-29)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +37.5 points; ROIC 45.4% minus cost of capital (WACC) 7.9% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 17.3%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -98,16 +98,16 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 8.7% (source: ngnmarket, stockanalysis, 2026-12-30)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-30)
-- 3-month price trend positive: 1/1 [measured] 13.0% (source: ngnmarket, stockanalysis, 2026-12-30)
-- MACD momentum positive: 1/1 [measured] +0.27; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
-- Trading volume rising: 0/1 [measured] -20.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price above 50-day average: 1/1 [measured] 7.5% (source: ngnmarket, stockanalysis, 2026-12-31)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 93 (source: ngnmarket, stockanalysis, 2026-12-31)
+- 3-month price trend positive: 1/1 [measured] 12.2% (source: ngnmarket, stockanalysis, 2026-12-31)
+- MACD momentum positive: 1/1 [measured] +0.46; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
+- Trading volume rising: 0/1 [measured] -15.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 39.2%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
-- Largest fall from a high: 1/1 [measured] -8.4%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price volatility: 1/1 [measured] 39.0%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Largest fall from a high: 1/1 [measured] -8.4%; over 75 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Interest cover: 1/1 [measured] 18.6x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 5.30; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦20.13 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Average value traded per day: 1/3 [measured] ₦21.33 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Free float at least 20% of shares: 1/1 [measured] 35.2%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -123,16 +123,16 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 9.9% |
-| 3-month return | 13.0% |
+| 1-month return | 9.2% |
+| 3-month return | 12.2% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦40.77 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 100 |
-| Volatility (yearly) | 39.2% |
+| 50-day average price | ₦40.93 |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 93 |
+| Volatility (yearly) | 39.0% |
 | Largest fall from a high | -8.4% |
-| Average value traded per day | ₦20.13 million |
+| Average value traded per day | ₦21.33 million |
 | Support / resistance (recent low / high) | ₦38.00 / ₦44.30 |
 
 ## Dividends

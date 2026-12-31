@@ -1,18 +1,18 @@
 # PZ: PZ Cussons Nigeria Plc
 
-Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
-| **Investment score** | **60 / 100** |
+| **Investment score** | **61 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦60.00 (source: ngnmarket, 2026-12-30) |
-| Estimated value (base case) | ₦61.23 |
-| Margin of safety | 2.0% (price below value) |
+| Current share price | ₦60.00 (source: ngnmarket, 2026-12-31) |
+| Estimated value (base case) | ₦60.73 |
+| Margin of safety | 1.2% (price below value) |
 | Dividends, last 12 months | ₦2.50 per share (yield 4.2%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 35.3%); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦61.65 million a day) |
-| P/E vs peers | 7.5 vs 11.9 median of the Consumer Goods group |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 35.3%); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦62.25 million a day) |
+| P/E vs peers | 7.5 vs 11.8 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
@@ -20,10 +20,10 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
 | Bear | ₦48.16 | -19.7% | earnings ₦7.98 x 10.1 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦61.23 | 2.0% | earnings ₦7.98 x 11.9 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦102.94 | 71.6% | earnings ₦7.98 x 21.4 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Base | ₦60.73 | 1.2% | earnings ₦7.98 x 11.8 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦109.76 | 82.9% | earnings ₦7.98 x 23.1 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦2.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦52.05 (15% under base value); strong value below ₦42.86 (30% under).  
+**Entry price range (guide):** buy below ₦51.62 (15% under base value); strong value below ₦42.51 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -37,10 +37,10 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 4 of 5 |
-| **Total** | **59.9 / 100** | **99 of 100** |
+| **Total** | **60.9 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -63,19 +63,19 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Valuation and margin of safety** (11.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.63x the peer median; P/E 7.5 vs 11.9 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
-- Free cash flow yield: 2/2 [measured] 11.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / earnings vs sector peers: 4/4 [measured] 0.64x the peer median; P/E 7.5 vs 11.8 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Free cash flow yield: 2/2 [measured] 11.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 1/2 [measured] 6.6x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 3/6 [measured] 2.0% (source: this report's valuation, 2026-12-30)
+- Margin of safety vs base value: 3/6 [measured] 1.2% (source: this report's valuation, 2026-12-31)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Equity turned positive (N66.64bn from -N17.34bn) and the first dividend since 2022 (N2.50) was paid. Recurring operating profit +117%.
   - Source: [PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)](https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/) (2026-09-04)
   - Source: [PZ grows profit by 348.7% in 2026FY, declares N2.50 dividend (ThisDay)](https://www.thisdaylive.com/2026/08/31/pz-grows-profit-by-348-7-in-2026fy-declares-n2-50-dividend/) (2026-08-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +54.8 points; ROIC 60.5% minus cost of capital (WACC) 5.7% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 36.8%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -97,18 +97,18 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 - Exposure to naira, inflation, rates and policy (research): 2/5 [research] Imported inputs and naira moves hit this business hard in past years (negative equity in 2025).
   - Source: [PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)](https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/) (2026-09-04)
 
-**Market sentiment and technical analysis** (2.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 0/1 [measured] -6.0% (source: ngnmarket, stockanalysis, 2026-12-30)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 16 (source: ngnmarket, stockanalysis, 2026-12-30)
-- 3-month price trend positive: 0/1 [measured] -18.6% (source: ngnmarket, stockanalysis, 2026-12-30)
-- MACD momentum positive: 1/1 [measured] +0.19; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
-- Trading volume rising: 1/1 [measured] 95.5%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price above 50-day average: 0/1 [measured] -5.7% (source: ngnmarket, stockanalysis, 2026-12-31)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 50 (source: ngnmarket, stockanalysis, 2026-12-31)
+- 3-month price trend positive: 0/1 [measured] -9.6% (source: ngnmarket, stockanalysis, 2026-12-31)
+- MACD momentum positive: 1/1 [measured] +0.20; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
+- Trading volume rising: 1/1 [measured] 100.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 0/1 [measured] 43.1%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
-- Largest fall from a high: 0/1 [measured] -20.3%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price volatility: 0/1 [measured] 42.8%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Largest fall from a high: 0/1 [measured] -20.3%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Interest cover: 1/1 [measured] 32.7x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.19; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -116,7 +116,7 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦61.65 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Average value traded per day: 2/3 [measured] ₦62.25 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Free float at least 20% of shares: 1/1 [measured] 26.7%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -125,15 +125,15 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 | Measure | Value |
 |---|---|
 | 1-month return | -4.0% |
-| 3-month return | -18.6% |
+| 3-month return | -9.6% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦63.81 |
-| 200-day average price | n/a (needs 200 trading days, have 73) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 16 |
-| Volatility (yearly) | 43.1% |
+| 50-day average price | ₦63.63 |
+| 200-day average price | n/a (needs 200 trading days, have 74) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 50 |
+| Volatility (yearly) | 42.8% |
 | Largest fall from a high | -20.3% |
-| Average value traded per day | ₦61.65 million |
+| Average value traded per day | ₦62.25 million |
 | Support / resistance (recent low / high) | ₦59.40 / ₦71.95 |
 
 ## Dividends
@@ -165,7 +165,7 @@ Source: stockanalysis. 3-year dividend growth: 35.3%. Payout ratio: 31.3%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 10.1/11.9/21.4: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 10.1/11.8/23.1: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

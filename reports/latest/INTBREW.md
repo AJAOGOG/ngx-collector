@@ -1,29 +1,29 @@
 # INTBREW: International Breweries Plc
 
-Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-18 to 2026-12-30 (73 trading days). Sector: CONSUMER GOODS.
+Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **39 / 100** |
 | Points that could be checked | 93 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦9.55 (source: ngnmarket, 2026-12-30) |
-| Estimated value (base case) | ₦2.59 |
-| Margin of safety | -72.8% (price above value) |
-| Dividends, last 12 months | ₦0.50 per share (yield 5.2%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 5.2% is 0.24x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦12.68 million a day) |
-| P/E vs peers | 34.1 vs 11.9 median of the Consumer Goods group |
+| Current share price | ₦9.30 (source: ngnmarket, 2026-12-31) |
+| Estimated value (base case) | ₦2.58 |
+| Margin of safety | -72.3% (price above value) |
+| Dividends, last 12 months | ₦0.50 per share (yield 5.4%) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 5.4% is 0.25x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦12.87 million a day) |
+| P/E vs peers | 33.2 vs 11.8 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦2.10 | -78.0% | earnings ₦0.28 x 10.1 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.28 (capped at earnings per share) growing 5.0% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦2.59 | -72.8% | earnings ₦0.28 x 11.9 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.28 (capped at earnings per share) growing 10.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦4.38 | -54.1% | earnings ₦0.28 x 21.4 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.28 (capped at earnings per share) growing 15.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦2.10 | -77.4% | earnings ₦0.28 x 10.1 P/E (bear of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.28 (capped at earnings per share) growing 5.0% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦2.58 | -72.3% | earnings ₦0.28 x 11.8 P/E (base of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.28 (capped at earnings per share) growing 10.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦4.62 | -50.3% | earnings ₦0.28 x 23.1 P/E (bull of Consumer Goods peer group, 9 stocks) averaged with dividend ₦0.28 (capped at earnings per share) growing 15.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦2.20 (15% under base value); strong value below ₦1.82 (30% under).  
+**Entry price range (guide):** buy below ₦2.19 (15% under base value); strong value below ₦1.80 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -63,18 +63,18 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 2.87x the peer median; P/E 34.1 vs 11.9 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Price / book: 0/2 [measured] 3.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-30)
-- Dividend yield: 1/4 [measured] 5.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-30)
-- Free cash flow yield: 1/2 [measured] 6.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-30)
+- Price / earnings vs sector peers: 0/4 [measured] 2.83x the peer median; P/E 33.2 vs 11.8 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / book: 0/2 [measured] 3.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Dividend yield: 1/4 [measured] 5.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Free cash flow yield: 1/2 [measured] 7.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] 8.3x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -72.8% (source: this report's valuation, 2026-12-30)
+- Margin of safety vs base value: 0/6 [measured] -72.3% (source: this report's valuation, 2026-12-31)
 
 **Management, governance and capital allocation** (4.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] No bank debt and strong operating cash (N121.10bn). Returned N84bn of capital to shareholders; ordinary dividends are blocked by N191.03bn of accumulated losses until a capital reduction.
   - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-30)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.7 points; ROIC 10.2% minus cost of capital (WACC) 5.4% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 76.9%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 72.5%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -98,16 +98,16 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 5.9% (source: ngnmarket, stockanalysis, 2026-12-30)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 64 (source: ngnmarket, stockanalysis, 2026-12-30)
-- 3-month price trend positive: 0/1 [measured] 0.0% (source: ngnmarket, stockanalysis, 2026-12-30)
-- MACD momentum positive: 1/1 [measured] +0.07; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-30)
-- Trading volume rising: 0/1 [measured] -12.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price above 50-day average: 1/1 [measured] 2.9% (source: ngnmarket, stockanalysis, 2026-12-31)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 58 (source: ngnmarket, stockanalysis, 2026-12-31)
+- 3-month price trend positive: 0/1 [measured] -7.0% (source: ngnmarket, stockanalysis, 2026-12-31)
+- MACD momentum positive: 1/1 [measured] +0.10; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
+- Trading volume rising: 0/1 [measured] -7.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 0/1 [measured] 59.7%; annualised, from 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
-- Largest fall from a high: 1/1 [measured] -17.8%; over 73 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Price volatility: 0/1 [measured] 59.5%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Largest fall from a high: 1/1 [measured] -17.8%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Interest cover: 1/1 [measured] 6.0x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 7.40; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,7 +115,7 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦12.68 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-30)
+- Average value traded per day: 1/3 [measured] ₦12.87 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
 - Free float at least 20% of shares: 0/1 [measured] 2.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] AB InBev entities hold 97.42% combined; one of the lowest free floats on the NGX 30.
   - Source: [International Breweries 9M 2026 pre-tax profit rises 22% to N90.44 billion (Nairametrics)](https://nairametrics.com/2026/10/26/international-breweries-9m-2026-pre-tax-profit-rises-22-to-n90-44-billion/) (2026-10-26)
@@ -125,16 +125,16 @@ Report date: **2026-12-30**. Price data up to 2026-12-30; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 5.5% |
-| 3-month return | 0.0% |
+| 1-month return | 2.8% |
+| 3-month return | -7.0% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦9.02 |
-| 200-day average price | n/a (needs 200 trading days, have 73) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 64 |
-| Volatility (yearly) | 59.7% |
+| 50-day average price | ₦9.04 |
+| 200-day average price | n/a (needs 200 trading days, have 74) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 58 |
+| Volatility (yearly) | 59.5% |
 | Largest fall from a high | -17.8% |
-| Average value traded per day | ₦12.68 million |
+| Average value traded per day | ₦12.87 million |
 | Support / resistance (recent low / high) | ₦8.30 / ₦10.10 |
 
 ## Dividends
@@ -167,7 +167,7 @@ _Analyst price target published by stockanalysis.com: ₦9.66 (third-party estim
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 10.1/11.9/21.4: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 10.1/11.8/23.1: lower quartile, median and upper quartile of the Consumer Goods peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
