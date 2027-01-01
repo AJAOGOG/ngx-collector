@@ -1,17 +1,17 @@
 # AFRIPRUD: Africa Prudential Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **35 / 100** |
 | Points that could be checked | 93 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦12.00 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦12.00 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦6.19 |
 | Margin of safety | -48.4% (price above value) |
 | Dividends, last 12 months | ₦0.50 per share (yield 4.2%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦14.09 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦10.67 million a day) |
 | P/E vs peers | 14.3 vs 8.7 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -63,10 +63,10 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.65x the peer median; P/E 14.3 vs 8.7 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 0/4 [measured] 1.65x the peer median; P/E 14.3 vs 8.7 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2027-01-01)
+- Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 1/2 [measured] 4.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Free cash flow yield: 1/2 [measured] 4.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
 - Margin of safety vs base value: 0/6 [measured] -48.4% (source: this report's valuation, 2027-01-01)
 
@@ -98,23 +98,23 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 10.1% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 70 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 1/1 [measured] 9.6% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +0.09; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 0/1 [measured] -19.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 1/1 [measured] 9.7% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 70 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 1/1 [measured] 9.6% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.12; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 0/1 [measured] -49.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 68.2%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 0/1 [measured] -20.8%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 0/2 [measured] 67.7%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 0/1 [measured] -20.8%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)](https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/) (2026-10-24)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦14.09 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 1/3 [measured] ₦10.67 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 1/1 [measured] 73.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -122,16 +122,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 5.7% |
+| 1-month return | 9.1% |
 | 3-month return | 9.6% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦10.90 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
+| 50-day average price | ₦10.94 |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 70 |
-| Volatility (yearly) | 68.2% |
+| Volatility (yearly) | 67.7% |
 | Largest fall from a high | -20.8% |
-| Average value traded per day | ₦14.09 million |
+| Average value traded per day | ₦10.67 million |
 | Support / resistance (recent low / high) | ₦10.00 / ₦12.75 |
 
 ## Dividends

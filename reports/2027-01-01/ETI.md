@@ -1,21 +1,21 @@
 # ETI: Ecobank Transnational Incorporated
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
-_Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,464.86 per USD (ngnmarket, 2027-01-01). Growth rates are those of the USD figures._
+_Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,477.64 per USD (ngnmarket, 2027-01-01). Growth rates are those of the USD figures._
 
 | | |
 |---|---|
 | **Investment score** | **61 / 100** |
 | Points that could be checked | 94 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦72.80 (source: ngnmarket, 2026-12-31) |
-| Estimated value (base case) | ₦97.30 |
-| Margin of safety | 33.7% (price below value) |
+| Current share price | ₦72.80 (source: ngnmarket, 2027-01-01) |
+| Estimated value (base case) | ₦98.08 |
+| Margin of safety | 34.7% (price below value) |
 | Dividends, last 12 months | ₦2.18 per share (yield 3.0%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.0% is 0.14x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 62.5%); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦112.15 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 3.0% is 0.14x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 62.5%); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦133.94 million a day) |
 | P/E vs peers | 2.5 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -23,11 +23,11 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦85.39 | 17.3% | earnings ₦29.30 x 4.3 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦2.18 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% averaged with book value ₦131.84 x 0.88 P/B justified by 23.9% ROE (5.0% growth) |
-| Base | ₦97.30 | 33.7% | earnings ₦29.30 x 5.4 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦2.18 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% averaged with book value ₦131.84 x 0.84 P/B justified by 23.9% ROE (10.0% growth) |
-| Bull | ₦105.95 | 45.5% | earnings ₦29.30 x 6.3 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦2.18 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% averaged with book value ₦131.84 x 0.77 P/B justified by 23.9% ROE (15.0% growth) |
+| Bear | ₦86.10 | 18.3% | earnings ₦29.55 x 4.3 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦2.18 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% averaged with book value ₦132.99 x 0.88 P/B justified by 23.9% ROE (5.0% growth) |
+| Base | ₦98.08 | 34.7% | earnings ₦29.55 x 5.4 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦2.18 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% averaged with book value ₦132.99 x 0.84 P/B justified by 23.9% ROE (10.0% growth) |
+| Bull | ₦106.79 | 46.7% | earnings ₦29.55 x 6.3 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦2.18 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% averaged with book value ₦132.99 x 0.77 P/B justified by 23.9% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦82.71 (15% under base value); strong value below ₦68.11 (30% under).  
+**Entry price range (guide):** buy below ₦83.37 (15% under base value); strong value below ₦68.66 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -62,17 +62,17 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 - Capital adequacy ratio: 0/4 [reported figure] missing: no reported capital adequacy ratio in research/bank notes
 - Non-performing loan ratio: 1/3 [reported figure] 7.5%; 9M 2026 (stage 3 loans / gross loans), group (source: reported by the bank, via press coverage, 2026-09-30)
   - Source: [Ecobank Transnational Q3 2026 interim report (africanfinancials.com summary)](https://africanfinancials.com/document/ng-eti-2026-ir-q3/) (2026-10-29)
-- Cost of risk (loan-loss provisions / loans): 0/2 [measured] 3.3%; TTM provisions ₦629.89 billion / average gross loans ₦18.82 trillion (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-09-30)
-- Profitable and growing profit: 3/3 [measured] net income ₦675.65 billion (TTM); last full year ₦596.40 billion (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01))
-- Dividend covered by earnings (EPS / dividend): 3/3 [measured] 13.46x; EPS ₦29.30 / dividend ₦2.18 (last 12 months) (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-09-30)
+- Cost of risk (loan-loss provisions / loans): 0/2 [measured] 3.3%; TTM provisions ₦635.39 billion / average gross loans ₦18.98 trillion (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2026-09-30)
+- Profitable and growing profit: 3/3 [measured] net income ₦681.55 billion (TTM); last full year ₦601.61 billion (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01))
+- Dividend covered by earnings (EPS / dividend): 3/3 [measured] 13.58x; EPS ₦29.55 / dividend ₦2.18 (last 12 months) (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2026-09-30)
 
 **Valuation and margin of safety** (16.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.46x the peer median; P/E 2.5 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-12-31)
-- Price / book: 2/2 [measured] 0.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-12-31)
+- Price / earnings vs sector peers: 4/4 [measured] 0.46x the peer median; P/E 2.5 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2027-01-01)
+- Price / book: 2/2 [measured] 0.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2027-01-01)
 - Dividend yield: 0/4 [measured] 3.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Price/book vs what its return on equity justifies: 4/4 [measured] 0.66x; price/book 0.55 vs 0.84 justified by ROE (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-12-31)
-- Margin of safety vs base value: 6/6 [measured] 33.7% (source: this report's valuation, 2027-01-01)
+- Price/book vs what its return on equity justifies: 4/4 [measured] 0.65x; price/book 0.55 vs 0.84 justified by ROE (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2027-01-01)
+- Margin of safety vs base value: 6/6 [measured] 34.7% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (3.3/10)
 
@@ -92,7 +92,7 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Growth prospects and catalysts** (7.0/10)
 
-- Earnings per share growth (3-year, yearly): 3/4 [measured] 26.0%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), FY2025)
+- Earnings per share growth (3-year, yearly): 3/4 [measured] 26.0%; FY2022 to FY2025 (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), FY2025)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 62.5%; 2023 total ₦0.51 to 2026 total ₦2.18 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 1/3 [research] Improving asset quality; no specific catalyst found.
   - Source: [Ecobank reports N1.01 trillion 9M pre-tax profit (Nairametrics)](https://nairametrics.com/2026/10/29/ecobank-reports-n1-01-trillion-9m-pre-tax-profit-as-q3-earnings-rise-8-13/) (2026-10-29)
@@ -104,23 +104,23 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 1/1 [measured] 3.9% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 94 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 1/1 [measured] 4.1% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +0.57; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 1/1 [measured] 125.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 1/1 [measured] 3.7% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 94 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 1/1 [measured] 4.1% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.55; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 1/1 [measured] 170.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 0/1 [measured] 33.4%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] -9.2%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 0/1 [measured] 33.2%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] -9.2%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free to pay dividends (no CBN or legal hold): 2/2 [measured] yes: paid ₦2.18 per share (ex-date 2026-06-15); no restriction recorded in research notes (source: stockanalysis, 2026-06-15)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Ecobank reports N1.01 trillion 9M pre-tax profit (Nairametrics)](https://nairametrics.com/2026/10/29/ecobank-reports-n1-01-trillion-9m-pre-tax-profit-as-q3-earnings-rise-8-13/) (2026-10-29)
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦112.15 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 2/3 [measured] ₦133.94 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 0/1 [measured] 19.2%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -132,12 +132,12 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | 3-month return | 4.1% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦70.06 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
+| 50-day average price | ₦70.17 |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 94 |
-| Volatility (yearly) | 33.4% |
+| Volatility (yearly) | 33.2% |
 | Largest fall from a high | -9.2% |
-| Average value traded per day | ₦112.15 million |
+| Average value traded per day | ₦133.94 million |
 | Support / resistance (recent low / high) | ₦67.00 / ₦74.85 |
 
 ## Dividends
@@ -175,7 +175,7 @@ Source: stockanalysis. 3-year dividend growth: 62.5%. Payout ratio: 8.6%.
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
 - Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.
-- Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,464.86 per USD (ngnmarket, 2027-01-01). Growth rates are those of the USD figures.
+- Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,477.64 per USD (ngnmarket, 2027-01-01). Growth rates are those of the USD figures.
 
 ## Missing information
 

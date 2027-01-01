@@ -1,17 +1,17 @@
 # DANGREF: DANGREF
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-27 to 2026-12-31 (25 trading days). Sector: OIL AND GAS.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-11-27 to 2027-01-01 (26 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
 | **Investment score** | **26 / 100** |
 | Points that could be checked | 51 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 51 of 100 points could be checked (need 70)) |
-| Current share price | ₦560.30 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦560.30 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦462.92 |
 | Margin of safety | -17.4% (price above value) |
 | Dividends, last 12 months | ₦16.00 per share (yield 2.9%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 2/2 (average ₦6.56 billion a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 2/2 (average ₦4.68 billion a day) |
 | P/E vs peers | 11.2 vs 16.4 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -21,7 +21,7 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-
 |---|---|---|---|
 | Bear | ₦267.64 | -52.2% | earnings ₦50.04 x 9.1 P/E (bear of Oil And Gas peer group, 7 stocks) averaged with dividend ₦16.00 growing 5.0% a year for 5 years, then 5.0%, discounted at 26.5% |
 | Base | ₦462.92 | -17.4% | earnings ₦50.04 x 16.4 P/E (base of Oil And Gas peer group, 7 stocks) averaged with dividend ₦16.00 growing 10.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦608.24 | 8.6% | earnings ₦50.04 x 21.1 P/E (bull of Oil And Gas peer group, 7 stocks) averaged with dividend ₦16.00 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bull | ₦606.03 | 8.2% | earnings ₦50.04 x 21.0 P/E (bull of Oil And Gas peer group, 7 stocks) averaged with dividend ₦16.00 growing 15.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
 **Entry price range (guide):** buy below ₦393.48 (15% under base value); strong value below ₦324.04 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -62,10 +62,10 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.68x the peer median; P/E 11.2 vs 16.4 median of the Oil And Gas peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Price / book: 0/2 [measured] 3.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 4/4 [measured] 0.68x the peer median; P/E 11.2 vs 16.4 median of the Oil And Gas peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2027-01-01)
+- Price / book: 0/2 [measured] 3.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 0/4 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 1/2 [measured] 6.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Free cash flow yield: 1/2 [measured] 6.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Enterprise value / EBITDA: 0/2 [measured] 9.5x; as published by the source (source: stockanalysis_fin, 2027-01-01)
 - Margin of safety vs base value: 0/6 [measured] -17.4% (source: this report's valuation, 2027-01-01)
 
@@ -93,23 +93,23 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 25
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 79 (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 26
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 80 (source: ngnmarket, stockanalysis, 2027-01-01)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
 - Trading volume rising: 0/1 [measured] missing: needs 40 days of volume
 
 **Risk assessment** (2.0/5)
 
-- Price volatility: 0/1 [measured] 77.8%; annualised, from 25 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] -15.9%; over 25 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 0/1 [measured] 76.2%; annualised, from 26 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] -15.9%; over 26 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 1/1 [measured] 8.1x; as published by the source (source: stockanalysis_fin, 2027-01-01)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 2.28; as published by the source (source: stockanalysis_fin, 2027-01-01)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] missing: no research notes yet
 
 **Liquidity and ownership structure** (3.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦6.56 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 3/3 [measured] ₦4.68 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 0/1 [measured] 9.9%; shares free to trade / all shares (source: stockanalysis_fin, 2027-01-01)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -117,16 +117,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -10.9% |
+| 1-month return | -1.0% |
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 25) |
-| 200-day average price | n/a (needs 200 trading days, have 25) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 79 |
-| Volatility (yearly) | 77.8% |
+| 50-day average price | n/a (needs 50 trading days, have 26) |
+| 200-day average price | n/a (needs 200 trading days, have 26) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 80 |
+| Volatility (yearly) | 76.2% |
 | Largest fall from a high | -15.9% |
-| Average value traded per day | ₦6.56 billion |
+| Average value traded per day | ₦4.68 billion |
 | Support / resistance (recent low / high) | ₦525.00 / ₦629.00 |
 
 ## Dividends
@@ -158,7 +158,7 @@ _Not researched yet. This needs research notes (research/DANGREF.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.1/16.4/21.1: lower quartile, median and upper quartile of the Oil And Gas peer group, 7 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.1/16.4/21.0: lower quartile, median and upper quartile of the Oil And Gas peer group, 7 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
@@ -175,7 +175,7 @@ _Not researched yet. This needs research notes (research/DANGREF.yaml)._
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2024 or 2027)
 - Growth prospects and catalysts: Upcoming catalysts (research) (no research notes yet)
 - Macroeconomic exposure: Exposure to naira, inflation, rates and policy (research) (no research notes yet)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 25)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 26)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)
 - Market sentiment and technical analysis: Trading volume rising (needs 40 days of volume)

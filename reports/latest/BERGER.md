@@ -1,17 +1,17 @@
 # BERGER: Berger Paints Nigeria Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **54 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦147.10 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦147.10 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦60.26 |
 | Margin of safety | -59.0% (price above value) |
 | Dividends, last 12 months | ₦1.75 per share (yield 1.2%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 1.2% is 0.06x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 24.8%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦381,378.82 a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 1.2% is 0.06x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 24.8%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦431,995.92 a day) |
 | P/E vs peers | 25.2 vs 17.4 median of the Industrial Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -63,10 +63,10 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.45x the peer median; P/E 25.2 vs 17.4 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Price / book: 0/2 [measured] 7.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 0/4 [measured] 1.45x the peer median; P/E 25.2 vs 17.4 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2027-01-01)
+- Price / book: 0/2 [measured] 7.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 0/4 [measured] 1.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 1/2 [measured] 5.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Free cash flow yield: 1/2 [measured] 5.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Enterprise value / EBITDA: 0/2 [measured] 14.5x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Margin of safety vs base value: 0/6 [measured] -59.0% (source: this report's valuation, 2027-01-01)
 
@@ -99,16 +99,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Market sentiment and technical analysis** (1.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.1% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 0/1 [measured] -0.3% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 0/1 [measured] -76.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 0/1 [measured] -0.1% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 0/1 [measured] -0.3% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 0/1 [measured] -29.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 0.6%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] -0.3%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 1/1 [measured] 0.6%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] -0.3%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 1/1 [measured] 33.4x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 7.49; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -116,7 +116,7 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦381,378.82; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 0/3 [measured] ₦431,995.92; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 1/1 [measured] 68.8%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -128,12 +128,12 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 | 3-month return | -0.3% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦147.25 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
+| 50-day average price | ₦147.24 |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.6% |
 | Largest fall from a high | -0.3% |
-| Average value traded per day | ₦381,378.82 |
+| Average value traded per day | ₦431,995.92 |
 | Support / resistance (recent low / high) | ₦147.10 / ₦147.60 |
 
 ## Dividends

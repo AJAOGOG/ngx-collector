@@ -1,17 +1,17 @@
 # CILEASING: C & I Leasing Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **50 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦5.40 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦5.40 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦5.95 |
 | Margin of safety | 10.1% (price below value) |
 | Dividends, last 12 months | ₦0.20 per share (yield 3.7%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 3.7% is 0.17x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦2.42 million a day) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 3.7% is 0.17x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦2.38 million a day) |
 | P/E vs peers | 6.8 vs 12.2 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -64,10 +64,10 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (14.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.56x the peer median; P/E 6.8 vs 12.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Price / book: 2/2 [measured] 0.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 4/4 [measured] 0.56x the peer median; P/E 6.8 vs 12.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2027-01-01)
+- Price / book: 2/2 [measured] 0.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 1/4 [measured] 3.7%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 2/2 [measured] 18.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Free cash flow yield: 2/2 [measured] 18.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Enterprise value / EBITDA: 2/2 [measured] 4.0x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Margin of safety vs base value: 3/6 [measured] 10.1% (source: this report's valuation, 2027-01-01)
 
@@ -99,16 +99,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 4.5% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 53 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 0/1 [measured] -1.8% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 0/1 [measured] -3.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 1/1 [measured] 4.4% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 35 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 0/1 [measured] -1.8% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.03; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 1/1 [measured] 6.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/1 [measured] 41.9%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] -17.5%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 0/1 [measured] 41.6%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] -17.5%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 0/1 [measured] 1.2x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 0.70; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Delayed regulatory filings in some jurisdictions.
@@ -116,7 +116,7 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦2.42 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 0/3 [measured] ₦2.38 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 1/1 [measured] 29.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -129,11 +129,11 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦5.17 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 53 |
-| Volatility (yearly) | 41.9% |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 35 |
+| Volatility (yearly) | 41.6% |
 | Largest fall from a high | -17.5% |
-| Average value traded per day | ₦2.42 million |
+| Average value traded per day | ₦2.38 million |
 | Support / resistance (recent low / high) | ₦4.70 / ₦5.80 |
 
 ## Dividends

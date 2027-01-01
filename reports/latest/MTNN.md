@@ -1,17 +1,17 @@
 # MTNN: MTN Nigeria Communications Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-17 to 2026-12-31 (75 trading days). Sector: ICT.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-17 to 2027-01-01 (76 trading days). Sector: ICT.
 
 | | |
 |---|---|
 | **Investment score** | **74 / 100** |
 | Points that could be checked | 100 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
-| Current share price | ₦779.00 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦779.00 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦664.27 |
 | Margin of safety | -14.7% (price above value) |
 | Dividends, last 12 months | ₦41.00 per share (yield 5.3%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 5.3% is 0.24x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 38.0%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦4.13 billion a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 5.3% is 0.24x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 38.0%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦4.17 billion a day) |
 | P/E vs peers | 10.7 vs 12.0 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -21,7 +21,7 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 |---|---|---|---|
 | Bear | ₦385.14 | -50.6% | earnings ₦72.86 x 7.0 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦41.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
 | Base | ₦664.27 | -14.7% | earnings ₦72.86 x 12.0 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦41.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦1,041.59 | 33.7% | earnings ₦72.86 x 20.6 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦41.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bull | ₦1,039.98 | 33.5% | earnings ₦72.86 x 20.6 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦41.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
 **Entry price range (guide):** buy below ₦564.63 (15% under base value); strong value below ₦464.99 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
@@ -63,10 +63,10 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (8.0/20)
 
-- Price / earnings vs sector peers: 3/4 [measured] 0.89x the peer median; P/E 10.7 vs 12.0 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Price / book: 0/2 [measured] 19.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 3/4 [measured] 0.89x the peer median; P/E 10.7 vs 12.0 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks (source: ngnmarket, stockanalysis_fin, 2027-01-01)
+- Price / book: 0/2 [measured] 19.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 1/4 [measured] 5.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 2/2 [measured] 11.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Free cash flow yield: 2/2 [measured] 11.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Enterprise value / EBITDA: 1/2 [measured] 5.3x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Margin of safety vs base value: 1/6 [measured] -14.7% (source: this report's valuation, 2027-01-01)
 
@@ -99,23 +99,23 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -2.5% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 75 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 0/1 [measured] -7.3% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +6.50; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 1/1 [measured] 193.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 0/1 [measured] -2.4% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 82 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 0/1 [measured] -7.3% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +6.84; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 1/1 [measured] 205.6%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 36.6%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] -19.1%; over 75 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 1/1 [measured] 36.3%; annualised, from 76 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] -19.1%; over 76 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 1/1 [measured] 5.7x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.05; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flags were found in the sources read.
 
 **Liquidity and ownership structure** (4.5/5)
 
-- Average value traded per day: 3/3 [measured] ₦4.13 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 3/3 [measured] ₦4.17 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 1/1 [measured] 26.4%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0.5/1 [research] MTN Group holds the large majority (float about 5.54bn of 20.96bn shares per stockanalysis.com statistics, about 26%). Liquid by NGX standards (about N1.8bn traded a day).
   - Source: [stockanalysis.com MTNN statistics](https://stockanalysis.com/quote/ngx/MTNN/statistics/) (2026-10-27)
@@ -124,16 +124,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | -2.2% |
+| 1-month return | -2.1% |
 | 3-month return | -7.3% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦798.96 |
-| 200-day average price | n/a (needs 200 trading days, have 75) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 75 |
-| Volatility (yearly) | 36.6% |
+| 50-day average price | ₦798.04 |
+| 200-day average price | n/a (needs 200 trading days, have 76) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 82 |
+| Volatility (yearly) | 36.3% |
 | Largest fall from a high | -19.1% |
-| Average value traded per day | ₦4.13 billion |
+| Average value traded per day | ₦4.17 billion |
 | Support / resistance (recent low / high) | ₦720.00 / ₦850.00 |
 
 ## Dividends

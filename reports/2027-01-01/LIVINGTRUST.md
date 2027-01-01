@@ -1,17 +1,17 @@
 # LIVINGTRUST: Livingtrust Mortgage Bank Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
 | **Investment score** | **21 / 100** |
 | Points that could be checked | 75 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦2.68 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦2.68 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦232,395.49 a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦256,692.92 a day) |
 | P/E vs peers | n/a (company made a loss or earnings missing) vs 8.7 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -53,9 +53,9 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 **Valuation and margin of safety** (1.0/20)
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
-- Price / book: 0/2 [measured] 2.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / book: 0/2 [measured] 2.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 1/2 [measured] 5.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Free cash flow yield: 1/2 [measured] 5.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
 - Margin of safety vs base value: 0/6 [measured] missing: no intrinsic value estimate
 
@@ -87,23 +87,23 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -3.5% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 48 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 0/1 [measured] -22.3% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +0.01; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 0/1 [measured] -70.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 0/1 [measured] -3.1% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 48 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 0/1 [measured] -22.3% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 0/1 [measured] -67.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/2 [measured] 67.2%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 0/1 [measured] -32.5%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 0/2 [measured] 66.7%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 0/1 [measured] -32.5%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
   - Source: [Livingtrust Mortgage Bank's profit crashes 76% despite stronger deposits (Nairametrics)](https://nairametrics.com/2026/08/03/livingtrust-mortgage-banks-profit-crashes-76-despite-stronger-deposits/) (2026-08-03)
 
 **Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦232,395.49; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 0/3 [measured] ₦256,692.92; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 0/1 [measured] 10.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -115,12 +115,12 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 | 3-month return | -22.3% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦2.78 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
+| 50-day average price | ₦2.77 |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 48 |
-| Volatility (yearly) | 67.2% |
+| Volatility (yearly) | 66.7% |
 | Largest fall from a high | -32.5% |
-| Average value traded per day | ₦232,395.49 |
+| Average value traded per day | ₦256,692.92 |
 | Support / resistance (recent low / high) | ₦2.33 / ₦3.22 |
 
 ## Dividends

@@ -1,17 +1,17 @@
 # LEGENDINT: Legend Internet Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: ICT.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: ICT.
 
 | | |
 |---|---|
 | **Investment score** | **11 / 100** |
 | Points that could be checked | 51 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 51 of 100 points could be checked (need 70)) |
-| Current share price | ₦3.30 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦3.30 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦3.13 million a day) |
+| Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦2.92 million a day) |
 | P/E vs peers | n/a (company made a loss or earnings missing) vs 12.0 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -87,16 +87,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Market sentiment and technical analysis** (4.0/5)
 
-- Price above 50-day average: 1/1 [measured] 2.2% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 1/1 [measured] 61 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 0/1 [measured] -9.6% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +0.04; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 1/1 [measured] 126.4%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 1/1 [measured] 2.3% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 1/1 [measured] 61 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 0/1 [measured] -9.6% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.02; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 1/1 [measured] 76.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (0.0/5)
 
-- Price volatility: 0/1 [measured] 72.9%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 0/1 [measured] -27.3%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 0/1 [measured] 72.4%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 0/1 [measured] -27.3%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 0/1 [research] Expensive short-term bridge loan maturing December 2026 with an operating loss.
@@ -104,7 +104,7 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Liquidity and ownership structure** (0.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦3.13 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 0/3 [measured] ₦2.92 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -112,16 +112,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 | Measure | Value |
 |---|---|
-| 1-month return | 1.5% |
+| 1-month return | 10.0% |
 | 3-month return | -9.6% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
 | 50-day average price | ₦3.23 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 61 |
-| Volatility (yearly) | 72.9% |
+| Volatility (yearly) | 72.4% |
 | Largest fall from a high | -27.3% |
-| Average value traded per day | ₦3.13 million |
+| Average value traded per day | ₦2.92 million |
 | Support / resistance (recent low / high) | ₦2.80 / ₦3.90 |
 
 ## Dividends

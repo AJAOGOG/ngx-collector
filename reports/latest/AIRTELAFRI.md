@@ -1,31 +1,31 @@
 # AIRTELAFRI: Airtel Africa Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: ICT.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: ICT.
 
-_Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,464.86 per USD (ngnmarket, 2027-01-01). Growth rates are those of the USD figures._
+_Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,477.64 per USD (ngnmarket, 2027-01-01). Growth rates are those of the USD figures._
 
 | | |
 |---|---|
 | **Investment score** | **51 / 100** |
 | Points that could be checked | 84 / 100 (confidence: medium) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦6,258.20 (source: ngnmarket, 2026-12-31) |
-| Estimated value (base case) | ₦2,095.29 |
-| Margin of safety | -66.5% (price above value) |
+| Current share price | ₦6,258.20 (source: ngnmarket, 2027-01-01) |
+| Estimated value (base case) | ₦2,111.40 |
+| Margin of safety | -66.3% (price above value) |
 | Dividends, last 12 months | ₦100.36 per share (yield 1.6%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 1.6% is 0.07x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 32.6%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦152.07 million a day) |
-| P/E vs peers | 20.3 vs 12.0 median of the ICT group |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 1.6% is 0.07x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 32.6%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦160.50 million a day) |
+| P/E vs peers | 20.2 vs 12.0 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦1,296.08 | -79.3% | earnings ₦307.62 x 7.0 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦100.36 growing 0.9% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦2,095.29 | -66.5% | earnings ₦307.62 x 12.0 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦100.36 growing 1.8% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦3,485.30 | -44.3% | earnings ₦307.62 x 20.6 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦100.36 growing 2.7% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦1,305.54 | -79.1% | earnings ₦310.30 x 7.0 P/E (bear of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦100.36 growing 0.9% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦2,111.40 | -66.3% | earnings ₦310.30 x 12.0 P/E (base of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦100.36 growing 1.8% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦3,506.06 | -44.0% | earnings ₦310.30 x 20.6 P/E (bull of whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks) averaged with dividend ₦100.36 growing 2.7% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦1,781.00 (15% under base value); strong value below ₦1,466.71 (30% under).  
+**Entry price range (guide):** buy below ₦1,794.69 (15% under base value); strong value below ₦1,477.98 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -55,22 +55,22 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Financial strength and earnings quality** (10.0/15)
 
-- Revenue growth (3-year, yearly): 1/2 [measured] 6.9%; FY2023 to FY2026 (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), FY2026)
-- Profitable and growing profit: 2/2 [measured] net income ₦1.09 trillion (TTM); last full year ₦994.64 billion (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01))
+- Revenue growth (3-year, yearly): 1/2 [measured] 6.9%; FY2023 to FY2026 (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), FY2026)
+- Profitable and growing profit: 2/2 [measured] net income ₦1.10 trillion (TTM); last full year ₦1.00 trillion (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01))
 - Debt to equity: 0/2 [measured] missing: 'Debt / Equity' not collected
 - Free cash flow margin: 2/2 [measured] 34.8%; TTM (source: stockanalysis_fin, 2026-09-30)
-- Dividend covered by earnings (EPS / dividend): 3/3 [measured] 3.07x; EPS ₦307.62 / dividend ₦100.36 (last 12 months) (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-09-30)
-- Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 4.77x; operating cash flow ₦5.22 trillion / net income ₦1.09 trillion (TTM) (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-09-30)
+- Dividend covered by earnings (EPS / dividend): 3/3 [measured] 3.09x; EPS ₦310.30 / dividend ₦100.36 (last 12 months) (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2026-09-30)
+- Earnings backed by cash (operating cash flow / net income): 2/2 [measured] 4.77x; operating cash flow ₦5.27 trillion / net income ₦1.10 trillion (TTM) (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2026-09-30)
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] missing: 'Piotroski F-Score' not collected
 
 **Valuation and margin of safety** (2.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.70x the peer median; P/E 20.3 vs 12.0 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-12-31)
-- Price / book: 0/2 [measured] 4.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-12-31)
+- Price / earnings vs sector peers: 0/4 [measured] 1.68x the peer median; P/E 20.2 vs 12.0 median of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2027-01-01)
+- Price / book: 0/2 [measured] 4.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2027-01-01)
 - Dividend yield: 0/4 [measured] 1.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 2/2 [measured] 15.8%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), 2026-12-31)
+- Free cash flow yield: 2/2 [measured] 15.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), 2027-01-01)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -66.5% (source: this report's valuation, 2027-01-01)
+- Margin of safety vs base value: 0/6 [measured] -66.3% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (5.4/10)
 
@@ -88,7 +88,7 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Growth prospects and catalysts** (6.0/10)
 
-- Earnings per share growth (3-year, yearly): 1/4 [measured] 1.8%; FY2023 to FY2026 (source: stockanalysis_fin (converted from USD at ₦1,464.86 per USD, ngnmarket 2027-01-01), FY2026)
+- Earnings per share growth (3-year, yearly): 1/4 [measured] 1.8%; FY2023 to FY2026 (source: stockanalysis_fin (converted from USD at ₦1,477.64 per USD, ngnmarket 2027-01-01), FY2026)
 - Dividend per share growth (3-year, yearly): 3/3 [measured] 32.6%; 2023 total ₦43.00 to 2026 total ₦100.36 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 2/3 [research] Airtel Money now separately listed (77.85% retained), which can surface value; continuing buyback.
   - Source: [Nairametrics H1 FY27](https://nairametrics.com/2026/10/30/airtel-africas-half-year-profit-rises-20-5-to-452-million/) (2026-10-30)
@@ -100,16 +100,16 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -0.2% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 0/1 [measured] -0.7% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +1.05; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 1/1 [measured] 30.1%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 0/1 [measured] -0.2% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 0/1 [measured] -0.7% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.99; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 1/1 [measured] 34.9%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 1.2%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] -0.7%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 1/1 [measured] 1.2%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] -0.7%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] Only a $37m in-principle settlement of a subsidiary commercial dispute; no wider red flag found.
@@ -117,7 +117,7 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 2/3 [measured] ₦152.07 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 2/3 [measured] ₦160.50 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 0/1 [measured] missing: float or share count not collected
 - Ownership and free float (research): 0/1 [research] Bharti Airtel's effective stake rose to 79.22% in June 2026, leaving about a fifth for other holders across London and Lagos.
   - Source: [Bharti Airtel raises stake in Airtel Africa to 79.22% (New Telegraph)](https://newtelegraphng.com/bharti-airtel-raises-stake-in-airtel-africa-to-79-22-after-internal-share-transfer/) (2026-06-29)
@@ -130,12 +130,12 @@ _Currency: financial statements are reported in USD; converted to naira at the l
 | 3-month return | -0.7% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦6,270.74 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
+| 50-day average price | ₦6,269.90 |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 1.2% |
 | Largest fall from a high | -0.7% |
-| Average value traded per day | ₦152.07 million |
+| Average value traded per day | ₦160.50 million |
 | Support / resistance (recent low / high) | ₦6,258.20 / ₦6,300.00 |
 
 ## Dividends
@@ -174,7 +174,7 @@ Source: stockanalysis. 3-year dividend growth: 32.6%. Payout ratio: n/a ('Payout
 - Dividend model: near-term growth 1.8% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
-- Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,464.86 per USD (ngnmarket, 2027-01-01). Growth rates are those of the USD figures.
+- Currency: financial statements are reported in USD; converted to naira at the latest collected rate, ₦1,477.64 per USD (ngnmarket, 2027-01-01). Growth rates are those of the USD figures.
 
 ## Missing information
 

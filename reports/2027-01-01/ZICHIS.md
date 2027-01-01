@@ -1,17 +1,17 @@
 # ZICHIS: Zichis Agro-Allied Industries Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: AGRICULTURE.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: AGRICULTURE.
 
 | | |
 |---|---|
 | **Investment score** | **20 / 100** |
 | Points that could be checked | 58 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 58 of 100 points could be checked (need 70)) |
-| Current share price | ₦14.00 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦14.00 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦1.33 |
 | Margin of safety | -90.5% (price above value) |
 | Dividends, last 12 months | ₦0.20 per share (yield 1.4%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.4% is 0.07x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦18.02 million a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.4% is 0.07x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦17.33 million a day) |
 | P/E vs peers | n/a (company made a loss or earnings missing) vs 12.0 median of the Agriculture group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -98,16 +98,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -9.3% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 13 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 0/1 [measured] -23.3% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +0.05; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 1/1 [measured] 21.3%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 0/1 [measured] -8.9% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 13 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 0/1 [measured] -23.3% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.05; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 1/1 [measured] 12.0%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (1.0/5)
 
-- Price volatility: 0/1 [measured] 54.7%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 0/1 [measured] -29.9%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 0/1 [measured] 54.4%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 0/1 [measured] -29.9%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 0/1 [measured] missing: 'Interest Coverage' not collected
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] missing: 'Altman Z-Score' not collected
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -115,24 +115,24 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Liquidity and ownership structure** (2.0/5)
 
-- Average value traded per day: 1/3 [measured] ₦18.02 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Free float at least 20% of shares: 1/1 [measured] 37.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-25)
+- Average value traded per day: 1/3 [measured] ₦17.33 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Free float at least 20% of shares: 1/1 [measured] 37.0%; shares free to trade / all shares (source: stockanalysis_fin, 2027-01-01)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
 ## Market behaviour
 
 | Measure | Value |
 |---|---|
-| 1-month return | -9.7% |
+| 1-month return | -6.7% |
 | 3-month return | -23.3% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦15.44 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
+| 50-day average price | ₦15.37 |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 13 |
-| Volatility (yearly) | 54.7% |
+| Volatility (yearly) | 54.4% |
 | Largest fall from a high | -29.9% |
-| Average value traded per day | ₦18.02 million |
+| Average value traded per day | ₦17.33 million |
 | Support / resistance (recent low / high) | ₦13.95 / ₦18.40 |
 
 ## Dividends

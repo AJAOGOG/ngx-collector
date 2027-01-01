@@ -1,19 +1,19 @@
 # STANBIC: Stanbic IBTC Holdings Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-17 to 2026-12-31 (75 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-17 to 2027-01-01 (76 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **70 / 100** |
+| **Investment score** | **69 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
-| Current share price | ₦165.00 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦165.00 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦134.04 |
 | Margin of safety | -18.8% (price above value) |
 | Dividends, last 12 months | ₦8.50 per share (yield 5.2%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 5.2% is 0.24x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 34.4%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦670.99 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 5.2% is 0.24x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 34.4%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦540.23 million a day) |
 | P/E vs peers | 5.6 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -39,10 +39,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
-| Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
+| Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
-| **Total** | **69.6 / 100** | **96 of 100** |
+| **Total** | **68.6 / 100** | **96 of 100** |
 
 ### Why each score
 
@@ -66,10 +66,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (5.0/20)
 
-- Price / earnings vs sector peers: 2/4 [measured] 1.05x the peer median; P/E 5.6 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 2/4 [measured] 1.05x the peer median; P/E 5.6 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2027-01-01)
+- Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 1/4 [measured] 5.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Price/book vs what its return on equity justifies: 1/4 [measured] 1.10x; price/book 1.85 vs 1.69 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price/book vs what its return on equity justifies: 1/4 [measured] 1.10x; price/book 1.85 vs 1.69 justified by ROE (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Margin of safety vs base value: 0/6 [measured] -18.8% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (8.4/10)
@@ -100,18 +100,18 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Exposure to naira, inflation, rates and policy (research): 3/5 [research] Trading income depends on rates and FX markets; a quieter market would cut the 2026 trading windfall.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
 
-**Market sentiment and technical analysis** (4.0/5)
+**Market sentiment and technical analysis** (3.0/5)
 
-- Price above 50-day average: 1/1 [measured] 2.0% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 75 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 1/1 [measured] 1.2% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +0.57; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 1/1 [measured] 0.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 1/1 [measured] 1.9% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 1/1 [measured] 1.2% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +0.80; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 0/1 [measured] -35.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 23.0%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] -7.1%; over 75 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 1/1 [measured] 22.8%; annualised, from 76 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] -7.1%; over 76 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free to pay dividends (no CBN or legal hold): 2/2 [reported figure] yes: Paid a N4.50 interim dividend for 2026 (cash or scrip) in November 2026. (source: research/bank notes, 2026-12-10)
   - Source: [Stanbic IBTC's pre-tax profit rises 35% in 9M 2026, sets N159.86 scrip dividend price (Nairametrics)](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -119,7 +119,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦670.99 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 3/3 [measured] ₦540.23 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 1/1 [measured] 30.0%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -131,12 +131,12 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | 3-month return | 1.2% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦161.80 |
-| 200-day average price | n/a (needs 200 trading days, have 75) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 75 |
-| Volatility (yearly) | 23.0% |
+| 50-day average price | ₦161.90 |
+| 200-day average price | n/a (needs 200 trading days, have 76) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 100 |
+| Volatility (yearly) | 22.8% |
 | Largest fall from a high | -7.1% |
-| Average value traded per day | ₦670.99 million |
+| Average value traded per day | ₦540.23 million |
 | Support / resistance (recent low / high) | ₦156.00 / ₦168.00 |
 
 ## Dividends

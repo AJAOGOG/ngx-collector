@@ -1,17 +1,17 @@
 # NNFM: Northern Nigeria Flour Mills Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-30 to 2026-12-31 (24 trading days). Sector: CONSUMER GOODS.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-11-30 to 2027-01-01 (25 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **19 / 100** |
 | Points that could be checked | 76 / 100 (confidence: medium) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦79.40 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦79.40 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | n/a |
 | Margin of safety | n/a (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦37,905.56 a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦47,588.39 a day) |
 | P/E vs peers | n/a (company made a loss or earnings missing) vs 11.8 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -53,9 +53,9 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-
 **Valuation and margin of safety** (2.0/20)
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
-- Price / book: 1/2 [measured] 1.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / book: 1/2 [measured] 1.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 1/2 [measured] 9.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Free cash flow yield: 1/2 [measured] 9.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
 - Margin of safety vs base value: 0/6 [measured] missing: no intrinsic value estimate
 
@@ -87,16 +87,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-
 
 **Market sentiment and technical analysis** (0.0/5)
 
-- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 24
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, 2026-12-31)
+- Price above 50-day average: 0/1 [measured] missing: needs 50 trading days, have 25
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 100 (source: ngnmarket, 2027-01-01)
 - 3-month price trend positive: 0/1 [measured] missing: needs 91 days of history
 - MACD momentum positive: 0/1 [measured] missing: needs 35 trading days
 - Trading volume rising: 0/1 [measured] missing: needs 40 days of volume
 
 **Risk assessment** (3.0/5)
 
-- Price volatility: 1/1 [measured] 0.0%; annualised, from 24 trading days (source: ngnmarket, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] 0.0%; over 24 trading days (source: ngnmarket, 2026-12-31)
+- Price volatility: 1/1 [measured] 0.0%; annualised, from 25 trading days (source: ngnmarket, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] 0.0%; over 25 trading days (source: ngnmarket, 2027-01-01)
 - Interest cover: 0/1 [measured] -1.3x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 0/1 [measured] 0.41; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -104,7 +104,7 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-
 
 **Liquidity and ownership structure** (1.0/5)
 
-- Average value traded per day: 0/3 [measured] ₦37,905.56; average over 20 trading days (source: ngnmarket, 2026-12-31)
+- Average value traded per day: 0/3 [measured] ₦47,588.39; average over 20 trading days (source: ngnmarket, 2027-01-01)
 - Free float at least 20% of shares: 1/1 [measured] 99.5%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -116,12 +116,12 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-
 | 3-month return | n/a (needs 91 days of history) |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | n/a (needs 50 trading days, have 24) |
-| 200-day average price | n/a (needs 200 trading days, have 24) |
+| 50-day average price | n/a (needs 50 trading days, have 25) |
+| 200-day average price | n/a (needs 200 trading days, have 25) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 100 |
 | Volatility (yearly) | 0.0% |
 | Largest fall from a high | 0.0% |
-| Average value traded per day | ₦37,905.56 |
+| Average value traded per day | ₦47,588.39 |
 | Support / resistance (recent low / high) | ₦79.40 / ₦79.40 |
 
 ## Dividends
@@ -169,7 +169,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 - Valuation and margin of safety: Enterprise value / EBITDA ('EV / EBITDA' not collected)
 - Valuation and margin of safety: Margin of safety vs base value (no intrinsic value estimate)
 - Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
-- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 24)
+- Market sentiment and technical analysis: Price above 50-day average (needs 50 trading days, have 25)
 - Market sentiment and technical analysis: 3-month price trend positive (needs 91 days of history)
 - Market sentiment and technical analysis: MACD momentum positive (needs 35 trading days)
 - Market sentiment and technical analysis: Trading volume rising (needs 40 days of volume)

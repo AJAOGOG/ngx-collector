@@ -1,6 +1,6 @@
 # ZENITHBANK: Zenith Bank Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-18 to 2027-01-01 (75 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -9,11 +9,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | **Investment score** | **64 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
-| Current share price | ₦111.00 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦111.00 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦102.60 |
 | Margin of safety | -7.6% (price above value) |
 | Dividends, last 12 months | ₦10.25 per share (yield 9.2%) |
-| Portfolio fit (dividend + growth goal) | 7 / 10: income 1/4 (yield 9.2% is 0.43x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 44.5%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦2.31 billion a day) |
+| Portfolio fit (dividend + growth goal) | 7 / 10: income 1/4 (yield 9.2% is 0.43x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 44.5%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦2.29 billion a day) |
 | P/E vs peers | 4.8 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -67,10 +67,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Valuation and margin of safety** (9.0/20)
 
-- Price / earnings vs sector peers: 3/4 [measured] 0.90x the peer median; P/E 4.8 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 3/4 [measured] 0.90x the peer median; P/E 4.8 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2027-01-01)
+- Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 3/4 [measured] 9.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Price/book vs what its return on equity justifies: 0/4 [measured] 1.58x; price/book 0.90 vs 0.57 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price/book vs what its return on equity justifies: 0/4 [measured] 1.58x; price/book 0.90 vs 0.57 justified by ROE (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Margin of safety vs base value: 1/6 [measured] -7.6% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (5.9/10)
@@ -103,16 +103,16 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 1/1 [measured] 0.8% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 73 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 0/1 [measured] -17.5% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 1/1 [measured] +1.22; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 0/1 [measured] -19.2%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 1/1 [measured] 1.0% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 99 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 0/1 [measured] -17.5% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 1/1 [measured] +1.26; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 0/1 [measured] -21.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (4.0/5)
 
-- Price volatility: 1/1 [measured] 26.7%; annualised, from 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 0/1 [measured] -25.3%; over 74 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 1/1 [measured] 26.5%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 0/1 [measured] -25.3%; over 75 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free to pay dividends (no CBN or legal hold): 2/2 [reported figure] yes: Declared a N1.50 interim dividend for 2026 (up 20%) after paying for FY2025. (source: research/bank notes, 2026-12-10)
   - Source: [Zenith Bank H1 2026 interim dividend (Nairametrics)](https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/) (2026-10-10)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance or legal red flag found; dividends were paid for 2025.
@@ -120,7 +120,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 **Liquidity and ownership structure** (4.0/5)
 
-- Average value traded per day: 3/3 [measured] ₦2.31 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 3/3 [measured] ₦2.29 billion; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 1/1 [measured] 84.9%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0/1 [research] missing: no research notes yet
 
@@ -128,17 +128,17 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Measure | Value |
 |---|---|
-| 1-month return | 8.8% |
+| 1-month return | 7.8% |
 | 3-month return | -17.5% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦110.15 |
-| 200-day average price | n/a (needs 200 trading days, have 74) |
-| RSI (14 days; above 70 hot, below 30 oversold) | 73 |
-| Volatility (yearly) | 26.7% |
+| 50-day average price | ₦109.95 |
+| 200-day average price | n/a (needs 200 trading days, have 75) |
+| RSI (14 days; above 70 hot, below 30 oversold) | 99 |
+| Volatility (yearly) | 26.5% |
 | Largest fall from a high | -25.3% |
-| Average value traded per day | ₦2.31 billion |
-| Support / resistance (recent low / high) | ₦102.00 / ₦134.70 |
+| Average value traded per day | ₦2.29 billion |
+| Support / resistance (recent low / high) | ₦102.00 / ₦129.00 |
 
 ## Dividends
 

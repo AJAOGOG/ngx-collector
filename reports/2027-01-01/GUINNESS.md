@@ -1,17 +1,17 @@
 # GUINNESS: Guinness Nigeria Plc
 
-Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-17 to 2026-12-31 (75 trading days). Sector: CONSUMER GOODS.
+Report date: **2027-01-01**. Price data up to 2027-01-01; price history 2026-09-17 to 2027-01-01 (76 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
 | **Investment score** | **45 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
-| Current share price | ₦399.90 (source: ngnmarket, 2026-12-31) |
+| Current share price | ₦399.90 (source: ngnmarket, 2027-01-01) |
 | Estimated value (base case) | ₦187.92 |
 | Margin of safety | -53.0% (price above value) |
 | Dividends, last 12 months | ₦16.00 per share (yield 4.0%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 4.0% is 0.19x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦73.03 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 4.0% is 0.19x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦61.18 million a day) |
 | P/E vs peers | 21.1 vs 11.8 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -64,10 +64,10 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.79x the peer median; P/E 21.1 vs 11.8 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Price / book: 0/2 [measured] 13.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 0/4 [measured] 1.79x the peer median; P/E 21.1 vs 11.8 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2027-01-01)
+- Price / book: 0/2 [measured] 13.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Dividend yield: 1/4 [measured] 4.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
-- Free cash flow yield: 0/2 [measured] -1.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Free cash flow yield: 0/2 [measured] -1.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2027-01-01)
 - Enterprise value / EBITDA: 0/2 [measured] 10.5x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Margin of safety vs base value: 0/6 [measured] -53.0% (source: this report's valuation, 2027-01-01)
 
@@ -100,16 +100,16 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Market sentiment and technical analysis** (2.0/5)
 
-- Price above 50-day average: 0/1 [measured] -3.5% (source: ngnmarket, stockanalysis, 2026-12-31)
-- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2026-12-31)
-- 3-month price trend positive: 1/1 [measured] 3.9% (source: ngnmarket, stockanalysis, 2026-12-31)
-- MACD momentum positive: 0/1 [measured] -1.34; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2026-12-31)
-- Trading volume rising: 1/1 [measured] 184.7%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price above 50-day average: 0/1 [measured] -3.4% (source: ngnmarket, stockanalysis, 2027-01-01)
+- RSI not overbought or collapsing (35-70): 0/1 [measured] 0 (source: ngnmarket, stockanalysis, 2027-01-01)
+- 3-month price trend positive: 1/1 [measured] 3.9% (source: ngnmarket, stockanalysis, 2027-01-01)
+- MACD momentum positive: 0/1 [measured] -1.09; MACD line minus signal line (positive = upward momentum) (source: ngnmarket, stockanalysis, 2027-01-01)
+- Trading volume rising: 1/1 [measured] 56.8%; last 20 days vs the 20 before (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Risk assessment** (5.0/5)
 
-- Price volatility: 1/1 [measured] 19.2%; annualised, from 75 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
-- Largest fall from a high: 1/1 [measured] -5.5%; over 75 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Price volatility: 1/1 [measured] 19.1%; annualised, from 76 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
+- Largest fall from a high: 1/1 [measured] -5.5%; over 76 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Interest cover: 1/1 [measured] 8.7x; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Altman Z-score (distress test; above 3 is safe): 1/1 [measured] 4.87; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - Red flags: governance, legal, regulatory (research): 1/1 [research] No governance, legal or regulatory red flag found in these sources.
@@ -117,7 +117,7 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 
 **Liquidity and ownership structure** (3.5/5)
 
-- Average value traded per day: 2/3 [measured] ₦73.03 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2026-12-31)
+- Average value traded per day: 2/3 [measured] ₦61.18 million; average over 20 trading days (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free float at least 20% of shares: 1/1 [measured] 29.1%; shares free to trade / all shares (source: stockanalysis_fin, 2026-12-29)
 - Ownership and free float (research): 0.5/1 [research] Tolaram owns 58.02% since 2024, leaving about 42% for others.
   - Source: [Tolaram completes acquisition of Guinness Nigeria, announces new board (ThisDay)](https://www.thisdaylive.com/2024/10/01/tolaram-completes-acquisition-of-guinness-nigeria-announces-new-board/) (2024-10-01)
@@ -130,13 +130,13 @@ Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-
 | 3-month return | 3.9% |
 | 6-month return | n/a (needs 182 days of history) |
 | 1-year return | n/a (needs 365 days of history) |
-| 50-day average price | ₦414.26 |
-| 200-day average price | n/a (needs 200 trading days, have 75) |
+| 50-day average price | ₦413.80 |
+| 200-day average price | n/a (needs 200 trading days, have 76) |
 | RSI (14 days; above 70 hot, below 30 oversold) | 0 |
-| Volatility (yearly) | 19.2% |
+| Volatility (yearly) | 19.1% |
 | Largest fall from a high | -5.5% |
-| Average value traded per day | ₦73.03 million |
-| Support / resistance (recent low / high) | ₦384.80 / ₦423.00 |
+| Average value traded per day | ₦61.18 million |
+| Support / resistance (recent low / high) | ₦399.90 / ₦423.00 |
 
 ## Dividends
 
