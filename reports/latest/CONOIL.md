@@ -1,29 +1,29 @@
 # CONOIL: Conoil Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: OIL AND GAS.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: OIL AND GAS.
 
 | | |
 |---|---|
-| **Investment score** | **32 / 100** |
+| **Investment score** | **31 / 100** |
 | Points that could be checked | 97 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦187.20 (source: ngnmarket, 2026-12-31) |
-| Estimated value (base case) | ₦83.86 |
-| Margin of safety | -55.2% (price above value) |
+| Estimated value (base case) | ₦75.15 |
+| Margin of safety | -59.9% (price above value) |
 | Dividends, last 12 months | ₦2.00 per share (yield 1.1%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 11.9%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦7.46 million a day) |
-| P/E vs peers | 21.7 vs 18.4 median of the Oil And Gas group |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth -7.2%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦7.46 million a day) |
+| P/E vs peers | 21.7 vs 16.4 median of the Oil And Gas group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦44.59 | -76.2% | earnings ₦8.61 x 9.4 P/E (bear of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦83.86 | -55.2% | earnings ₦8.61 x 18.4 P/E (base of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦97.86 | -47.7% | earnings ₦8.61 x 21.4 P/E (bull of Oil And Gas peer group, 6 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦43.45 | -76.8% | earnings ₦8.61 x 9.1 P/E (bear of Oil And Gas peer group, 7 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦75.15 | -59.9% | earnings ₦8.61 x 16.4 P/E (base of Oil And Gas peer group, 7 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦96.61 | -48.4% | earnings ₦8.61 x 21.1 P/E (bull of Oil And Gas peer group, 7 stocks) averaged with dividend ₦2.00 growing 0.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦71.28 (15% under base value); strong value below ₦58.70 (30% under).  
+**Entry price range (guide):** buy below ₦63.88 (15% under base value); strong value below ₦52.61 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -33,14 +33,14 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 6.7 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 8.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 1.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 4.1 / 10 | 8 of 10 |
+| Management, governance and capital allocation | 5.1 / 10 | 8 of 10 |
 | Industry and competitive positioning | 3.0 / 10 | 10 of 10 |
-| Growth prospects and catalysts | 2.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 0.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **31.8 / 100** | **97 of 100** |
+| **Total** | **30.8 / 100** | **97 of 100** |
 
 ### Why each score
 
@@ -63,19 +63,19 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 1/4 [measured] 1.18x the peer median; P/E 21.7 vs 18.4 median of the Oil And Gas peer group, 6 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 1/4 [measured] 1.33x the peer median; P/E 21.7 vs 16.4 median of the Oil And Gas peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 2.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] -4.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] 8.2x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -55.2% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -59.9% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (4.1/10)
+**Management, governance and capital allocation** (5.1/10)
 
 - Management track record and governance (research): 1.1/4 [research] Borrowings rose 18% to N64.80bn, net debt N55.71bn, operating cash flow only N274.81m in nine months. FY2025 accounts were filed in June 2026.
   - Source: [Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)](https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/) (2026-11-03)
   - Source: [Conoil Plc year-end financial statement for 2025, filed June 2026 (NGX)](https://doclib.ngxgroup.com/Financial_NewsDocs/47162_CONOIL_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2025_FINANCIAL_STATEMENTS_JUNE_2026.pdf) (2026-06)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +16.8 points; ROIC 24.1% minus cost of capital (WACC) 7.2% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -85,10 +85,10 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 - Industry outlook and market position (research): 3/10 [research] Fuel retail with gross margin around 9%.
   - Source: [Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)](https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/) (2026-11-03)
 
-**Growth prospects and catalysts** (2.0/10)
+**Growth prospects and catalysts** (0.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] -24.0%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
-- Dividend per share growth (3-year, yearly): 2/3 [measured] 11.9%; 2022 total ₦2.50 to 2025 total ₦3.50 per share (source: stockanalysis, 2025)
+- Dividend per share growth (3-year, yearly): 0/3 [measured] -7.2%; 2023 total ₦2.50 to 2026 total ₦2.00 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 0/3 [research] None found.
   - Source: [Conoil's pre-tax profit rises 218.9% to N5.98 billion in nine months of 2026 (Nairametrics)](https://nairametrics.com/2026/11/03/conoils-pre-tax-profit-rises-218-9-to-n5-98-billion-in-nine-months-of-2026/) (2026-11-03)
 
@@ -146,7 +146,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | 2023 | ₦2.50 |
 | 2022 | ₦2.50 |
 
-Source: stockanalysis. 3-year dividend growth: 11.9%. Payout ratio: 23.2%.
+Source: stockanalysis. 3-year dividend growth: -7.2%. Payout ratio: 23.2%.
 
 ## Investment thesis
 
@@ -167,7 +167,7 @@ Source: stockanalysis. 3-year dividend growth: 11.9%. Payout ratio: 23.2%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 9.4/18.4/21.4: lower quartile, median and upper quartile of the Oil And Gas peer group, 6 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 9.1/16.4/21.1: lower quartile, median and upper quartile of the Oil And Gas peer group, 7 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 0.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

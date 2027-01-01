@@ -1,6 +1,6 @@
 # VITAFOAM: Vitafoam Nigeria Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONSUMER GOODS.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Estimated value (base case) | ₦123.88 |
 | Margin of safety | -7.6% (price above value) |
 | Dividends, last 12 months | ₦8.30 per share (yield 6.2%) |
-| Portfolio fit (dividend + growth goal) | 7 / 10: income 1/4 (yield 6.2% is 0.29x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 33.3%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦87.32 million a day) |
+| Portfolio fit (dividend + growth goal) | 7 / 10: income 1/4 (yield 6.2% is 0.29x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 59.8%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦87.32 million a day) |
 | P/E vs peers | 10.1 vs 11.8 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -66,17 +66,17 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.86x the peer median; P/E 10.1 vs 11.8 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 4.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 2/4 [measured] 6.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 2/4 [measured] 6.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 2/2 [measured] 11.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 1/2 [measured] 5.5x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 1/6 [measured] -7.6% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 1/6 [measured] -7.6% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (8.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Turned a 2024 loss into a record profit and cut loans from N9.3bn to N3.3bn. Paid a N3 dividend plus a 1-for-5 bonus issue (approved at the 64th AGM). Management and ownership details were not found in the sources read.
   - Source: [Vitafoam shareholders approve N3.75bn dividend (Nairametrics)](https://nairametrics.com/2026/03/06/vitafoam-shareholders-approve-n3-75-billion-dividend-payout/) (2026-03-06)
   - Source: [Nairametrics Q2 2026](https://nairametrics.com/2026/04/29/vitafoams-pre-tax-profit-soars-48-to-n8-1-billion-in-q2-2026/) (2026-04-29)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +52.9 points; ROIC 63.0% minus cost of capital (WACC) 10.1% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 33.3%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -89,7 +89,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 **Growth prospects and catalysts** (8.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 71.7%; FY2023 to FY2026 (source: stockanalysis_fin, FY2026)
-- Dividend per share growth (3-year, yearly): 3/3 [measured] 33.3%; 2023 total ₦1.27 to 2026 total ₦3.00 per share (source: stockanalysis, 2026)
+- Dividend per share growth (3-year, yearly): 3/3 [measured] 59.8%; 2024 total ₦1.30 to 2027 total ₦5.30 per share (source: stockanalysis, 2027)
 - Upcoming catalysts (research): 1/3 [research] Mostly margin recovery and price increases; no major expansion project found. FY2026 results are due around December 2026.
 
 **Macroeconomic exposure** (2.0/5)
@@ -147,7 +147,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | 2022 | ₦1.25 |
 | 2021 | ₦0.58 |
 
-Source: stockanalysis. 3-year dividend growth: 33.3%. Payout ratio: 18.9%.
+Source: stockanalysis. 3-year dividend growth: 59.8%. Payout ratio: 18.9%.
 
 **Upcoming:** ₦5.30 per share. Qualification (ex) date 2027-02-15, record date 2027-02-15, payment 2027-03-04. To qualify you must own the shares before the ex date.
 

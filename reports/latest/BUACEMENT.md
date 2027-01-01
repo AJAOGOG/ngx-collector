@@ -1,6 +1,6 @@
 # BUACEMENT: BUA Cement Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: INDUSTRIAL GOODS.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: INDUSTRIAL GOODS.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 2/4 [measured] 1.07x the peer median; P/E 18.6 vs 17.4 median of the Industrial Goods peer group, 7 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 12.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 1/4 [measured] 3.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 1/4 [measured] 3.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] 3.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] 13.0x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -34.1% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -34.1% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Margins widened sharply and net finance costs fell to N8.97bn from N46.15bn. Minus: external debt rose 24.73% to N656.85bn, and 9M dividends paid (N338.64bn) exceeded operating cash flow (N304.54bn).
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/) (2026-10-30)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +45.6 points; ROIC 48.6% minus cost of capital (WACC) 3.0% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 95.8%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

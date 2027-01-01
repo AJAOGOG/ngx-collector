@@ -1,6 +1,6 @@
 # FCMB: FCMB Group Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -10,10 +10,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦13.45 (source: ngnmarket, 2026-12-31) |
-| Estimated value (base case) | ₦16.28 |
-| Margin of safety | 21.1% (price below value) |
+| Estimated value (base case) | ₦15.82 |
+| Margin of safety | 17.6% (price below value) |
 | Dividends, last 12 months | ₦0.35 per share (yield 2.6%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 2.6% is 0.12x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 40.1%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦404.11 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 2.6% is 0.12x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 11.9%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦404.11 million a day) |
 | P/E vs peers | 2.9 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -21,11 +21,11 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦14.02 | 4.2% | earnings ₦4.62 x 4.3 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.06 P/B justified by 27.9% ROE (5.0% growth) |
-| Base | ₦16.28 | 21.1% | earnings ₦4.62 x 5.4 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.08 P/B justified by 27.9% ROE (10.0% growth) |
-| Bull | ₦18.35 | 36.5% | earnings ₦4.62 x 6.3 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.12 P/B justified by 27.9% ROE (15.0% growth) |
+| Bear | ₦13.88 | 3.2% | earnings ₦4.62 x 4.3 P/E (bear of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 5.9% a year for 5 years, then 5.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.06 P/B justified by 27.9% ROE (5.0% growth) |
+| Base | ₦15.82 | 17.6% | earnings ₦4.62 x 5.4 P/E (base of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 11.9% a year for 5 years, then 10.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.08 P/B justified by 27.9% ROE (10.0% growth) |
+| Bull | ₦17.98 | 33.7% | earnings ₦4.62 x 6.3 P/E (bull of Banks peer group, 12 stocks) averaged with dividend ₦0.35 growing 17.8% a year for 5 years, then 15.0%, discounted at 26.5% averaged with book value ₦18.70 x 1.12 P/B justified by 27.9% ROE (15.0% growth) |
 
-**Entry price range (guide):** buy below ₦13.84 (15% under base value); strong value below ₦11.40 (30% under).  
+**Entry price range (guide):** buy below ₦13.45 (15% under base value); strong value below ₦11.07 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -35,9 +35,9 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Business quality and competitive advantage | 9.4 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 10.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 15.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 4.7 / 10 | 10 of 10 |
+| Management, governance and capital allocation | 5.7 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
-| Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 7.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
 | Risk assessment | 3.0 / 5 | 5 of 5 |
@@ -69,17 +69,17 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.54x the peer median; P/E 2.9 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 2/2 [measured] 0.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 2.6%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Price/book vs what its return on equity justifies: 4/4 [measured] 0.66x; price/book 0.72 vs 1.08 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Margin of safety vs base value: 5/6 [measured] 21.1% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 5/6 [measured] 17.6% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (4.7/10)
+**Management, governance and capital allocation** (5.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Raised about N227bn of capital in Q1 2026 (CAR 24.6%). Did not announce a 2025 dividend after impairments doubled. Results deadlines were extended.
   - Source: [FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)](https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/) (2026-11-20)
   - Source: [Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
   - Source: [FCMB Group extends deadline for release of Q3 2026 financial results (Nairametrics)](https://nairametrics.com/2026/09/26/fcmb-group-extends-deadline-for-release-of-q3-2026-financial-results/) (2026-09-26)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on equity above the required return: 1/2 [measured] +1.4 points; ROE 27.9% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-29)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 7.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 33.4%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -89,10 +89,10 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Industry outlook and market position (research): 6/10 [research] Sector recapitalised; asset quality under pressure after forbearance ended.
   - Source: [Nestoil's bad debt triggers dividend freeze for 3 major Nigerian banks (Nairametrics)](https://nairametrics.com/2026/05/03/nestoils-bad-debt-triggers-dividend-freeze-for-3-major-nigerian-banks/) (2026-05-03)
 
-**Growth prospects and catalysts** (8.0/10)
+**Growth prospects and catalysts** (7.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 36.8%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
-- Dividend per share growth (3-year, yearly): 3/3 [measured] 40.1%; 2022 total ₦0.20 to 2025 total ₦0.55 per share (source: stockanalysis, 2025)
+- Dividend per share growth (3-year, yearly): 2/3 [measured] 11.9%; 2023 total ₦0.25 to 2026 total ₦0.35 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 1/3 [research] Profit recovery could restore dividends; no date given.
   - Source: [FCMB's 9M 2026 pre-tax profit jumps 103% to N272.8 billion, beats Q3 forecast (Nairametrics)](https://nairametrics.com/2026/11/20/fcmbs-9m-2026-pre-tax-profit-jumps-103-to-n272-8-billion-beats-q3-forecast/) (2026-11-20)
 
@@ -151,7 +151,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | 2023 | ₦0.25 |
 | 2022 | ₦0.20 |
 
-Source: stockanalysis. 3-year dividend growth: 40.1%. Payout ratio: 7.6%.
+Source: stockanalysis. 3-year dividend growth: 11.9%. Payout ratio: 7.6%.
 
 ## Investment thesis
 
@@ -176,7 +176,7 @@ _Analyst price target published by stockanalysis.com: ₦16.04 (third-party esti
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull 4.3/5.4/6.3: lower quartile, median and upper quartile of the Banks peer group, 12 stocks on the collected prices and earnings (measured, changes daily).
-- Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
+- Dividend model: near-term growth 11.9% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
 - Bank model: a third method, book value x the price/book justified by return on equity ((ROE - growth) / (required return - growth)), is averaged in. It is skipped when ROE is not above the growth rate.

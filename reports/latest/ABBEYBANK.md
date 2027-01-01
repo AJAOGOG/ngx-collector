@@ -1,6 +1,6 @@
 # ABBEYBANK: Abbey Mortgage Bank Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Estimated value (base case) | ₦0.99 |
 | Margin of safety | -85.5% (price above value) |
 | Dividends, last 12 months | ₦0.12 per share (yield 1.8%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.8% is 0.08x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦440.52 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.8% is 0.08x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦440.52 million a day) |
 | P/E vs peers | 68.0 vs 8.7 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 7.84x the peer median; P/E 68.0 vs 8.7 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 3.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 1.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] -13.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -85.5% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -85.5% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (2.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Raised N61.93bn of new capital (equity N73.76bn) and beat its own Q3 forecast by 77.58%.
   - Source: [Abbey Bank's 9M pre-tax profit hits N3.23 billion, beats Q3 forecast by 77.58% (Nairametrics)](https://nairametrics.com/2026/11/04/abbey-banks-9m-pre-tax-profit-hits-n3-23-billion-beats-q3-forecast-by-77-58/) (2026-11-04)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 215.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)

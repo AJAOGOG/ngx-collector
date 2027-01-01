@@ -1,6 +1,6 @@
 # CHAMPION: Champion Breweries Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONSUMER GOODS.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Estimated value (base case) | ₦0.63 |
 | Margin of safety | -93.1% (price above value) |
 | Dividends, last 12 months | ₦0.07 per share (yield 0.8%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 0.8% is 0.04x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦18.20 million a day) |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 0.8% is 0.04x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 1/2 (average ₦18.20 million a day) |
 | P/E vs peers | 130.0 vs 11.8 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 11.06x the peer median; P/E 130.0 vs 11.8 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 1/2 [measured] 2.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 0.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 0.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] 3.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] 15.3x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -93.1% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -93.1% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Debt-funded deal: finance costs rose to N7.25bn and cash fell 94% to N2.88bn; borrowings cut to N38.17bn.
   - Source: [Champion Breweries 9M 2026 pre-tax profit drops to N917.52 million as finance costs surge (Nairametrics)](https://nairametrics.com/2026/11/04/champion-breweries-9m-2026-pre-tax-profit-drops-to-n917-52-million-as-finance-costs-surge/) (2026-11-04)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +1.9 points; ROIC 11.2% minus cost of capital (WACC) 9.2% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 21.3%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 24.5%; as published by the source (source: stockanalysis_fin, 2026-12-29)

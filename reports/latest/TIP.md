@@ -1,6 +1,6 @@
 # TIP: The Initiates Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Estimated value (base case) | ₦18.51 |
 | Margin of safety | -30.2% (price above value) |
 | Dividends, last 12 months | ₦0.50 per share (yield 1.9%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.9% is 0.09x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦59.76 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.9% is 0.09x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦59.76 million a day) |
 | P/E vs peers | 9.6 vs 12.2 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.79x the peer median; P/E 9.6 vs 12.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 2.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 2/2 [measured] 10.4%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 1/2 [measured] 5.6x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -30.2% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -30.2% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (5.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Paid 50 kobo of dividends in 2026 (30k final, 20k interim); raised its Uganda stake to 55% from internal cash.
   - Source: [The Initiates Plc returns 20 kobo interim dividend, taking 2026 cash returns to 50 kobo ahead of final dividend (Nairametrics)](https://nairametrics.com/2026/09/04/the-initiates-plc-returns-20-kobo-interim-dividend-taking-2026-cash-returns-to-50-kobo-ahead-of-final-dividend/) (2026-09-04)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +54.5 points; ROIC 60.6% minus cost of capital (WACC) 6.1% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 18.2%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 93.0%; as published by the source (source: stockanalysis_fin, 2026-12-29)

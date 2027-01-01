@@ -1,17 +1,17 @@
 # IKEJAHOTEL: Ikeja Hotel Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **56 / 100** |
+| **Investment score** | **57 / 100** |
 | Points that could be checked | 94 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦42.00 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦42.60 |
 | Margin of safety | 1.4% (price below value) |
 | Dividends, last 12 months | ₦0.36 per share (yield 0.9%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 0.9% is 0.04x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 68.7%); reliability 0/2 (3 of 5 years paid); tradeable 1/2 (average ₦7.65 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 0.9% is 0.04x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 68.7%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦7.65 million a day) |
 | P/E vs peers | 6.3 vs 12.2 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -33,14 +33,14 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 10.5 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 12.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 10.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 6.3 / 10 | 10 of 10 |
+| Management, governance and capital allocation | 7.3 / 10 | 10 of 10 |
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 4.0 / 10 | 6 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 1.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **55.8 / 100** | **94 of 100** |
+| **Total** | **56.8 / 100** | **94 of 100** |
 
 ### Why each score
 
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.52x the peer median; P/E 6.3 vs 12.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 1/2 [measured] 1.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 0.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 0.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 1/2 [measured] 9.5%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 1/2 [measured] 4.8x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 3/6 [measured] 1.4% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 3/6 [measured] 1.4% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (6.3/10)
+**Management, governance and capital allocation** (7.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Loans to related parties fell; costs rising twice as fast as revenue.
   - Source: [Ikeja Hotel 9M profit rises 14.2% to N5.31bn as finance income lifts earnings (NGN Market)](https://ngnmarket.com/blog/ikeja-hotel-9m-profit-rises-14-2-to-n5-31bn-as-finance-income-lifts-earnings) (2026-10-27)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +106.8 points; ROIC 108.7% minus cost of capital (WACC) 1.9% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 9.0%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -18.7%; as published by the source (source: stockanalysis_fin, 2026-12-29)

@@ -1,29 +1,29 @@
 # TRANSCORP: Transnational Corporation Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONGLOMERATES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONGLOMERATES.
 
 | | |
 |---|---|
-| **Investment score** | **68 / 100** |
+| **Investment score** | **69 / 100** |
 | Points that could be checked | 94 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦33.40 (source: ngnmarket, 2026-12-31) |
-| Estimated value (base case) | ₦56.34 |
-| Margin of safety | 68.7% (price below value) |
+| Estimated value (base case) | ₦55.42 |
+| Margin of safety | 65.9% (price below value) |
 | Dividends, last 12 months | ₦2.00 per share (yield 6.0%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 6.0% is 0.28x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 115.4%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦590.98 million a day) |
-| P/E vs peers | 4.5 vs 12.2 median of the Conglomerates group |
+| Portfolio fit (dividend + growth goal) | 7 / 10: income 1/4 (yield 6.0% is 0.28x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 115.4%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦590.98 million a day) |
+| P/E vs peers | 4.5 vs 12.0 median of the Conglomerates group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦32.25 | -3.4% | earnings ₦7.39 x 7.0 P/E (bear of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦56.34 | 68.7% | earnings ₦7.39 x 12.2 P/E (base of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦90.44 | 170.8% | earnings ₦7.39 x 20.6 P/E (bull of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks) averaged with dividend ₦2.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦32.30 | -3.3% | earnings ₦7.39 x 7.0 P/E (bear of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 74 stocks) averaged with dividend ₦2.00 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦55.42 | 65.9% | earnings ₦7.39 x 12.0 P/E (base of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 74 stocks) averaged with dividend ₦2.00 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦90.32 | 170.4% | earnings ₦7.39 x 20.6 P/E (bull of whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 74 stocks) averaged with dividend ₦2.00 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦47.89 (15% under base value); strong value below ₦39.44 (30% under).  
+**Entry price range (guide):** buy below ₦47.11 (15% under base value); strong value below ₦38.79 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -33,14 +33,14 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 8.4 / 15 | 12 of 15 |
 | Financial strength and earnings quality | 13.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 16.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 6.9 / 10 | 9 of 10 |
+| Management, governance and capital allocation | 7.9 / 10 | 9 of 10 |
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
-| **Total** | **68.3 / 100** | **94 of 100** |
+| **Total** | **69.3 / 100** | **94 of 100** |
 
 ### Why each score
 
@@ -63,19 +63,19 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (16.0/20)
 
-- Price / earnings vs sector peers: 4/4 [measured] 0.37x the peer median; P/E 4.5 vs 12.2 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 4/4 [measured] 0.38x the peer median; P/E 4.5 vs 12.0 median of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 74 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 1/4 [measured] 6.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 1/4 [measured] 6.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 2/2 [measured] 32.1%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 2/2 [measured] 2.7x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 6/6 [measured] 68.7% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 6/6 [measured] 65.9% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (6.9/10)
+**Management, governance and capital allocation** (7.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Cost control lifted margins; cash doubled to N45.9bn; interim dividend declared for H1 2026. Hotels PAT +5%.
   - Source: [Transcorp Group delivers N111.4 billion profit before tax in 9M 2026 (Nairametrics)](https://nairametrics.com/2026/10/28/transcorp-group-delivers-₦111-4-billion-profit-before-tax-in-9m-2026-expands-margins-and-strengthens-balance-sheet/) (2026-10-28)
   - Source: [Transcorp Group posts N241.5bn revenue, N75.9bn PBT, declares interim dividend (Nairametrics)](https://nairametrics.com/2026/07/24/hy-results-transcorp-group-posts-n241-5bn-revenue-n75-9bn-pbt-declares-interim-dividend/) (2026-07-24)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +20.0 points; ROIC 24.5% minus cost of capital (WACC) 4.5% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 18.7%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -167,7 +167,7 @@ Source: stockanalysis. 3-year dividend growth: 115.4%. Payout ratio: 5.6%.
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.0/12.0/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 3 usable P/E in Conglomerates, fewer than needed), 74 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

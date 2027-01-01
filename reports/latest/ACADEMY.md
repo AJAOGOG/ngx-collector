@@ -1,17 +1,17 @@
 # ACADEMY: ACADEMY
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **9 / 100** |
+| **Investment score** | **8 / 100** |
 | Points that could be checked | 56 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 56 of 100 points could be checked (need 70)) |
 | Current share price | ₦4.95 (source: ngnmarket, 2026-12-31) |
-| Estimated value (base case) | ₦0.99 |
-| Margin of safety | -80.0% (price above value) |
+| Estimated value (base case) | ₦0.58 |
+| Margin of safety | -88.2% (price above value) |
 | Dividends, last 12 months | ₦0.10 per share (yield 2.0%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 2.0% is 0.09x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 21.6%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦938,344.78 a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 2.0% is 0.09x the T-bill yield 21.5%); income growth 1/2 (3-year dividend growth 6.3%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦938,344.78 a day) |
 | P/E vs peers | n/a (company made a loss or earnings missing) vs 12.2 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -19,11 +19,11 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦0.59 | -88.0% | dividend ₦0.10 growing 10.8% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦0.99 | -80.0% | dividend ₦0.10 growing 21.6% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦1.42 | -71.3% | dividend ₦0.10 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦0.46 | -90.8% | dividend ₦0.10 growing 3.1% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦0.58 | -88.2% | dividend ₦0.10 growing 6.3% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦0.81 | -83.6% | dividend ₦0.10 growing 9.4% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦0.84 (15% under base value); strong value below ₦0.69 (30% under).  
+**Entry price range (guide):** buy below ₦0.50 (15% under base value); strong value below ₦0.41 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -33,14 +33,14 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 0.0 / 15 | 6 of 15 |
 | Financial strength and earnings quality | 0.0 / 15 | 13 of 15 |
 | Valuation and margin of safety | 0.0 / 20 | 16 of 20 |
-| Management, governance and capital allocation | 2.0 / 10 | 5 of 10 |
+| Management, governance and capital allocation | 3.0 / 10 | 5 of 10 |
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
-| Growth prospects and catalysts | 3.0 / 10 | 3 of 10 |
+| Growth prospects and catalysts | 1.0 / 10 | 3 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
 | Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 0.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 4 of 5 |
-| **Total** | **9.0 / 100** | **56 of 100** |
+| **Total** | **8.0 / 100** | **56 of 100** |
 
 ### Why each score
 
@@ -64,15 +64,15 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
 - Price / book: 0/2 [measured] 3.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 2.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 2.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] -16.0%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] 24.4x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -80.0% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -88.2% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (2.0/10)
+**Management, governance and capital allocation** (3.0/10)
 
 - Management track record and governance (research): 0/4 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -7.4 points; ROIC -3.3% minus cost of capital (WACC) 4.1% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 1/1 [measured] -76.9%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -81,10 +81,10 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Industry outlook and market position (research): 0/10 [research] missing: no research notes yet
 
-**Growth prospects and catalysts** (3.0/10)
+**Growth prospects and catalysts** (1.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: 'Earnings Per Share' was zero or negative, growth rate not meaningful
-- Dividend per share growth (3-year, yearly): 3/3 [measured] 21.6%; 2022 total ₦0.08 to 2025 total ₦0.15 per share (source: stockanalysis, 2025)
+- Dividend per share growth (3-year, yearly): 1/3 [measured] 6.3%; 2023 total ₦0.08 to 2026 total ₦0.10 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 0/3 [research] missing: no research notes yet
 
 **Macroeconomic exposure** (0.0/5)
@@ -139,7 +139,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | 2023 | ₦0.08 |
 | 2022 | ₦0.08 |
 
-Source: stockanalysis. 3-year dividend growth: 21.6%. Payout ratio: n/a ('Payout Ratio' not collected).
+Source: stockanalysis. 3-year dividend growth: 6.3%. Payout ratio: n/a ('Payout Ratio' not collected).
 
 ## Investment thesis
 
@@ -161,7 +161,7 @@ _Not researched yet. This needs research notes (research/ACADEMY.yaml)._
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
 - P/E multiples bear/base/bull 7.6/12.2/15.1: lower quartile, median and upper quartile of the Services peer group, 9 stocks on the collected prices and earnings (measured, changes daily).
-- Dividend model: near-term growth 21.6% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
+- Dividend model: near-term growth 6.3% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
 

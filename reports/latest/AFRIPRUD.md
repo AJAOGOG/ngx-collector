@@ -1,17 +1,17 @@
 # AFRIPRUD: Africa Prudential Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **34 / 100** |
+| **Investment score** | **35 / 100** |
 | Points that could be checked | 93 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦12.00 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦6.19 |
 | Margin of safety | -48.4% (price above value) |
 | Dividends, last 12 months | ₦0.50 per share (yield 4.2%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 40.9%); reliability 1/2 (4 of 5 years paid); tradeable 1/2 (average ₦14.09 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 2/2 (5 of 5 years paid); tradeable 1/2 (average ₦14.09 million a day) |
 | P/E vs peers | 14.3 vs 8.7 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -33,14 +33,14 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 3.6 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 7.0 / 15 | 13 of 15 |
 | Valuation and margin of safety | 2.0 / 20 | 18 of 20 |
-| Management, governance and capital allocation | 3.3 / 10 | 9 of 10 |
+| Management, governance and capital allocation | 4.3 / 10 | 9 of 10 |
 | Industry and competitive positioning | 4.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 1.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 1.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 2.0 / 5 | 4 of 5 |
-| **Total** | **33.9 / 100** | **93 of 100** |
+| **Total** | **34.9 / 100** | **93 of 100** |
 
 ### Why each score
 
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] 1.65x the peer median; P/E 14.3 vs 8.7 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 3.5x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 1/2 [measured] 4.9%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -48.4% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -48.4% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (3.3/10)
+**Management, governance and capital allocation** (4.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Met the new N2.5bn minimum capital ahead of the June 2027 deadline. Staff and other costs rose about 40%.
   - Source: [Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)](https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/) (2026-10-24)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -20.2 points; ROIC -13.8% minus cost of capital (WACC) 6.4% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 85.2%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -87,7 +87,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 **Growth prospects and catalysts** (7.0/10)
 
 - Earnings per share growth (3-year, yearly): 3/4 [measured] 22.5%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
-- Dividend per share growth (3-year, yearly): 3/3 [measured] 40.9%; 2022 total ₦0.25 to 2025 total ₦0.70 per share (source: stockanalysis, 2025)
+- Dividend per share growth (3-year, yearly): 3/3 [measured] 26.0%; 2023 total ₦0.25 to 2026 total ₦0.50 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 1/3 [research] None found.
   - Source: [Africa Prudential's pre-tax profit hits N4.07 billion in 9M as interest income jumps 46% (Nairametrics)](https://nairametrics.com/2026/10/24/africa-prudentials-pre-tax-profit-hits-n4-07-billion-in-9m-as-interest-income-jumps-46/) (2026-10-24)
 
@@ -144,7 +144,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | 2023 | ₦0.25 |
 | 2022 | ₦0.25 |
 
-Source: stockanalysis. 3-year dividend growth: 40.9%. Payout ratio: 59.7%.
+Source: stockanalysis. 3-year dividend growth: 26.0%. Payout ratio: 59.7%.
 
 ## Investment thesis
 

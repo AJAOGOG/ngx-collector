@@ -1,6 +1,6 @@
 # PZ: PZ Cussons Nigeria Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONSUMER GOODS.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: CONSUMER GOODS.
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Estimated value (base case) | ₦60.73 |
 | Margin of safety | 1.2% (price below value) |
 | Dividends, last 12 months | ₦2.50 per share (yield 4.2%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 35.3%); reliability 0/2 (2 of 5 years paid); tradeable 2/2 (average ₦62.25 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.2% is 0.19x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 35.3%); reliability 0/2 (3 of 5 years paid); tradeable 2/2 (average ₦62.25 million a day) |
 | P/E vs peers | 7.5 vs 11.8 median of the Consumer Goods group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -65,17 +65,17 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.64x the peer median; P/E 7.5 vs 11.8 median of the Consumer Goods peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 3.6x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 1/4 [measured] 4.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 2/2 [measured] 11.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 1/2 [measured] 6.6x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 3/6 [measured] 1.2% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 3/6 [measured] 1.2% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (6.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Equity turned positive (N66.64bn from -N17.34bn) and the first dividend since 2022 (N2.50) was paid. Recurring operating profit +117%.
   - Source: [PZ posts N45 billion profit in 2026; test comes in 2027 without asset sales (Nairametrics)](https://nairametrics.com/2026/09/04/pz-posts-n45-billion-profit-in-2026-test-comes-in-2027-without-asset-sales/) (2026-09-04)
   - Source: [PZ grows profit by 348.7% in 2026FY, declares N2.50 dividend (ThisDay)](https://www.thisdaylive.com/2026/08/31/pz-grows-profit-by-348-7-in-2026fy-declares-n2-50-dividend/) (2026-08-31)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +54.8 points; ROIC 60.5% minus cost of capital (WACC) 5.7% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 36.8%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)

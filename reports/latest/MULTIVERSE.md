@@ -1,29 +1,29 @@
 # MULTIVERSE: MULTIVERSE
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: NATURAL RESOURCES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: NATURAL RESOURCES.
 
 | | |
 |---|---|
-| **Investment score** | **27 / 100** |
+| **Investment score** | **28 / 100** |
 | Points that could be checked | 67 / 100 (confidence: low) |
 | Classification | **Not enough data to classify** (only 67 of 100 points could be checked (need 70)) |
 | Current share price | ₦13.75 (source: ngnmarket, 2026-12-31) |
-| Estimated value (base case) | ₦3.83 |
-| Margin of safety | -72.1% (price above value) |
+| Estimated value (base case) | ₦3.77 |
+| Margin of safety | -72.6% (price above value) |
 | Dividends, last 12 months | ₦0.15 per share (yield 1.1%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 44.2%); reliability 0/2 (3 of 5 years paid); tradeable 0/2 (average ₦3.74 million a day) |
-| P/E vs peers | 28.1 vs 12.2 median of the Natural Resources group |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 44.2%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦3.74 million a day) |
+| P/E vs peers | 28.1 vs 12.0 median of the Natural Resources group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦2.19 | -84.1% | earnings ₦0.49 x 7.0 P/E (bear of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.15 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦3.83 | -72.1% | earnings ₦0.49 x 12.2 P/E (base of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.15 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦6.12 | -55.5% | earnings ₦0.49 x 20.6 P/E (bull of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks) averaged with dividend ₦0.15 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦2.20 | -84.0% | earnings ₦0.49 x 7.0 P/E (bear of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 74 stocks) averaged with dividend ₦0.15 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦3.77 | -72.6% | earnings ₦0.49 x 12.0 P/E (base of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 74 stocks) averaged with dividend ₦0.15 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦6.11 | -55.5% | earnings ₦0.49 x 20.6 P/E (bull of whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 74 stocks) averaged with dividend ₦0.15 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦3.26 (15% under base value); strong value below ₦2.68 (30% under).  
+**Entry price range (guide):** buy below ₦3.21 (15% under base value); strong value below ₦2.64 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -33,14 +33,14 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 4.0 / 15 | 6 of 15 |
 | Financial strength and earnings quality | 10.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 0.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 1.0 / 10 | 6 of 10 |
+| Management, governance and capital allocation | 2.0 / 10 | 6 of 10 |
 | Industry and competitive positioning | 0.0 / 10 | 0 of 10 |
 | Growth prospects and catalysts | 7.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 0.0 / 5 | 0 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 4 of 5 |
-| **Total** | **27.0 / 100** | **67 of 100** |
+| **Total** | **28.0 / 100** | **67 of 100** |
 
 ### Why each score
 
@@ -62,17 +62,17 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (0.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 2.29x the peer median; P/E 28.1 vs 12.2 median of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 0/4 [measured] 2.34x the peer median; P/E 28.1 vs 12.0 median of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 74 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 2.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] 0.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] 18.4x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -72.1% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -72.6% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (1.0/10)
+**Management, governance and capital allocation** (2.0/10)
 
 - Management track record and governance (research): 0/4 [research] missing: no research notes yet
-- Dividend paid in each of the last 5 years: 0/2 [measured] 3 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] -4.1 points; ROIC 8.0% minus cost of capital (WACC) 12.1% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 189.1%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -16.1%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -159,7 +159,7 @@ _Not researched yet. This needs research notes (research/MULTIVERSE.yaml)._
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.0/12.0/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Natural Resources, fewer than needed), 74 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

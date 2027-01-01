@@ -1,6 +1,6 @@
 # JAIZBANK: Jaiz Bank Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
@@ -65,9 +65,9 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 - Price / earnings vs sector peers: 0/4 [measured] 2.33x the peer median; P/E 12.5 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 4.1x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 1.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Price/book vs what its return on equity justifies: 0/4 [measured] 2.44x; price/book 4.10 vs 1.68 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Margin of safety vs base value: 0/6 [measured] -67.3% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -67.3% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (7.3/10)
 
@@ -75,7 +75,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
   - Source: [Jaiz Bank reports N31.3 billion profit in 2025 on higher investment income (Nairametrics)](https://nairametrics.com/2026/02/05/jaiz-bank-reports-n31-3-billion-profit-in-2025-on-higher-investment-income/) (2026-02-05)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
   - Source: [Jaiz Bank's assets hit N1.69tn as deposits rise to N1.52tn (ThisDay)](https://www.thisdaylive.com/2026/11/04/jaiz-banks-assets-hit-n1-69tn-as-deposits-rise-ton1-52tn/) (2026-11-04)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on equity above the required return: 2/2 [measured] +11.2 points; ROE 37.8% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-29)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 16.1%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 3.9%; as published by the source (source: stockanalysis_fin, 2026-12-29)

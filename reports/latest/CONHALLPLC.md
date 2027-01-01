@@ -1,6 +1,6 @@
 # CONHALLPLC: Consolidated Hallmark Holdings Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 4/4 [measured] 0.31x the peer median; P/E 2.7 vs 8.7 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] 1.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 2/2 [measured] 1.9x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 6/6 [measured] 73.0% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 6/6 [measured] 73.0% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (6.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Core underwriting weakened; headline profit depends on market gains.
   - Source: [Consolidated Hallmark's investment gains push H1 profit to N27.1 billion (Nairametrics)](https://nairametrics.com/2026/08/28/consolidated-hallmarks-investment-gains-push-h1-profit-to-n27-1-billion/) (2026-08-28)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +56.2 points; ROIC 63.0% minus cost of capital (WACC) 6.8% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 241.4%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.0%; as published by the source (source: stockanalysis_fin, 2026-12-29)

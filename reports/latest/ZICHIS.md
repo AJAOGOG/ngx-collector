@@ -1,6 +1,6 @@
 # ZICHIS: Zichis Agro-Allied Industries Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: AGRICULTURE.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: AGRICULTURE.
 
 | | |
 |---|---|
@@ -11,8 +11,8 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Estimated value (base case) | ₦1.33 |
 | Margin of safety | -90.5% (price above value) |
 | Dividends, last 12 months | ₦0.20 per share (yield 1.4%) |
-| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.4% is 0.07x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 1/2 (average ₦18.02 million a day) |
-| P/E vs peers | n/a (company made a loss or earnings missing) vs 12.2 median of the Agriculture group |
+| Portfolio fit (dividend + growth goal) | 1 / 10: income 0/4 (yield 1.4% is 0.07x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 1/2 (average ₦18.02 million a day) |
+| P/E vs peers | n/a (company made a loss or earnings missing) vs 12.0 median of the Agriculture group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
@@ -57,7 +57,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 - Profitable and growing profit: 0/2 [measured] missing: no net income figure
 - Debt to equity: 0/2 [measured] missing: 'Debt / Equity' not collected
 - Free cash flow margin: 0/2 [measured] missing: no 'FCF Margin' in financial statements
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-31)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2027-01-01)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] missing: needs positive net income and operating cash flow
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] missing: 'Piotroski F-Score' not collected
 
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
 - Price / book: 0/2 [measured] missing: share price / book value per share
-- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] missing: free cash flow / market value
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 0/6 [measured] -90.5% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -90.5% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (1.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Took N2.00bn of long-term debt; admin costs grew faster than revenue.
   - Source: [Zichis Agro Allied posts N478.7 million H1 2026 profit, up 448.6% YoY (Nairametrics)](https://nairametrics.com/2026/07/29/zichis-agro-allied-posts-n478-7-million-h1-2026-profit-up-448-6-yoy/) (2026-07-29)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -162,7 +162,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.0/12.0/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 74 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.

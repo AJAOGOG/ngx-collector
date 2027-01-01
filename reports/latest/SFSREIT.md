@@ -1,19 +1,19 @@
 # SFSREIT: SFS Real Estate Investment Trust
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-11-30 to 2026-12-31 (24 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-30 to 2026-12-31 (24 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
 | | |
 |---|---|
-| **Investment score** | **46 / 100** |
+| **Investment score** | **48 / 100** |
 | Points that could be checked | 89 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦418.75 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦312.85 |
 | Margin of safety | -25.3% (price above value) |
 | Dividends, last 12 months | ₦28.30 per share (yield 6.8%) |
-| Portfolio fit (dividend + growth goal) | 4 / 10: income 1/4 (yield 6.8% is 0.31x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 49.6%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦2.41 million a day) |
+| Portfolio fit (dividend + growth goal) | 5 / 10: income 1/4 (yield 6.8% is 0.31x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 49.6%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦2.41 million a day) |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
@@ -34,14 +34,14 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Business quality and competitive advantage | 7.5 / 15 | 12 of 15 |
 | Financial strength and earnings quality | 11.0 / 15 | 11 of 15 |
 | Valuation and margin of safety | 2.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 6.0 / 10 | 10 of 10 |
+| Management, governance and capital allocation | 7.0 / 10 | 10 of 10 |
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 0.0 / 5 | 1 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 0.0 / 5 | 5 of 5 |
-| **Total** | **46.5 / 100** | **89 of 100** |
+| **Total** | **47.5 / 100** | **89 of 100** |
 
 ### Why each score
 
@@ -62,14 +62,14 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 **Valuation and margin of safety** (2.0/20)
 
 - Price / net asset value (discount = margin of safety): 0/8 [measured] 1.34x; price ₦418.75 / NAV ₦312.17 per unit (book value per share (TTM) from the collected balance sheet, 2026-09-30) (source: ngnmarket, 2026-12-31)
-- Distribution yield: 2/6 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
-- Distribution yield vs one-year T-bill: 0/6 [measured] -14.8 points; distribution yield 6.8% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2026-12-31)
+- Distribution yield: 2/6 [measured] 6.8%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
+- Distribution yield vs one-year T-bill: 0/6 [measured] -14.8 points; distribution yield 6.8% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2027-01-01)
 
-**Management, governance and capital allocation** (6.0/10)
+**Management, governance and capital allocation** (7.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Raised the final distribution to N28.30 from N21.50 per unit; manager's fee N45.2m. Liabilities small (N619.9m).
   - Source: [SFS REIT profit jumps 762% to N4.1 billion as property gains drive growth (Nairametrics)](https://nairametrics.com/2026/03/27/sfs-reit-profit-jumps-762-to-n4-1-billion-as-property-gains-drive-growth/) (2026-03-27)
-- Distribution paid in each of the last 5 years: 2/3 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Distribution paid in each of the last 5 years: 3/3 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 
 **Industry and competitive positioning** (5.0/10)
 

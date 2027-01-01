@@ -1,19 +1,19 @@
 # STANBIC: Stanbic IBTC Holdings Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-17 to 2026-12-31 (75 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-17 to 2026-12-31 (75 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **69 / 100** |
+| **Investment score** | **70 / 100** |
 | Points that could be checked | 96 / 100 (confidence: high) |
 | Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦165.00 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦134.04 |
 | Margin of safety | -18.8% (price above value) |
 | Dividends, last 12 months | ₦8.50 per share (yield 5.2%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 5.2% is 0.24x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 34.4%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦670.99 million a day) |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 5.2% is 0.24x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 34.4%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦670.99 million a day) |
 | P/E vs peers | 5.6 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -35,14 +35,14 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Business quality and competitive advantage | 13.2 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 12.0 / 15 | 12 of 15 |
 | Valuation and margin of safety | 5.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 7.4 / 10 | 10 of 10 |
+| Management, governance and capital allocation | 8.4 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
 | Risk assessment | 5.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
-| **Total** | **68.6 / 100** | **96 of 100** |
+| **Total** | **69.6 / 100** | **96 of 100** |
 
 ### Why each score
 
@@ -68,17 +68,17 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 - Price / earnings vs sector peers: 2/4 [measured] 1.05x the peer median; P/E 5.6 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 1/2 [measured] 1.8x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 1/4 [measured] 5.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 1/4 [measured] 5.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Price/book vs what its return on equity justifies: 1/4 [measured] 1.10x; price/book 1.85 vs 1.69 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Margin of safety vs base value: 0/6 [measured] -18.8% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -18.8% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (7.4/10)
+**Management, governance and capital allocation** (8.4/10)
 
 - Management track record and governance (research): 3.4/4 [research] Clean asset quality: 2025 impairment fell 86% to N14.22bn and 9M 2026 impairment was N507m. Paid an N4.50 interim with a cash or scrip option. Met the new CBN capital requirement.
   - Source: [Nairametrics 9M 2026](https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/) (2026-10-24)
   - Source: [Forbearance burden (ThisDay)](https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/) (2026-05-02)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on equity above the required return: 2/2 [measured] +11.3 points; ROE 37.9% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-29)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 22.1%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 4.9%; as published by the source (source: stockanalysis_fin, 2026-12-29)

@@ -1,6 +1,6 @@
 # LEGENDINT: Legend Internet Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: ICT.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: ICT.
 
 | | |
 |---|---|
@@ -12,7 +12,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Margin of safety | n/a (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
 | Portfolio fit (dividend + growth goal) | 0 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦3.13 million a day) |
-| P/E vs peers | n/a (company made a loss or earnings missing) vs 12.2 median of the ICT group |
+| P/E vs peers | n/a (company made a loss or earnings missing) vs 12.0 median of the ICT group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Score by dimension
@@ -46,7 +46,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 - Profitable and growing profit: 0/2 [measured] missing: no net income figure
 - Debt to equity: 0/2 [measured] missing: 'Debt / Equity' not collected
 - Free cash flow margin: 0/2 [measured] missing: no 'FCF Margin' in financial statements
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-31)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2027-01-01)
 - Earnings backed by cash (operating cash flow / net income): 0/2 [measured] missing: needs positive net income and operating cash flow
 - Piotroski F-score (9 accounting health tests): 0/2 [measured] missing: 'Piotroski F-Score' not collected
 
@@ -54,7 +54,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 0/4 [measured] missing: company made a loss or earnings missing
 - Price / book: 0/2 [measured] missing: share price / book value per share
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] missing: free cash flow / market value
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
 - Margin of safety vs base value: 0/6 [measured] missing: no intrinsic value estimate
@@ -63,7 +63,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Management track record and governance (research): 1.1/4 [research] Took a N1.12bn bridge loan at 35% due December 2026.
   - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected
@@ -76,7 +76,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 **Growth prospects and catalysts** (0.0/10)
 
 - Earnings per share growth (3-year, yearly): 0/4 [measured] missing: needs 4 years of 'Earnings Per Share'
-- Dividend per share growth (3-year, yearly): 0/3 [measured] missing: no dividend in 2022 or 2025
+- Dividend per share growth (3-year, yearly): 0/3 [measured] missing: no dividend in 2023 or 2026
 - Upcoming catalysts (research): 0/3 [research] None found.
   - Source: [Legend Internet's FY2026 profit falls 91% as N672 million asset gain masks operating loss (Nairametrics)](https://nairametrics.com/2026/09/16/legend-internets-fy2026-profit-falls-91-as-n672-million-asset-gain-masks-operating-loss/) (2026-09-16)
 
@@ -130,7 +130,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 |---|---|
 | 2025 | ₦0.06 |
 
-Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025). Payout ratio: n/a ('Payout Ratio' not collected).
+Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026). Payout ratio: n/a ('Payout Ratio' not collected).
 
 ## Investment thesis
 
@@ -151,7 +151,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
+- P/E multiples bear/base/bull 7.0/12.0/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 4 usable P/E in ICT, fewer than needed), 74 stocks on the collected prices and earnings (measured, changes daily).
 - Dividend model: near-term growth 10.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
@@ -176,7 +176,7 @@ Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2022 or 2025)
 - Management, governance and capital allocation: Dividends paid out of free cash flow (FCF payout ratio) ('FCF Payout Ratio' not collected)
 - Management, governance and capital allocation: No big share dilution (share count change, 1 year) ('Shares Change (YoY)' not collected)
 - Growth prospects and catalysts: Earnings per share growth (3-year, yearly) (needs 4 years of 'Earnings Per Share')
-- Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2022 or 2025)
+- Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
 - Risk assessment: Interest cover ('Interest Coverage' not collected)
 - Risk assessment: Altman Z-score (distress test; above 3 is safe) ('Altman Z-Score' not collected)
 - Liquidity and ownership structure: Free float at least 20% of shares (float or share count not collected)

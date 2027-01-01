@@ -1,19 +1,19 @@
 # FIDELITYBK: Fidelity Bank Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **39 / 100** |
-| Points that could be checked | 90 / 100 (confidence: high) |
+| **Investment score** | **38 / 100** |
+| Points that could be checked | 87 / 100 (confidence: high) |
 | Classification | **Avoid** (Avoid pending material improvement) |
 | Current share price | ₦20.10 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦14.13 |
 | Margin of safety | -29.7% (price above value) |
 | Dividends, last 12 months | ₦0.00 per share (yield 0.0%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 40.6%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦231.68 million a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 0.0% is 0.00x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦231.68 million a day) |
 | P/E vs peers | 5.9 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -35,14 +35,14 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Business quality and competitive advantage | 5.5 / 15 | 12 of 15 |
 | Financial strength and earnings quality | 8.0 / 15 | 12 of 15 |
 | Valuation and margin of safety | 4.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 3.7 / 10 | 9 of 10 |
+| Management, governance and capital allocation | 2.7 / 10 | 9 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
-| Growth prospects and catalysts | 5.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 5.0 / 10 | 7 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 0.0 / 5 | 3 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 4 of 5 |
-| **Total** | **39.2 / 100** | **90 of 100** |
+| **Total** | **38.2 / 100** | **87 of 100** |
 
 ### Why each score
 
@@ -60,23 +60,23 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 - Non-performing loan ratio: 0/3 [reported figure] missing: no reported non-performing loan ratio in research/bank notes
 - Cost of risk (loan-loss provisions / loans): 2/2 [measured] 0.5%; TTM provisions ₦25.88 billion / average gross loans ₦4.77 trillion (source: stockanalysis_fin, 2026-09-30)
 - Profitable and growing profit: 2/3 [measured] net income ₦215.75 billion (TTM); last full year ₦242.44 billion (source: stockanalysis_fin)
-- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2026-12-31)
+- Dividend covered by earnings (EPS / dividend): 0/3 [measured] 0.00x; no cash dividend in the last 12 months, so nothing to cover (source: stockanalysis, 2027-01-01)
 
 **Valuation and margin of safety** (4.0/20)
 
 - Price / earnings vs sector peers: 2/4 [measured] 1.10x the peer median; P/E 5.9 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 0.0%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Price/book vs what its return on equity justifies: 0/4 [measured] 2.02x; price/book 0.85 vs 0.42 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Margin of safety vs base value: 0/6 [measured] -29.7% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -29.7% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (3.7/10)
+**Management, governance and capital allocation** (2.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Raised N273bn through a public offer and rights issue and planned a N200bn private placement to reach N500bn capital; CBN lists it as compliant. It said in June 2025 it would exit forbearance and pay a 2025 dividend, but the collected data shows no dividend in the last 12 months, and H1 2026 results were delayed to September.
   - Source: [Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)](https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout) (2025-06-19)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
   - Source: [Fidelity bank delays H1 results to September (Guardian)](https://guardian.ng/?p=2904657) (2026)
-- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on equity above the required return: 0/2 [measured] -9.6 points; ROE 17.0% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-29)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 0/1 [measured] missing: 'Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 0/1 [measured] 13.9%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -89,7 +89,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 **Growth prospects and catalysts** (5.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 44.2%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
-- Dividend per share growth (3-year, yearly): 0/3 [measured] past growth does not count: no cash dividend in the last 12 months; 40.6%; 2022 total ₦0.45 to 2025 total ₦1.25 per share (source: stockanalysis, 2025)
+- Dividend per share growth (3-year, yearly): 0/3 [measured] missing: no dividend in 2023 or 2026
 - Upcoming catalysts (research): 1/3 [research] A return to dividends would be the main catalyst; no date found.
   - Source: [Fidelity Bank to exit CBN forbearance June 30, paving way for 2025 dividend payout (Nairametrics)](https://nairametrics.com/2025/06/19/fidelity-bank-to-exit-cbn-forbearance-june-30-paving-way-for-2025-dividend-payout) (2025-06-19)
 
@@ -148,7 +148,7 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | 2021 | ₦0.22 |
 | 2020 | ₦0.20 |
 
-Source: stockanalysis. 3-year dividend growth: 40.6%. Payout ratio: n/a ('Payout Ratio' not collected).
+Source: stockanalysis. 3-year dividend growth: n/a (no dividend in 2023 or 2026). Payout ratio: n/a ('Payout Ratio' not collected).
 
 ## Investment thesis
 
@@ -184,6 +184,7 @@ _Analyst price target published by stockanalysis.com: ₦26.99 (third-party esti
 - Business quality and competitive advantage: Cost-to-income ratio (no reported cost-to-income ratio in research/bank notes)
 - Financial strength and earnings quality: Non-performing loan ratio (no reported non-performing loan ratio in research/bank notes)
 - Management, governance and capital allocation: Keeps enough profit to grow capital (payout ratio at most 60%) ('Payout Ratio' not collected)
+- Growth prospects and catalysts: Dividend per share growth (3-year, yearly) (no dividend in 2023 or 2026)
 - Risk assessment: Free to pay dividends (no CBN or legal hold) (no cash dividend in the last 12 months and no research note on why)
 - Liquidity and ownership structure: Ownership and free float (research) (no research notes yet)
 

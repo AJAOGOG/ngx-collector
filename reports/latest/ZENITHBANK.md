@@ -1,19 +1,19 @@
 # ZENITHBANK: Zenith Bank Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **63 / 100** |
+| **Investment score** | **64 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦111.00 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦102.60 |
 | Margin of safety | -7.6% (price above value) |
 | Dividends, last 12 months | ₦10.25 per share (yield 9.2%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 9.2% is 0.43x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 44.5%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦2.31 billion a day) |
+| Portfolio fit (dividend + growth goal) | 7 / 10: income 1/4 (yield 9.2% is 0.43x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 44.5%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦2.31 billion a day) |
 | P/E vs peers | 4.8 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -35,14 +35,14 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Business quality and competitive advantage | 10.2 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 12.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 9.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 4.9 / 10 | 10 of 10 |
+| Management, governance and capital allocation | 5.9 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
-| **Total** | **63.1 / 100** | **99 of 100** |
+| **Total** | **64.1 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -69,17 +69,17 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.90x the peer median; P/E 4.8 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 2/2 [measured] 0.9x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 3/4 [measured] 9.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 3/4 [measured] 9.2%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Price/book vs what its return on equity justifies: 0/4 [measured] 1.58x; price/book 0.90 vs 0.57 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Margin of safety vs base value: 1/6 [measured] -7.6% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 1/6 [measured] -7.6% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (4.9/10)
+**Management, governance and capital allocation** (5.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Orderly succession: founder Jim Ovia retired as chairman and Mustafa Bello took over with CBN approval; Adaora Umeoji is CEO. FY2025 dividend N10 per share (N410.69bn), and the 2026 interim rose 20% to N1.50. Minus: 2025 impairment N742.19bn, the second highest among the nine banks listed.
   - Source: [Ovia retires, Zenith Bank rewards investors with N10 total dividend (ThisDay)](https://www.thisdaylive.com/2026/05/06/ovia-retires-zenith-bank-holds-agm-rewards-investors-with-n10-total-dividend-per-share-names-bello-new-chairman/) (2026-05-06)
   - Source: [Zenith Bank's pre-tax profit hits N637.6 billion, interim dividend rises 20% to N1.50 (Nairametrics)](https://nairametrics.com/2026/10/10/zenith-banks-pre-tax-profit-hits-n637-6-billion-interim-dividend-rises-20-to-n1-50/) (2026-10-10)
   - Source: [Forbearance burden (ThisDay)](https://www.thisdaylive.com/2026/05/02/forbearance-burden-nine-banks-n3-24trn-exposure-wipes-out-shareholders-dividends/) (2026-05-02)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on equity above the required return: 0/2 [measured] -7.1 points; ROE 19.4% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-29)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 43.2%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 6.2%; as published by the source (source: stockanalysis_fin, 2026-12-29)

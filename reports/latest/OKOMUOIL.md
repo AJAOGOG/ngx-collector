@@ -1,6 +1,6 @@
 # OKOMUOIL: The Okomu Oil Palm Company Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-17 to 2026-12-31 (75 trading days). Sector: AGRICULTURE.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-17 to 2026-12-31 (75 trading days). Sector: AGRICULTURE.
 
 | | |
 |---|---|
@@ -8,22 +8,22 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Points that could be checked | 99 / 100 (confidence: high) |
 | Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦921.10 (source: ngnmarket, 2026-12-31) |
-| Estimated value (base case) | ₦412.01 |
-| Margin of safety | -55.3% (price above value) |
+| Estimated value (base case) | ₦372.48 |
+| Margin of safety | -59.6% (price above value) |
 | Dividends, last 12 months | ₦26.50 per share (yield 2.9%) |
-| Portfolio fit (dividend + growth goal) | 5 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.2%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦100.00 million a day) |
-| P/E vs peers | 21.3 vs 12.2 median of the Agriculture group |
+| Portfolio fit (dividend + growth goal) | 6 / 10: income 0/4 (yield 2.9% is 0.13x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 17.1%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦100.00 million a day) |
+| P/E vs peers | 21.3 vs 12.0 median of the Agriculture group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
 
 | Scenario | Value per share | vs today's price | How it was worked out |
 |---|---|---|---|
-| Bear | ₦235.32 | -74.5% | earnings ₦43.30 x 7.0 P/E (bear of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 12.5% a year for 5 years, then 5.0%, discounted at 26.5% |
-| Base | ₦412.01 | -55.3% | earnings ₦43.30 x 12.2 P/E (base of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 10.0%, discounted at 26.5% |
-| Bull | ₦634.87 | -31.1% | earnings ₦43.30 x 20.6 P/E (bull of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
+| Bear | ₦225.32 | -75.5% | earnings ₦43.30 x 7.0 P/E (bear of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 74 stocks) averaged with dividend ₦26.50 growing 8.6% a year for 5 years, then 5.0%, discounted at 26.5% |
+| Base | ₦372.48 | -59.6% | earnings ₦43.30 x 12.0 P/E (base of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 74 stocks) averaged with dividend ₦26.50 growing 17.1% a year for 5 years, then 10.0%, discounted at 26.5% |
+| Bull | ₦634.16 | -31.2% | earnings ₦43.30 x 20.6 P/E (bull of whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 74 stocks) averaged with dividend ₦26.50 growing 25.0% a year for 5 years, then 15.0%, discounted at 26.5% |
 
-**Entry price range (guide):** buy below ₦350.21 (15% under base value); strong value below ₦288.40 (30% under).  
+**Entry price range (guide):** buy below ₦316.61 (15% under base value); strong value below ₦260.74 (30% under).  
 **Expected holding period:** 3 to 5 years, collecting dividends (set by your dividend focus, not by the data).
 
 ## Score by dimension
@@ -33,9 +33,9 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 11.4 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 12.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 1.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 7.9 / 10 | 10 of 10 |
+| Management, governance and capital allocation | 8.9 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
-| Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
+| Growth prospects and catalysts | 7.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 2.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 5 of 5 |
@@ -65,19 +65,19 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 **Valuation and margin of safety** (1.0/20)
 
-- Price / earnings vs sector peers: 0/4 [measured] 1.74x the peer median; P/E 21.3 vs 12.2 median of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
+- Price / earnings vs sector peers: 0/4 [measured] 1.77x the peer median; P/E 21.3 vs 12.0 median of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 74 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 11.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 2.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 1/2 [measured] 5.6%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] 9.5x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -55.3% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -59.6% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (7.9/10)
+**Management, governance and capital allocation** (8.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] Little debt (long-term loans N3.91bn), cash up 65% to N21.40bn, net current assets positive. Part of the Socfin group since 1990, RSPO certified.
   - Source: [Nairametrics H1 2026](https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/) (2026-07-29)
   - Source: [Socfin profile](https://socfin.com/dashboard/en/plantations-en/okomu-en/) (figures at 2023-12-31)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +62.2 points; ROIC 69.3% minus cost of capital (WACC) 7.2% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 51.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 1/1 [measured] 0.0%; as published by the source (source: stockanalysis_fin, 2026-12-29)
@@ -87,10 +87,10 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 - Industry outlook and market position (research): 6/10 [research] Nigeria imports palm oil, so local growers sell into steady demand (90% of sales are local). Prices follow world edible oil prices.
   - Source: [Nairametrics H1 2026](https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/) (2026-07-29)
 
-**Growth prospects and catalysts** (8.0/10)
+**Growth prospects and catalysts** (7.0/10)
 
 - Earnings per share growth (3-year, yearly): 4/4 [measured] 52.8%; FY2022 to FY2025 (source: stockanalysis_fin, FY2025)
-- Dividend per share growth (3-year, yearly): 3/3 [measured] 57.2%; 2022 total ₦17.00 to 2025 total ₦66.00 per share (source: stockanalysis, 2025)
+- Dividend per share growth (3-year, yearly): 2/3 [measured] 17.1%; 2023 total ₦16.50 to 2026 total ₦26.50 per share (source: stockanalysis, 2026)
 - Upcoming catalysts (research): 1/3 [research] No new planting or capacity project found in 2026 coverage.
   - Source: [Nairametrics H1 2026](https://nairametrics.com/2026/07/29/okomu-oil-h1-2026-pre-tax-profit-falls-12-to-n59-billion/) (2026-07-29)
 
@@ -148,7 +148,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | 2023 | ₦16.50 |
 | 2022 | ₦17.00 |
 
-Source: stockanalysis. 3-year dividend growth: 57.2%. Payout ratio: 127.0%.
+Source: stockanalysis. 3-year dividend growth: 17.1%. Payout ratio: 127.0%.
 
 ## Investment thesis
 
@@ -171,8 +171,8 @@ _Analyst price target published by stockanalysis.com: ₦1,353.25 (third-party e
 ## Assumptions
 
 - Required yearly return: T-bill yield 21.54% (364-day bill, stop rate 17.72% (discount) = 21.54% yield; source: cbn, auction 2026-12-23) + 5.0% extra for stock risk (judgement).
-- P/E multiples bear/base/bull 7.0/12.2/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 73 stocks on the collected prices and earnings (measured, changes daily).
-- Dividend model: near-term growth 25.0% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
+- P/E multiples bear/base/bull 7.0/12.0/20.6: lower quartile, median and upper quartile of the whole-market P/E (only 2 usable P/E in Agriculture, fewer than needed), 74 stocks on the collected prices and earnings (measured, changes daily).
+- Dividend model: near-term growth 17.1% (base case) for 5 years = the slower of the company's 3-year dividend and EPS growth, capped at 25.0%; bear half that, bull 1.5 times. After that, long-run growth 5.0%/10.0%/15.0% (judgement).
 - A dividend bigger than earnings is valued only up to earnings per share.
 - Values average the methods that have data. A full discounted-cash-flow model is not built.
 

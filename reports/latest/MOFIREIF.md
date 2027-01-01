@@ -1,6 +1,6 @@
 # MOFIREIF: MOFI Real Estate Investment Fund (MREIF)
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-11-30 to 2026-12-31 (24 trading days). Sector: CONSTRUCTION/REAL ESTATE.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-11-30 to 2026-12-31 (24 trading days). Sector: CONSTRUCTION/REAL ESTATE.
 
 Scored with the **fund and REIT model**: price against net asset value (NAV), distribution yield and its spread over T-bills, distribution cover, borrowing and NAV growth replace the earnings multiples and cash-flow checks used for companies.
 
@@ -16,7 +16,7 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 | Estimated value (base case) | ₦114.33 |
 | Margin of safety | 14.3% (price below value) |
 | Dividends, last 12 months | ₦18.33 per share (yield 18.3%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 3/4 (yield 18.3% is 0.85x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (0 of 5 years paid); tradeable 0/2 (average n/a a day) |
+| Portfolio fit (dividend + growth goal) | 3 / 10: income 3/4 (yield 18.3% is 0.85x the T-bill yield 21.5%); income growth 0/2 (3-year dividend growth n/a); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average n/a a day) |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
 ## Valuation scenarios
@@ -68,15 +68,15 @@ Scored with the **fund and REIT model**: price against net asset value (NAV), di
 
 - Price / net asset value (discount = margin of safety): 4/8 [reported figure] 0.94x; price ₦100.00 / NAV ₦106.71 per unit (H1 2026 (net assets N266.78bn / 2.5bn units, as calculated by Nairametrics), 2026-06-30) (source: ngnmarket, 2026-12-31)
   - Source: [MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026) (2026-07-22)
-- Distribution yield: 6/6 [measured] 18.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
-- Distribution yield vs one-year T-bill: 2/6 [measured] -3.2 points; distribution yield 18.3% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2026-12-31)
+- Distribution yield: 6/6 [measured] 18.3%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
+- Distribution yield vs one-year T-bill: 2/6 [measured] -3.2 points; distribution yield 18.3% minus one-year T-bill yield 21.5% (source: ngnmarket, stockanalysis, 2027-01-01)
 
 **Management, governance and capital allocation** (4.0/10)
 
 - Manager track record, fees and governance (research): 4/7 [research] Government-sponsored (MOFI); listed its N1trn Series 2 programme on NGX in Nov 2025. Two unit series with different distributions make the product harder to read.
   - Source: [MOFI Real Estate Investment Fund reports N14.49 billion profit in H1 2026 (Nairametrics)](https://nairametrics.com/2026/07/22/mofi-real-estate-investment-fund-reports-n14-49-billion-profit-in-h1-2026) (2026-07-22)
   - Source: [MOFI lists N1 trillion Series 2 MREIF on NGX (Nairametrics)](https://nairametrics.com/2025/11/12/mofi-lists-n1-trillion-series-2-mreif-on-ngx-promises-affordable-housing-finance/) (2025-11-12)
-- Distribution paid in each of the last 5 years: 0/3 [measured] 0 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Distribution paid in each of the last 5 years: 0/3 [measured] 1 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 
 **Industry and competitive positioning** (6.0/10)
 

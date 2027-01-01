@@ -1,6 +1,6 @@
 # ABCTRANS: ABC Transport Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: SERVICES.
 
 | | |
 |---|---|
@@ -11,7 +11,7 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Estimated value (base case) | ₦2.48 |
 | Margin of safety | -53.3% (price above value) |
 | Dividends, last 12 months | ₦0.06 per share (yield 1.1%) |
-| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 58.7%); reliability 0/2 (1 of 5 years paid); tradeable 0/2 (average ₦1.68 million a day) |
+| Portfolio fit (dividend + growth goal) | 2 / 10: income 0/4 (yield 1.1% is 0.05x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 58.7%); reliability 0/2 (2 of 5 years paid); tradeable 0/2 (average ₦1.68 million a day) |
 | P/E vs peers | 15.1 vs 12.2 median of the Services group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 1/4 [measured] 1.24x the peer median; P/E 15.1 vs 12.2 median of the Services peer group, 9 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 0/2 [measured] 5.4x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 0/4 [measured] 1.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] 1.2%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 1/2 [measured] 4.4x; as published by the source (source: stockanalysis_fin, 2026-12-29)
-- Margin of safety vs base value: 0/6 [measured] -53.3% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 0/6 [measured] -53.3% (source: this report's valuation, 2027-01-01)
 
 **Management, governance and capital allocation** (3.7/10)
 
 - Management track record and governance (research): 1.7/4 [research] Admin costs rose to N2.7bn from N1.6bn.
   - Source: [ABC Transport reports N1.4 billion full-year profit as waybills top revenue (Nairametrics)](https://nairametrics.com/2026/02/05/abc-transport-reports-n1-4-billion-full-year-profit-as-waybills-top-revenue/) (2026-02-05)
-- Dividend paid in each of the last 5 years: 0/2 [measured] 1 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 0/2 [measured] 2 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 2/2 [measured] +24.7 points; ROIC 34.0% minus cost of capital (WACC) 9.4% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] 92.1%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

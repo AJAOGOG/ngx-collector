@@ -1,17 +1,17 @@
 # UCAP: United Capital Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **64 / 100** |
+| **Investment score** | **65 / 100** |
 | Points that could be checked | 95 / 100 (confidence: high) |
-| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
+| Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦17.00 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦15.60 |
 | Margin of safety | -8.2% (price above value) |
 | Dividends, last 12 months | ₦1.00 per share (yield 5.9%) |
-| Portfolio fit (dividend + growth goal) | 6 / 10: income 1/4 (yield 5.9% is 0.27x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦120.17 million a day) |
+| Portfolio fit (dividend + growth goal) | 7 / 10: income 1/4 (yield 5.9% is 0.27x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦120.17 million a day) |
 | P/E vs peers | 7.3 vs 8.7 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -33,14 +33,14 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 9.4 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 14.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 8.0 / 20 | 18 of 20 |
-| Management, governance and capital allocation | 5.9 / 10 | 9 of 10 |
+| Management, governance and capital allocation | 6.9 / 10 | 9 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 9.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 3.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 3.0 / 5 | 4 of 5 |
-| **Total** | **64.3 / 100** | **95 of 100** |
+| **Total** | **65.3 / 100** | **95 of 100** |
 
 ### Why each score
 
@@ -65,18 +65,18 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.84x the peer median; P/E 7.3 vs 8.7 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 1/2 [measured] 1.3x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 1/4 [measured] 5.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 1/4 [measured] 5.9%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 2/2 [measured] 39.3%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 1/6 [measured] -8.2% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 1/6 [measured] -8.2% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (5.9/10)
+**Management, governance and capital allocation** (6.9/10)
 
 - Management track record and governance (research): 2.9/4 [research] No defaults on borrowings, borrowed funds down 14%; 30 kobo interim dividend in 2026; bought a 5% stake in NGX Group.
   - Source: [United Capital's 9M 2026 pre-tax profit rises 66% to N41.58 billion as investment income nearly doubles (Nairametrics)](https://nairametrics.com/2026/10/27/united-capitals-9m-2026-pre-tax-profit-rises-66-to-n41-58-billion-as-investment-income-nearly-doubles/) (2026-10-27)
   - Source: [United Capital reports N24.77 billion H1 pre-tax profit, declares 30 kobo dividend (Nairametrics)](https://nairametrics.com/2026/07/28/united-capital-reports-n24-77-billion-h1-pre-tax-profit-declares-30-kobo-dividend) (2026-07-28)
   - Source: [United Capital acquires 5% equity stake in NGX (Nairametrics)](https://nairametrics.com/2026/06/15/united-capital-acquires-5-equity-stake-in-ngx/) (2026-06-15)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 1/2 [measured] +4.4 points; ROIC 7.4% minus cost of capital (WACC) 3.0% (source: stockanalysis_fin, 2026-12-29)
 - Dividends paid out of free cash flow (FCF payout ratio): 1/1 [measured] 14.9%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] missing: 'Shares Change (YoY)' not collected

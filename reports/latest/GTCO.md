@@ -1,19 +1,19 @@
 # GTCO: Guaranty Trust Holding Company Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of risk, cost-to-income, return on equity and freedom to pay dividends replace the debt, cash-flow and margin checks used for other companies.
 
 | | |
 |---|---|
-| **Investment score** | **65 / 100** |
+| **Investment score** | **66 / 100** |
 | Points that could be checked | 99 / 100 (confidence: high) |
-| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
+| Classification | **Hold/Monitor** (Worth monitoring) |
 | Current share price | ₦115.00 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦109.68 |
 | Margin of safety | -4.6% (price above value) |
 | Dividends, last 12 months | ₦12.76 per share (yield 11.1%) |
-| Portfolio fit (dividend + growth goal) | 7 / 10: income 2/4 (yield 11.1% is 0.52x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.0%); reliability 1/2 (4 of 5 years paid); tradeable 2/2 (average ₦3.85 billion a day) |
+| Portfolio fit (dividend + growth goal) | 8 / 10: income 2/4 (yield 11.1% is 0.52x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 57.0%); reliability 2/2 (5 of 5 years paid); tradeable 2/2 (average ₦3.85 billion a day) |
 | P/E vs peers | 5.4 vs 5.4 median of the Banks group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -35,14 +35,14 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 | Business quality and competitive advantage | 11.2 / 15 | 15 of 15 |
 | Financial strength and earnings quality | 12.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 7.0 / 20 | 20 of 20 |
-| Management, governance and capital allocation | 5.4 / 10 | 10 of 10 |
+| Management, governance and capital allocation | 6.4 / 10 | 10 of 10 |
 | Industry and competitive positioning | 6.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 3.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
 | Risk assessment | 4.0 / 5 | 5 of 5 |
 | Liquidity and ownership structure | 4.0 / 5 | 4 of 5 |
-| **Total** | **64.6 / 100** | **99 of 100** |
+| **Total** | **65.6 / 100** | **99 of 100** |
 
 ### Why each score
 
@@ -70,18 +70,18 @@ Scored with the **bank model**: capital adequacy, bad loans (NPL ratio), cost of
 
 - Price / earnings vs sector peers: 2/4 [measured] 1.00x the peer median; P/E 5.4 vs 5.4 median of the Banks peer group, 12 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 1/2 [measured] 1.2x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 3/4 [measured] 11.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 3/4 [measured] 11.1%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Price/book vs what its return on equity justifies: 0/4 [measured] 1.57x; price/book 1.22 vs 0.77 justified by ROE (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Margin of safety vs base value: 1/6 [measured] -4.6% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 1/6 [measured] -4.6% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (5.4/10)
+**Management, governance and capital allocation** (6.4/10)
 
 - Management track record and governance (research): 3.4/4 [research] Conservative lending: stage 3 loans 4% (group), coverage 130.7%, cost of risk 0.9%. Paid a N11.76 final dividend for FY2025 (N12.76 total) and a N1 interim in 2026. Met the new CBN capital requirement.
   - Source: [ThisDay 9M 2026](https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/) (2026-10-29)
   - Source: [GTCO declares final dividend of N11.76 for 2025 financial year (Nairametrics)](https://nairametrics.com/2026/04/01/gtco-declares-final-dividend-of-n11-76-for-2025-financial-year) (2026-04-01)
   - Source: [GTCO posts N603bn profit in H1 2026, declares N1 interim dividend (Legit)](https://legit.ng/1733371-gtco-posts-n603bn-profit-h1-2026-declares-n1-interim-dividend.html) (2026-07)
   - Source: [CBN confirms banks that have met new capital requirements (Legit)](https://www.legit.ng/business-economy/money/1693093-cbn-confirms-nigerian-commercial-banks-met-capital-requirements) (2026-01-19)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on equity above the required return: 0/2 [measured] -3.7 points; ROE 22.8% minus required return 26.5% (T-bill + premium) (source: stockanalysis_fin, 2026-12-29)
 - Keeps enough profit to grow capital (payout ratio at most 60%): 1/1 [measured] 59.7%; as published by the source (source: stockanalysis_fin, 2026-12-29)
 - No big share dilution (share count change, 1 year): 0/1 [measured] 11.6%; as published by the source (source: stockanalysis_fin, 2026-12-29)

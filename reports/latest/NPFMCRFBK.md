@@ -1,17 +1,17 @@
 # NPFMCRFBK: NPF Microfinance Bank Plc
 
-Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
+Report date: **2027-01-01**. Price data up to 2026-12-31; price history 2026-09-18 to 2026-12-31 (74 trading days). Sector: FINANCIAL SERVICES.
 
 | | |
 |---|---|
-| **Investment score** | **50 / 100** |
+| **Investment score** | **51 / 100** |
 | Points that could be checked | 90 / 100 (confidence: high) |
-| Classification | **Avoid** (Avoid pending material improvement) |
+| Classification | **Hold/Monitor (weak case)** (Weak investment case) |
 | Current share price | ₦4.50 (source: ngnmarket, 2026-12-31) |
 | Estimated value (base case) | ₦3.88 |
 | Margin of safety | -13.7% (price above value) |
 | Dividends, last 12 months | ₦0.20 per share (yield 4.4%) |
-| Portfolio fit (dividend + growth goal) | 3 / 10: income 0/4 (yield 4.4% is 0.21x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 1/2 (4 of 5 years paid); tradeable 0/2 (average ₦2.89 million a day) |
+| Portfolio fit (dividend + growth goal) | 4 / 10: income 0/4 (yield 4.4% is 0.21x the T-bill yield 21.5%); income growth 2/2 (3-year dividend growth 26.0%); reliability 2/2 (5 of 5 years paid); tradeable 0/2 (average ₦2.89 million a day) |
 | P/E vs peers | 7.0 vs 8.7 median of the Insurance and other financials group |
 | One-year T-bill yield (risk-free) | 21.5% (auction 2026-12-23, source: cbn) |
 
@@ -33,14 +33,14 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 | Business quality and competitive advantage | 8.4 / 15 | 12 of 15 |
 | Financial strength and earnings quality | 9.0 / 15 | 15 of 15 |
 | Valuation and margin of safety | 6.0 / 20 | 18 of 20 |
-| Management, governance and capital allocation | 4.3 / 10 | 7 of 10 |
+| Management, governance and capital allocation | 5.3 / 10 | 7 of 10 |
 | Industry and competitive positioning | 5.0 / 10 | 10 of 10 |
 | Growth prospects and catalysts | 8.0 / 10 | 10 of 10 |
 | Macroeconomic exposure | 2.0 / 5 | 5 of 5 |
 | Market sentiment and technical analysis | 4.0 / 5 | 5 of 5 |
 | Risk assessment | 2.0 / 5 | 4 of 5 |
 | Liquidity and ownership structure | 1.0 / 5 | 4 of 5 |
-| **Total** | **49.7 / 100** | **90 of 100** |
+| **Total** | **50.7 / 100** | **90 of 100** |
 
 ### Why each score
 
@@ -65,16 +65,16 @@ Report date: **2026-12-31**. Price data up to 2026-12-31; price history 2026-09-
 
 - Price / earnings vs sector peers: 3/4 [measured] 0.81x the peer median; P/E 7.0 vs 8.7 median of the Insurance and other financials peer group, 13 stocks (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Price / book: 1/2 [measured] 1.7x; share price / book value per share (source: ngnmarket, stockanalysis_fin, 2026-12-31)
-- Dividend yield: 1/4 [measured] 4.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2026-12-31)
+- Dividend yield: 1/4 [measured] 4.4%; dividends paid in the last 12 months / share price (source: ngnmarket, stockanalysis, 2027-01-01)
 - Free cash flow yield: 0/2 [measured] -4.7%; free cash flow / market value (source: ngnmarket, stockanalysis_fin, 2026-12-31)
 - Enterprise value / EBITDA: 0/2 [measured] missing: 'EV / EBITDA' not collected
-- Margin of safety vs base value: 1/6 [measured] -13.7% (source: this report's valuation, 2026-12-31)
+- Margin of safety vs base value: 1/6 [measured] -13.7% (source: this report's valuation, 2027-01-01)
 
-**Management, governance and capital allocation** (4.3/10)
+**Management, governance and capital allocation** (5.3/10)
 
 - Management track record and governance (research): 2.3/4 [research] Loan book growing; interest expense up 121%.
   - Source: [NPF Microfinance Bank's H1 2026 pre-tax profit rises 7.7% to N3.20 billion (Nairametrics)](https://nairametrics.com/2026/07/25/npf-microfinance-banks-h1-2026-pre-tax-profit-rises-7-7-to-n3-20-billion/) (2026-07-25)
-- Dividend paid in each of the last 5 years: 1/2 [measured] 4 of 5 years; calendar years 2021-2025 with a dividend (source: stockanalysis, 2026-12-31)
+- Dividend paid in each of the last 5 years: 2/2 [measured] 5 of 5 years; calendar years 2022-2026 with a dividend (source: stockanalysis, 2027-01-01)
 - Return on capital above its cost (ROIC - WACC): 0/2 [measured] missing: needs ROIC and WACC from stockanalysis.com statistics
 - Dividends paid out of free cash flow (FCF payout ratio): 0/1 [measured] missing: 'FCF Payout Ratio' not collected
 - No big share dilution (share count change, 1 year): 1/1 [measured] -0.1%; as published by the source (source: stockanalysis_fin, 2026-12-29)
